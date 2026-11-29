@@ -1,5 +1,36 @@
 {
- "strategy": {},
+ "strategy": {
+  "summary_tr": "Kanalımızın performans verilerine göre, genel haber ve merak uyandıran içerikler (GTA 6, iPhone/Telegram) saf ürün indirim videolarına kıyasla daha yüksek izlenme elde ediyor. Özellikle 'breaking' ve 'hottake' formatları kitleyi elde tutmada başarılı olurken, doğrudan düz ürün fiyatı veren videolar Shorts dinamiklerine uymuyor.",
+  "decisions_tr": [
+   "Saf ürün deal/fiyat videolarını tamamen bırakıp haber odaklı içeriklere yöneliyoruz.",
+   "GTA 6, Silksong ve büyük teknoloji/güvenlik açıklarını (iPhone vb.) öncelikli konu başlıkları yapacağız.",
+   "Başlıklarda yüksek etkileşimli ve merak uyandıran soru formatlarını kullanmaya devam edeceğiz."
+  ],
+  "focus": [
+   "GTA 6",
+   "Silksong",
+   "Tech Security",
+   "PlayStation"
+  ],
+  "avoid": [
+   "Saf ürün indirim ve düz fiyat videoları",
+   "Düşük kaliteli tekrar eden içerikler"
+  ],
+  "prefer_formats": [
+   "breaking",
+   "hottake",
+   "3things"
+  ],
+  "hook_tips": [
+   "İzleyicinin anında endişesini veya merakını tetikleyecek sorularla başla.",
+   "İlk 2 saniyede büyük bir franchise veya popüler ürün adı geçir."
+  ],
+  "title_tips": [
+   "Emoji ve ünlem kullanarak merak unsurunu artır.",
+   "Spekülasyonları net bir soruyla başlığa taşı."
+  ],
+  "date": "2026-11-30T01:44"
+ },
  "videos": [
   {
    "id": "75fWrbsjtAA",
@@ -9,8 +40,8 @@
    "deal": true,
    "score": 7,
    "date": "2026-11-26 23:12",
-   "views": 933,
-   "checked": "2026-11-29 06:14"
+   "views": 932,
+   "checked": "2026-11-30 01:43"
   },
   {
    "id": "egd7tx9AjX0",
@@ -20,8 +51,8 @@
    "deal": true,
    "score": 3,
    "date": "2026-11-29 01:36",
-   "views": 487,
-   "checked": "2026-11-29 06:14"
+   "views": 649,
+   "checked": "2026-11-30 01:44"
   },
   {
    "id": "gsZDp6Czdbg",
@@ -31,6 +62,17 @@
    "deal": false,
    "score": 9,
    "date": "2026-11-29 06:21",
+   "views": 751,
+   "checked": "2026-11-30 01:44"
+  },
+  {
+   "id": "HfBhcSJxias",
+   "title": "GTA 6 en PC: ¿Estafas o peligro? 😱 #gta6 #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "GTA 6 requisitos PC",
+   "deal": false,
+   "score": 7,
+   "date": "2026-11-30 01:49",
    "views": 0
   }
  ],
@@ -79,7 +121,37 @@
    "t": "2026-11-29 06:21",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¡Peligro en tu iPhone! 📱 #telegram #tech #shorts"
+  },
+  {
+   "t": "2026-11-30 01:44",
+   "role": "Veri Analisti",
+   "text": "3 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-11-30 01:44",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Saf ürün deal/fiyat videolarını tamamen bırakıp haber odaklı içeriklere yöneliyoruz.; GTA 6, Silksong ve büyük teknoloji/güvenlik açıklarını (iPhone vb.) öncelikli konu başlıkları yapacağız.; Başlıklarda yüksek etkileşimli ve merak uyandıran soru formatlarını kullanmaya d"
+  },
+  {
+   "t": "2026-11-30 01:45",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "7/10 ile onaylandı: GTA 6 en PC: ¿Estafas o peligro? 😱 #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-11-30 01:49",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: GTA 6 en PC: ¿Estafas o peligro? 😱 #gta6 #gaming #shorts"
   }
  ],
- "reviews": []
+ "reviews": [
+  {
+   "date": "2026-11-30T01:44",
+   "summary": "Kanalımızın performans verilerine göre, genel haber ve merak uyandıran içerikler (GTA 6, iPhone/Telegram) saf ürün indirim videolarına kıyasla daha yüksek izlenme elde ediyor. Özellikle 'breaking' ve 'hottake' formatları kitleyi elde tutmada başarılı olurken, doğrudan düz ürün fiyatı veren videolar Shorts dinamiklerine uymuyor.",
+   "decisions": [
+    "Saf ürün deal/fiyat videolarını tamamen bırakıp haber odaklı içeriklere yöneliyoruz.",
+    "GTA 6, Silksong ve büyük teknoloji/güvenlik açıklarını (iPhone vb.) öncelikli konu başlıkları yapacağız.",
+    "Başlıklarda yüksek etkileşimli ve merak uyandıran soru formatlarını kullanmaya devam edeceğiz."
+   ]
+  }
+ ]
 }
