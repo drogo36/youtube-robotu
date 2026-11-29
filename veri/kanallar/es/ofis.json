@@ -10,7 +10,7 @@
    "score": 7,
    "date": "2026-11-26 23:12",
    "views": 933,
-   "checked": "2026-11-29 01:30"
+   "checked": "2026-11-29 03:32"
   },
   {
    "id": "egd7tx9AjX0",
@@ -20,7 +20,8 @@
    "deal": true,
    "score": 3,
    "date": "2026-11-29 01:36",
-   "views": 0
+   "views": 180,
+   "checked": "2026-11-29 03:32"
   }
  ],
  "log": [
@@ -48,6 +49,11 @@
    "t": "2026-11-29 01:36",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¿Silksong ya tiene fecha de DLC? 🤯 #Silksong #Nintendo #shorts"
+  },
+  {
+   "t": "2026-11-29 03:32",
+   "role": "Veri Analisti",
+   "text": "2 videonun güncel izlenmesi toplandı"
   }
  ],
  "reviews": []
