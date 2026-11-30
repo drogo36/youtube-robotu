@@ -1,10 +1,10 @@
 {
  "strategy": {
-  "summary_tr": "Kanalımızın performans verilerine göre, genel haber ve merak uyandıran içerikler (GTA 6, iPhone/Telegram) saf ürün indirim videolarına kıyasla daha yüksek izlenme elde ediyor. Özellikle 'breaking' ve 'hottake' formatları kitleyi elde tutmada başarılı olurken, doğrudan düz ürün fiyatı veren videolar Shorts dinamiklerine uymuyor.",
+  "summary_tr": "Verilerimiz, breaking formatındaki GTA 6 ve teknoloji güvenlik haberlerinin (iPhone) en yüksek izlenmeyi getirdiğini, saf deal videolarının ise Shorts algoritmasında zayıf kaldığını gösteriyor. Başarıyı yakalayan büyük franchise'lara (GTA 6, Silksong) ve kritik haberlere odaklanarak devam ediyoruz.",
   "decisions_tr": [
-   "Saf ürün deal/fiyat videolarını tamamen bırakıp haber odaklı içeriklere yöneliyoruz.",
-   "GTA 6, Silksong ve büyük teknoloji/güvenlik açıklarını (iPhone vb.) öncelikli konu başlıkları yapacağız.",
-   "Başlıklarda yüksek etkileşimli ve merak uyandıran soru formatlarını kullanmaya devam edeceğiz."
+   "Saf ürün deal videolarını tamamen durdurup, yüksek izlenme getiren breaking ve hottake haber formatlarına odaklanıyoruz.",
+   "GTA 6, Silksong ve büyük teknoloji güvenlik açıklarını ana gündem maddesi yapacağız.",
+   "İzleyicide aciliyet hissi yaratan breaking formatını öncelikli olarak kullanacağız."
   ],
   "focus": [
    "GTA 6",
@@ -13,8 +13,8 @@
    "PlayStation"
   ],
   "avoid": [
-   "Saf ürün indirim ve düz fiyat videoları",
-   "Düşük kaliteli tekrar eden içerikler"
+   "Saf ürün fiyat ve indirim videoları",
+   "Düşük etkileşimli didyouknow formatları"
   ],
   "prefer_formats": [
    "breaking",
@@ -22,14 +22,14 @@
    "3things"
   ],
   "hook_tips": [
-   "İzleyicinin anında endişesini veya merakını tetikleyecek sorularla başla.",
-   "İlk 2 saniyede büyük bir franchise veya popüler ürün adı geçir."
+   "İlk 2 saniyede izleyicinin endişesini veya merakını tetikleyecek çarpıcı bir soru sor.",
+   "Popüler franchise adını ve kriz durumunu hemen ilk saniyede duyur."
   ],
   "title_tips": [
-   "Emoji ve ünlem kullanarak merak unsurunu artır.",
-   "Spekülasyonları net bir soruyla başlığa taşı."
+   "Başlıklarda emoji ve ünlem kullanarak merak unsurunu zirvede tut.",
+   "Spekülasyonları ve riskleri doğrudan soru formatıyla başlığa taşı."
   ],
-  "date": "2026-11-30T01:44"
+  "date": "2026-12-01T02:28"
  },
  "videos": [
   {
@@ -41,7 +41,7 @@
    "score": 7,
    "date": "2026-11-26 23:12",
    "views": 932,
-   "checked": "2026-11-30 01:43"
+   "checked": "2026-12-01 02:28"
   },
   {
    "id": "egd7tx9AjX0",
@@ -51,8 +51,8 @@
    "deal": true,
    "score": 3,
    "date": "2026-11-29 01:36",
-   "views": 649,
-   "checked": "2026-11-30 01:44"
+   "views": 654,
+   "checked": "2026-12-01 02:28"
   },
   {
    "id": "gsZDp6Czdbg",
@@ -62,8 +62,8 @@
    "deal": false,
    "score": 9,
    "date": "2026-11-29 06:21",
-   "views": 751,
-   "checked": "2026-11-30 01:44"
+   "views": 796,
+   "checked": "2026-12-01 02:28"
   },
   {
    "id": "HfBhcSJxias",
@@ -73,7 +73,8 @@
    "deal": false,
    "score": 7,
    "date": "2026-11-30 01:49",
-   "views": 0
+   "views": 365,
+   "checked": "2026-12-01 02:28"
   },
   {
    "id": "GfZ8hcOIU9M",
@@ -83,6 +84,18 @@
    "deal": false,
    "score": 7,
    "date": "2026-11-30 06:47",
+   "views": 164,
+   "checked": "2026-12-01 02:28"
+  },
+  {
+   "id": "w1UzuQ8cbsg",
+   "title": "iPhones en peligro por una web 🚨 #apple #shorts",
+   "format": "3things",
+   "topic": "iPhone web hack",
+   "deal": false,
+   "score": 8,
+   "kind": "news",
+   "date": "2026-12-01 02:34",
    "views": 0
   }
  ],
@@ -166,6 +179,26 @@
    "t": "2026-11-30 06:47",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Minecraft Nad Vio Esto 😱 #minecraft #gaming #shorts"
+  },
+  {
+   "t": "2026-12-01 02:28",
+   "role": "Veri Analisti",
+   "text": "5 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-01 02:28",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Saf ürün deal videolarını tamamen durdurup, yüksek izlenme getiren breaking ve hottake haber formatlarına odaklanıyoruz.; GTA 6, Silksong ve büyük teknoloji güvenlik açıklarını ana gündem maddesi yapacağız.; İzleyicide aciliyet hissi yaratan breaking formatını öncelikli o"
+  },
+  {
+   "t": "2026-12-01 02:29",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "8/10 ile onaylandı: iPhones en peligro por una web 🚨 #apple #shorts"
+  },
+  {
+   "t": "2026-12-01 02:34",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: iPhones en peligro por una web 🚨 #apple #shorts"
   }
  ],
  "reviews": [
@@ -176,6 +209,15 @@
     "Saf ürün deal/fiyat videolarını tamamen bırakıp haber odaklı içeriklere yöneliyoruz.",
     "GTA 6, Silksong ve büyük teknoloji/güvenlik açıklarını (iPhone vb.) öncelikli konu başlıkları yapacağız.",
     "Başlıklarda yüksek etkileşimli ve merak uyandıran soru formatlarını kullanmaya devam edeceğiz."
+   ]
+  },
+  {
+   "date": "2026-12-01T02:28",
+   "summary": "Verilerimiz, breaking formatındaki GTA 6 ve teknoloji güvenlik haberlerinin (iPhone) en yüksek izlenmeyi getirdiğini, saf deal videolarının ise Shorts algoritmasında zayıf kaldığını gösteriyor. Başarıyı yakalayan büyük franchise'lara (GTA 6, Silksong) ve kritik haberlere odaklanarak devam ediyoruz.",
+   "decisions": [
+    "Saf ürün deal videolarını tamamen durdurup, yüksek izlenme getiren breaking ve hottake haber formatlarına odaklanıyoruz.",
+    "GTA 6, Silksong ve büyük teknoloji güvenlik açıklarını ana gündem maddesi yapacağız.",
+    "İzleyicide aciliyet hissi yaratan breaking formatını öncelikli olarak kullanacağız."
    ]
   }
  ]
