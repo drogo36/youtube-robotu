@@ -35,7 +35,8 @@ jobs:
             name: "Respawn Report Español"
             geos: "MX,US,ES,AR,CO,CL,PE"
             extra: "Free Fire,Clash Royale,Brawl Stars"
-            slots: "22 1"
+            slots: "16 19 22 1"
+            per_day: "4"
           - kanal: pt
             geo: BR
             lang: pt
@@ -43,6 +44,7 @@ jobs:
             geos: "BR,PT"
             extra: "Free Fire,Roblox Brasil,Clash Royale,Brawl Stars"
             slots: "22 1"
+            per_day: "2"
           - kanal: tr
             geo: TR
             lang: tr
@@ -50,6 +52,7 @@ jobs:
             geos: "TR"
             extra: "Valorant,PUBG Mobile,Brawl Stars,Clash Royale,Mobile Legends,Zula,Metin2"
             slots: "16 19"
+            per_day: "2"
           - kanal: id
             geo: ID
             lang: id
@@ -57,6 +60,7 @@ jobs:
             geos: "ID"
             extra: "Mobile Legends,Free Fire,PUBG Mobile,Genshin Impact"
             slots: "10 12"
+            per_day: "2"
     env:
       TZ: Europe/Istanbul
       CHANNEL_KEY: ${{ matrix.kanal }}
@@ -66,7 +70,8 @@ jobs:
       TRENDS_GEOS: ${{ matrix.geos }}
       EXTRA_KEYWORDS: ${{ matrix.extra }}
       LOCALIZE_LANGS: "en"
-      VIDEOS_PER_DAY: "2"
+      VIDEOS_PER_DAY: ${{ matrix.per_day }}
+      MIN_GAP_HOURS: "2"
       ACTIVE_START_HOUR: "0"
       ACTIVE_END_HOUR: "24"
       PRIVACY: public

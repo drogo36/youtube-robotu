@@ -198,7 +198,8 @@ Title: {data.get('title')}
 Script: {data.get('script')}
 
 Criteria: hook strength in the first 6 words, retention/pacing, original insight ("Respawn verdict"), factual safety
-(nothing beyond the headline{" and the reference text" if story.get("context") else ""}; rumors labeled), clarity for a global audience, title curiosity without clickbait lies.
+(nothing beyond the headline{" and the reference text" if story.get("context") else ""}; rumors labeled), clarity for a global audience, title curiosity without clickbait lies, and PERFECT spelling/grammar in the video's
+language (a single typo in the title, e.g. a missing letter, is an automatic score of 5 or lower).
 The TOPIC IS FIXED and already approved: judge only how well the script tells THIS story. Never score it down for its
 topic, never suggest a different topic, game or product.
 

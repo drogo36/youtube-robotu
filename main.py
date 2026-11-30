@@ -137,7 +137,7 @@ def main():
             print("Bugünün video kotası dolu, atlanıyor.")
             return
         # Yedek zamanlayıcılar: son yüklemeden bu yana 3 saat geçmediyse bu tur atlanır (elle çalıştırma hariç)
-        if os.environ.get("FORCE") != "1" and db.hours_since_last_upload() < 3:
+        if os.environ.get("FORCE") != "1" and db.hours_since_last_upload() < float(os.environ.get("MIN_GAP_HOURS", "3")):
             print("Son videodan bu yana 3 saat geçmedi, yedek tur atlanıyor.")
             return
         for attempt in range(2):
