@@ -21,14 +21,22 @@ def _cleanup_outputs(keep=30):
 
 
 def make_one(upload=True, task=""):
+    import os
     import random
-    if not task and random.random() < config.QUIZ_SHARE:
+    mix, means = office.format_mix()
+    if os.environ.get("QUIZ_SHARE") or os.environ.get("EVERGREEN_SHARE"):   # elle seçilen tür (oyun / bilgi)
+        q, e = config.QUIZ_SHARE, config.EVERGREEN_SHARE
+        mix = {"quiz": q, "evergreen": (1 - q) * e, "news": (1 - q) * (1 - e)}
+    log.info("Tür karışımı: " + ", ".join(f"{k} %{round(v * 100)}" for k, v in mix.items())
+             + (f"  (ortalama izlenme: {means})" if means else ""))
+    kind = "news" if task else random.choices(list(mix), weights=list(mix.values()))[0]
+    if kind == "quiz":
         from . import quiz
         try:
             return quiz.make(upload=upload)
         except Exception as e:
             log.warning(f"Etkileşimli video yapılamadı ({e}); haber videosuna geçiliyor")
-    if not task and random.random() < config.EVERGREEN_SHARE:
+    if kind == "evergreen":
         story = trends.evergreen_story()
         if story:
             log.info(f"Her zaman izlenen konu: {story['topic']} (Wikipedia bilgileriyle)")

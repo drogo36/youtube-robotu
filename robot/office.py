@@ -64,6 +64,43 @@ def save(st):
     (BOARD.parent / name).write_text(json.dumps(pub, ensure_ascii=False), encoding="utf-8")
 
 
+DEFAULT_MIX = {"quiz": 0.4, "evergreen": 0.2, "news": 0.4}
+
+
+def _kind(v):
+    if v.get("kind"):
+        return v["kind"]
+    return "quiz" if str(v.get("format") or "").startswith("quiz") else "news"
+
+
+def format_mix():
+    """Kendi kendini ayarlayan karışım: hangi tür daha çok izleniyorsa ondan daha çok üretilir.
+    Her türe en az %15 pay kalır (yeni şeyleri denemeye devam etmek için)."""
+    now = datetime.now()
+    stats = {}
+    for v in load().get("videos", []):
+        try:
+            age = (now - datetime.strptime(v["date"], "%Y-%m-%d %H:%M")).total_seconds() / 3600
+        except Exception:
+            continue
+        if 20 <= age <= 24 * 14 and v.get("views") is not None:
+            stats.setdefault(_kind(v), []).append(v["views"])
+    mix, means = dict(DEFAULT_MIX), {}
+    for k in mix:
+        if len(stats.get(k, [])) >= 3:
+            means[k] = sum(stats[k]) / len(stats[k])
+    if len(means) >= 2:
+        floor = 0.15
+        known = {k: m + 1 for k, m in means.items()}
+        free = 1 - floor * len(mix)
+        total = sum(known.values())
+        for k in mix:
+            mix[k] = floor + (free * known[k] / total if k in known else free * DEFAULT_MIX[k] / 2)
+        z = sum(mix.values())
+        mix = {k: v / z for k, v in mix.items()}
+    return mix, {k: round(m) for k, m in means.items()}
+
+
 def performance_brief():
     """Konu seçen yapay zekâya kanalın gerçek izlenme verisi: en iyi ve en kötü videolar."""
     vids = [v for v in load().get("videos", []) if v.get("id") and v.get("views") is not None][-40:]
@@ -130,6 +167,7 @@ def record_video(data, vid, story):
     st.setdefault("videos", []).append({
         "id": vid, "title": data.get("title"), "format": data.get("format"), "topic": story.get("topic"),
         "deal": bool(str(data.get("amazon_query") or "").strip()), "score": data.get("qa_score"),
+        "kind": "quiz" if str(data.get("format") or "").startswith("quiz") else ("evergreen" if story.get("evergreen") else "news"),
         "date": datetime.now().strftime("%Y-%m-%d %H:%M"), "views": 0})
     note(st, "Yayın Yönetmeni", f"Yayına onay verildi: {data.get('title')}")
     save(st)

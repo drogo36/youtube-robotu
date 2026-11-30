@@ -78,8 +78,8 @@ jobs:
         env:
           FORCE: ${{ (github.event_name == 'workflow_dispatch' || github.event_name == 'issues') && '1' || '0' }}
           TASK: ${{ github.event.issue.body || github.event.issue.title }}
-          EVERGREEN_SHARE: ${{ inputs.mode == 'bilgi' && '1' || '0.35' }}
-          QUIZ_SHARE: ${{ inputs.mode == 'oyun' && '1' || (inputs.mode == 'bilgi' && '0' || '0.4') }}
+          EVERGREEN_SHARE: ${{ inputs.mode == 'bilgi' && '1' || '' }}
+          QUIZ_SHARE: ${{ inputs.mode == 'oyun' && '1' || (inputs.mode == 'bilgi' && '0' || '') }}
 
       - name: Görevi yanıtla
         if: always() && github.event_name == 'issues'
