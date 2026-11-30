@@ -22,6 +22,12 @@ def _cleanup_outputs(keep=30):
 
 def make_one(upload=True, task=""):
     import random
+    if not task and random.random() < config.QUIZ_SHARE:
+        from . import quiz
+        try:
+            return quiz.make(upload=upload)
+        except Exception as e:
+            log.warning(f"Etkileşimli video yapılamadı ({e}); haber videosuna geçiliyor")
     if not task and random.random() < config.EVERGREEN_SHARE:
         story = trends.evergreen_story()
         if story:

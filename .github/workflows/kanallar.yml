@@ -106,7 +106,7 @@ jobs:
         if: steps.sira.outputs.go == '1'
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-color-emoji > /dev/null
           pip install -q -r requirements.txt
 
       - name: Video üret ve yükle

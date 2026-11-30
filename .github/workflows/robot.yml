@@ -23,7 +23,7 @@ on:
       mode:
         description: "kisa = Shorts, uzun = haftalık uzun video, bilgi = 'bunu bilmiyordun' Short'u"
         type: choice
-        options: [kisa, uzun, bilgi]
+        options: [kisa, uzun, bilgi, oyun]
         default: kisa
 
 permissions:
@@ -65,7 +65,7 @@ jobs:
       - name: Programları kur
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-color-emoji > /dev/null
           pip install -q -r requirements.txt
 
       - name: Video üret ve yükle
@@ -78,7 +78,8 @@ jobs:
         env:
           FORCE: ${{ (github.event_name == 'workflow_dispatch' || github.event_name == 'issues') && '1' || '0' }}
           TASK: ${{ github.event.issue.body || github.event.issue.title }}
-          EVERGREEN_SHARE: ${{ inputs.mode == 'bilgi' && '1' || '0.4' }}
+          EVERGREEN_SHARE: ${{ inputs.mode == 'bilgi' && '1' || '0.35' }}
+          QUIZ_SHARE: ${{ inputs.mode == 'oyun' && '1' || (inputs.mode == 'bilgi' && '0' || '0.4') }}
 
       - name: Görevi yanıtla
         if: always() && github.event_name == 'issues'

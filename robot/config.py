@@ -81,8 +81,10 @@ VOICE = _get("VOICE", "")
 TELEGRAM_BOT_TOKEN = _get("TELEGRAM_BOT_TOKEN")   # TikTok için videoları telefona yollar (isteğe bağlı)
 TELEGRAM_CHAT_ID = _get("TELEGRAM_CHAT_ID")
 AMAZON_TAG = _get("AMAZON_TAG")                   # Amazon ortaklık (affiliate) kodu; boşsa link eklenmez
+# Etkileşimli Shorts (emojiden oyunu bil / hangisini seçerdin): turların bu oranı
+QUIZ_SHARE = float(_get("QUIZ_SHARE", "0.4") or 0.4)
 # Her zaman izlenen "bilinmeyen gerçekler" videoları (Wikipedia'dan doğrulanmış): turların bu oranı
-EVERGREEN_SHARE = float(_get("EVERGREEN_SHARE", "0.4") or 0.4)
+EVERGREEN_SHARE = float(_get("EVERGREEN_SHARE", "0.35") or 0.35)
 EVERGREEN_GAMES = [g.strip() for g in _get("EVERGREEN_GAMES",
     "Minecraft|Grand Theft Auto V|Fortnite|Roblox|Pokémon (video game series)|The Legend of Zelda: Breath of the Wild|"
     "Elden Ring|Call of Duty|Super Mario Bros.|Red Dead Redemption 2|The Witcher 3: Wild Hunt|Among Us|Tetris|"
