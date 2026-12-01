@@ -514,19 +514,20 @@
    "kind": "quiz",
    "date": "2026-12-01 08:45",
    "views": 0
+  },
+  {
+   "id": "IAMjuo9W_04",
+   "title": "Roblox Surprising Secrets Most Players Never Knew 🎮 #roblox #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "Roblox",
+   "deal": false,
+   "score": 8,
+   "kind": "evergreen",
+   "date": "2026-12-01 12:05",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-25 00:08",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Factual error / Invention beyond the headline: The script claims the Nintendo Switch 2 'just hit its first major discount' and 'during official Black Friday sales'—none of which is present in the source headline (which only mentions a bundle deal), and the Sw"
-  },
-  {
-   "t": "2026-11-25 00:08",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Switch 2 Price Highlight: What We Know 📉 #NintendoSwitch2 #gaming #shorts"
-  },
   {
    "t": "2026-11-25 00:13",
    "role": "Yayın Yönetmeni",
@@ -916,6 +917,16 @@
    "t": "2026-12-01 08:45",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Can You Guess These 5 Games? 🎮 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-01 12:00",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "8/10 ile onaylandı: Roblox Surprising Secrets Most Players Never Knew 🎮 #roblox #gaming #shorts"
+  },
+  {
+   "t": "2026-12-01 12:05",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Roblox Surprising Secrets Most Players Never Knew 🎮 #roblox #gaming #shorts"
   }
  ],
  "reviews": [
