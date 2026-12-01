@@ -525,19 +525,20 @@
    "kind": "evergreen",
    "date": "2026-12-01 12:05",
    "views": 0
+  },
+  {
+   "id": "5MeZLTQCZwc",
+   "title": "GTA San Andreas Secrets Most Players Missed 🤫 #gta #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "Grand Theft Auto: San Andreas",
+   "deal": true,
+   "score": 9,
+   "kind": "evergreen",
+   "date": "2026-12-01 15:25",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-25 00:13",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Switch 2 Price Highlight: What We Know 📉 #NintendoSwitch2 #gaming #shorts"
-  },
-  {
-   "t": "2026-11-25 04:05",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "6/10 — geri çevrildi, yeniden yazılıyor (Hook's first 6 words ('Save four hundred five dollars on') are slightly clunky and spell out numbers, wasting valuable visual/audio space in the crucial first 2 seconds.; Fails to specify the exact GPU/CPU model in the hook or title effectively, reducing imme"
-  },
   {
    "t": "2026-11-25 04:05",
    "role": "Baş Senarist",
@@ -927,6 +928,16 @@
    "t": "2026-12-01 12:05",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Roblox Surprising Secrets Most Players Never Knew 🎮 #roblox #gaming #shorts"
+  },
+  {
+   "t": "2026-12-01 15:20",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: GTA San Andreas Secrets Most Players Missed 🤫 #gta #gaming #shorts"
+  },
+  {
+   "t": "2026-12-01 15:25",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: GTA San Andreas Secrets Most Players Missed 🤫 #gta #gaming #shorts"
   }
  ],
  "reviews": [
