@@ -503,14 +503,20 @@
    "kind": "quiz",
    "date": "2026-12-01 03:04",
    "views": 0
+  },
+  {
+   "id": "DdYLt4XZBiw",
+   "title": "Can You Guess These 5 Games? 🎮 #shorts #gaming",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-01 08:45",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-24 23:40",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: GTA 6 içeriklerinde sadece doğrulanmış haberlere odaklanıp, başlık spam'inden kaçınacağız.; Tüm videolarda izin verilen formatları (breaking, 3things, vs.) aktif olarak kullanacağız.; Amazon ortaklık gelirini artırmak için Black Friday indirimlerini '3things' formatıyla t"
-  },
   {
    "t": "2026-11-25 00:08",
    "role": "Yayın Kurulu Başkanı",
@@ -905,6 +911,11 @@
    "t": "2026-12-01 03:04",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Can You Guess The Video Game? 🎮 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-01 08:45",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Can You Guess These 5 Games? 🎮 #shorts #gaming"
   }
  ],
  "reviews": [
