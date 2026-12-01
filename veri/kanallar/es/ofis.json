@@ -108,6 +108,17 @@
    "kind": "quiz",
    "date": "2026-12-01 05:36",
    "views": 0
+  },
+  {
+   "id": "7NzuJSF5BOk",
+   "title": "¿Adivinas los 5 juegos? 🎮 #shorts #gaming",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-01 20:18",
+   "views": 0
   }
  ],
  "log": [
@@ -215,6 +226,11 @@
    "t": "2026-12-01 05:36",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¿Eres un verdadero pro? Adivina el juego 🎮 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-01 20:18",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¿Adivinas los 5 juegos? 🎮 #shorts #gaming"
   }
  ],
  "reviews": [
