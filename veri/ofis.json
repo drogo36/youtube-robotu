@@ -536,19 +536,20 @@
    "kind": "evergreen",
    "date": "2026-12-01 15:25",
    "views": 0
+  },
+  {
+   "id": "5Mkb9OTnArw",
+   "title": "Minecraft's Wildest Hidden Secrets ⛏️ #minecraft #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "Minecraft",
+   "deal": false,
+   "score": 9,
+   "kind": "evergreen",
+   "date": "2026-12-01 20:33",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-25 04:05",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: $405 Off RTX 5070 Gaming Laptop! 💻 #gaming #shorts"
-  },
-  {
-   "t": "2026-11-25 04:10",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: $405 Off RTX 5070 Gaming Laptop! 💻 #gaming #shorts"
-  },
   {
    "t": "2026-11-25 08:44",
    "role": "Yayın Kurulu Başkanı",
@@ -938,6 +939,16 @@
    "t": "2026-12-01 15:25",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: GTA San Andreas Secrets Most Players Missed 🤫 #gta #gaming #shorts"
+  },
+  {
+   "t": "2026-12-01 20:28",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: Minecraft's Wildest Hidden Secrets ⛏️ #minecraft #gaming #shorts"
+  },
+  {
+   "t": "2026-12-01 20:33",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Minecraft's Wildest Hidden Secrets ⛏️ #minecraft #gaming #shorts"
   }
  ],
  "reviews": [
