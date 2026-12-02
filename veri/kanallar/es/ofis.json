@@ -1,35 +1,35 @@
 {
  "strategy": {
-  "summary_tr": "Verilerimiz, breaking formatındaki GTA 6 ve teknoloji güvenlik haberlerinin (iPhone) en yüksek izlenmeyi getirdiğini, saf deal videolarının ise Shorts algoritmasında zayıf kaldığını gösteriyor. Başarıyı yakalayan büyük franchise'lara (GTA 6, Silksong) ve kritik haberlere odaklanarak devam ediyoruz.",
+  "summary_tr": "Quiz-emoji ve breaking formatındaki büyük franchise haberleri (GTA 6, Silksong) bin barajını aşarak en yüksek etkileşimi sağladı. Buna karşılık, geç saatlerde yayınlanan teknik güvenlik uyarıları ve 3things formatları düşük izlenmede kaldı; bu nedenle kitleyi yakalayan breaking ve quiz formatlarına ağırlık veriyoruz.",
   "decisions_tr": [
-   "Saf ürün deal videolarını tamamen durdurup, yüksek izlenme getiren breaking ve hottake haber formatlarına odaklanıyoruz.",
-   "GTA 6, Silksong ve büyük teknoloji güvenlik açıklarını ana gündem maddesi yapacağız.",
-   "İzleyicide aciliyet hissi yaratan breaking formatını öncelikli olarak kullanacağız."
+   "Quiz-emoji ve breaking formatlarını ana içerik sütunumuz yapıyoruz.",
+   "GTA 6, Silksong ve popüler oyun serileri etrafındaki acil gelişmelere odaklanıyoruz.",
+   "Gece saatlerindeki düşük performanslı slotlardan kaçınıp en verimli saatlerde yayın yapacağız."
   ],
   "focus": [
    "GTA 6",
    "Silksong",
-   "Tech Security",
+   "Quiz",
    "PlayStation"
   ],
   "avoid": [
-   "Saf ürün fiyat ve indirim videoları",
-   "Düşük etkileşimli didyouknow formatları"
+   "Düşük etkileşimli geç saat paylaşımları",
+   "Saf ürün deal videoları"
   ],
   "prefer_formats": [
+   "quiz-emoji",
    "breaking",
-   "hottake",
-   "3things"
+   "hottake"
   ],
   "hook_tips": [
-   "İlk 2 saniyede izleyicinin endişesini veya merakını tetikleyecek çarpıcı bir soru sor.",
-   "Popüler franchise adını ve kriz durumunu hemen ilk saniyede duyur."
+   "İlk 2 saniyede doğrudan popüler bir oyun adını ve oyuncunun merakını tetikleyecek bir meydan okuma sun.",
+   "Kriz veya soru formatıyla izleyicinin akışta durmasını sağla."
   ],
   "title_tips": [
-   "Başlıklarda emoji ve ünlem kullanarak merak unsurunu zirvede tut.",
-   "Spekülasyonları ve riskleri doğrudan soru formatıyla başlığa taşı."
+   "Başlıklarda emoji kullanarak tıklama oranını artır.",
+   "Doğrudan oyuncuya soru soran ve merak uyandıran başlıklar tercih et."
   ],
-  "date": "2026-12-01T02:28"
+  "date": "2026-12-02T20:50"
  },
  "videos": [
   {
@@ -41,7 +41,7 @@
    "score": 7,
    "date": "2026-11-26 23:12",
    "views": 932,
-   "checked": "2026-12-01 02:28"
+   "checked": "2026-12-02 20:49"
   },
   {
    "id": "egd7tx9AjX0",
@@ -51,8 +51,8 @@
    "deal": true,
    "score": 3,
    "date": "2026-11-29 01:36",
-   "views": 654,
-   "checked": "2026-12-01 02:28"
+   "views": 656,
+   "checked": "2026-12-02 20:49"
   },
   {
    "id": "gsZDp6Czdbg",
@@ -62,8 +62,8 @@
    "deal": false,
    "score": 9,
    "date": "2026-11-29 06:21",
-   "views": 796,
-   "checked": "2026-12-01 02:28"
+   "views": 801,
+   "checked": "2026-12-02 20:49"
   },
   {
    "id": "HfBhcSJxias",
@@ -73,8 +73,8 @@
    "deal": false,
    "score": 7,
    "date": "2026-11-30 01:49",
-   "views": 365,
-   "checked": "2026-12-01 02:28"
+   "views": 431,
+   "checked": "2026-12-02 20:49"
   },
   {
    "id": "GfZ8hcOIU9M",
@@ -84,8 +84,8 @@
    "deal": false,
    "score": 7,
    "date": "2026-11-30 06:47",
-   "views": 164,
-   "checked": "2026-12-01 02:28"
+   "views": 228,
+   "checked": "2026-12-02 20:50"
   },
   {
    "id": "w1UzuQ8cbsg",
@@ -96,7 +96,8 @@
    "score": 8,
    "kind": "news",
    "date": "2026-12-01 02:34",
-   "views": 0
+   "views": 11,
+   "checked": "2026-12-02 20:50"
   },
   {
    "id": "vyF6nXzpCdA",
@@ -107,7 +108,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-01 05:36",
-   "views": 0
+   "views": 894,
+   "checked": "2026-12-02 20:50"
   },
   {
    "id": "7NzuJSF5BOk",
@@ -118,6 +120,18 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-01 20:18",
+   "views": 1029,
+   "checked": "2026-12-02 20:50"
+  },
+  {
+   "id": "qYAiqzYGatU",
+   "title": "Roblox Se Llamaba Muy Ristre 🎮 #roblox #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "Roblox",
+   "deal": false,
+   "score": 9,
+   "kind": "evergreen",
+   "date": "2026-12-02 20:55",
    "views": 0
   }
  ],
@@ -231,6 +245,26 @@
    "t": "2026-12-01 20:18",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¿Adivinas los 5 juegos? 🎮 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-02 20:50",
+   "role": "Veri Analisti",
+   "text": "8 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-02 20:50",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Quiz-emoji ve breaking formatlarını ana içerik sütunumuz yapıyoruz.; GTA 6, Silksong ve popüler oyun serileri etrafındaki acil gelişmelere odaklanıyoruz.; Gece saatlerindeki düşük performanslı slotlardan kaçınıp en verimli saatlerde yayın yapacağız."
+  },
+  {
+   "t": "2026-12-02 20:50",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: Roblox Se Llamaba Muy Ristre 🎮 #roblox #gaming #shorts"
+  },
+  {
+   "t": "2026-12-02 20:55",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Roblox Se Llamaba Muy Ristre 🎮 #roblox #gaming #shorts"
   }
  ],
  "reviews": [
@@ -250,6 +284,15 @@
     "Saf ürün deal videolarını tamamen durdurup, yüksek izlenme getiren breaking ve hottake haber formatlarına odaklanıyoruz.",
     "GTA 6, Silksong ve büyük teknoloji güvenlik açıklarını ana gündem maddesi yapacağız.",
     "İzleyicide aciliyet hissi yaratan breaking formatını öncelikli olarak kullanacağız."
+   ]
+  },
+  {
+   "date": "2026-12-02T20:50",
+   "summary": "Quiz-emoji ve breaking formatındaki büyük franchise haberleri (GTA 6, Silksong) bin barajını aşarak en yüksek etkileşimi sağladı. Buna karşılık, geç saatlerde yayınlanan teknik güvenlik uyarıları ve 3things formatları düşük izlenmede kaldı; bu nedenle kitleyi yakalayan breaking ve quiz formatlarına ağırlık veriyoruz.",
+   "decisions": [
+    "Quiz-emoji ve breaking formatlarını ana içerik sütunumuz yapıyoruz.",
+    "GTA 6, Silksong ve popüler oyun serileri etrafındaki acil gelişmelere odaklanıyoruz.",
+    "Gece saatlerindeki düşük performanslı slotlardan kaçınıp en verimli saatlerde yayın yapacağız."
    ]
   }
  ]
