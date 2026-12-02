@@ -600,24 +600,20 @@
    "date": "2026-12-02 19:53",
    "views": 1,
    "checked": "2026-12-02 21:36"
+  },
+  {
+   "id": "-lfjYsU8W1s",
+   "title": "GTA 5's Craziest Development Secrets 🤯 #gta5 #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "Grand Theft Auto V",
+   "deal": true,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-03 01:52",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-26 06:37",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Nintendo Switch OLED Down to $299 🎮 #gaming #shorts"
-  },
-  {
-   "t": "2026-11-26 12:39",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Channel strategy mismatch: Script covers a handheld PC deal, but our current high-performing strategy prioritizes 'GPU ve Laptop İndirimleri', 'Nintendo Switch 2', 'OLED Monitörler', and 'GTA 6 Donanım Etkisi'.; Format violation: This is a raw, single-announc"
-  },
-  {
-   "t": "2026-11-26 12:39",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Save $758 on Legion Go S Handheld 💻"
-  },
   {
    "t": "2026-11-26 12:51",
    "role": "Yayın Yönetmeni",
@@ -1002,6 +998,21 @@
    "t": "2026-12-02 21:36",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Saf fiyat ve indirim odaklı videoları tamamen bırakıp, en iyi fırsatları sadece büyük oyun haberleri ve sızıntıların içine organik olarak entegre edeceğiz.; Minecraft, GTA 6 ve Nintendo Switch 2 gibi en yüksek performans gösteren kilit başlıklara ve 'didyouknow' ile 'brea"
+  },
+  {
+   "t": "2026-12-03 01:48",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Hook strength is weak ('More than one thousand people built...'): does not immediately deliver a surprising fact or create a strong curiosity gap within the first 6 words.; Pacing and logical flow are disjointed: jumps abruptly from developer count to radio s"
+  },
+  {
+   "t": "2026-12-03 01:48",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: GTA 5's Craziest Development Secrets 🤯 #gta5 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-03 01:52",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: GTA 5's Craziest Development Secrets 🤯 #gta5 #gaming #shorts"
   }
  ],
  "reviews": [
