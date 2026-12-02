@@ -585,19 +585,20 @@
    "kind": "quiz",
    "date": "2026-12-02 16:05",
    "views": 0
+  },
+  {
+   "id": "HYGV3JAEwvE",
+   "title": "The PS5 Pro You Can Never Buy 🚨 #gta6 #gaming #shorts",
+   "format": "breaking",
+   "topic": "GTA 6 PlayStation 5 Pro Limited Edition",
+   "deal": false,
+   "score": 9,
+   "kind": "news",
+   "date": "2026-12-02 19:53",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-26 02:37",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Switch 2 Mario Kart Bundle Gets $50 Off 🛒 #Switch2 #Gaming #shorts"
-  },
-  {
-   "t": "2026-11-26 02:42",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Switch 2 Mario Kart Bundle Gets $50 Off 🛒 #Switch2 #Gaming #shorts"
-  },
   {
    "t": "2026-11-26 06:31",
    "role": "Yayın Kurulu Başkanı",
@@ -987,6 +988,16 @@
    "t": "2026-12-02 16:05",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Only 1% Can Beat This Gaming Quiz 🤯 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-02 19:47",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: The PS5 Pro You Can Never Buy 🚨 #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-02 19:53",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: The PS5 Pro You Can Never Buy 🚨 #gta6 #gaming #shorts"
   }
  ],
  "reviews": [
