@@ -574,14 +574,20 @@
    "kind": "quiz",
    "date": "2026-12-02 11:58",
    "views": 0
+  },
+  {
+   "id": "Qsw3xcB9iMM",
+   "title": "Only 1% Can Beat This Gaming Quiz 🤯 #shorts #gaming",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-02 16:05",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-26 02:37",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Hook violates channel strategy: Does not state the exact price or discount amount on screen/audio in the first 2 seconds, nor does it immediately clarify the player's financial gain.; Title violates channel strategy: Missing a concrete dollar/currency value ("
-  },
   {
    "t": "2026-11-26 02:37",
    "role": "Baş Senarist",
@@ -976,6 +982,11 @@
    "t": "2026-12-02 11:58",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Only 1% Can Pick 5/5 🤯 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-02 16:05",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Only 1% Can Beat This Gaming Quiz 🤯 #shorts #gaming"
   }
  ],
  "reviews": [
