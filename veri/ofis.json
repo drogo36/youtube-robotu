@@ -563,14 +563,20 @@
    "kind": "quiz",
    "date": "2026-12-02 00:57",
    "views": 0
+  },
+  {
+   "id": "U-egeJfVCQw",
+   "title": "Only 1% Can Pick 5/5 🤯 #shorts #gaming",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-02 11:58",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-26 02:36",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Tekrara düşen GTA 6 başlıklarını tamamen kesip yalnızca resmi satış ve donanım etkilerine odaklanacağız.; Amazon gelirini artırmak için en iyi donanım indirimlerini tek bir '3things' formatında toplayacağız.; Tüm yeni videolarda izin verilen formatlardan (breaking, 3thing"
-  },
   {
    "t": "2026-11-26 02:37",
    "role": "Yayın Kurulu Başkanı",
@@ -965,6 +971,11 @@
    "t": "2026-12-02 00:57",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Only 1% Can Choose 5/5 🤯 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-02 11:58",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Only 1% Can Pick 5/5 🤯 #shorts #gaming"
   }
  ],
  "reviews": [
