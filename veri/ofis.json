@@ -1,26 +1,34 @@
 {
  "strategy": {
-  "summary_tr": "Verilerimizi incelediğimizde, Minecraft'ın gizli sırları (438 izlenme), GTA 6 sızıntıları (153-270 izlenme) ve Nintendo Switch 2 haberleri gibi büyük IP'lere odaklanan 'didyouknow' ve 'breaking' formatlarının en yüksek görüntülenmeyi aldığını görüyoruz. Saf fiyat veya düz kutu açılış/indirim videoları ise izleyicinin ilgisini çekmeyerek düşük kalıyor; bu nedenle fırsatları mutlaka büyük haberler veya sızıntılarla harmanlamalıyız.",
-  "decisions_tr": [],
-  "focus": [],
+  "summary_tr": "Verilerimiz, 'didyouknow' ve 'breaking' formatlarının Minecraft (446 izlenme), Roblox ve büyük IP sızıntıları gibi konularda en yüksek etkileşimi aldığını gösteriyor. 3 Aralık'ta oyun kategorisinden bilim ve uzay gibi genel kültür/mind-blowing alanına geçiş yapsak da, kitlemizin ezber bozan bilgilere tepkisi çok net. Saf fiyat odaklı fırsat videoları izlenme getirmiyor; bu yüzden affiliate ürünlerini her zaman şaşırtıcı birer 'didyouknow' veya 'breaking' kancasıyla sunmalıyız.",
+  "decisions_tr": [
+   "Bilim, uzay ve teknoloji alanındaki ezber bozan gerçekleri 'didyouknow' formatıyla işlemeye devam edeceğiz.",
+   "Affiliate ürünlerini düz fiyat/indirim yerine şaşırtıcı birer bilgi veya sızıntı kancasıyla birleştireceğiz.",
+   "İzlenmeyen konuları tamamen silmek yerine kancaları daha güçlü ve merak uyandırıcı hale getireceğiz."
+  ],
+  "focus": [
+   "Minecraft sırları ve benzeri dev popüler kültür olguları",
+   "Uzay, bilim ve teknoloji alanındaki zihin açıcı gerçekler",
+   "Büyük teknoloji ve eğlence sızıntıları"
+  ],
   "avoid": [
-   "Haber değeri taşımayan, yalnızca ürün fiyatı veren düz indirim videoları",
-   "İzleyicide merak uyandırmayan zayıf kancalı başlıklar"
+   "Haber veya şaşırtıcı bilgi içermeyen saf ürün fiyatı/indirim videoları",
+   "İzleyicide merak uyandırmayan zayıf ve düz kancalar"
   ],
   "prefer_formats": [
    "didyouknow",
    "breaking",
-   "versus"
+   "3things"
   ],
   "hook_tips": [
-   "İlk 2 saniyede oyuncunun hemen bilmesi gereken devasa bir sızıntı veya şaşırtıcı istatistikle başla.",
-   "Kaydırmayı durdurmak için net bir soru veya ezber bozan bir iddia kullan."
+   "İlk 2 saniyede herkesin yanlış bildiği ezber bozan bir gerçek veya devasa bir sızıntı patlat.",
+   "İzleyicinin 'bunu kesinlikle bilmiyordum' demesini sağlayacak zihin zorlayıcı bir soruyla başla."
   ],
   "title_tips": [
-   "Büyük IP isimlerini (GTA 6, Minecraft, Switch 2) ve merak uyandırıcı kelimeleri (Sır, Sızıntı, Yasak) başlığın başında tut.",
-   "Tıklama oranını artırmak için büyük rakamlar veya 'Gizli' vurgusu ekle."
+   "Başlığın en başına devasa bir merak unsuru (Sır, Yasak, İnanılmaz) koy.",
+   "Büyük kitlelerin bildiği anahtar kelimeleri (Uzay, Bilim, Popüler Konular) net bir şekilde kullan."
   ],
-  "date": "2026-11-01T00:00"
+  "date": "2026-12-03T14:08"
  },
  "videos": [
   {
@@ -186,7 +194,7 @@
    "score": null,
    "date": "2026-11-24 12:49",
    "views": 23,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "SiegfGEa48s",
@@ -197,7 +205,7 @@
    "score": 7,
    "date": "2026-11-25 00:13",
    "views": 295,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "aEhnV6kF6fE",
@@ -208,7 +216,7 @@
    "score": 7,
    "date": "2026-11-25 04:10",
    "views": 9,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "R82DpUtnrlU",
@@ -218,8 +226,8 @@
    "deal": true,
    "score": 7,
    "date": "2026-11-25 08:49",
-   "views": 50,
-   "checked": "2026-12-02 21:36"
+   "views": 51,
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "lh7jQbnf4pI",
@@ -230,7 +238,7 @@
    "score": 7,
    "date": "2026-11-26 02:42",
    "views": 75,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "5QzGWkJphJA",
@@ -241,7 +249,7 @@
    "score": 7,
    "date": "2026-11-26 06:37",
    "views": 121,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "aZE_CGaxdaM",
@@ -252,7 +260,7 @@
    "score": 7,
    "date": "2026-11-26 12:51",
    "views": 70,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "M7MscHwhlcs",
@@ -263,7 +271,7 @@
    "score": 7,
    "date": "2026-11-27 02:54",
    "views": 21,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "ZxTrLvbcnrg",
@@ -274,7 +282,7 @@
    "score": 7,
    "date": "2026-11-27 06:43",
    "views": 27,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "JJwY2oUfMaM",
@@ -285,7 +293,7 @@
    "score": 8,
    "date": "2026-11-27 12:49",
    "views": 53,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "NeJsbX9fpK0",
@@ -296,7 +304,7 @@
    "score": 9,
    "date": "2026-11-27 19:09",
    "views": 185,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "bCJo0YeLDzg",
@@ -318,7 +326,7 @@
    "score": 9,
    "date": "2026-11-27 19:23",
    "views": 81,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "tXu7aXmq-zo",
@@ -329,7 +337,7 @@
    "score": 7,
    "date": "2026-11-27 19:58",
    "views": 19,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "pNJpDWHNl7U",
@@ -339,8 +347,8 @@
    "deal": false,
    "score": 8,
    "date": "2026-11-28 02:29",
-   "views": 204,
-   "checked": "2026-12-02 21:36"
+   "views": 207,
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "jHVcdAEXrjo",
@@ -351,7 +359,7 @@
    "score": 7,
    "date": "2026-11-28 06:22",
    "views": 270,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "HJUkB9hBoRc",
@@ -362,7 +370,7 @@
    "score": 7,
    "date": "2026-11-28 12:02",
    "views": 28,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "TS5T--m07OM",
@@ -373,7 +381,7 @@
    "score": 7,
    "date": "2026-11-28 17:05",
    "views": 53,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "wgsUX4m9BfM",
@@ -384,7 +392,7 @@
    "score": 6,
    "date": "2026-11-29 01:12",
    "views": 36,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "dCGr6q74WQw",
@@ -395,7 +403,7 @@
    "score": 9,
    "date": "2026-11-29 05:04",
    "views": 74,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "7TzOS3o3ynk",
@@ -405,8 +413,8 @@
    "deal": false,
    "score": 5,
    "date": "2026-11-29 11:56",
-   "views": 128,
-   "checked": "2026-12-02 21:36"
+   "views": 129,
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "lunn7F03GAw",
@@ -417,7 +425,7 @@
    "score": 7,
    "date": "2026-11-29 15:39",
    "views": 21,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "hiUIlzLgKME",
@@ -428,7 +436,7 @@
    "score": 9,
    "date": "2026-11-29 22:19",
    "views": 48,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "UapX-ttAhiA",
@@ -439,7 +447,7 @@
    "score": 7,
    "date": "2026-11-30 01:59",
    "views": 9,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "eFs-cWzNUKA",
@@ -450,7 +458,7 @@
    "score": 7,
    "date": "2026-11-30 05:45",
    "views": 32,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "Kk7WX7y0n5U",
@@ -460,8 +468,8 @@
    "deal": true,
    "score": 8,
    "date": "2026-11-30 10:45",
-   "views": 153,
-   "checked": "2026-12-02 21:36"
+   "views": 159,
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "6AwyCImMLTc",
@@ -472,7 +480,7 @@
    "score": null,
    "date": "2026-11-30 14:30",
    "views": 26,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "qHEXr5yWsBg",
@@ -483,7 +491,7 @@
    "score": null,
    "date": "2026-11-30 14:34",
    "views": 45,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "luCbZl6fi0A",
@@ -495,7 +503,7 @@
    "kind": "quiz",
    "date": "2026-12-01 03:04",
    "views": 98,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "DdYLt4XZBiw",
@@ -507,7 +515,7 @@
    "kind": "quiz",
    "date": "2026-12-01 08:45",
    "views": 128,
-   "checked": "2026-12-02 21:36"
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "IAMjuo9W_04",
@@ -518,8 +526,8 @@
    "score": 8,
    "kind": "evergreen",
    "date": "2026-12-01 12:05",
-   "views": 146,
-   "checked": "2026-12-02 21:36"
+   "views": 149,
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "5MeZLTQCZwc",
@@ -530,8 +538,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-01 15:25",
-   "views": 35,
-   "checked": "2026-12-02 21:36"
+   "views": 40,
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "5Mkb9OTnArw",
@@ -542,8 +550,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-01 20:33",
-   "views": 438,
-   "checked": "2026-12-02 21:36"
+   "views": 446,
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "R9wF7zZ_x3U",
@@ -554,8 +562,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-02 00:57",
-   "views": 51,
-   "checked": "2026-12-02 21:36"
+   "views": 55,
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "U-egeJfVCQw",
@@ -566,8 +574,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-02 11:58",
-   "views": 73,
-   "checked": "2026-12-02 21:36"
+   "views": 74,
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "Qsw3xcB9iMM",
@@ -578,8 +586,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-02 16:05",
-   "views": 84,
-   "checked": "2026-12-02 21:36"
+   "views": 97,
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "HYGV3JAEwvE",
@@ -590,8 +598,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-02 19:53",
-   "views": 1,
-   "checked": "2026-12-02 21:36"
+   "views": 2,
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "-lfjYsU8W1s",
@@ -602,7 +610,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-03 01:52",
-   "views": 0
+   "views": 0,
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "jrY8bx0R-2Q",
@@ -613,7 +622,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-03 06:12",
-   "views": 0
+   "views": 10,
+   "checked": "2026-12-03 14:08"
   },
   {
    "id": "XYXG4TY0C1c",
@@ -624,25 +634,22 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-03 14:07",
+   "views": 0,
+   "checked": "2026-12-03 14:08"
+  },
+  {
+   "id": "EIhxLdkRrZ4",
+   "title": "Can you guess all 5? 🧠 #shorts #quiz",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-03 14:09",
    "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-27 02:54",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Switch 2 $499 Bundle Leaked #Nintendo #shorts"
-  },
-  {
-   "t": "2026-11-27 06:38",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Hook fails strategy: Does not state the exact price or discount rate in the first 6 words ('Fourteen hundred dollars' is a bit wordy, and doesn't explicitly lead with the value proposition per channel guidelines).; Strategy mismatch: The channel strategy focu"
-  },
-  {
-   "t": "2026-11-27 06:38",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: 65 Inch OLED TV Deal Under 1400 Dollars 📺 #tech #gaming #shorts"
-  },
   {
    "t": "2026-11-27 06:43",
    "role": "Yayın Yönetmeni",
@@ -1027,6 +1034,21 @@
    "t": "2026-12-03 14:07",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: The Moon Is Wilder Than You Think 🌕 #space #science #shorts"
+  },
+  {
+   "t": "2026-12-03 14:08",
+   "role": "Veri Analisti",
+   "text": "39 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-03 14:08",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Bilim, uzay ve teknoloji alanındaki ezber bozan gerçekleri 'didyouknow' formatıyla işlemeye devam edeceğiz.; Affiliate ürünlerini düz fiyat/indirim yerine şaşırtıcı birer bilgi veya sızıntı kancasıyla birleştireceğiz.; İzlenmeyen konuları tamamen silmek yerine kancaları d"
+  },
+  {
+   "t": "2026-12-03 14:09",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Can you guess all 5? 🧠 #shorts #quiz"
   }
  ],
  "reviews": [
@@ -1109,6 +1131,15 @@
     "Saf fiyat ve indirim odaklı videoları tamamen bırakıp, en iyi fırsatları sadece büyük oyun haberleri ve sızıntıların içine organik olarak entegre edeceğiz.",
     "Minecraft, GTA 6 ve Nintendo Switch 2 gibi en yüksek performans gösteren kilit başlıklara ve 'didyouknow' ile 'breaking' formatlarına odaklanacağız.",
     "İzleyicinin akışta kaydırmasını durdurmak için başlık ve ilk saniye kancalarında şaşırtıcı istatistikler ve doğrulanmamış sızıntı vurgularını artıracağız."
+   ]
+  },
+  {
+   "date": "2026-12-03T14:08",
+   "summary": "Verilerimiz, 'didyouknow' ve 'breaking' formatlarının Minecraft (446 izlenme), Roblox ve büyük IP sızıntıları gibi konularda en yüksek etkileşimi aldığını gösteriyor. 3 Aralık'ta oyun kategorisinden bilim ve uzay gibi genel kültür/mind-blowing alanına geçiş yapsak da, kitlemizin ezber bozan bilgilere tepkisi çok net. Saf fiyat odaklı fırsat videoları izlenme getirmiyor; bu yüzden affiliate ürünlerini her zaman şaşırtıcı birer 'didyouknow' veya 'breaking' kancasıyla sunmalıyız.",
+   "decisions": [
+    "Bilim, uzay ve teknoloji alanındaki ezber bozan gerçekleri 'didyouknow' formatıyla işlemeye devam edeceğiz.",
+    "Affiliate ürünlerini düz fiyat/indirim yerine şaşırtıcı birer bilgi veya sızıntı kancasıyla birleştireceğiz.",
+    "İzlenmeyen konuları tamamen silmek yerine kancaları daha güçlü ve merak uyandırıcı hale getireceğiz."
    ]
   }
  ]
