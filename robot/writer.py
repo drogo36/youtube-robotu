@@ -88,7 +88,8 @@ def _json(text):
     return json.loads(m.group(0))
 
 
-SYSTEM = ("You are the head writer of a fast, trustworthy gaming & tech news Shorts channel. "
+SYSTEM = (("You are the head writer of a viral, trustworthy 'mind-blowing facts' Shorts channel for teens and young adults. "
+           if config.THEME == "facts" else "You are the head writer of a fast, trustworthy gaming & tech news Shorts channel. ") +
           "You never invent facts. Rumors and leaks are always clearly labeled as unconfirmed. "
           "Every video must add original value: context, analysis, what it means for players.")
 
@@ -180,7 +181,7 @@ Related headlines from other outlets (use them to cross-check facts):
 {sources}
 
 Video format for this one: {fmt_rule}
-{("REFERENCE TEXT (Wikipedia). Pick the 3 most surprising, little-known facts from it that would make a gamer say 'wait, what?'. Every fact must be stated in this text; never add outside facts, numbers or dates:" + chr(10) + story["context"]) if story.get("context") else ""}
+{("REFERENCE TEXT (Wikipedia). Pick the 3 most surprising, little-known facts from it that would make a viewer say 'wait, what?'. Every fact must be stated in this text; never add outside facts, numbers or dates:" + chr(10) + story["context"]) if story.get("context") else ""}
 {office.strategy_brief()}
 {("Channel owner's assignment for this video (follow it; it may be in Turkish, but write the video in " + lang + "): " + task) if task else ""}
 
@@ -193,7 +194,7 @@ Rules (this is for the YouTube Shorts algorithm: maximize retention, rewatches a
 - ORIGINALITY (very important, YouTube demonetizes generic mass-produced videos): add real analysis a fan would not get from the headline alone: why it matters for players, what it compares to, what is likely next. Include exactly one line that starts with "Respawn verdict:" giving our honest, specific opinion. Never pad, never repeat the headline in other words.
 - OPEN LOOP: in the first 2 sentences promise a payoff that only comes at the very end ("but the last one is the craziest", "wait for the twist"), and deliver it in the final seconds. Around the middle add one re-hook line ("But here's where it gets weird.").
 - End with a short question that makes people comment, then a final sentence that loops naturally back to the hook so the Short replays seamlessly (the last words should lead straight into the first words). No outro, no "follow for more", no "thanks for watching".
-- Title: max 55 characters before the hashtags, written for a global audience. Make it a CURIOSITY GAP: tease the surprising part without giving it away ("Minecraft Was Almost Called This", "Nobody Noticed This In GTA 5"), main game/brand name in the first 3 words, honest (no fake claims), 1 emoji max. Never a plain price headline. End the title with 2 relevant hashtags plus #shorts (e.g. " #gta6 #gaming #shorts").
+- Title: max 55 characters before the hashtags, written for a global audience. Make it a CURIOSITY GAP: tease the surprising part without giving it away ("Minecraft Was Almost Called This", "Nobody Noticed This In GTA 5"), main subject name in the first 3 words, honest (no fake claims), 1 emoji max. Never a plain price headline. End the title with 2 relevant hashtags plus #shorts (e.g. " #gta6 #gaming #shorts").
 - Description: 2 sentences summary in {lang}, then a line "Sources: " listing outlet names, then a line with 10-12 popular, relevant hashtags (mix of broad ones like #gaming #shorts #viral #fyp #gamer and specific ones for this story). Never more than 12 hashtags.
 - Tags: 15 high-search-volume tags people actually type (broad + specific, include common misspellings/short forms like "gta vi").
 - headline: 2-4 word ALL CAPS on-screen banner that teases the story (curiosity, not a summary).

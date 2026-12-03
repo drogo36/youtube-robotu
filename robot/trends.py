@@ -145,7 +145,7 @@ def evergreen_story():
     """Dev oyunlar hakkında "bunu bilmiyordun" videosu için Wikipedia'dan doğrulanmış bilgi parçası."""
     import random
     from datetime import datetime
-    games = list(config.EVERGREEN_GAMES)
+    games = list(config.FACT_TOPICS if config.THEME == "facts" else config.EVERGREEN_GAMES)
     random.shuffle(games)
     hot = hot_names(games)[:6]          # YouTube'da şu an en çok izlenen oyunlar öne
     games = hot + [g for g in games if g not in hot]
@@ -170,7 +170,8 @@ def evergreen_story():
             continue
         start = random.randint(0, max(0, len(text) - 7000))   # her seferinde makalenin farklı bir bölümü
         name = game.split(" (")[0]
-        return {"title": f"{name}: surprising facts most players never knew", "link": key, "source": "Wikipedia",
+        hook = "facts that sound fake but are true" if config.THEME == "facts" else "surprising facts most players never knew"
+        return {"title": f"{name}: {hook}", "link": key, "source": "Wikipedia",
                 "published": "", "keyword": name, "topic": name, "evergreen": True,
                 "context": text[:1500] + "\n...\n" + text[start:start + 5500]}
     return None

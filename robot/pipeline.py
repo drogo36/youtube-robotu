@@ -35,7 +35,9 @@ def make_one(upload=True, task=""):
         try:
             return quiz.make(upload=upload)
         except Exception as e:
-            log.warning(f"Etkileşimli video yapılamadı ({e}); haber videosuna geçiliyor")
+            log.warning(f"Etkileşimli video yapılamadı ({e}); başka türe geçiliyor")
+            if config.THEME == "facts":
+                kind = "evergreen"
     if kind == "evergreen":
         story = trends.evergreen_story()
         if story:

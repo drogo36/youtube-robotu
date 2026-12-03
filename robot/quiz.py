@@ -284,7 +284,21 @@ Audience: teens and young adults (13-25) who play games. Keep it fun, clean and 
 Also return: "title" (max 50 chars + " #shorts" and 1-2 hashtags, curiosity/challenge style, e.g. "Only 1% Get 5/5 🤯"),
 "description" (2 short sentences in {lang} + 8 relevant hashtags), "tags" (12 search tags).
 Reply ONLY with JSON."""
-    if kind == "emoji":
+    if kind == "emoji" and config.THEME == "facts":
+        prompt = f"""Create a "Guess it from the emojis" YouTube Short with 5 levels, from EASY to IMPOSSIBLE.
+Answers: world-famous things teens know: blockbuster movies, animated films, famous TV series, superheroes,
+countries, cities, animals, foods, famous apps/brands, sports. Mix categories.
+Do NOT reuse these recent answers: {used}.
+Each clue: 3 or 4 SINGLE emojis (no flags, no skin tones, no combined/ZWJ emojis), clever but fair.
+Difficulty must really increase.
+{common}
+JSON keys: screen_title (e.g. "GUESS THE EMOJI"), screen_subtitle (e.g. "ONLY GENIUSES GET 5/5"), intro_emojis (2 emojis),
+intro_line (spoken hook, max 12 words, challenge the viewer), screen_question (e.g. "WHAT IS IT?"),
+levels (5 short labels EASY..IMPOSSIBLE in {lang}), reveal_prefix (e.g. "It's"),
+items: [{{"emojis": "...", "answer": "the answer", "level_line": "spoken, max 4 words, e.g. 'Level one, easy.'"}}] x5,
+outro_line (spoken, max 14 words: ask how many they got and to comment their score),
+screen_outro (e.g. "HOW MANY DID YOU GET?"), title, description, tags"""
+    elif kind == "emoji":
         prompt = f"""Create a "Guess the game from the emojis" YouTube Short with 5 levels, from EASY to IMPOSSIBLE.
 Answers: world-famous video games or game characters teens know (Minecraft, Fortnite, Roblox, GTA, Among Us,
 Pokémon, Mario, Sonic, Zelda, FNaF, Clash Royale, Brawl Stars, Subway Surfers, Angry Birds, Pac-Man, Tetris,
@@ -299,6 +313,17 @@ levels (5 short labels EASY..IMPOSSIBLE in {lang}), reveal_prefix (e.g. "It's"),
 items: [{{"emojis": "...", "answer": "official game name", "level_line": "spoken, max 4 words, e.g. 'Level one, easy.'"}}] x5,
 outro_line (spoken, max 14 words: ask how many they got and to comment their score),
 screen_outro (e.g. "HOW MANY DID YOU GET?"), title, description, tags"""
+    elif config.THEME == "facts":
+        prompt = f"""Create a "Would you rather" YouTube Short with 5 impossible choices that split opinions 50/50
+and make teens argue in the comments (superpowers, money, school, phones, food, travel, fame; e.g. "be able to fly"
+vs "be invisible", "$1 million now" vs "$1,000 every day forever"). Funny, relatable, clean, both options tempting.
+{common}
+JSON keys: screen_title (e.g. "WOULD YOU RATHER"), screen_subtitle (e.g. "IMPOSSIBLE EDITION"), intro_emojis (2 emojis),
+intro_line (spoken hook, max 12 words), screen_or (the word "OR" in {lang}),
+items: [{{"a": "option A, max 7 words", "a_emoji": "1 emoji", "b": "option B, max 7 words", "b_emoji": "1 emoji",
+"line": "spoken: 'Would you rather A, or B?' max 18 words"}}] x5,
+outro_line (spoken, max 14 words: ask them to comment their 5 answers like ABAAB),
+screen_outro (e.g. "COMMENT YOUR ANSWERS"), title, description, tags"""
     else:
         prompt = f"""Create a gaming "Would you rather" YouTube Short with 5 hard choices that split opinions 50/50
 and make people argue in the comments (e.g. "unlimited V-Bucks" vs "never lag again", "only play Minecraft forever"

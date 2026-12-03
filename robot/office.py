@@ -85,7 +85,8 @@ def format_mix():
             continue
         if 20 <= age <= 24 * 14 and v.get("views") is not None:
             stats.setdefault(_kind(v), []).append(v["views"])
-    mix, means = dict(DEFAULT_MIX), {}
+    base = {"quiz": 0.45, "evergreen": 0.55} if config.THEME == "facts" else DEFAULT_MIX
+    mix, means = dict(base), {}
     for k in mix:
         if len(stats.get(k, [])) >= 2:
             means[k] = sum(stats[k]) / len(stats[k])
@@ -95,7 +96,7 @@ def format_mix():
         free = 1 - floor * len(mix)
         total = sum(known.values())
         for k in mix:
-            mix[k] = floor + (free * known[k] / total if k in known else free * DEFAULT_MIX[k] / 2)
+            mix[k] = floor + (free * known[k] / total if k in known else free * base[k] / 2)
         z = sum(mix.values())
         mix = {k: v / z for k, v in mix.items()}
     return mix, {k: round(m) for k, m in means.items()}

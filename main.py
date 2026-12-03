@@ -121,6 +121,9 @@ def main():
     elif cmd == "uzun":
         # Haftalık uzun video (yatay, ~9 dk). Açıklamadaki Amazon linkleri tıklanabilir.
         from robot import longform
+        if config.THEME == "facts" and not os.environ.get("TASK", "").strip():
+            print("Kanal teması 'facts': haftalık oyun haberi derlemesi atlandı.")
+            return
         out = longform.make_weekly(upload=True, task=os.environ.get("TASK", "").strip())
         print(f"\n🎬 Uzun video: {out}" if out else "\nUzun video üretilmedi (loglara bak).")
         if not out:

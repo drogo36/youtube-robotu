@@ -54,6 +54,7 @@ jobs:
       LANGUAGE: en
       CHANNEL_NAME: "@RespawnReportNews"
       VIDEOS_PER_DAY: "5"
+      THEME: facts
       PRIVACY: public
     steps:
       - uses: actions/checkout@v4

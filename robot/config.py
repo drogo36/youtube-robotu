@@ -81,6 +81,20 @@ VOICE = _get("VOICE", "")
 TELEGRAM_BOT_TOKEN = _get("TELEGRAM_BOT_TOKEN")   # TikTok için videoları telefona yollar (isteğe bağlı)
 TELEGRAM_CHAT_ID = _get("TELEGRAM_CHAT_ID")
 AMAZON_TAG = _get("AMAZON_TAG")                   # Amazon ortaklık (affiliate) kodu; boşsa link eklenmez
+# Kanalın teması: "gaming" (oyun haberleri) veya "facts" (inanılmaz gerçekler + zekâ oyunları)
+THEME = (_get("THEME", "gaming") or "gaming").strip().lower()
+FACT_TOPICS = [t.strip() for t in _get("FACT_TOPICS",
+    "Mariana Trench|Black hole|Voynich manuscript|Chernobyl disaster|Titanic|Great Pyramid of Giza|Octopus|Tardigrade|"
+    "Bermuda Triangle|Dyatlov Pass incident|Pompeii|Mount Everest|Great Wall of China|Apollo 11|Venus|Sun|"
+    "Amazon rainforest|Deep sea|Axolotl|Mimic octopus|Blue whale|Easter Island|Stonehenge|Nazca Lines|Göbekli Tepe|"
+    "Tunguska event|Wow! signal|Antarctica|Sahara|Marie Curie|Nikola Tesla|Leonardo da Vinci|Cleopatra|Colosseum|"
+    "Petra|Machu Picchu|Great white shark|Corvidae|Honey|Lightning|Human brain|Placebo|Dream|Déjà vu|Sleep paralysis|"
+    "Saturn|Jupiter|Neutron star|Mount Vesuvius|Yellowstone Caldera|Dead Sea|Northern lights|Komodo dragon|"
+    "Immortal jellyfish|Platypus|Mantis shrimp|Cuttlefish|Ant|Honey bee|Sloth|Elephant|Dolphin|Crow|Shark|"
+    "Terracotta Army|Atlantis|Area 51|Roswell incident|Bloody Mary (folklore)|Mona Lisa|Eiffel Tower|Statue of Liberty|"
+    "Leaning Tower of Pisa|Hagia Sophia|Cappadocia|Vikings|Samurai|Spartan army|Genghis Khan|Napoleon|Albert Einstein|"
+    "Isaac Newton|Thomas Edison|Wright brothers|Internet|Bitcoin|Artificial intelligence|Video game|Coca-Cola|"
+    "Chocolate|Coffee|Banana|Salt|Diamond|Gold|Volcano|Tsunami|Earthquake|Tornado|Rainbow|Moon|Mars|International Space Station").split("|") if t.strip()]
 # Etkileşimli Shorts (emojiden oyunu bil / hangisini seçerdin): turların bu oranı
 QUIZ_SHARE = float(_get("QUIZ_SHARE", "0.4") or 0.4)
 # Her zaman izlenen "bilinmeyen gerçekler" videoları (Wikipedia'dan doğrulanmış): turların bu oranı
