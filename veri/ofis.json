@@ -622,24 +622,20 @@
    "kind": "evergreen",
    "date": "2026-12-03 06:12",
    "views": 0
+  },
+  {
+   "id": "XYXG4TY0C1c",
+   "title": "The Moon Is Wilder Than You Think 🌕 #space #science #shorts",
+   "format": "didyouknow",
+   "topic": "Moon",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-03 14:07",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-27 02:48",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Spekülatif GTA 6 içeriklerini tamamen bırakıp sadece donanım/satış etkilerine odaklanacağız.; Amazon gelirini artırmak için en iyi fırsatları tek video altında '3things' formatıyla derleyeceğiz.; Tüm yeni videolarda mutlaka izin verilen (breaking, 3things, versus) formatl"
-  },
-  {
-   "t": "2026-11-27 02:49",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Hook does not lead with a direct price/discount figure or player benefit in the first 6 words as required by the hook strategy.; Title lacks a clear amount, percentage, or currency.)"
-  },
-  {
-   "t": "2026-11-27 02:49",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Switch 2 $499 Bundle Leaked #Nintendo #shorts"
-  },
   {
    "t": "2026-11-27 02:54",
    "role": "Yayın Yönetmeni",
@@ -1024,6 +1020,21 @@
    "t": "2026-12-03 06:12",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Free Fire Did This? 3 Shocking Facts #freefire #shorts"
+  },
+  {
+   "t": "2026-12-03 14:02",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Topic mismatch: The headline provided is 'Moon: facts that sound fake but are true', but the script and title pivot entirely to Minecraft ('Minecraft Secret Moon Facts You Didn't Know'), inventing a premise not supported by the headline.; Factual safety: The "
+  },
+  {
+   "t": "2026-12-03 14:02",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: The Moon Is Wilder Than You Think 🌕 #space #science #shorts"
+  },
+  {
+   "t": "2026-12-03 14:07",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: The Moon Is Wilder Than You Think 🌕 #space #science #shorts"
   }
  ],
  "reviews": [
