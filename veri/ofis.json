@@ -1,16 +1,8 @@
 {
  "strategy": {
   "summary_tr": "Verilerimizi incelediğimizde, Minecraft'ın gizli sırları (438 izlenme), GTA 6 sızıntıları (153-270 izlenme) ve Nintendo Switch 2 haberleri gibi büyük IP'lere odaklanan 'didyouknow' ve 'breaking' formatlarının en yüksek görüntülenmeyi aldığını görüyoruz. Saf fiyat veya düz kutu açılış/indirim videoları ise izleyicinin ilgisini çekmeyerek düşük kalıyor; bu nedenle fırsatları mutlaka büyük haberler veya sızıntılarla harmanlamalıyız.",
-  "decisions_tr": [
-   "Saf fiyat ve indirim odaklı videoları tamamen bırakıp, en iyi fırsatları sadece büyük oyun haberleri ve sızıntıların içine organik olarak entegre edeceğiz.",
-   "Minecraft, GTA 6 ve Nintendo Switch 2 gibi en yüksek performans gösteren kilit başlıklara ve 'didyouknow' ile 'breaking' formatlarına odaklanacağız.",
-   "İzleyicinin akışta kaydırmasını durdurmak için başlık ve ilk saniye kancalarında şaşırtıcı istatistikler ve doğrulanmamış sızıntı vurgularını artıracağız."
-  ],
-  "focus": [
-   "GTA 6 sızıntıları ve piyasa etkileri",
-   "Nintendo Switch 2 donanım ve fiyat iddiaları",
-   "Minecraft ve Roblox gibi dev oyunların az bilinen gizli sırları"
-  ],
+  "decisions_tr": [],
+  "focus": [],
   "avoid": [
    "Haber değeri taşımayan, yalnızca ürün fiyatı veren düz indirim videoları",
    "İzleyicide merak uyandırmayan zayıf kancalı başlıklar"
@@ -28,7 +20,7 @@
    "Büyük IP isimlerini (GTA 6, Minecraft, Switch 2) ve merak uyandırıcı kelimeleri (Sır, Sızıntı, Yasak) başlığın başında tut.",
    "Tıklama oranını artırmak için büyük rakamlar veya 'Gizli' vurgusu ekle."
   ],
-  "date": "2026-12-02T21:36"
+  "date": "2026-11-01T00:00"
  },
  "videos": [
   {
