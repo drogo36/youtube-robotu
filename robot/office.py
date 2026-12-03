@@ -87,11 +87,11 @@ def format_mix():
             stats.setdefault(_kind(v), []).append(v["views"])
     mix, means = dict(DEFAULT_MIX), {}
     for k in mix:
-        if len(stats.get(k, [])) >= 3:
+        if len(stats.get(k, [])) >= 2:
             means[k] = sum(stats[k]) / len(stats[k])
     if len(means) >= 2:
         floor = 0.15
-        known = {k: m + 1 for k, m in means.items()}
+        known = {k: (m + 1) ** 2 for k, m in means.items()}   # kazanana daha sert yüklen
         free = 1 - floor * len(mix)
         total = sum(known.values())
         for k in mix:

@@ -2,13 +2,9 @@ name: Dil Kanalları
 
 on:
   schedule:
-    # Her kanal kendi ülkesinin akşam saatlerinde yükler (GitHub saatleri UTC)
-    - cron: "20 10 * * *"   # Endonezya 17:20
-    - cron: "20 12 * * *"   # Endonezya 19:20
-    - cron: "40 22 * * *"   # Brezilya 19:40 · Meksika 16:40
-    - cron: "10 1 * * *"    # Brezilya 22:10 · Meksika 19:10
-    - cron: "20 16 * * *"   # Türkiye 19:20
-    - cron: "10 19 * * *"   # Türkiye 22:10
+    # Her saat kontrol: GitHub zamanlayıcısı saatlerce gecikebildiği için sabit saat yerine
+    # "son videodan bu yana yeterli süre geçti mi + günlük hedef doldu mu" kuralı kullanılır.
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       kanal:
@@ -19,6 +15,10 @@ on:
 
 permissions:
   contents: write
+
+concurrency:
+  group: dil-kanallari
+  cancel-in-progress: false
 
 jobs:
   video:
@@ -36,7 +36,8 @@ jobs:
             geos: "MX,US,ES,AR,CO,CL,PE"
             extra: "Free Fire,Clash Royale,Brawl Stars"
             slots: "16 19 22 1"
-            per_day: "4"
+            per_day: "6"
+            gap: "3.3"
           - kanal: pt
             geo: BR
             lang: pt
@@ -44,7 +45,8 @@ jobs:
             geos: "BR,PT"
             extra: "Free Fire,Roblox Brasil,Clash Royale,Brawl Stars"
             slots: "22 1"
-            per_day: "2"
+            per_day: "3"
+            gap: "7"
           - kanal: tr
             geo: TR
             lang: tr
@@ -52,7 +54,8 @@ jobs:
             geos: "TR"
             extra: "Valorant,PUBG Mobile,Brawl Stars,Clash Royale,Mobile Legends,Zula,Metin2"
             slots: "16 19"
-            per_day: "2"
+            per_day: "3"
+            gap: "7"
           - kanal: id
             geo: ID
             lang: id
@@ -60,7 +63,8 @@ jobs:
             geos: "ID"
             extra: "Mobile Legends,Free Fire,PUBG Mobile,Genshin Impact"
             slots: "10 12"
-            per_day: "2"
+            per_day: "3"
+            gap: "7"
     env:
       TZ: Europe/Istanbul
       CHANNEL_KEY: ${{ matrix.kanal }}
@@ -71,7 +75,7 @@ jobs:
       EXTRA_KEYWORDS: ${{ matrix.extra }}
       LOCALIZE_LANGS: "en"
       VIDEOS_PER_DAY: ${{ matrix.per_day }}
-      MIN_GAP_HOURS: "2"
+      MIN_GAP_HOURS: ${{ matrix.gap }}
       ACTIVE_START_HOUR: "0"
       ACTIVE_END_HOUR: "24"
       PRIVACY: public
@@ -90,10 +94,6 @@ jobs:
           [ -f "veri/kanallar/$CHANNEL_KEY/token.enc" ] || { echo "Kanal henüz bağlanmadı, atlanıyor."; GO=0; }
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             K="${{ inputs.kanal }}"; [ "$K" = "hepsi" ] || [ "$K" = "$CHANNEL_KEY" ] || GO=0
-          else
-            H=$(date -u +%H); OK=0
-            for s in ${{ matrix.slots }}; do d=$(( (10#$H - s + 24) % 24 )); [ $d -le 2 ] && OK=1; done
-            [ $OK = 1 ] || { echo "Bu saat bu kanalın yayın saati değil."; GO=0; }
           fi
           echo "go=$GO" >> "$GITHUB_OUTPUT"
 
