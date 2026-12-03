@@ -52,7 +52,7 @@ jobs:
       AMAZON_TAG: ${{ secrets.AMAZON_TAG }}
       GEMINI_MODEL: gemini-flash-lite-latest
       LANGUAGE: en
-      CHANNEL_NAME: "@RespawnReportNews"
+      CHANNEL_NAME: "Mind Blown Daily"
       VIDEOS_PER_DAY: "5"
       THEME: facts
       PRIVACY: public

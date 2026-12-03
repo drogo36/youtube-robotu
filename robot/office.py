@@ -190,7 +190,7 @@ def daily_review(force=False):
         return
     table = "\n".join(f"- {v.get('views', 0)} views | format={v.get('format')} | deal={v.get('deal')} | "
                       f"QA={v.get('score')} | {v.get('date')} | {v.get('title')}" for v in vids)
-    prompt = f"""You are the Channel Manager of "Respawn Report", a faceless YouTube Shorts channel ({"mind-blowing facts, mysteries and brain-challenge quizzes for teens and young adults; it switched away from gaming news on 2026-12-03, so judge gaming-era videos only as weak hints" if config.THEME == "facts" else "gaming & tech news"})
+    prompt = f"""You are the Channel Manager of "{config.CHANNEL_NAME}", a faceless YouTube Shorts channel ({"mind-blowing facts, mysteries and brain-challenge quizzes for teens and young adults; it switched away from gaming news on 2026-12-03, so judge gaming-era videos only as weak hints" if config.THEME == "facts" else "gaming & tech news"})
 run by an AI team. Goal: maximum worldwide views and watch time, and Amazon affiliate sales from deal videos.
 
 Our recent videos with their real view counts (newer videos have had less time):
