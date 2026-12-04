@@ -169,6 +169,17 @@
    "kind": "quiz",
    "date": "2026-12-04 09:59",
    "views": 0
+  },
+  {
+   "id": "IboPR_Egqh4",
+   "title": "¿Adivinas todos? Nivel imposible 🤯 #shorts #gaming",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-04 19:05",
+   "views": 0
   }
  ],
  "log": [
@@ -341,6 +352,11 @@
    "t": "2026-12-04 09:59",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¿Sobrevives a este reto imposible? 🤯 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-04 19:05",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¿Adivinas todos? Nivel imposible 🤯 #shorts #gaming"
   }
  ],
  "reviews": [
