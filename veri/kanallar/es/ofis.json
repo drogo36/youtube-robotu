@@ -1,35 +1,35 @@
 {
  "strategy": {
-  "summary_tr": "Quiz-emoji ve breaking formatındaki büyük franchise haberleri (GTA 6, Silksong) bin barajını aşarak en yüksek etkileşimi sağladı. Buna karşılık, geç saatlerde yayınlanan teknik güvenlik uyarıları ve 3things formatları düşük izlenmede kaldı; bu nedenle kitleyi yakalayan breaking ve quiz formatlarına ağırlık veriyoruz.",
+  "summary_tr": "Quiz-emoji ve breaking formatındaki büyük franchise içerikleri (GTA 6, Iron Man, Silksong) 1000 izlenme barajını rahatça aşarak en yüksek etkileşimi sağladı. Buna karşılık, saf deal odaklı veya düşük bütçeli görnen başlıklar (BioShock deal videosu gibi) sıfıra yakın kaldı; bu yüzden kitleyi yakalayan breaking ve quiz formatlarına tam gaz devam ediyoruz.",
   "decisions_tr": [
-   "Quiz-emoji ve breaking formatlarını ana içerik sütunumuz yapıyoruz.",
-   "GTA 6, Silksong ve popüler oyun serileri etrafındaki acil gelişmelere odaklanıyoruz.",
-   "Gece saatlerindeki düşük performanslı slotlardan kaçınıp en verimli saatlerde yayın yapacağız."
+   "Quiz-emoji ve breaking formatlarını ana içerik sütunumuz olarak koruyoruz.",
+   "GTA 6, Iron Man ve popüler oyun evrenlerindeki güncel gelişmelere odaklanıyoruz.",
+   "Saf ürün deal videolarını tamamen durduruyor, haber ve etkileşim odaklı kurguya geçiyoruz."
   ],
   "focus": [
    "GTA 6",
-   "Silksong",
+   "Iron Man",
    "Quiz",
-   "PlayStation"
+   "Silksong"
   ],
   "avoid": [
-   "Düşük etkileşimli geç saat paylaşımları",
-   "Saf ürün deal videoları"
+   "Saf ürün deal ve indirim videoları",
+   "Düşük performanslı karmaşık teknik uyarılar"
   ],
   "prefer_formats": [
-   "quiz-emoji",
    "breaking",
-   "hottake"
+   "quiz-emoji",
+   "didyouknow"
   ],
   "hook_tips": [
-   "İlk 2 saniyede doğrudan popüler bir oyun adını ve oyuncunun merakını tetikleyecek bir meydan okuma sun.",
-   "Kriz veya soru formatıyla izleyicinin akışta durmasını sağla."
+   "İlk 2 saniyede büyük bir oyun veya karakter adını (GTA 6, Iron Man) ekrana taşıyıp hemen bir soru sor.",
+   "İzleyicinin akışta kalmasını sağlayacak şoke edici bir görsel veya iddia ile başla."
   ],
   "title_tips": [
-   "Başlıklarda emoji kullanarak tıklama oranını artır.",
-   "Doğrudan oyuncuya soru soran ve merak uyandıran başlıklar tercih et."
+   "Başlıklarda emoji kullanarak tıklama oranını artır ve doğrudan popüler markaları öne çıkar.",
+   "Oyuncuya meydan okuyan veya merak uyandıran soru cümleleri kur."
   ],
-  "date": "2026-12-02T20:50"
+  "date": "2026-12-04T09:59"
  },
  "videos": [
   {
@@ -40,8 +40,8 @@
    "deal": true,
    "score": 7,
    "date": "2026-11-26 23:12",
-   "views": 932,
-   "checked": "2026-12-02 20:49"
+   "views": 934,
+   "checked": "2026-12-04 09:59"
   },
   {
    "id": "egd7tx9AjX0",
@@ -52,7 +52,7 @@
    "score": 3,
    "date": "2026-11-29 01:36",
    "views": 656,
-   "checked": "2026-12-02 20:49"
+   "checked": "2026-12-04 09:59"
   },
   {
    "id": "gsZDp6Czdbg",
@@ -62,8 +62,8 @@
    "deal": false,
    "score": 9,
    "date": "2026-11-29 06:21",
-   "views": 801,
-   "checked": "2026-12-02 20:49"
+   "views": 803,
+   "checked": "2026-12-04 09:59"
   },
   {
    "id": "HfBhcSJxias",
@@ -73,8 +73,8 @@
    "deal": false,
    "score": 7,
    "date": "2026-11-30 01:49",
-   "views": 431,
-   "checked": "2026-12-02 20:49"
+   "views": 433,
+   "checked": "2026-12-04 09:59"
   },
   {
    "id": "GfZ8hcOIU9M",
@@ -84,8 +84,8 @@
    "deal": false,
    "score": 7,
    "date": "2026-11-30 06:47",
-   "views": 228,
-   "checked": "2026-12-02 20:50"
+   "views": 232,
+   "checked": "2026-12-04 09:59"
   },
   {
    "id": "w1UzuQ8cbsg",
@@ -96,8 +96,8 @@
    "score": 8,
    "kind": "news",
    "date": "2026-12-01 02:34",
-   "views": 11,
-   "checked": "2026-12-02 20:50"
+   "views": 16,
+   "checked": "2026-12-04 09:59"
   },
   {
    "id": "vyF6nXzpCdA",
@@ -108,8 +108,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-01 05:36",
-   "views": 894,
-   "checked": "2026-12-02 20:50"
+   "views": 900,
+   "checked": "2026-12-04 09:59"
   },
   {
    "id": "7NzuJSF5BOk",
@@ -120,8 +120,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-01 20:18",
-   "views": 1029,
-   "checked": "2026-12-02 20:50"
+   "views": 1094,
+   "checked": "2026-12-04 09:59"
   },
   {
    "id": "qYAiqzYGatU",
@@ -132,7 +132,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-02 20:55",
-   "views": 0
+   "views": 865,
+   "checked": "2026-12-04 09:59"
   },
   {
    "id": "RdNJP3UMagY",
@@ -143,7 +144,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-03 01:44",
-   "views": 0
+   "views": 13,
+   "checked": "2026-12-04 09:59"
   },
   {
    "id": "qG5Di_feZhI",
@@ -154,6 +156,18 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-03 12:00",
+   "views": 1167,
+   "checked": "2026-12-04 09:59"
+  },
+  {
+   "id": "KNXup1A2Otw",
+   "title": "¿Sobrevives a este reto imposible? 🤯 #shorts #gaming",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-04 09:59",
    "views": 0
   }
  ],
@@ -312,6 +326,21 @@
    "t": "2026-12-03 12:00",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¡Iron Man por fin enseña su tráiler real! 🦾 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-04 09:59",
+   "role": "Veri Analisti",
+   "text": "11 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-04 09:59",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Quiz-emoji ve breaking formatlarını ana içerik sütunumuz olarak koruyoruz.; GTA 6, Iron Man ve popüler oyun evrenlerindeki güncel gelişmelere odaklanıyoruz.; Saf ürün deal videolarını tamamen durduruyor, haber ve etkileşim odaklı kurguya geçiyoruz."
+  },
+  {
+   "t": "2026-12-04 09:59",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¿Sobrevives a este reto imposible? 🤯 #shorts #gaming"
   }
  ],
  "reviews": [
@@ -340,6 +369,15 @@
     "Quiz-emoji ve breaking formatlarını ana içerik sütunumuz yapıyoruz.",
     "GTA 6, Silksong ve popüler oyun serileri etrafındaki acil gelişmelere odaklanıyoruz.",
     "Gece saatlerindeki düşük performanslı slotlardan kaçınıp en verimli saatlerde yayın yapacağız."
+   ]
+  },
+  {
+   "date": "2026-12-04T09:59",
+   "summary": "Quiz-emoji ve breaking formatındaki büyük franchise içerikleri (GTA 6, Iron Man, Silksong) 1000 izlenme barajını rahatça aşarak en yüksek etkileşimi sağladı. Buna karşılık, saf deal odaklı veya düşük bütçeli görnen başlıklar (BioShock deal videosu gibi) sıfıra yakın kaldı; bu yüzden kitleyi yakalayan breaking ve quiz formatlarına tam gaz devam ediyoruz.",
+   "decisions": [
+    "Quiz-emoji ve breaking formatlarını ana içerik sütunumuz olarak koruyoruz.",
+    "GTA 6, Iron Man ve popüler oyun evrenlerindeki güncel gelişmelere odaklanıyoruz.",
+    "Saf ürün deal videolarını tamamen durduruyor, haber ve etkileşim odaklı kurguya geçiyoruz."
    ]
   }
  ]
