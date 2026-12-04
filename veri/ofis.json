@@ -706,24 +706,20 @@
    "kind": "evergreen",
    "date": "2026-12-04 22:52",
    "views": 0
+  },
+  {
+   "id": "m-GMA1Wq0YI",
+   "title": "The Crazy Truth About Crows 🦅 #birds #shorts",
+   "format": "didyouknow",
+   "topic": "Crow",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-05 02:36",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-28 06:16",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Hollywood Wanted GTA 6 But Got This Instead 🎬 #gta6 #gaming #shorts"
-  },
-  {
-   "t": "2026-11-28 06:22",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Hollywood Wanted GTA 6 But Got This Instead 🎬 #gta6 #gaming #shorts"
-  },
-  {
-   "t": "2026-11-28 11:57",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "6/10 — geri çevrildi, yeniden yazılıyor (Hook strength is weak; starting with a number and long number string ('Four hundred twenty five million') slows down the critical first 6 words.; The script drifts from the prompt's headline/focus ('surprising facts most players never knew') to just stating s"
-  },
   {
    "t": "2026-11-28 11:57",
    "role": "Baş Senarist",
@@ -1108,6 +1104,21 @@
    "t": "2026-12-04 22:52",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: The Internet Hides This 🤫 #internet #tech #shorts"
+  },
+  {
+   "t": "2026-12-05 02:32",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "6/10 — geri çevrildi, yeniden yazılıyor (Hook strength is weak; the first six words ('A group of crows is called') lack high-impact intrigue compared to what is possible.; Factual safety lacks explicit framing that these are established scientific facts (though true, the prompt requires rigorous tru"
+  },
+  {
+   "t": "2026-12-05 02:32",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: The Crazy Truth About Crows 🦅 #birds #shorts"
+  },
+  {
+   "t": "2026-12-05 02:36",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: The Crazy Truth About Crows 🦅 #birds #shorts"
   }
  ],
  "reviews": [
