@@ -754,14 +754,20 @@
    "kind": "evergreen",
    "date": "2026-12-05 15:40",
    "views": 0
+  },
+  {
+   "id": "PvvVdDIyOyU",
+   "title": "Only 1% Get 5/5 🤯 #shorts #guesstheemoji",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-05 22:14",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-29 05:00",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "9/10 ile onaylandı: They Beat Rockstar To The Punch 🎮 #gta6 #shorts"
-  },
   {
    "t": "2026-11-29 05:04",
    "role": "Yayın Yönetmeni",
@@ -1156,6 +1162,11 @@
    "t": "2026-12-05 15:40",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Insane Bee Facts That Sound Fake 🧠 #bees #shorts"
+  },
+  {
+   "t": "2026-12-05 22:14",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Only 1% Get 5/5 🤯 #shorts #guesstheemoji"
   }
  ],
  "reviews": [
