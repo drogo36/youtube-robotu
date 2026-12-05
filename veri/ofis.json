@@ -717,24 +717,20 @@
    "kind": "evergreen",
    "date": "2026-12-05 02:36",
    "views": 0
+  },
+  {
+   "id": "tC3U9gk1-_c",
+   "title": "Mind-Blowing Tsunami Facts 🌊 #tsunami #science #shorts",
+   "format": "didyouknow",
+   "topic": "Tsunami",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-05 05:59",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-28 11:57",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Most players never knew this Minecraft fact 🎮 #gaming #minecraft #shorts"
-  },
-  {
-   "t": "2026-11-28 12:02",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Most players never knew this Minecraft fact 🎮 #gaming #minecraft #shorts"
-  },
-  {
-   "t": "2026-11-28 16:59",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "7/10 ile onaylandı: This OLED Deal Beats Everything 🖥️ #oled #gaming #shorts"
-  },
   {
    "t": "2026-11-28 17:05",
    "role": "Yayın Yönetmeni",
@@ -1119,6 +1115,21 @@
    "t": "2026-12-05 02:36",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: The Crazy Truth About Crows 🦅 #birds #shorts"
+  },
+  {
+   "t": "2026-12-05 05:53",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Language mismatch: The title is in Turkish ('İnanılmaz Tsunami Gerçekleri'), but the entire script is in English.; Hook is weak: 'A massive wave reached five...' takes 7 words to get to the core number, and lacks immediate visual or emotional punch.)"
+  },
+  {
+   "t": "2026-12-05 05:53",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Mind-Blowing Tsunami Facts 🌊 #tsunami #science #shorts"
+  },
+  {
+   "t": "2026-12-05 05:59",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Mind-Blowing Tsunami Facts 🌊 #tsunami #science #shorts"
   }
  ],
  "reviews": [
