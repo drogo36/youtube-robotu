@@ -743,19 +743,20 @@
    "kind": "quiz",
    "date": "2026-12-05 12:11",
    "views": 0
+  },
+  {
+   "id": "c1DG9n8GzXs",
+   "title": "Insane Bee Facts That Sound Fake 🧠 #bees #shorts",
+   "format": "didyouknow",
+   "topic": "Honey bee",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-05 15:40",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-29 01:08",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "6/10 — geri çevrildi, yeniden yazılıyor (Hook in the first 6 words is weak ('Over twenty seven million copies') and doesn't immediately grab attention for a 'secrets' video.; Mentions 'explicit scenes' (Hot Coffee) without necessary gaming context, which could trigger platform safety filters.)"
-  },
-  {
-   "t": "2026-11-29 01:12",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: GTA San Andreas Secrets Most Players Missed #gta #gaming #shorts"
-  },
   {
    "t": "2026-11-29 05:00",
    "role": "Yayın Kurulu Başkanı",
@@ -1145,6 +1146,16 @@
    "t": "2026-12-05 12:11",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Only 1% Get 5/5 🤯 #shorts #guesstheemoji"
+  },
+  {
+   "t": "2026-12-05 15:35",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "7/10 ile onaylandı: Insane Bee Facts That Sound Fake 🧠 #bees #shorts"
+  },
+  {
+   "t": "2026-12-05 15:40",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Insane Bee Facts That Sound Fake 🧠 #bees #shorts"
   }
  ],
  "reviews": [
