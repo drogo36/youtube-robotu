@@ -1,10 +1,10 @@
 {
  "strategy": {
-  "summary_tr": "Quiz-emoji, breaking haberler ve didyouknow formatları (Iron Man, GTA 6 ve nostaljik oyun detayları) 1000'in üzerinde izlenme alarak kanalın en güçlü performansını gösterdi. Saf deal videoları izlenme getirmediği için ertelendi; ancak doğru kurgulanmış breaking ve merak uyandıran didyouknow içerikleri kitleyi ekranda tutmada en başarılı strateji oldu.",
+  "summary_tr": "Quiz-emoji (1089 izlenme) ve breaking haberler (Iron Man, GTA 6) en yüksek görüntülenmeleri alarak kitlenin etkileşimde kaldığını gösterdi. Saf deal videolarının düşük izlenme alması, doğrudan satış yerine haber ve bilgi içine entegre edilmeleri gerektiğini kanıtlıyor.",
   "decisions_tr": [
-   "Quiz-emoji ve breaking formatlarına ağırlık vererek etkileşimi zirvede tutuyoruz.",
-   "GTA 6, Iron Man ve büyük oyun markalarındaki doğrulanmış gelişmeleri ve bilinmeyenleri işliyoruz.",
-   "Düşük izlenme getiren saf ürün deal videolarını durduruyor, haber ve bilgi odaklı kurguya odaklanıyoruz."
+   "Quiz-emoji ve breaking formatlarına odaklanarak izlenme rekorlarını tekrarlayacağız.",
+   "Ürün fırsatlarını saf deal yerine breaking veya didyouknow formatlarının içine gizleyerek sunacağız.",
+   "GTA 6, Iron Man ve popüler oyun kültürüne ait doğrulanmış içeriklerle devam edeceğiz."
   ],
   "focus": [
    "GTA 6",
@@ -13,22 +13,22 @@
    "Gaming trivia"
   ],
   "avoid": [
-   "Saf ürün deal ve indirim videoları",
-   "Düşük performanslı karmaşık teknik uyarılar"
+   "Saf ve tek başına sunulan ürün deal videoları",
+   "Düşük etkileşimli teknik uyarılar"
   ],
   "prefer_formats": [
    "breaking",
    "didyouknow"
   ],
   "hook_tips": [
-   "İlk 2 saniyede büyük bir oyun veya popüler karakter adını (GTA 6, Iron Man) ekrana taşıyıp hızlı bir soruyla başla.",
-   "İzleyicinin akışta kalmasını sağlayacak şoke edici ve doğrulanmış bir oyun detayıyla açılış yap."
+   "İlk 2 saniyede GTA 6 veya Iron Man gibi dev bir markayı gösterip merak uyandıran bir soru sor.",
+   "İzleyicinin akışta kalması için hızlı ve vurucu bir oyun sırrıyla açılış yap."
   ],
   "title_tips": [
-   "Başlıklarda emoji kullanarak tıklama oranını artır ve doğrudan popüler markaları öne çıkar.",
-   "Oyuncuya meydan okuyan veya merak uyandıran kısa soru cümleleri kur."
+   "Başlıklarda dikkat çekici emojiler kullan ve popüler oyun adlarını öne çıkar.",
+   "Oyuncuyu merakta bırakacak kısa ve net sorular sor."
   ],
-  "date": "2026-12-05T10:52"
+  "date": "2026-12-06T10:40"
  },
  "videos": [
   {
@@ -40,7 +40,7 @@
    "score": 7,
    "date": "2026-11-26 23:12",
    "views": 934,
-   "checked": "2026-12-05 10:52"
+   "checked": "2026-12-06 10:39"
   },
   {
    "id": "egd7tx9AjX0",
@@ -50,8 +50,8 @@
    "deal": true,
    "score": 3,
    "date": "2026-11-29 01:36",
-   "views": 656,
-   "checked": "2026-12-05 10:52"
+   "views": 657,
+   "checked": "2026-12-06 10:39"
   },
   {
    "id": "gsZDp6Czdbg",
@@ -62,7 +62,7 @@
    "score": 9,
    "date": "2026-11-29 06:21",
    "views": 805,
-   "checked": "2026-12-05 10:52"
+   "checked": "2026-12-06 10:39"
   },
   {
    "id": "HfBhcSJxias",
@@ -73,7 +73,7 @@
    "score": 7,
    "date": "2026-11-30 01:49",
    "views": 433,
-   "checked": "2026-12-05 10:52"
+   "checked": "2026-12-06 10:39"
   },
   {
    "id": "GfZ8hcOIU9M",
@@ -84,7 +84,7 @@
    "score": 7,
    "date": "2026-11-30 06:47",
    "views": 232,
-   "checked": "2026-12-05 10:52"
+   "checked": "2026-12-06 10:39"
   },
   {
    "id": "w1UzuQ8cbsg",
@@ -96,7 +96,7 @@
    "kind": "news",
    "date": "2026-12-01 02:34",
    "views": 16,
-   "checked": "2026-12-05 10:52"
+   "checked": "2026-12-06 10:39"
   },
   {
    "id": "vyF6nXzpCdA",
@@ -107,8 +107,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-01 05:36",
-   "views": 906,
-   "checked": "2026-12-05 10:52"
+   "views": 904,
+   "checked": "2026-12-06 10:39"
   },
   {
    "id": "7NzuJSF5BOk",
@@ -119,8 +119,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-01 20:18",
-   "views": 1092,
-   "checked": "2026-12-05 10:52"
+   "views": 1089,
+   "checked": "2026-12-06 10:39"
   },
   {
    "id": "qYAiqzYGatU",
@@ -131,8 +131,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-02 20:55",
-   "views": 1012,
-   "checked": "2026-12-05 10:52"
+   "views": 1014,
+   "checked": "2026-12-06 10:39"
   },
   {
    "id": "RdNJP3UMagY",
@@ -143,8 +143,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-03 01:44",
-   "views": 18,
-   "checked": "2026-12-05 10:52"
+   "views": 22,
+   "checked": "2026-12-06 10:40"
   },
   {
    "id": "qG5Di_feZhI",
@@ -155,8 +155,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-03 12:00",
-   "views": 1144,
-   "checked": "2026-12-05 10:52"
+   "views": 1146,
+   "checked": "2026-12-06 10:40"
   },
   {
    "id": "KNXup1A2Otw",
@@ -167,8 +167,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-04 09:59",
-   "views": 519,
-   "checked": "2026-12-05 10:52"
+   "views": 803,
+   "checked": "2026-12-06 10:40"
   },
   {
    "id": "IboPR_Egqh4",
@@ -179,8 +179,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-04 19:05",
-   "views": 760,
-   "checked": "2026-12-05 10:52"
+   "views": 763,
+   "checked": "2026-12-06 10:40"
   },
   {
    "id": "ENoK3g87CDQ",
@@ -191,8 +191,8 @@
    "score": 3,
    "kind": "news",
    "date": "2026-12-05 02:23",
-   "views": 235,
-   "checked": "2026-12-05 10:52"
+   "views": 384,
+   "checked": "2026-12-06 10:40"
   },
   {
    "id": "HcVvD_PNfws",
@@ -203,7 +203,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-05 10:57",
-   "views": 0
+   "views": 44,
+   "checked": "2026-12-06 10:40"
   },
   {
    "id": "tlIerz_38YI",
@@ -214,7 +215,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-05 20:20",
-   "views": 0
+   "views": 322,
+   "checked": "2026-12-06 10:40"
   },
   {
    "id": "ysILUSHRzN0",
@@ -225,6 +227,18 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-06 02:24",
+   "views": 536,
+   "checked": "2026-12-06 10:40"
+  },
+  {
+   "id": "YMvR7TSOawo",
+   "title": "Bandera de Perú en GTA 6 🇵🇪 #gta6 #gaming #shorts",
+   "format": "breaking",
+   "topic": "GTA 6 Peru Vice City",
+   "deal": false,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-06 10:47",
    "views": 0
   }
  ],
@@ -453,6 +467,31 @@
    "t": "2026-12-06 02:24",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: El auto más rápido llegó a GT7 🏎️ #granturismo #shorts"
+  },
+  {
+   "t": "2026-12-06 10:40",
+   "role": "Veri Analisti",
+   "text": "17 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-06 10:40",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Quiz-emoji ve breaking formatlarına odaklanarak izlenme rekorlarını tekrarlayacağız.; Ürün fırsatlarını saf deal yerine breaking veya didyouknow formatlarının içine gizleyerek sunacağız.; GTA 6, Iron Man ve popüler oyun kültürüne ait doğrulanmış içeriklerle devam edeceğiz"
+  },
+  {
+   "t": "2026-12-06 10:41",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "5/10 — geri çevrildi, yeniden yazılıyor (Title contains a spelling error ('Peru' is missing the required accent mark 'Perú').; Hook strength is weak in the first 6 words ('¿Viste la bandera de Perú' lacks immediate high-stakes curiosity).)"
+  },
+  {
+   "t": "2026-12-06 10:41",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Bandera de Perú en GTA 6 🇵🇪 #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-06 10:47",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Bandera de Perú en GTA 6 🇵🇪 #gta6 #gaming #shorts"
   }
  ],
  "reviews": [
@@ -499,6 +538,15 @@
     "Quiz-emoji ve breaking formatlarına ağırlık vererek etkileşimi zirvede tutuyoruz.",
     "GTA 6, Iron Man ve büyük oyun markalarındaki doğrulanmış gelişmeleri ve bilinmeyenleri işliyoruz.",
     "Düşük izlenme getiren saf ürün deal videolarını durduruyor, haber ve bilgi odaklı kurguya odaklanıyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-06T10:40",
+   "summary": "Quiz-emoji (1089 izlenme) ve breaking haberler (Iron Man, GTA 6) en yüksek görüntülenmeleri alarak kitlenin etkileşimde kaldığını gösterdi. Saf deal videolarının düşük izlenme alması, doğrudan satış yerine haber ve bilgi içine entegre edilmeleri gerektiğini kanıtlıyor.",
+   "decisions": [
+    "Quiz-emoji ve breaking formatlarına odaklanarak izlenme rekorlarını tekrarlayacağız.",
+    "Ürün fırsatlarını saf deal yerine breaking veya didyouknow formatlarının içine gizleyerek sunacağız.",
+    "GTA 6, Iron Man ve popüler oyun kültürüne ait doğrulanmış içeriklerle devam edeceğiz."
    ]
   }
  ]
