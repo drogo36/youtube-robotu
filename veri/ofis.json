@@ -776,24 +776,20 @@
    "kind": "evergreen",
    "date": "2026-12-06 01:22",
    "views": 0
+  },
+  {
+   "id": "doLHskTqYiY",
+   "title": "Cleopatra Spoke This Secret Language 🧠 #history #shorts",
+   "format": "didyouknow",
+   "topic": "Cleopatra",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-06 05:21",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-29 15:33",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Hook is weak and generic, missing the specific $3.79 billion figure in the first 6 words.; Factual safety violation: Rockstar Games has NOT confirmed a $3.79 billion Day 1 launch (this figure is from a speculative/unconfirmed report on shattered.io, making it"
-  },
-  {
-   "t": "2026-11-29 15:33",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: $3.79 Billion in 24 Hours?! 🤯 #gta6 #gaming #shorts"
-  },
-  {
-   "t": "2026-11-29 15:39",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: $3.79 Billion in 24 Hours?! 🤯 #gta6 #gaming #shorts"
-  },
   {
    "t": "2026-11-29 22:14",
    "role": "Veri Analisti",
@@ -1178,6 +1174,21 @@
    "t": "2026-12-06 01:22",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Rainbows Hide This Insane Secret 🧠 #science #shorts"
+  },
+  {
+   "t": "2026-12-06 05:16",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Factual Safety & Headline Alignment: The headline states 'Cleopatra: facts that sound fake but are true', but the script introduces an unverified or mixed-up medieval rumor about hair loss remedies without clearly contextualizing it as a misconception, violat"
+  },
+  {
+   "t": "2026-12-06 05:16",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Cleopatra Spoke This Secret Language 🧠 #history #shorts"
+  },
+  {
+   "t": "2026-12-06 05:21",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Cleopatra Spoke This Secret Language 🧠 #history #shorts"
   }
  ],
  "reviews": [
