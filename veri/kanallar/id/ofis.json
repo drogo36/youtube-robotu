@@ -1,5 +1,52 @@
 {
- "strategy": {},
+ "strategy": {
+  "summary_tr": "Bugünkü verilerimiz düşük izlenmeler gösteriyor (13-164 arası), bu da yanlış zamanlama veya kötü kancalardan kaynaklanıyor; formatlar ve nişler henüz tamamen oturmadı. Deal (fırsat) odaklı videolar Shorts'ta iş yapmıyor, bu yüzden tamamen saf eğlenceye, ilgi çekici bilgilere ve tahmin oyunlarına odaklanmalıyız. Aralık ayındayız, hava yağmurlu ve yerel kitle kar görmediği için kış/kar temalı içerikler tutmuyor.",
+  "decisions_tr": [
+   "Asla kış, kar veya Noel teması kullanma; Endonezya'nın hava durumu (yağmur sezonu) ve yerel kültürüne odaklan.",
+   "Fiyat/indirim (deal) videolarını tamamen durdur, çünkü izlenme getirmiyor.",
+   "Tebak-tebakan (tahmin oyunu) ve 'fakta unik' (ilginç gerçekler) formatlarına ağırlık ver."
+  ],
+  "today_themes": [
+   "Guess the mobile game character from zoomed-in textures (MLBB, Free Fire, Roblox)",
+   "Did you know: GTA 6 physics compared to real life rainy season in Indonesia",
+   "Guess the phone camera stabilization winner in 3 seconds (Blind test challenge)",
+   "3 mind-blowing smartphone durability facts that will shock you",
+   "Can you name these 3 trending football clubs playing this weekend?"
+  ],
+  "evergreen_topics": [
+   "Mobile Legends: Bang Bang",
+   "Free Fire",
+   "Roblox",
+   "Grand Theft Auto VI",
+   "Smartphone camera"
+  ],
+  "focus": [
+   "Mobile Legends",
+   "Roblox",
+   "Free Fire",
+   "GTA 6",
+   "Smartphone camera tech"
+  ],
+  "avoid": [
+   "Snow/Christmas themes",
+   "Deal and price tags",
+   "Plain news without a guessing element"
+  ],
+  "prefer_formats": [
+   "didyouknow",
+   "3things",
+   "versus"
+  ],
+  "hook_tips": [
+   "Start with a bold question or direct challenge like 'Yakin Bisa 5/5?' or 'Bayangin kalau...'",
+   "Show the most shocking visual or result in the first 1.5 seconds."
+  ],
+  "title_tips": [
+   "Use local Indonesian slang and emotional triggers (Bikin Kaget, Gak Nyangka, Fakta Gila).",
+   "Keep titles punchy with relevant high-search hashtags (#shorts, #gaming)."
+  ],
+  "date": "2026-12-06T20:16"
+ },
  "videos": [
   {
    "id": "TS2a6DiP6ao",
@@ -10,7 +57,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 18:42",
-   "views": 0
+   "views": 71,
+   "checked": "2026-12-06 20:16"
   },
   {
    "id": "vNpaQl3iOTw",
@@ -21,7 +69,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-06 18:49",
-   "views": 0
+   "views": 164,
+   "checked": "2026-12-06 20:16"
   },
   {
    "id": "rs24PTSBe8Y",
@@ -32,7 +81,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-06 18:56",
-   "views": 0
+   "views": 13,
+   "checked": "2026-12-06 20:16"
   }
  ],
  "log": [
@@ -65,7 +115,27 @@
    "t": "2026-12-06 18:56",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Fakta Gila PUBG Ini Bikin Kamu Kaget 🎄 #pubg #gaming #shorts"
+  },
+  {
+   "t": "2026-12-06 20:16",
+   "role": "Veri Analisti",
+   "text": "3 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-06 20:16",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Asla kış, kar veya Noel teması kullanma; Endonezya'nın hava durumu (yağmur sezonu) ve yerel kültürüne odaklan.; Fiyat/indirim (deal) videolarını tamamen durdur, çünkü izlenme getirmiyor.; Tebak-tebakan (tahmin oyunu) ve 'fakta unik' (ilginç gerçekler) formatlarına ağırlık"
   }
  ],
- "reviews": []
+ "reviews": [
+  {
+   "date": "2026-12-06T20:16",
+   "summary": "Bugünkü verilerimiz düşük izlenmeler gösteriyor (13-164 arası), bu da yanlış zamanlama veya kötü kancalardan kaynaklanıyor; formatlar ve nişler henüz tamamen oturmadı. Deal (fırsat) odaklı videolar Shorts'ta iş yapmıyor, bu yüzden tamamen saf eğlenceye, ilgi çekici bilgilere ve tahmin oyunlarına odaklanmalıyız. Aralık ayındayız, hava yağmurlu ve yerel kitle kar görmediği için kış/kar temalı içerikler tutmuyor.",
+   "decisions": [
+    "Asla kış, kar veya Noel teması kullanma; Endonezya'nın hava durumu (yağmur sezonu) ve yerel kültürüne odaklan.",
+    "Fiyat/indirim (deal) videolarını tamamen durdur, çünkü izlenme getirmiyor.",
+    "Tebak-tebakan (tahmin oyunu) ve 'fakta unik' (ilginç gerçekler) formatlarına ağırlık ver."
+   ]
+  }
+ ]
 }
