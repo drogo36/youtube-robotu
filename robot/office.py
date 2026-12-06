@@ -125,7 +125,7 @@ def strategy_brief():
     if not s:
         return ""
     parts = []
-    for key, label in (("focus", "Focus on"), ("prefer_formats", "Formats that work best for us"),
+    for key, label in (("today_themes", "Today's local themes (use when they fit)"), ("focus", "Focus on"), ("prefer_formats", "Formats that work best for us"),
                        ("avoid", "Avoid"), ("hook_tips", "Hook lessons"), ("title_tips", "Title lessons")):
         v = s.get(key)
         if v:
@@ -180,7 +180,7 @@ def daily_review(force=False):
     from . import writer
     st = load()
     last = st.get("strategy", {}).get("date")
-    if not force and last and datetime.now() - datetime.fromisoformat(last) < timedelta(hours=20):
+    if not force and last and datetime.now() - datetime.fromisoformat(last) < timedelta(hours=8):
         return
     collect_stats(st)
     vids = [v for v in st.get("videos", []) if v.get("id")][-40:]
@@ -191,7 +191,12 @@ def daily_review(force=False):
     table = "\n".join(f"- {v.get('views', 0)} views | format={v.get('format')} | deal={v.get('deal')} | "
                       f"QA={v.get('score')} | {v.get('date')} | {v.get('title')}" for v in vids)
     prompt = f"""You are the Channel Manager of "{config.CHANNEL_NAME}", a faceless YouTube Shorts channel ({"mind-blowing facts, mysteries and brain-challenge quizzes for teens and young adults; it switched away from gaming news on 2026-12-03, so judge gaming-era videos only as weak hints" if config.THEME == "facts" else "gaming & tech news"})
-run by an AI team. Goal: maximum worldwide views and watch time, and Amazon affiliate sales from deal videos.
+run by an AI team. Goal: maximum views and watch time in OUR TARGET COUNTRY, then money.
+Today is {datetime.now().strftime("%A %d %B %Y")}.
+YOUR AUDIENCE AND ITS DYNAMICS: {config.COUNTRY_PROFILE}
+{__import__("robot.trends", fromlist=["x"]).local_pulse()}
+Use this local pulse: decide which of today's hot local topics our team should turn into videos (as facts, quizzes or
+news), and which upcoming local dates/events (holidays, matches, releases) we should prepare for.
 
 Our recent videos with their real view counts (newer videos have had less time):
 {table}
@@ -208,6 +213,8 @@ Allowed formats: breaking, 3things, didyouknow, versus, hottake.
 Reply ONLY with JSON:
 {{"summary_tr": "<2-3 sentence performance summary in TURKISH for the owner>",
   "decisions_tr": ["<decision in Turkish>", "..."],
+  "today_themes": ["3-6 concrete video ideas for TODAY tied to the local pulse/calendar, in English"],
+  "evergreen_topics": ["3-6 exact English Wikipedia article titles that fit today's local interests"],
   "focus": ["<topics/franchises to focus on>"], "avoid": ["<what to stop doing>"],
   "prefer_formats": ["<1-3 best formats from the allowed list>"],
   "hook_tips": ["<lesson>"], "title_tips": ["<lesson>"]}}"""

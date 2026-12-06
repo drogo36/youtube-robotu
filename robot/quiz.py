@@ -289,6 +289,10 @@ Audience: teens and young adults (13-25) who play games. Keep it fun, clean and 
 Also return: "title" (max 50 chars + " #shorts" and 1-2 hashtags, curiosity/challenge style, e.g. "Only 1% Get 5/5 🤯"),
 "description" (2 short sentences in {lang} + 8 relevant hashtags), "tags" (12 search tags).
 {__import__("robot.season", fromlist=["x"]).WINTER_PROMPT if __import__("robot.season", fromlist=["x"]).active() else ""}
+AUDIENCE: {config.COUNTRY_PROFILE}
+{__import__("robot.trends", fromlist=["x"]).local_pulse()}{__import__("robot.office", fromlist=["x"]).strategy_brief()}
+Build the quiz around what this audience loves and what is hot for them right now (local games, stars, shows,
+events) whenever it fits; answers must still be famous enough for most of them to know.
 Reply ONLY with JSON."""
     if kind == "emoji" and config.THEME == "facts":
         prompt = f"""Create a "Guess it from the emojis" YouTube Short with 5 levels, from EASY to IMPOSSIBLE.

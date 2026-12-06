@@ -153,3 +153,26 @@ def ffmpeg_bin():
         return imageio_ffmpeg.get_ffmpeg_exe()
     except Exception:
         return None
+
+
+# Her kanalın yöneticisine verilen ülke bilgisi: kitlenin dinamiği, sevdiği oyunlar, kültür, takvim.
+COUNTRY_PROFILES = {
+    "": "Global English-speaking teens/young adults (US, UK, India, Philippines, Nigeria). Loves mind-blowing facts, "
+        "space, mysteries, animals, history, brain quizzes, 'would you rather'. December: Christmas, New Year, winter.",
+    "es": "Mexico + Latin America + Spain + US Hispanics. Huge on Free Fire, Fortnite, Minecraft, GTA, Roblox, FIFA/EA FC, "
+          "Clash Royale, anime and football (Liga MX, Real Madrid, Barcelona, Messi). Loves humor, 'retos', quizzes. "
+          "December: Navidad, posadas (16-24 Dec in Mexico), Dia de Reyes on 6 Jan. Latin American Spanish.",
+    "pt": "Brazil. Mobile-first: Free Fire is gigantic, plus Roblox, Minecraft, GTA RP, EA FC, Brawl Stars. Football culture "
+          "(Brasileirao, Flamengo, Corinthians, Neymar). Loves memes, 'curiosidades', challenges. December is SUMMER in Brazil: "
+          "Natal no calor, beach, Reveillon (New Year on the beach). Never show snow as Brazilian reality.",
+    "tr": "Turkey. Popular: Valorant, PUBG Mobile, Brawl Stars, Clash Royale, Minecraft, GTA, Roblox, Zula, Metin2 nostalgia, "
+          "football (Galatasaray, Fenerbahce, Besiktas), Turkish series and YouTubers. Loves 'ilginc bilgiler', bilmece, "
+          "nostalji. December: winter, snow, yilbasi (New Year's Eve, Milli Piyango). Avoid politics and religion.",
+    "hi": "India (Hindi belt). Mobile-first: BGMI, Free Fire MAX, Minecraft, GTA, Clash of Clans, cricket (IPL, Virat Kohli), "
+          "Bollywood, ISRO, 'rochak tathya' (amazing facts), quizzes and paheliyan (riddles). December: winter in north "
+          "India, Christmas in cities, New Year. Simple Hindi; Hinglish words like game or level are fine.",
+    "id": "Indonesia. Mobile-first: Mobile Legends (MLBB) is enormous, Free Fire, PUBG Mobile, Genshin, Roblox, Minecraft; "
+          "football (Timnas), K-pop and anime. Loves 'fakta unik' and tebak-tebakan (guessing games). December: rainy "
+          "season, Tahun Baru (New Year); Christmas only for a minority. Never show snow as local reality.",
+}
+COUNTRY_PROFILE = COUNTRY_PROFILES.get(CHANNEL_KEY, COUNTRY_PROFILES[""])

@@ -147,6 +147,13 @@ def evergreen_story():
     from datetime import datetime
     games = list(config.FACT_TOPICS if config.THEME == "facts" else config.EVERGREEN_GAMES)
     random.shuffle(games)
+    try:   # yöneticinin bugünkü gündeme göre seçtiği Wikipedia konuları öne
+        from . import office
+        picks = [t for t in office.load().get("strategy", {}).get("evergreen_topics", []) if isinstance(t, str)]
+        random.shuffle(picks)
+        games = picks[:4] + [g for g in games if g not in picks]
+    except Exception:
+        pass
     from . import season
     if season.active() == "winter" and config.THEME == "facts" and random.random() < 0.7:
         winter = list(season.WINTER_FACTS)
@@ -180,3 +187,22 @@ def evergreen_story():
                 "published": "", "keyword": name, "topic": name, "evergreen": True,
                 "context": text[:1500] + "\n...\n" + text[start:start + 5500]}
     return None
+
+
+_PULSE = None
+
+
+def local_pulse():
+    """Kanalın kendi ülkesinde ŞU AN gündemde olanlar: Google Trends + YouTube'da en çok izlenenler."""
+    global _PULSE
+    if _PULSE is not None:
+        return _PULSE
+    lines = []
+    try:
+        lines += [f"- trending search: {t}" for t in _trends_geo(config.TRENDS_GEO)[:15]]
+    except Exception as e:
+        log.warning(f"Yerel trendler alınamadı: {e}")
+    local = [v for v in market() if v.get("region") == config.TRENDS_GEO][:12]
+    lines += [f"- most-watched YouTube video ({v['views']:,} views): {v['title']}" for v in local]
+    _PULSE = (f"WHAT IS HOT IN {config.TRENDS_GEO} RIGHT NOW:\n" + "\n".join(lines) + "\n") if lines else ""
+    return _PULSE

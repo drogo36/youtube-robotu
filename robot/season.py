@@ -15,6 +15,8 @@ def active():
     s = (os.environ.get("SEASON") or "auto").lower()
     if s == "none":
         return None
+    if s == "auto" and config.CHANNEL_KEY in ("pt", "id", "hi"):   # Brezilya yaz, Endonezya/Hindistan tropik: kar yok
+        return None
     if s == "winter" or (s == "auto" and datetime.now().month in (12, 1)):
         return "winter"
     return None
