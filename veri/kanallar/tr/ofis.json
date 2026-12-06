@@ -1,0 +1,71 @@
+{
+ "strategy": {},
+ "videos": [
+  {
+   "id": "WoRYrWhWfuM",
+   "title": "GTA 6 Tayvan Bayrağı Krizi 🇹🇼 #gta6 #gaming #shorts",
+   "format": "versus",
+   "topic": "GTA 6 Taiwan Flag Controversy",
+   "deal": true,
+   "score": 9,
+   "kind": "news",
+   "date": "2026-12-06 18:13",
+   "views": 0
+  },
+  {
+   "id": "zAxaRhw00go",
+   "title": "Riot'tan Beklenmeyen Hamle! 🎮 #riotgames #gaming #shorts",
+   "format": "breaking",
+   "topic": "Riot Games yeni oyun sızıntısı",
+   "deal": false,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-06 18:22",
+   "views": 0
+  },
+  {
+   "id": "SuSbe7j93W8",
+   "title": "Kış Temalı Oyunları Tahmin Et! 🎄 #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-06 18:24",
+   "views": 0
+  }
+ ],
+ "log": [
+  {
+   "t": "2026-12-06 18:07",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: GTA 6 Tayvan Bayrağı Krizi 🇹🇼 #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-06 18:13",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: GTA 6 Tayvan Bayrağı Krizi 🇹🇼 #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-06 18:14",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "6/10 — geri çevrildi, yeniden yazılıyor (Hook strength is weak; 'Riot Games'ten dev sızıntı geldi!' is generic and doesn't hit the first 6 words with enough punch.; Contains too much fluff ('Ama sızıntının asıl şoke eden kısmı sona saklandı', 'Fakat burada işler garipleşiyor') which hurts pacing for"
+  },
+  {
+   "t": "2026-12-06 18:14",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Riot'tan Beklenmeyen Hamle! 🎮 #riotgames #gaming #shorts"
+  },
+  {
+   "t": "2026-12-06 18:22",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Riot'tan Beklenmeyen Hamle! 🎮 #riotgames #gaming #shorts"
+  },
+  {
+   "t": "2026-12-06 18:24",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Kış Temalı Oyunları Tahmin Et! 🎄 #shorts #christmas"
+  }
+ ],
+ "reviews": []
+}
