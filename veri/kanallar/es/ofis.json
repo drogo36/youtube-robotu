@@ -1,16 +1,30 @@
 {
  "strategy": {
-  "summary_tr": "Quiz-emoji (1089 izlenme) ve breaking haberler (Iron Man, GTA 6) en yüksek görüntülenmeleri alarak kitlenin etkileşimde kaldığını gösterdi. Saf deal videolarının düşük izlenme alması, doğrudan satış yerine haber ve bilgi içine entegre edilmeleri gerektiğini kanıtlıyor.",
+  "summary_tr": "Quiz-emoji ve breaking formatındaki GTA 6 ile Iron Man içerikleri 1,000+ izlenmeyi rahatça aşarak kitlenin en çok etkileşime girdiği alanlar oldu. Saf teklif (deal) veya düz teknik uyarı videoları ise dipte kaldı; bu yüzden fırsatları 'breaking' veya 'didyouknow' formatlarına yedirerek sunacağız.",
   "decisions_tr": [
-   "Quiz-emoji ve breaking formatlarına odaklanarak izlenme rekorlarını tekrarlayacağız.",
-   "Ürün fırsatlarını saf deal yerine breaking veya didyouknow formatlarının içine gizleyerek sunacağız.",
-   "GTA 6, Iron Man ve popüler oyun kültürüne ait doğrulanmış içeriklerle devam edeceğiz."
+   "Quiz-emoji ve breaking formatlarına ağırlık vererek kitleyi ekranda tutacağız.",
+   "Ürün fırsatlarını tek başına değil, breaking ve didyouknow haberlerinin içine entegre edeceğiz.",
+   "GTA 6, teknoloji trendleri (Samsung S27 Ultra / telefonlar) ve futbol/oyun kavşaklarındaki gündemleri işleyeceğiz."
+  ],
+  "today_themes": [
+   "GTA 6 Without Breaking Any Laws: What the 25M-view record means for players",
+   "Thibaut Courtois & Real Madrid gaming crossover / sports tech",
+   "Samsung Galaxy S27 Ultra camera features vs best mobile stabilization tech",
+   "Skibidi Toilet & Gaming trends dominating Latin America right now",
+   "Getafe vs Valencia match day tech & football gaming highlights"
+  ],
+  "evergreen_topics": [
+   "Grand Theft Auto VI",
+   "Thibaut Courtois",
+   "Samsung Galaxy S",
+   "Skibidi Toilet",
+   "Association football"
   ],
   "focus": [
    "GTA 6",
-   "Iron Man",
-   "Quiz",
-   "Gaming trivia"
+   "Mobile Tech & Cameras",
+   "Quiz & Trivia",
+   "Football & Gaming Crossovers"
   ],
   "avoid": [
    "Saf ve tek başına sunulan ürün deal videoları",
@@ -21,14 +35,14 @@
    "didyouknow"
   ],
   "hook_tips": [
-   "İlk 2 saniyede GTA 6 veya Iron Man gibi dev bir markayı gösterip merak uyandıran bir soru sor.",
-   "İzleyicinin akışta kalması için hızlı ve vurucu bir oyun sırrıyla açılış yap."
+   "İlk 2 saniyede GTA 6 veya dev bir telefon kamerasını gösterip şaşırtıcı bir veriyle açılış yap.",
+   "İzleyicinin akışta kalması için hızlı ve vurucu bir soru sor."
   ],
   "title_tips": [
-   "Başlıklarda dikkat çekici emojiler kullan ve popüler oyun adlarını öne çıkar.",
+   "Başlıklarda dikkat çekici emojiler kullan ve popüler marka adlarını öne çıkar.",
    "Oyuncuyu merakta bırakacak kısa ve net sorular sor."
   ],
-  "date": "2026-12-06T10:40"
+  "date": "2026-12-06T20:13"
  },
  "videos": [
   {
@@ -40,7 +54,7 @@
    "score": 7,
    "date": "2026-11-26 23:12",
    "views": 934,
-   "checked": "2026-12-06 10:39"
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "egd7tx9AjX0",
@@ -51,7 +65,7 @@
    "score": 3,
    "date": "2026-11-29 01:36",
    "views": 657,
-   "checked": "2026-12-06 10:39"
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "gsZDp6Czdbg",
@@ -62,7 +76,7 @@
    "score": 9,
    "date": "2026-11-29 06:21",
    "views": 805,
-   "checked": "2026-12-06 10:39"
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "HfBhcSJxias",
@@ -73,7 +87,7 @@
    "score": 7,
    "date": "2026-11-30 01:49",
    "views": 433,
-   "checked": "2026-12-06 10:39"
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "GfZ8hcOIU9M",
@@ -84,7 +98,7 @@
    "score": 7,
    "date": "2026-11-30 06:47",
    "views": 232,
-   "checked": "2026-12-06 10:39"
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "w1UzuQ8cbsg",
@@ -95,8 +109,8 @@
    "score": 8,
    "kind": "news",
    "date": "2026-12-01 02:34",
-   "views": 16,
-   "checked": "2026-12-06 10:39"
+   "views": 17,
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "vyF6nXzpCdA",
@@ -108,7 +122,7 @@
    "kind": "quiz",
    "date": "2026-12-01 05:36",
    "views": 904,
-   "checked": "2026-12-06 10:39"
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "7NzuJSF5BOk",
@@ -120,7 +134,7 @@
    "kind": "quiz",
    "date": "2026-12-01 20:18",
    "views": 1089,
-   "checked": "2026-12-06 10:39"
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "qYAiqzYGatU",
@@ -132,7 +146,7 @@
    "kind": "evergreen",
    "date": "2026-12-02 20:55",
    "views": 1014,
-   "checked": "2026-12-06 10:39"
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "RdNJP3UMagY",
@@ -143,8 +157,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-03 01:44",
-   "views": 22,
-   "checked": "2026-12-06 10:40"
+   "views": 23,
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "qG5Di_feZhI",
@@ -156,7 +170,7 @@
    "kind": "news",
    "date": "2026-12-03 12:00",
    "views": 1146,
-   "checked": "2026-12-06 10:40"
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "KNXup1A2Otw",
@@ -168,7 +182,7 @@
    "kind": "quiz",
    "date": "2026-12-04 09:59",
    "views": 803,
-   "checked": "2026-12-06 10:40"
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "IboPR_Egqh4",
@@ -180,7 +194,7 @@
    "kind": "quiz",
    "date": "2026-12-04 19:05",
    "views": 763,
-   "checked": "2026-12-06 10:40"
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "ENoK3g87CDQ",
@@ -191,8 +205,8 @@
    "score": 3,
    "kind": "news",
    "date": "2026-12-05 02:23",
-   "views": 384,
-   "checked": "2026-12-06 10:40"
+   "views": 385,
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "HcVvD_PNfws",
@@ -204,7 +218,7 @@
    "kind": "evergreen",
    "date": "2026-12-05 10:57",
    "views": 44,
-   "checked": "2026-12-06 10:40"
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "tlIerz_38YI",
@@ -215,8 +229,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-05 20:20",
-   "views": 322,
-   "checked": "2026-12-06 10:40"
+   "views": 323,
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "ysILUSHRzN0",
@@ -227,8 +241,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-06 02:24",
-   "views": 536,
-   "checked": "2026-12-06 10:40"
+   "views": 595,
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "YMvR7TSOawo",
@@ -239,7 +253,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-06 10:47",
-   "views": 0
+   "views": 156,
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "dltxnPXTupA",
@@ -250,7 +265,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 17:19",
-   "views": 0
+   "views": 614,
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "myPdHfgJ198",
@@ -261,7 +277,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 17:20",
-   "views": 0
+   "views": 591,
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "xIMclXmz6TU",
@@ -272,7 +289,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 17:22",
-   "views": 0
+   "views": 0,
+   "checked": "2026-12-06 20:13"
   },
   {
    "id": "eY92THQCvpM",
@@ -283,7 +301,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 17:45",
-   "views": 0
+   "views": 1,
+   "checked": "2026-12-06 20:13"
   }
  ],
  "log": [
@@ -556,6 +575,16 @@
    "t": "2026-12-06 17:45",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¿Adivinas los juegos navideños? 🎄 Solo 1% 5/5 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-06 20:13",
+   "role": "Veri Analisti",
+   "text": "22 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-06 20:13",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Quiz-emoji ve breaking formatlarına ağırlık vererek kitleyi ekranda tutacağız.; Ürün fırsatlarını tek başına değil, breaking ve didyouknow haberlerinin içine entegre edeceğiz.; GTA 6, teknoloji trendleri (Samsung S27 Ultra / telefonlar) ve futbol/oyun kavşaklarındaki günd"
   }
  ],
  "reviews": [
@@ -611,6 +640,15 @@
     "Quiz-emoji ve breaking formatlarına odaklanarak izlenme rekorlarını tekrarlayacağız.",
     "Ürün fırsatlarını saf deal yerine breaking veya didyouknow formatlarının içine gizleyerek sunacağız.",
     "GTA 6, Iron Man ve popüler oyun kültürüne ait doğrulanmış içeriklerle devam edeceğiz."
+   ]
+  },
+  {
+   "date": "2026-12-06T20:13",
+   "summary": "Quiz-emoji ve breaking formatındaki GTA 6 ile Iron Man içerikleri 1,000+ izlenmeyi rahatça aşarak kitlenin en çok etkileşime girdiği alanlar oldu. Saf teklif (deal) veya düz teknik uyarı videoları ise dipte kaldı; bu yüzden fırsatları 'breaking' veya 'didyouknow' formatlarına yedirerek sunacağız.",
+   "decisions": [
+    "Quiz-emoji ve breaking formatlarına ağırlık vererek kitleyi ekranda tutacağız.",
+    "Ürün fırsatlarını tek başına değil, breaking ve didyouknow haberlerinin içine entegre edeceğiz.",
+    "GTA 6, teknoloji trendleri (Samsung S27 Ultra / telefonlar) ve futbol/oyun kavşaklarındaki gündemleri işleyeceğiz."
    ]
   }
  ]
