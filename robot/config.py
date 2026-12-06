@@ -94,7 +94,7 @@ FACT_TOPICS = [t.strip() for t in _get("FACT_TOPICS",
     "Terracotta Army|Atlantis|Area 51|Roswell incident|Bloody Mary (folklore)|Mona Lisa|Eiffel Tower|Statue of Liberty|"
     "Leaning Tower of Pisa|Hagia Sophia|Cappadocia|Vikings|Samurai|Spartan army|Genghis Khan|Napoleon|Albert Einstein|"
     "Isaac Newton|Thomas Edison|Wright brothers|Internet|Bitcoin|Artificial intelligence|Video game|Coca-Cola|"
-    "Chocolate|Coffee|Banana|Salt|Diamond|Gold|Volcano|Tsunami|Earthquake|Tornado|Rainbow|Moon|Mars|International Space Station").split("|") if t.strip()]
+    "Taj Mahal|Chandrayaan-3|Indian Space Research Organisation|Kumbh Mela|Bengal tiger|Ganges|Chess|0|Stepwell|Kailasa Temple|Chocolate|Coffee|Banana|Salt|Diamond|Gold|Volcano|Tsunami|Earthquake|Tornado|Rainbow|Moon|Mars|International Space Station").split("|") if t.strip()]
 # Etkileşimli Shorts (emojiden oyunu bil / hangisini seçerdin): turların bu oranı
 QUIZ_SHARE = float(_get("QUIZ_SHARE", "0.4") or 0.4)
 # Her zaman izlenen "bilinmeyen gerçekler" videoları (Wikipedia'dan doğrulanmış): turların bu oranı

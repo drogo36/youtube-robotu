@@ -179,7 +179,7 @@ def main():
         from robot import youtube
         cid = youtube._client()["client_id"]
         root = config.ROOT / "veri" / "kanallar"
-        linked = {k: (root / k / "token.enc").exists() for k in ("es", "pt", "id", "tr")}
+        linked = {k: (root / k / "token.enc").exists() for k in ("es", "pt", "id", "tr", "hi")}
         (config.ROOT / "docs" / "kanal-config.json").write_text(
             json.dumps({"client_id": cid, "linked": linked}), encoding="utf-8")
         print("Kanal ayarı yazıldı:", linked)

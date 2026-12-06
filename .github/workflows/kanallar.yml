@@ -10,7 +10,7 @@ on:
       kanal:
         description: "Hangi kanal?"
         type: choice
-        options: [hepsi, es, pt, id, tr]
+        options: [hepsi, es, pt, id, tr, hi]
         default: hepsi
 
 permissions:
@@ -56,6 +56,15 @@ jobs:
             slots: "16 19"
             per_day: "3"
             gap: "7"
+          - kanal: hi
+            geo: IN
+            lang: hi
+            name: "Respawn Report Hindi"
+            geos: "IN"
+            extra: "BGMI,Free Fire MAX,Minecraft,GTA 6,Valorant,Clash of Clans"
+            slots: "13 16"
+            per_day: "4"
+            gap: "5"
           - kanal: id
             geo: ID
             lang: id
@@ -107,7 +116,7 @@ jobs:
         if: steps.sira.outputs.go == '1'
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-color-emoji > /dev/null
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-color-emoji fonts-noto-core > /dev/null
           pip install -q -r requirements.txt
 
       - name: Video üret ve yükle

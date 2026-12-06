@@ -27,7 +27,18 @@ FONT_CANDIDATES = [
 ]
 
 
+DEVANAGARI = ["/usr/share/fonts/truetype/noto/NotoSansDevanagari-Bold.ttf",
+              "/usr/share/fonts/opentype/noto/NotoSansDevanagari-Bold.ttf"]
+
+
 def font(size):
+    if config.LANGUAGE == "hi":          # Hintçe: Devanagari harfleri + karmaşık yazı düzeni (raqm)
+        for p in DEVANAGARI:
+            if Path(p).exists():
+                try:
+                    return ImageFont.truetype(p, size, layout_engine=ImageFont.Layout.RAQM)
+                except Exception:
+                    return ImageFont.truetype(p, size)
     for p in FONT_CANDIDATES:
         if Path(p).exists():
             return ImageFont.truetype(p, size)
