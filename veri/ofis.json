@@ -803,19 +803,20 @@
    "kind": "evergreen",
    "date": "2026-12-06 12:01",
    "views": 0
+  },
+  {
+   "id": "40YCQlbNi9U",
+   "title": "Impossible Octopus Facts That Sound Fake 🧠 #animals #shorts",
+   "format": "didyouknow",
+   "topic": "Octopus",
+   "deal": false,
+   "score": 9,
+   "kind": "evergreen",
+   "date": "2026-12-06 15:39",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-30 01:54",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "5/10 — geri çevrildi, yeniden yazılıyor (Factual safety violation: The headline provided is a fabricated/hypothetical or incorrect news source example (Apple has not announced a foldable iPhone at $1,999, making this presented as a hard fact rather than a rumor).; Original insight missing: Does not "
-  },
-  {
-   "t": "2026-11-30 01:54",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Apple's $2,000 Foldable Risk 📱 #apple #shorts"
-  },
   {
    "t": "2026-11-30 01:59",
    "role": "Yayın Yönetmeni",
@@ -1205,6 +1206,16 @@
    "t": "2026-12-06 12:01",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Sugar Pills Can Trick Your Body 🧠 #science #shorts"
+  },
+  {
+   "t": "2026-12-06 15:34",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: Impossible Octopus Facts That Sound Fake 🧠 #animals #shorts"
+  },
+  {
+   "t": "2026-12-06 15:39",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Impossible Octopus Facts That Sound Fake 🧠 #animals #shorts"
   }
  ],
  "reviews": [
