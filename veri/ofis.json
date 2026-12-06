@@ -865,14 +865,20 @@
    "kind": "quiz",
    "date": "2026-12-06 18:20",
    "views": 0
+  },
+  {
+   "id": "Iohv1jKxGG8",
+   "title": "Only 1% Can Beat This Winter Emoji Quiz ❄️ #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-07 01:23",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-30 14:30",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Hard Gamer Would You Rather 🎮 #shorts #gaming"
-  },
   {
    "t": "2026-11-30 14:34",
    "role": "Yayın Yönetmeni",
@@ -1267,6 +1273,11 @@
    "t": "2026-12-06 18:20",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Only 1% Can Pass This Winter Emoji Quiz! ❄️ #shorts #christmas"
+  },
+  {
+   "t": "2026-12-07 01:23",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Only 1% Can Beat This Winter Emoji Quiz ❄️ #shorts #christmas"
   }
  ],
  "reviews": [
