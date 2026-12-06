@@ -273,6 +273,17 @@
    "kind": "quiz",
    "date": "2026-12-06 17:22",
    "views": 0
+  },
+  {
+   "id": "eY92THQCvpM",
+   "title": "¿Adivinas los juegos navideños? 🎄 Solo 1% 5/5 #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-06 17:45",
+   "views": 0
   }
  ],
  "log": [
@@ -540,6 +551,11 @@
    "t": "2026-12-06 17:22",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¿Cuál eliges? 🎄 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-06 17:45",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¿Adivinas los juegos navideños? 🎄 Solo 1% 5/5 #shorts #christmas"
   }
  ],
  "reviews": [
