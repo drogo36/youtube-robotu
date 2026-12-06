@@ -1,5 +1,51 @@
 {
- "strategy": {},
+ "strategy": {
+  "summary_tr": "Kış temalı quiz ve GTA 6 içeriklerimiz yüzlerce izlenmeye ulaşarak ortalamamızın üzerine çıktı, bu da yerel ilgi ve merak uyandıran formatların kazandırdığını gösteriyor. Buna karşın, promosyon odaklı veya zayıf kancalı içerikler düşük izlenmede kaldı. Önümüzdeki 24 saatte kancaları güçlendirip, aralık ayı ve yılbaşı atmosferini mobil/konsol oyunlarıyla harmanlayacağız.",
+  "decisions_tr": [
+   "GTA 6 ve kış/yılbaşı temalı formatlara ağırlık verilecek.",
+   "Düşük izlenen sade 'deal/indirim' odaklı videolar tamamen durdurulacak.",
+   "Metin2 nostaljisi ve yılbaşı bileti gibi trend arama terimleri teknoloji ve oyun dünyasıyla bağlanacak."
+  ],
+  "today_themes": [
+   "GTA 6 physics and realism details compared to older titles",
+   "New Year lottery ticket prices vs gaming setups you can buy",
+   "Metin2 nostalgia: The most expensive items back in the day",
+   "Best mobile phone camera stabilizations for gaming content creators",
+   "Winter maps and snow dynamics in popular games like PUBG Mobile and GTA"
+  ],
+  "evergreen_topics": [
+   "Grand Theft Auto VI",
+   "Metin2",
+   "PUBG Mobile",
+   "New Year's Eve",
+   "PlayStation"
+  ],
+  "focus": [
+   "GTA 6",
+   "Nostalji (Metin2)",
+   "Mobil Oyunlar",
+   "Yılbaşı ve Kış Temaları"
+  ],
+  "avoid": [
+   "Sade fiyat/indirim odaklı (deal=True) videolar",
+   "Siyaset ve din içeren konular",
+   "Zayıf kancalı rutin haberler"
+  ],
+  "prefer_formats": [
+   "versus",
+   "didyouknow",
+   "quiz-emoji"
+  ],
+  "hook_tips": [
+   "İlk 2 saniyede ekranda soru işareti veya tartışma yaratan bir görsel kullanın.",
+   "Türk oyuncuların yakından tanıdığı nostaljik ögelerle açılış yapın."
+  ],
+  "title_tips": [
+   "Başlıklarda merak uyandıran emojiler (🎄, 🇹🇼, 🎮) ve soru ekleri kullanın.",
+   "Trend arama kelimelerini başlığa doğal bir şekilde entegre edin."
+  ],
+  "date": "2026-12-06T20:14"
+ },
  "videos": [
   {
    "id": "WoRYrWhWfuM",
@@ -10,7 +56,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-06 18:13",
-   "views": 0
+   "views": 280,
+   "checked": "2026-12-06 20:14"
   },
   {
    "id": "zAxaRhw00go",
@@ -21,7 +68,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-06 18:22",
-   "views": 0
+   "views": 10,
+   "checked": "2026-12-06 20:14"
   },
   {
    "id": "SuSbe7j93W8",
@@ -32,7 +80,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 18:24",
-   "views": 0
+   "views": 429,
+   "checked": "2026-12-06 20:14"
   }
  ],
  "log": [
@@ -65,7 +114,27 @@
    "t": "2026-12-06 18:24",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Kış Temalı Oyunları Tahmin Et! 🎄 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-06 20:14",
+   "role": "Veri Analisti",
+   "text": "3 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-06 20:14",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: GTA 6 ve kış/yılbaşı temalı formatlara ağırlık verilecek.; Düşük izlenen sade 'deal/indirim' odaklı videolar tamamen durdurulacak.; Metin2 nostaljisi ve yılbaşı bileti gibi trend arama terimleri teknoloji ve oyun dünyasıyla bağlanacak."
   }
  ],
- "reviews": []
+ "reviews": [
+  {
+   "date": "2026-12-06T20:14",
+   "summary": "Kış temalı quiz ve GTA 6 içeriklerimiz yüzlerce izlenmeye ulaşarak ortalamamızın üzerine çıktı, bu da yerel ilgi ve merak uyandıran formatların kazandırdığını gösteriyor. Buna karşın, promosyon odaklı veya zayıf kancalı içerikler düşük izlenmede kaldı. Önümüzdeki 24 saatte kancaları güçlendirip, aralık ayı ve yılbaşı atmosferini mobil/konsol oyunlarıyla harmanlayacağız.",
+   "decisions": [
+    "GTA 6 ve kış/yılbaşı temalı formatlara ağırlık verilecek.",
+    "Düşük izlenen sade 'deal/indirim' odaklı videolar tamamen durdurulacak.",
+    "Metin2 nostaljisi ve yılbaşı bileti gibi trend arama terimleri teknoloji ve oyun dünyasıyla bağlanacak."
+   ]
+  }
+ ]
 }
