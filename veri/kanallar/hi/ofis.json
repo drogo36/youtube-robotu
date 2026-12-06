@@ -1,5 +1,48 @@
 {
- "strategy": {},
+ "strategy": {
+  "summary_tr": "Bugün yayınlanan Minecraft, GTA San Andreas ve Winter Edition Quiz videolarımız henüz çok yeni ve düşük izlenmelerde kaldı. Ancak veri odaklı analizimize göre mobil öncelikli devasa kitlemiz (GTA, Minecraft) en büyük potansiyele sahip. Aralık ayının kış ve şenlik havasını popüler oyun serileriyle birleştirerek ivme yakalamalıyız.",
+  "decisions_tr": [
+   "Sıfır maliyetli veya ucuz anlaşma (deal) odaklı içerikleri tamamen bırakıyoruz, çünkü izlenme getirmiyorlar.",
+   "GTA ve Minecraft odaklı 'didyouknow' ve '3things' formatlarına ağırlık vereceğiz.",
+   "Kış sezonu (winter/christmas) ve mobil trendleri başlık ve kapaklarda daha agresif kullanacağız."
+  ],
+  "today_themes": [
+   "GTA 6 Physics Secrets You Missed in the Latest Gameplay",
+   "Minecraft Winter Update Hidden Easter Eggs",
+   "Can a Budget Phone Run GTA San Andreas at Max Settings?",
+   "Top 3 Mobile Games to Play This December Winter Nights",
+   "Guess the Game: Mobile & PC Winter Edition Quiz"
+  ],
+  "evergreen_topics": [
+   "Grand Theft Auto VI",
+   "Minecraft",
+   "Grand Theft Auto: San Andreas",
+   "Free Fire",
+   "Mobile gaming"
+  ],
+  "focus": [
+   "GTA",
+   "Minecraft",
+   "Mobile Gaming Tech",
+   "Winter Gaming Trends"
+  ],
+  "avoid": [
+   "Plain product deals/prices",
+   "Low-performing generic quizzes without strong hooks"
+  ],
+  "prefer_formats": [
+   "didyouknow",
+   "3things",
+   "quiz-emoji"
+  ],
+  "hook_tips": [
+   "İzleyicinin ilk 2 saniyede merakını uyandıracak şaşırtıcı bir soru veya sır ile başla."
+  ],
+  "title_tips": [
+   "Emoji (❄️, 🎮) ve 'raza' / 'secrets' gibi merak uyandırıcı Hinglish kelimeler kullan."
+  ],
+  "date": "2026-12-06T20:15"
+ },
  "videos": [
   {
    "id": "iUcCI4CjBhQ",
@@ -10,7 +53,8 @@
    "score": 4,
    "kind": "evergreen",
    "date": "2026-12-06 18:31",
-   "views": 0
+   "views": 28,
+   "checked": "2026-12-06 20:15"
   },
   {
    "id": "v-Ut2k9ReoE",
@@ -21,7 +65,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-06 18:37",
-   "views": 0
+   "views": 1,
+   "checked": "2026-12-06 20:15"
   },
   {
    "id": "zJMngrv6xyU",
@@ -32,7 +77,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 18:39",
-   "views": 0
+   "views": 21,
+   "checked": "2026-12-06 20:15"
   }
  ],
  "log": [
@@ -60,7 +106,27 @@
    "t": "2026-12-06 18:39",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Guess The Game: Winter Edition! 🎄 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-06 20:15",
+   "role": "Veri Analisti",
+   "text": "3 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-06 20:15",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Sıfır maliyetli veya ucuz anlaşma (deal) odaklı içerikleri tamamen bırakıyoruz, çünkü izlenme getirmiyorlar.; GTA ve Minecraft odaklı 'didyouknow' ve '3things' formatlarına ağırlık vereceğiz.; Kış sezonu (winter/christmas) ve mobil trendleri başlık ve kapaklarda daha agre"
   }
  ],
- "reviews": []
+ "reviews": [
+  {
+   "date": "2026-12-06T20:15",
+   "summary": "Bugün yayınlanan Minecraft, GTA San Andreas ve Winter Edition Quiz videolarımız henüz çok yeni ve düşük izlenmelerde kaldı. Ancak veri odaklı analizimize göre mobil öncelikli devasa kitlemiz (GTA, Minecraft) en büyük potansiyele sahip. Aralık ayının kış ve şenlik havasını popüler oyun serileriyle birleştirerek ivme yakalamalıyız.",
+   "decisions": [
+    "Sıfır maliyetli veya ucuz anlaşma (deal) odaklı içerikleri tamamen bırakıyoruz, çünkü izlenme getirmiyorlar.",
+    "GTA ve Minecraft odaklı 'didyouknow' ve '3things' formatlarına ağırlık vereceğiz.",
+    "Kış sezonu (winter/christmas) ve mobil trendleri başlık ve kapaklarda daha agresif kullanacağız."
+   ]
+  }
+ ]
 }
