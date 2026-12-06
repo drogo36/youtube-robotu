@@ -1,24 +1,24 @@
 {
  "strategy": {
-  "summary_tr": "Verilerimiz, 'didyouknow' formatının Minecraft (447 izlenme), bilim ve doğa (Tsunami, Karga, Elmas: 180-350+ izlenme) gibi şaşırtıcı konularda en yüksek kitle erişimini sağladığını net bir şekilde kanıtlıyor. Saf ürün indirimleri ve zayıf kancalı içerikler dipte kalırken, merak uyandıran ezber bozan gerçekler Shorts algoritmasında inanılmaz patlama yapıyor.",
+  "summary_tr": "Verilerimiz, 'didyouknow' ve emoji quiz formatlarının yüksek izlenme getirdiğini, Minecraft (447 izlenme), bilim, tarih ve doğa temalı içeriklerin (Elmas, Karga, Tsunami, Cleopatra: 180-350+ izlenme) kitleyi kilitlediğini kanıtlıyor. Saf duyuru ve zayıf kancalı videolar dipte kalırken, merak uyandıran ve ezber bozan sarsıcı gerçekler algoritmada parlıyor.",
   "decisions_tr": [
-   "Minecraft, bilim, uzay, doğa ve internet sırları içeren 'didyouknow' formatına tam odaklanacağız.",
-   "0 izlenen videoların konularını tamamen çöpe atmak yerine, çok daha sarsıcı ve ters köşe kancalarla yeniden üreteceğiz.",
-   "İndirim/Affiliate videolarını tamamen bırakmak yerine, onları gizli birer bilgi veya teknoloji sırrı kancasıyla maskeleyerek sunacağız."
+   "Minecraft, bilim, tarih ve doğa sırlarını işleyen 'didyouknow' formatına tam gaz devam edeceğiz.",
+   "Sıfır çeken veya düşük kalan konuları tamamen çöpe atmak yerine, çok daha sarsıcı ve ters köşe kancalarla yeniden üreteceğiz.",
+   "Affiliate/indirim içeriklerini tamamen kesip, tüm gücü organik viral didyouknow ve breaking bilgilere yönlendireceğiz."
   ],
   "focus": [
-   "Minecraft ve büyük internet sırları",
-   "Uzay, bilim, doğa ve hayvanlar alemindeki ezber bozan gerçekler",
-   "İnsanlığın bilmediği gizli teknoloji tarihi ve sızıntılar"
+   "Minecraft ve evrensel internet/teknoloji sırları",
+   "Bilim, uzay, doğa ve hayvanlar alemindeki ezber bozan gerçekler",
+   "Tarihin gizli kalmış yönleri"
   ],
   "avoid": [
    "Merak unsuru taşımayan saf ürün fiyatı ve düz indirim duyuruları",
-   "İzleyicide 'bunu zaten biliyorum' hissi yaratan zayıf ve düz kancalar"
+   "İzleyicide 'bunu zaten biliyorum' hissi yaratan zayıf kancalar"
   ],
   "prefer_formats": [
    "didyouknow",
-   "3things",
-   "breaking"
+   "breaking",
+   "3things"
   ],
   "hook_tips": [
    "İlk 2 saniyede herkesin doğru bildiği ama tamamen yanlış olan bir ezber bozucu patlat.",
@@ -26,9 +26,9 @@
   ],
   "title_tips": [
    "Başlığın en başına izleyicinin inanamayacağı devasa bir merak unsuru (Yasak, Gizli, İmkansız) yerleştir.",
-   "Vurucu emojilerle (💎, 🧠, 🤫) ana akışta göz alıcı bir kontrast yarat."
+   "Vurucu emojilerle (💎, 🧠, 🤫) ana temayı destekle."
   ],
-  "date": "2026-12-05T12:11"
+  "date": "2026-12-06T11:56"
  },
  "videos": [
   {
@@ -337,7 +337,7 @@
    "score": 7,
    "date": "2026-11-27 19:58",
    "views": 19,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "pNJpDWHNl7U",
@@ -348,7 +348,7 @@
    "score": 8,
    "date": "2026-11-28 02:29",
    "views": 212,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "jHVcdAEXrjo",
@@ -359,7 +359,7 @@
    "score": 7,
    "date": "2026-11-28 06:22",
    "views": 270,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "HJUkB9hBoRc",
@@ -370,7 +370,7 @@
    "score": 7,
    "date": "2026-11-28 12:02",
    "views": 28,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "TS5T--m07OM",
@@ -381,7 +381,7 @@
    "score": 7,
    "date": "2026-11-28 17:05",
    "views": 53,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "wgsUX4m9BfM",
@@ -392,7 +392,7 @@
    "score": 6,
    "date": "2026-11-29 01:12",
    "views": 36,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "dCGr6q74WQw",
@@ -403,7 +403,7 @@
    "score": 9,
    "date": "2026-11-29 05:04",
    "views": 74,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "7TzOS3o3ynk",
@@ -414,7 +414,7 @@
    "score": 5,
    "date": "2026-11-29 11:56",
    "views": 129,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "lunn7F03GAw",
@@ -425,7 +425,7 @@
    "score": 7,
    "date": "2026-11-29 15:39",
    "views": 21,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "hiUIlzLgKME",
@@ -436,7 +436,7 @@
    "score": 9,
    "date": "2026-11-29 22:19",
    "views": 48,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "UapX-ttAhiA",
@@ -447,7 +447,7 @@
    "score": 7,
    "date": "2026-11-30 01:59",
    "views": 9,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "eFs-cWzNUKA",
@@ -458,7 +458,7 @@
    "score": 7,
    "date": "2026-11-30 05:45",
    "views": 32,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "Kk7WX7y0n5U",
@@ -468,8 +468,8 @@
    "deal": true,
    "score": 8,
    "date": "2026-11-30 10:45",
-   "views": 172,
-   "checked": "2026-12-05 12:10"
+   "views": 178,
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "6AwyCImMLTc",
@@ -480,7 +480,7 @@
    "score": null,
    "date": "2026-11-30 14:30",
    "views": 26,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "qHEXr5yWsBg",
@@ -491,7 +491,7 @@
    "score": null,
    "date": "2026-11-30 14:34",
    "views": 45,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "luCbZl6fi0A",
@@ -503,7 +503,7 @@
    "kind": "quiz",
    "date": "2026-12-01 03:04",
    "views": 98,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "DdYLt4XZBiw",
@@ -515,7 +515,7 @@
    "kind": "quiz",
    "date": "2026-12-01 08:45",
    "views": 128,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "IAMjuo9W_04",
@@ -527,7 +527,7 @@
    "kind": "evergreen",
    "date": "2026-12-01 12:05",
    "views": 151,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "5MeZLTQCZwc",
@@ -539,7 +539,7 @@
    "kind": "evergreen",
    "date": "2026-12-01 15:25",
    "views": 38,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "5Mkb9OTnArw",
@@ -551,7 +551,7 @@
    "kind": "evergreen",
    "date": "2026-12-01 20:33",
    "views": 447,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "R9wF7zZ_x3U",
@@ -563,7 +563,7 @@
    "kind": "quiz",
    "date": "2026-12-02 00:57",
    "views": 54,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "U-egeJfVCQw",
@@ -575,7 +575,7 @@
    "kind": "quiz",
    "date": "2026-12-02 11:58",
    "views": 73,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "Qsw3xcB9iMM",
@@ -587,7 +587,7 @@
    "kind": "quiz",
    "date": "2026-12-02 16:05",
    "views": 100,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "HYGV3JAEwvE",
@@ -599,7 +599,7 @@
    "kind": "news",
    "date": "2026-12-02 19:53",
    "views": 2,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "-lfjYsU8W1s",
@@ -611,7 +611,7 @@
    "kind": "evergreen",
    "date": "2026-12-03 01:52",
    "views": 0,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "jrY8bx0R-2Q",
@@ -623,7 +623,7 @@
    "kind": "evergreen",
    "date": "2026-12-03 06:12",
    "views": 10,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "XYXG4TY0C1c",
@@ -635,7 +635,7 @@
    "kind": "evergreen",
    "date": "2026-12-03 14:07",
    "views": 19,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "EIhxLdkRrZ4",
@@ -647,7 +647,7 @@
    "kind": "quiz",
    "date": "2026-12-03 14:09",
    "views": 101,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "1UUwso-OQvY",
@@ -659,7 +659,7 @@
    "kind": "evergreen",
    "date": "2026-12-03 20:24",
    "views": 3,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "QhhSnyv71xc",
@@ -671,7 +671,7 @@
    "kind": "evergreen",
    "date": "2026-12-04 01:26",
    "views": 3,
-   "checked": "2026-12-05 12:10"
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "WvItKz3Jjew",
@@ -682,8 +682,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-04 05:09",
-   "views": 348,
-   "checked": "2026-12-05 12:10"
+   "views": 349,
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "nWlLhWcBVFQ",
@@ -694,8 +694,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-04 13:52",
-   "views": 181,
-   "checked": "2026-12-05 12:10"
+   "views": 180,
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "lQFElzj47JM",
@@ -706,8 +706,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-04 22:52",
-   "views": 75,
-   "checked": "2026-12-05 12:10"
+   "views": 122,
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "m-GMA1Wq0YI",
@@ -718,8 +718,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-05 02:36",
-   "views": 184,
-   "checked": "2026-12-05 12:10"
+   "views": 187,
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "tC3U9gk1-_c",
@@ -730,8 +730,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-05 05:59",
-   "views": 213,
-   "checked": "2026-12-05 12:11"
+   "views": 206,
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "FZG-BlQdZ9U",
@@ -742,7 +742,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-05 12:11",
-   "views": 0
+   "views": 325,
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "c1DG9n8GzXs",
@@ -753,7 +754,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-05 15:40",
-   "views": 0
+   "views": 199,
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "PvvVdDIyOyU",
@@ -764,7 +766,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-05 22:14",
-   "views": 0
+   "views": 322,
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "7Gw70Lvie4s",
@@ -775,7 +778,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-06 01:22",
-   "views": 0
+   "views": 168,
+   "checked": "2026-12-06 11:56"
   },
   {
    "id": "doLHskTqYiY",
@@ -786,30 +790,22 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-06 05:21",
+   "views": 309,
+   "checked": "2026-12-06 11:56"
+  },
+  {
+   "id": "y6xYSD-q7aQ",
+   "title": "Sugar Pills Can Trick Your Body 🧠 #science #shorts",
+   "format": "didyouknow",
+   "topic": "Placebo",
+   "deal": false,
+   "score": 9,
+   "kind": "evergreen",
+   "date": "2026-12-06 12:01",
    "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-29 22:14",
-   "role": "Veri Analisti",
-   "text": "36 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-11-29 22:14",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Saf ve açıklamasız ürün fiyat duyurularını tamamen durdurup, fırsatları donanım/oyun haberleri içine entegre edeceğiz.; GTA 6 ve Nintendo Switch 2 eksenindeki sızıntı, analiz ve merak uyandıran içeriklere ağırlık vereceğiz.; İzleyicinin akışta kalmasını sağlayan yüksek et"
-  },
-  {
-   "t": "2026-11-29 22:15",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "9/10 ile onaylandı: Your House Is Already In Minecraft 🌍 #minecraft #shorts"
-  },
-  {
-   "t": "2026-11-29 22:19",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Your House Is Already In Minecraft 🌍 #minecraft #shorts"
-  },
   {
    "t": "2026-11-30 01:54",
    "role": "Yayın Kurulu Başkanı",
@@ -1189,6 +1185,26 @@
    "t": "2026-12-06 05:21",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Cleopatra Spoke This Secret Language 🧠 #history #shorts"
+  },
+  {
+   "t": "2026-12-06 11:56",
+   "role": "Veri Analisti",
+   "text": "40 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-06 11:56",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Minecraft, bilim, tarih ve doğa sırlarını işleyen 'didyouknow' formatına tam gaz devam edeceğiz.; Sıfır çeken veya düşük kalan konuları tamamen çöpe atmak yerine, çok daha sarsıcı ve ters köşe kancalarla yeniden üreteceğiz.; Affiliate/indirim içeriklerini tamamen kesip, t"
+  },
+  {
+   "t": "2026-12-06 11:56",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: Sugar Pills Can Trick Your Body 🧠 #science #shorts"
+  },
+  {
+   "t": "2026-12-06 12:01",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Sugar Pills Can Trick Your Body 🧠 #science #shorts"
   }
  ],
  "reviews": [
@@ -1298,6 +1314,15 @@
     "Minecraft, bilim, uzay, doğa ve internet sırları içeren 'didyouknow' formatına tam odaklanacağız.",
     "0 izlenen videoların konularını tamamen çöpe atmak yerine, çok daha sarsıcı ve ters köşe kancalarla yeniden üreteceğiz.",
     "İndirim/Affiliate videolarını tamamen bırakmak yerine, onları gizli birer bilgi veya teknoloji sırrı kancasıyla maskeleyerek sunacağız."
+   ]
+  },
+  {
+   "date": "2026-12-06T11:56",
+   "summary": "Verilerimiz, 'didyouknow' ve emoji quiz formatlarının yüksek izlenme getirdiğini, Minecraft (447 izlenme), bilim, tarih ve doğa temalı içeriklerin (Elmas, Karga, Tsunami, Cleopatra: 180-350+ izlenme) kitleyi kilitlediğini kanıtlıyor. Saf duyuru ve zayıf kancalı videolar dipte kalırken, merak uyandıran ve ezber bozan sarsıcı gerçekler algoritmada parlıyor.",
+   "decisions": [
+    "Minecraft, bilim, tarih ve doğa sırlarını işleyen 'didyouknow' formatına tam gaz devam edeceğiz.",
+    "Sıfır çeken veya düşük kalan konuları tamamen çöpe atmak yerine, çok daha sarsıcı ve ters köşe kancalarla yeniden üreteceğiz.",
+    "Affiliate/indirim içeriklerini tamamen kesip, tüm gücü organik viral didyouknow ve breaking bilgilere yönlendireceğiz."
    ]
   }
  ]
