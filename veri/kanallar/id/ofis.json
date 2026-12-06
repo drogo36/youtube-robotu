@@ -1,0 +1,71 @@
+{
+ "strategy": {},
+ "videos": [
+  {
+   "id": "TS2a6DiP6ao",
+   "title": "Tebak Game Versi Salju, Yakin Bisa 5/5? 🎄 #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-06 18:42",
+   "views": 0
+  },
+  {
+   "id": "vNpaQl3iOTw",
+   "title": "Fakta Gila Roblox Yang Jarang Diketahui! ❄️ #roblox #shorts",
+   "format": "didyouknow",
+   "topic": "Roblox",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-06 18:49",
+   "views": 0
+  },
+  {
+   "id": "rs24PTSBe8Y",
+   "title": "Fakta Gila PUBG Ini Bikin Kamu Kaget 🎄 #pubg #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "PUBG: Battlegrounds",
+   "deal": true,
+   "score": 9,
+   "kind": "evergreen",
+   "date": "2026-12-06 18:56",
+   "views": 0
+  }
+ ],
+ "log": [
+  {
+   "t": "2026-12-06 18:42",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Tebak Game Versi Salju, Yakin Bisa 5/5? 🎄 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-06 18:42",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (English hashtag '#christmas' used in an Indonesian-only title violates the strict negative constraint ('any other language in the title is an automatic score of 4').; Hook strength is weak in the first 6 words ('Pemain Roblox pasti kaget sama...') because it "
+  },
+  {
+   "t": "2026-12-06 18:42",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Fakta Gila Roblox Yang Jarang Diketahui! ❄️ #roblox #shorts"
+  },
+  {
+   "t": "2026-12-06 18:49",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Fakta Gila Roblox Yang Jarang Diketahui! ❄️ #roblox #shorts"
+  },
+  {
+   "t": "2026-12-06 18:49",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: Fakta Gila PUBG Ini Bikin Kamu Kaget 🎄 #pubg #gaming #shorts"
+  },
+  {
+   "t": "2026-12-06 18:56",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Fakta Gila PUBG Ini Bikin Kamu Kaget 🎄 #pubg #gaming #shorts"
+  }
+ ],
+ "reviews": []
+}
