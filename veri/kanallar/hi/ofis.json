@@ -1,0 +1,66 @@
+{
+ "strategy": {},
+ "videos": [
+  {
+   "id": "iUcCI4CjBhQ",
+   "title": "Minecraft के ये 3 अजीब राज़ ❄️ #minecraft #christmas #shorts",
+   "format": "didyouknow",
+   "topic": "Minecraft",
+   "deal": true,
+   "score": 4,
+   "kind": "evergreen",
+   "date": "2026-12-06 18:31",
+   "views": 0
+  },
+  {
+   "id": "v-Ut2k9ReoE",
+   "title": "GTA San Andreas के हैरान करने वाले राज ❄️ #gta #gaming #shorts #winter",
+   "format": "didyouknow",
+   "topic": "Grand Theft Auto: San Andreas",
+   "deal": true,
+   "score": 9,
+   "kind": "evergreen",
+   "date": "2026-12-06 18:37",
+   "views": 0
+  },
+  {
+   "id": "zJMngrv6xyU",
+   "title": "Guess The Game: Winter Edition! 🎄 #shorts #gaming",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-06 18:39",
+   "views": 0
+  }
+ ],
+ "log": [
+  {
+   "t": "2026-12-06 18:24",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains English characters and a hashtag (#minecraft #christmas #shorts), violating the strict rule that the title must be written entirely in Hindi (any other language in the title is an automatic score of 4 or lower).; Hook strength in the first 6 wo"
+  },
+  {
+   "t": "2026-12-06 18:31",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Minecraft के ये 3 अजीब राज़ ❄️ #minecraft #christmas #shorts"
+  },
+  {
+   "t": "2026-12-06 18:31",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: GTA San Andreas के हैरान करने वाले राज ❄️ #gta #gaming #shorts #winter"
+  },
+  {
+   "t": "2026-12-06 18:37",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: GTA San Andreas के हैरान करने वाले राज ❄️ #gta #gaming #shorts #winter"
+  },
+  {
+   "t": "2026-12-06 18:39",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Guess The Game: Winter Edition! 🎄 #shorts #gaming"
+  }
+ ],
+ "reviews": []
+}
