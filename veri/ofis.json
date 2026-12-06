@@ -825,24 +825,20 @@
    "kind": "quiz",
    "date": "2026-12-06 17:18",
    "views": 0
+  },
+  {
+   "id": "ktdtCuakRSM",
+   "title": "The Weirdest Holiday Secrets 🤫 #christmas #winter #shorts",
+   "format": "didyouknow",
+   "topic": "Christmas",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-06 18:17",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-30 05:41",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "7/10 ile onaylandı: Rockstar Secretly Built GTA 6 Like This 🤯 #gta6 #gaming #shorts"
-  },
-  {
-   "t": "2026-11-30 05:45",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Rockstar Secretly Built GTA 6 Like This 🤯 #gta6 #gaming #shorts"
-  },
-  {
-   "t": "2026-11-30 10:39",
-   "role": "Kanal Müdürü",
-   "text": "Patrondan yeni görev geldi: Viral video olup algıritmayı çözüp en çok izlenen hale gelin — ekip çalışmaya başladı"
-  },
   {
    "t": "2026-11-30 10:39",
    "role": "Yayın Kurulu Başkanı",
@@ -1227,6 +1223,21 @@
    "t": "2026-12-06 17:18",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Impossible Winter Would You Rather 🎄 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-06 18:12",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains an emoji which violates strict formatting expectations in some automated pipelines, but more importantly, the script completely lacks the 'Respawn verdict' (original value/context for players/viewers) required by the system instructions.; The t"
+  },
+  {
+   "t": "2026-12-06 18:12",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: The Weirdest Holiday Secrets 🤫 #christmas #winter #shorts"
+  },
+  {
+   "t": "2026-12-06 18:17",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: The Weirdest Holiday Secrets 🤫 #christmas #winter #shorts"
   }
  ],
  "reviews": [
