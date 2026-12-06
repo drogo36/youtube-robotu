@@ -181,6 +181,7 @@ Related headlines from other outlets (use them to cross-check facts):
 {sources}
 
 Video format for this one: {fmt_rule}
+{__import__("robot.season", fromlist=["x"]).WINTER_PROMPT + " Only use the winter angle when it fits this story naturally; never invent a winter connection." if __import__("robot.season", fromlist=["x"]).active() else ""}
 {("REFERENCE TEXT (Wikipedia). Pick the 3 most surprising, little-known facts from it that would make a viewer say 'wait, what?'. Every fact must be stated in this text; never add outside facts, numbers or dates:" + chr(10) + story["context"]) if story.get("context") else ""}
 {office.strategy_brief()}
 {("Channel owner's assignment for this video (follow it; it may be in Turkish, but write the video in " + lang + "): " + task) if task else ""}

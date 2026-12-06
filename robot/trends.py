@@ -147,6 +147,11 @@ def evergreen_story():
     from datetime import datetime
     games = list(config.FACT_TOPICS if config.THEME == "facts" else config.EVERGREEN_GAMES)
     random.shuffle(games)
+    from . import season
+    if season.active() == "winter" and config.THEME == "facts" and random.random() < 0.7:
+        winter = list(season.WINTER_FACTS)
+        random.shuffle(winter)
+        games = winter + games
     hot = hot_names(games)[:6]          # YouTube'da şu an en çok izlenen oyunlar öne
     games = hot + [g for g in games if g not in hot]
     week = datetime.now().strftime("%G-%V")

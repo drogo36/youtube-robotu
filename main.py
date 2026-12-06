@@ -143,17 +143,29 @@ def main():
         if os.environ.get("FORCE") != "1" and db.hours_since_last_upload() < float(os.environ.get("MIN_GAP_HOURS", "3")):
             print("Son videodan bu yana 3 saat geçmedi, yedek tur atlanıyor.")
             return
-        for attempt in range(2):
-            try:
-                if pipeline.make_one(upload=True, task=os.environ.get("TASK", "").strip()):
-                    return
-                print("Uygun yeni haber yok.")
-                return
-            except SystemExit:
-                raise
-            except Exception as e:
-                log.exception(f"Bulut çalıştırması hata verdi (deneme {attempt + 1}/2): {e}")
-        sys.exit(1)
+        # GitHub zamanlayıcısı turları sık sık atlıyor: geride kalındıysa aynı turda birden fazla video yapılır
+        from datetime import datetime as _dt
+        expected = config.VIDEOS_PER_DAY * (_dt.now().hour + 1) / 24
+        burst = max(1, min(int(os.environ.get("BURST", "1")), round(expected - db.uploads_today() + 0.5)))
+        made = 0
+        for n in range(burst):
+            if db.uploads_today() >= limit:
+                break
+            ok = False
+            for attempt in range(2):
+                try:
+                    ok = bool(pipeline.make_one(upload=True, task=os.environ.get("TASK", "").strip()))
+                    break
+                except SystemExit:
+                    raise
+                except Exception as e:
+                    log.exception(f"Bulut çalıştırması hata verdi (deneme {attempt + 1}/2): {e}")
+            if not ok:
+                break
+            made += 1
+        if made == 0:
+            print("Bu turda video yapılamadı.")
+            sys.exit(1)
     elif cmd == "bagla":
         # Kardeş dil kanalını robota bağlar (GitHub'daki "Kanal: es" kaydından gelir)
         from robot import youtube

@@ -76,6 +76,7 @@ jobs:
       LOCALIZE_LANGS: "en"
       VIDEOS_PER_DAY: ${{ matrix.per_day }}
       MIN_GAP_HOURS: ${{ matrix.gap }}
+      BURST: "3"
       ACTIVE_START_HOUR: "0"
       ACTIVE_END_HOUR: "24"
       PRIVACY: public

@@ -212,6 +212,10 @@ def _fit(src, secs, out):
 
 def build(data, kind, work, out_path):
     """Kartları ve sesleri sıralayıp dikey Short üretir."""
+    from . import season
+    global THEMES
+    if season.active() == "winter":
+        THEMES = season.WINTER_THEMES + [((255, 61, 127), (122, 44, 255))]
     theme = random.choice(THEMES)
     segs = []   # (png, saniye, wav)
     n = 0
@@ -261,6 +265,7 @@ def build(data, kind, work, out_path):
                     "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-shortest",
                     "-movflags", "+faststart", str(out_path)], check=True)
     total = sum(s for _, s, _ in segs)
+    season.snow(out_path)
     log.info(f"Etkileşimli video hazır: {out_path.name} ({total:.1f} sn, {len(segs)} kart)")
     return total
 
@@ -283,6 +288,7 @@ def write(kind):
 Audience: teens and young adults (13-25) who play games. Keep it fun, clean and safe (no violence, no adult themes).
 Also return: "title" (max 50 chars + " #shorts" and 1-2 hashtags, curiosity/challenge style, e.g. "Only 1% Get 5/5 🤯"),
 "description" (2 short sentences in {lang} + 8 relevant hashtags), "tags" (12 search tags).
+{__import__("robot.season", fromlist=["x"]).WINTER_PROMPT if __import__("robot.season", fromlist=["x"]).active() else ""}
 Reply ONLY with JSON."""
     if kind == "emoji" and config.THEME == "facts":
         prompt = f"""Create a "Guess it from the emojis" YouTube Short with 5 levels, from EASY to IMPOSSIBLE.

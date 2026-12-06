@@ -82,6 +82,8 @@ def _produce(story, related, upload, task):
             clips = mixed
         out = config.OUTPUT / f"{stamp}_{_slug(data['title'])}.mp4"
         video.render(data, voice_path, secs, clips, work, out)
+        from . import season
+        season.snow(out)
         out.with_suffix(".json").write_text(json.dumps({**data, "source": story}, ensure_ascii=False, indent=2),
                                             encoding="utf-8")
         db.mark_seen([story["link"]] + [a["link"] for a in related])

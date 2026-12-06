@@ -55,6 +55,7 @@ jobs:
       CHANNEL_NAME: "Mind Blown Daily"
       VIDEOS_PER_DAY: "5"
       THEME: facts
+      BURST: "2"
       PRIVACY: public
     steps:
       - uses: actions/checkout@v4
