@@ -1,48 +1,50 @@
 {
  "strategy": {
-  "summary_tr": "Quiz-emoji, breaking ve didyouknow formatındaki GTA 6 ile teknoloji/telefon karşılaştırma videolarımız (1,000+ ve 7M+ potansiyelli küresel trendlerle) en yüksek etkileşimi alırken, saf ürün teklifleri ve geç saatlerde atılan kopyalar sıfır çekti. Gündemdeki yerel nabzı (Chivas biletleri/maçları, telefon kamera trendleri ve GTA 6 çılgınlığı) breaking ve didyouknow formatlarıyla harmanlayarak izlenme ve watch-time'ı patlatacağız.",
+  "summary_tr": "Geçmiş verilere baktığımızda, GTA 6 odaklı 'didyouknow' ve 'breaking' videolarımız ile emoji/quiz formatları 1,000'e yakın izlenmelerle zirvedeyken, düz ve teklif odaklı ürün videoları neredeyse hiç izlenme almadı. Küresel çapta milyonlar izlenen Samsung Galaxy S27 Ultra kamera stabilizasyonu ve GTA 6 trendlerini, yerel kitlemizin sevdiği hızlı 'didyouknow' ve 'breaking' formatlarıyla birleştirerek izlenme süresini patlatacağız.",
   "decisions_tr": [
-   "Saf ve tek başına sunulan ürün/fiyat videolarını tamamen bırakıp, fırsatları didyouknow ve breaking formatlarının içine gizleyeceğiz.",
-   "GTA 6, akıllı telefon kamera teknolojileri (Samsung S27 Ultra trendi) ve futbol-oyun kavşağındaki konulara ağırlık vereceğiz.",
-   "Aralık ayı posada ve tatil dönemine girerken, kitleyi ekranda tutacak hızlı tempoda didyouknow ve breaking içerikler üreteceğiz."
+   "Saf ürün ve fiyat teklifi içeren videoları tamamen bırakıyor; fırsatları 'didyouknow' formatının içine entegre ediyoruz.",
+   "YouTube'da milyonlar izlenen Samsung Galaxy S27 Ultra kamera stabilizasyon trendini mobil teknoloji ve oyun performansıyla harmanlayacağız.",
+   "GTA 6, PS5 performansı ve yaklaşan kış tatili (vacaciones de invierno) dönemine özel hızlı tempolu içeriklere ağırlık vereceğiz."
   ],
   "today_themes": [
-   "GTA 6 Without Breaking Any Laws: What the massive view count means for players",
-   "Samsung Galaxy S27 Ultra camera stabilization vs top mobile tech trends in Latin America",
-   "Chivas de Guadalajara match tickets & football gaming crossover hype",
-   "Did you know? The hidden secrets behind phone camera stabilization dominating YouTube right now",
-   "GTA 6 PS5 maintenance & performance reality check for Latin American gamers"
+   "GTA 6 Without Breaking Any Laws: What the massive 42M+ view trend means for players",
+   "Samsung Galaxy S27 Ultra camera stabilization: Why this tech is dominating YouTube right now",
+   "PS5 maintenance & performance reality check for Latin American gamers waiting for GTA 6",
+   "Did you know? The secret mobile camera tricks trending across Latin America and the US",
+   "Winter break gaming marathon: Top tech and games to prep for the holidays"
   ],
   "evergreen_topics": [
    "Grand Theft Auto VI",
    "Samsung Galaxy",
-   "Club Deportivo Guadalajara",
+   "PlayStation 5",
    "Mobile photography",
-   "PlayStation 5"
+   "Fortnite"
   ],
   "focus": [
    "GTA 6",
-   "Mobile Tech & Camera Stabilization",
-   "Football & Gaming Crossovers (Chivas / Liga MX)",
-   "Did You Know Secrets"
+   "Samsung Galaxy S series camera tech",
+   "PlayStation 5 gaming optimization",
+   "Mobile tech trends"
   ],
   "avoid": [
-   "Saf ve tek başına sunulan ürün/fiyat deal videoları",
-   "Gece geç saatlerde atılan kopya/düşük eforlu test short'ları"
+   "Pure product deal or price-drop videos without context",
+   "Late night duplicate or low-effort spam uploads",
+   "Complex technical news without a fast hook"
   ],
   "prefer_formats": [
+   "didyouknow",
    "breaking",
-   "didyouknow"
+   "versus"
   ],
   "hook_tips": [
-   "İlk 2 saniyede GTA 6 rekorunu veya uçuk bir telefon kamera testini göstererek 'Bunu gördün mü?' de.",
-   "İzleyicinin yerel alışkanlıklarına (telefon değiştirme, Chivas heyecanı veya GTA 6 bekleyişi) doğrudan hitap eden şaşırtıcı bir soruyla başla."
+   "First 2 seconds must feature a viral tech/gaming visual (like camera stabilization tests or GTA 6 gameplay)",
+   "Use direct challenge questions like '¿Sabías esto?' or '¿Cometerías este error?'"
   ],
   "title_tips": [
-   "Başlıklarda emoji kullan ve merak uyandıran kelimeler (Gizli, Tehlike, Şok) seç.",
-   "İspanyolca yerel bağlamı (Chivas, Telefonazo, GTA 6) hashtag ve başlıkta güçlü tut."
+   "Keep titles under 50 characters with high-impact emojis (😱, 🚨, 📱)",
+   "Capitalize on massive search terms like GTA 6 and Samsung Galaxy to drive algorithmic CTR"
   ],
-  "date": "2026-12-07T11:21"
+  "date": "2026-12-08T01:56"
  },
  "videos": [
   {
@@ -54,7 +56,7 @@
    "score": 7,
    "date": "2026-11-26 23:12",
    "views": 934,
-   "checked": "2026-12-07 11:20"
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "egd7tx9AjX0",
@@ -65,7 +67,7 @@
    "score": 3,
    "date": "2026-11-29 01:36",
    "views": 657,
-   "checked": "2026-12-07 11:20"
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "gsZDp6Czdbg",
@@ -76,7 +78,7 @@
    "score": 9,
    "date": "2026-11-29 06:21",
    "views": 805,
-   "checked": "2026-12-07 11:20"
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "HfBhcSJxias",
@@ -87,7 +89,7 @@
    "score": 7,
    "date": "2026-11-30 01:49",
    "views": 433,
-   "checked": "2026-12-07 11:20"
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "GfZ8hcOIU9M",
@@ -98,7 +100,7 @@
    "score": 7,
    "date": "2026-11-30 06:47",
    "views": 232,
-   "checked": "2026-12-07 11:20"
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "w1UzuQ8cbsg",
@@ -110,7 +112,7 @@
    "kind": "news",
    "date": "2026-12-01 02:34",
    "views": 17,
-   "checked": "2026-12-07 11:20"
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "vyF6nXzpCdA",
@@ -122,7 +124,7 @@
    "kind": "quiz",
    "date": "2026-12-01 05:36",
    "views": 904,
-   "checked": "2026-12-07 11:20"
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "7NzuJSF5BOk",
@@ -134,7 +136,7 @@
    "kind": "quiz",
    "date": "2026-12-01 20:18",
    "views": 1089,
-   "checked": "2026-12-07 11:20"
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "qYAiqzYGatU",
@@ -146,7 +148,7 @@
    "kind": "evergreen",
    "date": "2026-12-02 20:55",
    "views": 1014,
-   "checked": "2026-12-07 11:20"
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "RdNJP3UMagY",
@@ -158,7 +160,7 @@
    "kind": "news",
    "date": "2026-12-03 01:44",
    "views": 24,
-   "checked": "2026-12-07 11:20"
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "qG5Di_feZhI",
@@ -169,8 +171,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-03 12:00",
-   "views": 1148,
-   "checked": "2026-12-07 11:20"
+   "views": 1149,
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "KNXup1A2Otw",
@@ -181,8 +183,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-04 09:59",
-   "views": 798,
-   "checked": "2026-12-07 11:20"
+   "views": 799,
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "IboPR_Egqh4",
@@ -194,7 +196,7 @@
    "kind": "quiz",
    "date": "2026-12-04 19:05",
    "views": 763,
-   "checked": "2026-12-07 11:20"
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "ENoK3g87CDQ",
@@ -206,7 +208,7 @@
    "kind": "news",
    "date": "2026-12-05 02:23",
    "views": 390,
-   "checked": "2026-12-07 11:20"
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "HcVvD_PNfws",
@@ -217,8 +219,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-05 10:57",
-   "views": 53,
-   "checked": "2026-12-07 11:20"
+   "views": 56,
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "tlIerz_38YI",
@@ -229,8 +231,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-05 20:20",
-   "views": 331,
-   "checked": "2026-12-07 11:20"
+   "views": 338,
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "ysILUSHRzN0",
@@ -241,8 +243,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-06 02:24",
-   "views": 645,
-   "checked": "2026-12-07 11:20"
+   "views": 648,
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "YMvR7TSOawo",
@@ -253,8 +255,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-06 10:47",
-   "views": 262,
-   "checked": "2026-12-07 11:20"
+   "views": 272,
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "dltxnPXTupA",
@@ -266,7 +268,7 @@
    "kind": "quiz",
    "date": "2026-12-06 17:19",
    "views": 831,
-   "checked": "2026-12-07 11:20"
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "myPdHfgJ198",
@@ -277,8 +279,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 17:20",
-   "views": 751,
-   "checked": "2026-12-07 11:20"
+   "views": 746,
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "xIMclXmz6TU",
@@ -290,7 +292,7 @@
    "kind": "quiz",
    "date": "2026-12-06 17:22",
    "views": 0,
-   "checked": "2026-12-07 11:21"
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "eY92THQCvpM",
@@ -302,7 +304,7 @@
    "kind": "quiz",
    "date": "2026-12-06 17:45",
    "views": 2,
-   "checked": "2026-12-07 11:21"
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "P_dr5Fks_DA",
@@ -313,8 +315,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-07 02:29",
-   "views": 0,
-   "checked": "2026-12-07 11:21"
+   "views": 1,
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "IXLVX2WzyI0",
@@ -325,7 +327,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-07 11:27",
-   "views": 0
+   "views": 7,
+   "checked": "2026-12-08 01:56"
   },
   {
    "id": "Lo5cGb9odBI",
@@ -336,6 +339,18 @@
    "score": 10,
    "kind": "evergreen",
    "date": "2026-12-07 11:32",
+   "views": 551,
+   "checked": "2026-12-08 01:56"
+  },
+  {
+   "id": "v_4xjw9NPxg",
+   "title": "El efecto oculto de GTA 6 🤯 #gta6 #christmas #shorts",
+   "format": "breaking",
+   "topic": "GTA 6 real world economy",
+   "deal": true,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-08 02:03",
    "views": 0
   }
  ],
@@ -664,6 +679,31 @@
    "t": "2026-12-07 11:32",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: El nombre secreto de Minecraft 🧱 #minecraft #christmas #shorts"
+  },
+  {
+   "t": "2026-12-08 01:56",
+   "role": "Veri Analisti",
+   "text": "25 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-08 01:56",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Saf ürün ve fiyat teklifi içeren videoları tamamen bırakıyor; fırsatları 'didyouknow' formatının içine entegre ediyoruz.; YouTube'da milyonlar izlenen Samsung Galaxy S27 Ultra kamera stabilizasyon trendini mobil teknoloji ve oyun performansıyla harmanlayacağız.; GTA 6, PS"
+  },
+  {
+   "t": "2026-12-08 01:57",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Fact-checking violation: The headline states GTA 6 *broke sales records*, but GTA 6 has not been released yet according to verified real-world facts (as of current verified data, it is scheduled for late 2025). The headline is likely speculative, satirical, o"
+  },
+  {
+   "t": "2026-12-08 01:57",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: El efecto oculto de GTA 6 🤯 #gta6 #christmas #shorts"
+  },
+  {
+   "t": "2026-12-08 02:03",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: El efecto oculto de GTA 6 🤯 #gta6 #christmas #shorts"
   }
  ],
  "reviews": [
@@ -737,6 +777,15 @@
     "Saf ve tek başına sunulan ürün/fiyat videolarını tamamen bırakıp, fırsatları didyouknow ve breaking formatlarının içine gizleyeceğiz.",
     "GTA 6, akıllı telefon kamera teknolojileri (Samsung S27 Ultra trendi) ve futbol-oyun kavşağındaki konulara ağırlık vereceğiz.",
     "Aralık ayı posada ve tatil dönemine girerken, kitleyi ekranda tutacak hızlı tempoda didyouknow ve breaking içerikler üreteceğiz."
+   ]
+  },
+  {
+   "date": "2026-12-08T01:56",
+   "summary": "Geçmiş verilere baktığımızda, GTA 6 odaklı 'didyouknow' ve 'breaking' videolarımız ile emoji/quiz formatları 1,000'e yakın izlenmelerle zirvedeyken, düz ve teklif odaklı ürün videoları neredeyse hiç izlenme almadı. Küresel çapta milyonlar izlenen Samsung Galaxy S27 Ultra kamera stabilizasyonu ve GTA 6 trendlerini, yerel kitlemizin sevdiği hızlı 'didyouknow' ve 'breaking' formatlarıyla birleştirerek izlenme süresini patlatacağız.",
+   "decisions": [
+    "Saf ürün ve fiyat teklifi içeren videoları tamamen bırakıyor; fırsatları 'didyouknow' formatının içine entegre ediyoruz.",
+    "YouTube'da milyonlar izlenen Samsung Galaxy S27 Ultra kamera stabilizasyon trendini mobil teknoloji ve oyun performansıyla harmanlayacağız.",
+    "GTA 6, PS5 performansı ve yaklaşan kış tatili (vacaciones de invierno) dönemine özel hızlı tempolu içeriklere ağırlık vereceğiz."
    ]
   }
  ]
