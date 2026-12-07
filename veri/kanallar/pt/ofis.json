@@ -1,51 +1,51 @@
 {
  "strategy": {
-  "summary_tr": "Yeni yayınlanan videolarımız henüz 0 izlenmede ancak bu durum erken yayın saatinden ve format testlerinden kaynaklanıyor. Pazardaki sıcak trendler (S27 serisi telefonlar ve GTA 6 içerikleri) ile Brezilya'nın mobil ve sıcak hava dinamiklerini birleştirerek hızlı bir izlenme ivmesi yakalamalıyız.",
+  "summary_tr": "En son yayınlanan Samsung S27 videosu henüz çok yeni olmasına rağmen, genel performansımız izlenme odaklı içeriklerin fiyat/indirim odaklılara göre çok daha fazla potansiyel taşıdığını gösteriyor. Brezilya'daki aşırı sıcak hava dalgası ve arama trendleri, mobil cihazlar ve donanım sağlığı (özellikle PS5 ve telefon ısıları) üzerine içerik üretmemiz için mükemmel bir fırsat sunuyor.",
   "decisions_tr": [
-   "Fiyat/indirim (deal) odaklı içerikleri tamamen durduruyoruz, önceliğimiz her zaman saf izlenme ve merak uyandırmak.",
-   "Brezilya'da şu an çok aranan 'S27' (Samsung Galaxy S27 Ultra) trendini ve GTA 6 dinamiklerini bugünkü videolara entegre ediyoruz.",
-   "Aralık ayında olduğumuzu ve Brezilya'da yaz mevsimi yaşandığını unutmadan kar/kış klişelerinden uzak durarak yerel kültüre odaklanıyoruz."
+   "Fiyat ve indirim (deal) formatını tamamen terk ediyoruz; kitlemiz saf merak, eğlence ve donanım ipuçları istiyor.",
+   "Brezilya'daki mevcut sıcak hava (verão) şartlarını ve donanım koruma ipuçlarını bugünkü içeriklere entegre ediyoruz.",
+   "Globalde ve YouTube'da şu an patlama yapan Samsung Galaxy S27 Ultra kamera ve oyun testlerini yerel trendlerle birleştiriyoruz."
   ],
   "today_themes": [
-   "Samsung Galaxy S27 Ultra hidden camera features everyone is missing in Brazil right now",
-   "GTA 6 Without Breaking Any Laws challenge: Can it be done in the Brazilian favela vibe?",
-   "Why your PS5 placement in hot Brazilian summer is secretly destroying your console",
-   "Lando Norris gaming setup vs the ultimate white gaming setup trend on TikTok",
-   "Did you know these crazy secrets about Minecraft and Roblox physics?"
+   "Why your PS5 is overheating in the Brazilian summer heat right now (and how to fix it)",
+   "Samsung Galaxy S27 Ultra: Hidden camera stabilization features tested in extreme light",
+   "Did you know these secret physics tricks in Roblox and Minecraft mobile?",
+   "Can you run a gaming setup in Brazil without melting your PC? Top cooling secrets",
+   "The truth about the viral Samsung S27 Ultra Cobalt Violet and Game IQ performance"
   ],
   "evergreen_topics": [
    "Grand Theft Auto VI",
    "Samsung Galaxy",
    "PlayStation 5",
-   "Free Fire",
-   "Minecraft"
-  ],
-  "focus": [
-   "Samsung S27",
-   "GTA 6",
-   "PlayStation 5 hardware tips",
    "Minecraft",
    "Roblox"
   ],
+  "focus": [
+   "Samsung Galaxy S27 Ultra",
+   "PlayStation 5 hardware tips for hot weather",
+   "Minecraft",
+   "Roblox",
+   "Gaming setups"
+  ],
   "avoid": [
    "Plain deal or price-drop videos",
-   "Snow or winter imagery (remember it's summer in Brazil)",
-   "Slow-paced news without immediate visual hooks"
+   "Snow, winter, or Christmas fireplace imagery (it is summer in Brazil!)",
+   "Slow-paced news without immediate visual hook"
   ],
   "prefer_formats": [
    "didyouknow",
-   "hottake",
-   "3things"
+   "3things",
+   "hottake"
   ],
   "hook_tips": [
-   "Start the first 2 seconds with a shocking visual or a bold local question like 'Seu celular vai derreter no calor?'",
-   "Use trending search terms directly in text overlays on screen."
+   "Start with an urgent visual or question about hardware damage in the heat (e.g., 'Seu PS5 vai derreter!').",
+   "Show the phone camera stabilization result immediately in the first 2 seconds."
   ],
   "title_tips": [
-   "Keep titles under 50 characters, ending with high-impact emojis like 🤯, 🔥, or 📱.",
-   "Incorporate viral keywords naturally (S27, GTA 6, PS5) to capture search traffic."
+   "Use high-urgency Portuguese phrasing with emojis (e.g., 'Seu PS5 corre perigo! 🤯').",
+   "Keep titles under 50 characters for mobile-first readability in the Shorts feed."
   ],
-  "date": "2026-12-06T20:14"
+  "date": "2026-12-07T11:33"
  },
  "videos": [
   {
@@ -57,7 +57,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-06 17:52",
-   "views": 0
+   "views": 96,
+   "checked": "2026-12-07 11:33"
   },
   {
    "id": "tLGh6IVDPAw",
@@ -68,7 +69,8 @@
    "score": 8,
    "kind": "news",
    "date": "2026-12-06 17:59",
-   "views": 0
+   "views": 111,
+   "checked": "2026-12-07 11:33"
   },
   {
    "id": "o9AbuxPuWwE",
@@ -79,7 +81,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-06 18:05",
-   "views": 0
+   "views": 121,
+   "checked": "2026-12-07 11:33"
   },
   {
    "id": "KH7hbv9a-zU",
@@ -90,6 +93,18 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-07 02:37",
+   "views": 2,
+   "checked": "2026-12-07 11:33"
+  },
+  {
+   "id": "9rlIpaOKCGk",
+   "title": "Drake Bateu o Recorde do Fortnite? 🤯 #fortnite #gaming #shorts",
+   "format": "versus",
+   "topic": "Drake Fortnite",
+   "deal": false,
+   "score": 9,
+   "kind": "news",
+   "date": "2026-12-07 11:39",
    "views": 0
   }
  ],
@@ -148,6 +163,26 @@
    "t": "2026-12-07 02:37",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Samsung prepara linha Galaxy S27 no Brasil"
+  },
+  {
+   "t": "2026-12-07 11:33",
+   "role": "Veri Analisti",
+   "text": "4 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-07 11:33",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Fiyat ve indirim (deal) formatını tamamen terk ediyoruz; kitlemiz saf merak, eğlence ve donanım ipuçları istiyor.; Brezilya'daki mevcut sıcak hava (verão) şartlarını ve donanım koruma ipuçlarını bugünkü içeriklere entegre ediyoruz.; Globalde ve YouTube'da şu an patlama ya"
+  },
+  {
+   "t": "2026-12-07 11:34",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: Drake Bateu o Recorde do Fortnite? 🤯 #fortnite #gaming #shorts"
+  },
+  {
+   "t": "2026-12-07 11:39",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Drake Bateu o Recorde do Fortnite? 🤯 #fortnite #gaming #shorts"
   }
  ],
  "reviews": [
@@ -158,6 +193,15 @@
     "Fiyat/indirim (deal) odaklı içerikleri tamamen durduruyoruz, önceliğimiz her zaman saf izlenme ve merak uyandırmak.",
     "Brezilya'da şu an çok aranan 'S27' (Samsung Galaxy S27 Ultra) trendini ve GTA 6 dinamiklerini bugünkü videolara entegre ediyoruz.",
     "Aralık ayında olduğumuzu ve Brezilya'da yaz mevsimi yaşandığını unutmadan kar/kış klişelerinden uzak durarak yerel kültüre odaklanıyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-07T11:33",
+   "summary": "En son yayınlanan Samsung S27 videosu henüz çok yeni olmasına rağmen, genel performansımız izlenme odaklı içeriklerin fiyat/indirim odaklılara göre çok daha fazla potansiyel taşıdığını gösteriyor. Brezilya'daki aşırı sıcak hava dalgası ve arama trendleri, mobil cihazlar ve donanım sağlığı (özellikle PS5 ve telefon ısıları) üzerine içerik üretmemiz için mükemmel bir fırsat sunuyor.",
+   "decisions": [
+    "Fiyat ve indirim (deal) formatını tamamen terk ediyoruz; kitlemiz saf merak, eğlence ve donanım ipuçları istiyor.",
+    "Brezilya'daki mevcut sıcak hava (verão) şartlarını ve donanım koruma ipuçlarını bugünkü içeriklere entegre ediyoruz.",
+    "Globalde ve YouTube'da şu an patlama yapan Samsung Galaxy S27 Ultra kamera ve oyun testlerini yerel trendlerle birleştiriyoruz."
    ]
   }
  ]
