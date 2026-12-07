@@ -1,24 +1,24 @@
 {
  "strategy": {
-  "summary_tr": "En son yayınlanan Samsung S27 videosu henüz çok yeni olmasına rağmen, genel performansımız izlenme odaklı içeriklerin fiyat/indirim odaklılara göre çok daha fazla potansiyel taşıdığını gösteriyor. Brezilya'daki aşırı sıcak hava dalgası ve arama trendleri, mobil cihazlar ve donanım sağlığı (özellikle PS5 ve telefon ısıları) üzerine içerik üretmemiz için mükemmel bir fırsat sunuyor.",
+  "summary_tr": "Son verilerimiz, donanım sağlığı (özellikle PS5 ve yeni nesil telefonlar) ve popüler mobil oyun ipuçlarının saf indirim videolarına kıyasla çok daha yüksek etkileşim aldığını gösteriyor. Brezilya'daki yaz sıcakları ve YouTube'da patlama yapan Samsung S27 Ultra trendini birleştirerek izlenme rekorları hedefliyoruz.",
   "decisions_tr": [
-   "Fiyat ve indirim (deal) formatını tamamen terk ediyoruz; kitlemiz saf merak, eğlence ve donanım ipuçları istiyor.",
-   "Brezilya'daki mevcut sıcak hava (verão) şartlarını ve donanım koruma ipuçlarını bugünkü içeriklere entegre ediyoruz.",
-   "Globalde ve YouTube'da şu an patlama yapan Samsung Galaxy S27 Ultra kamera ve oyun testlerini yerel trendlerle birleştiriyoruz."
+   "Fiyat ve indirim odaklı (deal) içerikleri tamamen bırakıyoruz, kitlemiz donanım sağlığı ve mobil ipuçları istiyor.",
+   "Brezilya'nın kavurucu yaz sıcaklarını (verão) PS5 ve telefon ısınma sorunlarıyla bağdaştıran acil ipucu videolarına ağırlık veriyoruz.",
+   "Globalde milyarlarca izlenen Samsung Galaxy S27 Ultra ve kamera stabilizasyon testlerini yerel pazara uyarlıyoruz."
   ],
   "today_themes": [
-   "Why your PS5 is overheating in the Brazilian summer heat right now (and how to fix it)",
-   "Samsung Galaxy S27 Ultra: Hidden camera stabilization features tested in extreme light",
-   "Did you know these secret physics tricks in Roblox and Minecraft mobile?",
-   "Can you run a gaming setup in Brazil without melting your PC? Top cooling secrets",
-   "The truth about the viral Samsung S27 Ultra Cobalt Violet and Game IQ performance"
+   "Why your PS5 is at risk in the Brazilian summer heat right now (and how to fix vertical positioning)",
+   "Samsung Galaxy S27 Ultra camera stabilization put to the ultimate test in blazing sunlight",
+   "Did you know these hidden performance tricks for Roblox and Minecraft on mobile during hot days?",
+   "Can your gaming setup survive the Brazilian summer without melting? Top cooling secrets",
+   "The truth about Samsung Galaxy S27 Ultra Cobalt Violet and Game IQ performance features"
   ],
   "evergreen_topics": [
-   "Grand Theft Auto VI",
-   "Samsung Galaxy",
    "PlayStation 5",
+   "Samsung Galaxy",
    "Minecraft",
-   "Roblox"
+   "Roblox",
+   "Grand Theft Auto VI"
   ],
   "focus": [
    "Samsung Galaxy S27 Ultra",
@@ -29,23 +29,23 @@
   ],
   "avoid": [
    "Plain deal or price-drop videos",
-   "Snow, winter, or Christmas fireplace imagery (it is summer in Brazil!)",
-   "Slow-paced news without immediate visual hook"
+   "Snow or winter imagery which breaks Brazilian summer reality",
+   "Low-energy titles without emotional hooks"
   ],
   "prefer_formats": [
    "didyouknow",
    "3things",
-   "hottake"
+   "versus"
   ],
   "hook_tips": [
-   "Start with an urgent visual or question about hardware damage in the heat (e.g., 'Seu PS5 vai derreter!').",
-   "Show the phone camera stabilization result immediately in the first 2 seconds."
+   "Use shocking local context immediately, like warning about hardware damage from the Brazilian heat.",
+   "Show a high-contrast visual or hardware test in the very first second to capture mobile scrollers."
   ],
   "title_tips": [
-   "Use high-urgency Portuguese phrasing with emojis (e.g., 'Seu PS5 corre perigo! 🤯').",
-   "Keep titles under 50 characters for mobile-first readability in the Shorts feed."
+   "Keep titles punchy with regional slang or high-impact words like 'Perigo', 'Segredo', or emojis.",
+   "Leverage viral tech terms like 'Samsung S27 Ultra' combined with local excitement."
   ],
-  "date": "2026-12-07T11:33"
+  "date": "2026-12-08T02:04"
  },
  "videos": [
   {
@@ -57,8 +57,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-06 17:52",
-   "views": 96,
-   "checked": "2026-12-07 11:33"
+   "views": 98,
+   "checked": "2026-12-08 02:03"
   },
   {
    "id": "tLGh6IVDPAw",
@@ -69,8 +69,8 @@
    "score": 8,
    "kind": "news",
    "date": "2026-12-06 17:59",
-   "views": 111,
-   "checked": "2026-12-07 11:33"
+   "views": 115,
+   "checked": "2026-12-08 02:03"
   },
   {
    "id": "o9AbuxPuWwE",
@@ -81,8 +81,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-06 18:05",
-   "views": 121,
-   "checked": "2026-12-07 11:33"
+   "views": 122,
+   "checked": "2026-12-08 02:03"
   },
   {
    "id": "KH7hbv9a-zU",
@@ -93,8 +93,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-07 02:37",
-   "views": 2,
-   "checked": "2026-12-07 11:33"
+   "views": 4,
+   "checked": "2026-12-08 02:04"
   },
   {
    "id": "9rlIpaOKCGk",
@@ -105,6 +105,18 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-07 11:39",
+   "views": 375,
+   "checked": "2026-12-08 02:04"
+  },
+  {
+   "id": "jwkGebOrtys",
+   "title": "Conserto lotado até 2027 por jogo 🎮 #gta6 #gaming #shorts",
+   "format": "versus",
+   "topic": "GTA 6 superaquecimento",
+   "deal": true,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-08 02:10",
    "views": 0
   }
  ],
@@ -183,6 +195,31 @@
    "t": "2026-12-07 11:39",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Drake Bateu o Recorde do Fortnite? 🤯 #fortnite #gaming #shorts"
+  },
+  {
+   "t": "2026-12-08 02:04",
+   "role": "Veri Analisti",
+   "text": "5 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-08 02:04",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Fiyat ve indirim odaklı (deal) içerikleri tamamen bırakıyoruz, kitlemiz donanım sağlığı ve mobil ipuçları istiyor.; Brezilya'nın kavurucu yaz sıcaklarını (verão) PS5 ve telefon ısınma sorunlarıyla bağdaştıran acil ipucu videolarına ağırlık veriyoruz.; Globalde milyarlarca"
+  },
+  {
+   "t": "2026-12-08 02:05",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (A headline da IGN Brasil é uma sátira/meme que foi tratada como fato literal no roteiro, violando a diretriz de checagem de fatos e invenção de notícias.; O gancho inicial ('Assistência técnica lotada até 2027...') tem 6 palavras, mas perde força por se apoia"
+  },
+  {
+   "t": "2026-12-08 02:05",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Conserto lotado até 2027 por jogo 🎮 #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-08 02:10",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Conserto lotado até 2027 por jogo 🎮 #gta6 #gaming #shorts"
   }
  ],
  "reviews": [
@@ -202,6 +239,15 @@
     "Fiyat ve indirim (deal) formatını tamamen terk ediyoruz; kitlemiz saf merak, eğlence ve donanım ipuçları istiyor.",
     "Brezilya'daki mevcut sıcak hava (verão) şartlarını ve donanım koruma ipuçlarını bugünkü içeriklere entegre ediyoruz.",
     "Globalde ve YouTube'da şu an patlama yapan Samsung Galaxy S27 Ultra kamera ve oyun testlerini yerel trendlerle birleştiriyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-08T02:04",
+   "summary": "Son verilerimiz, donanım sağlığı (özellikle PS5 ve yeni nesil telefonlar) ve popüler mobil oyun ipuçlarının saf indirim videolarına kıyasla çok daha yüksek etkileşim aldığını gösteriyor. Brezilya'daki yaz sıcakları ve YouTube'da patlama yapan Samsung S27 Ultra trendini birleştirerek izlenme rekorları hedefliyoruz.",
+   "decisions": [
+    "Fiyat ve indirim odaklı (deal) içerikleri tamamen bırakıyoruz, kitlemiz donanım sağlığı ve mobil ipuçları istiyor.",
+    "Brezilya'nın kavurucu yaz sıcaklarını (verão) PS5 ve telefon ısınma sorunlarıyla bağdaştıran acil ipucu videolarına ağırlık veriyoruz.",
+    "Globalde milyarlarca izlenen Samsung Galaxy S27 Ultra ve kamera stabilizasyon testlerini yerel pazara uyarlıyoruz."
    ]
   }
  ]
