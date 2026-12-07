@@ -1,17 +1,17 @@
 {
  "strategy": {
-  "summary_tr": "Bugünkü verilerimiz düşük izlenmeler gösteriyor (13-164 arası), bu da yanlış zamanlama veya kötü kancalardan kaynaklanıyor; formatlar ve nişler henüz tamamen oturmadı. Deal (fırsat) odaklı videolar Shorts'ta iş yapmıyor, bu yüzden tamamen saf eğlenceye, ilgi çekici bilgilere ve tahmin oyunlarına odaklanmalıyız. Aralık ayındayız, hava yağmurlu ve yerel kitle kar görmediği için kış/kar temalı içerikler tutmuyor.",
+  "summary_tr": "Son verilerimiz, kar ve Noel temalı ile 'deal' (fırsat) odaklı videoların Endonezya kitlesinde karşılık bulmadığını, buna karşılık 'didyouknow' ve bulmaca/tahmin formatlarının istikrarlı bir şekilde daha yüksek izlenme çektiğini gösteriyor. Aralık ayının yağmurlu sezonuna ve yerel mobil oyun/teknoloji trendlerine (MLBB, Roblox, akıllı telefon kamera testleri) odaklanarak saf eğlence ve merak unsurlarını öne çıkarmalıyız.",
   "decisions_tr": [
-   "Asla kış, kar veya Noel teması kullanma; Endonezya'nın hava durumu (yağmur sezonu) ve yerel kültürüne odaklan.",
-   "Fiyat/indirim (deal) videolarını tamamen durdur, çünkü izlenme getirmiyor.",
-   "Tebak-tebakan (tahmin oyunu) ve 'fakta unik' (ilginç gerçekler) formatlarına ağırlık ver."
+   "Kar, buz ve Noel görsellerini/temalarını kesinlikle kullanma, Endonezya'nın gerçekliği olan yağmur sezonu ve tropikal öğelere odaklan.",
+   "Fiyat, indirim ve 'deal' odaklı videoları tamamen bırak; çünkü Shorts algoritmasında izlenme getirmiyor.",
+   "'Didyouknow' (fakta unik) ve bulmaca/tahmin formatlarına ağırlık vererek izleyicinin videoda kalma süresini (watch time) artır."
   ],
   "today_themes": [
-   "Guess the mobile game character from zoomed-in textures (MLBB, Free Fire, Roblox)",
-   "Did you know: GTA 6 physics compared to real life rainy season in Indonesia",
-   "Guess the phone camera stabilization winner in 3 seconds (Blind test challenge)",
+   "Guess the Mobile Legends hero voice line in 3 seconds (Indonesia server challenge)",
+   "Did you know: GTA 6 physics compared to real-life Jakarta rainy season puddles",
+   "Guess the phone camera stabilization winner: Flagship vs Budget (Blind test)",
    "3 mind-blowing smartphone durability facts that will shock you",
-   "Can you name these 3 trending football clubs playing this weekend?"
+   "Can you guess these 3 popular mobile games just by their loading screen sound?"
   ],
   "evergreen_topics": [
    "Mobile Legends: Bang Bang",
@@ -28,9 +28,9 @@
    "Smartphone camera tech"
   ],
   "avoid": [
-   "Snow/Christmas themes",
+   "Snow and Christmas themes",
    "Deal and price tags",
-   "Plain news without a guessing element"
+   "Plain news without an interactive guessing element"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -38,14 +38,14 @@
    "versus"
   ],
   "hook_tips": [
-   "Start with a bold question or direct challenge like 'Yakin Bisa 5/5?' or 'Bayangin kalau...'",
-   "Show the most shocking visual or result in the first 1.5 seconds."
+   "Kancayı ilk 2 saniyede 'Yakin bisa 5/5?' veya 'Dijamin gak tau fakta ini!' gibi meydan okumalarla kurun.",
+   "Görsel olarak hemen dikkat çeken yakın çekim oyun dokuları veya şoke edici telefon testleri kullanın."
   ],
   "title_tips": [
-   "Use local Indonesian slang and emotional triggers (Bikin Kaget, Gak Nyangka, Fakta Gila).",
-   "Keep titles punchy with relevant high-search hashtags (#shorts, #gaming)."
+   "Başlıklarda mutlaka yerel popüler hashtag'ler (#mlbb, #roblox) ve büyük emoji'ler (🤯, 🎮) kullanın.",
+   "Seyirciyi yorum yapmaya ve tahmin yürütmeye zorlayan soru cümleleri tercih edin."
   ],
-  "date": "2026-12-06T20:16"
+  "date": "2026-12-07T11:55"
  },
  "videos": [
   {
@@ -57,8 +57,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 18:42",
-   "views": 71,
-   "checked": "2026-12-06 20:16"
+   "views": 1008,
+   "checked": "2026-12-07 11:55"
   },
   {
    "id": "vNpaQl3iOTw",
@@ -69,8 +69,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-06 18:49",
-   "views": 164,
-   "checked": "2026-12-06 20:16"
+   "views": 1067,
+   "checked": "2026-12-07 11:55"
   },
   {
    "id": "rs24PTSBe8Y",
@@ -81,8 +81,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-06 18:56",
-   "views": 13,
-   "checked": "2026-12-06 20:16"
+   "views": 183,
+   "checked": "2026-12-07 11:55"
   },
   {
    "id": "N-DfeDmtDBI",
@@ -93,6 +93,18 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-07 02:46",
+   "views": 23,
+   "checked": "2026-12-07 11:55"
+  },
+  {
+   "id": "nW3VlrEUlS4",
+   "title": "Fakta Gila Roblox Yang Kamu Gak Tau 🤯 #roblox #shorts",
+   "format": "didyouknow",
+   "topic": "Roblox",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-07 12:01",
    "views": 0
   }
  ],
@@ -146,6 +158,31 @@
    "t": "2026-12-07 02:46",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Main Roblox Tanpa Download 🤯 #roblox #gaming #shorts"
+  },
+  {
+   "t": "2026-12-07 11:55",
+   "role": "Veri Analisti",
+   "text": "4 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-07 11:55",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Kar, buz ve Noel görsellerini/temalarını kesinlikle kullanma, Endonezya'nın gerçekliği olan yağmur sezonu ve tropikal öğelere odaklan.; Fiyat, indirim ve 'deal' odaklı videoları tamamen bırak; çünkü Shorts algoritmasında izlenme getirmiyor.; 'Didyouknow' (fakta unik) ve b"
+  },
+  {
+   "t": "2026-12-07 11:55",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "6/10 — geri çevrildi, yeniden yazılıyor (The hook in the first 6 words ('Setengah anak di bawah enam') is weak and fails to immediately capture attention or highlight a surprising fact.; Missing original insight ('Respawn verdict') or analysis at the end of the script; it just ends with a generic en"
+  },
+  {
+   "t": "2026-12-07 11:55",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Fakta Gila Roblox Yang Kamu Gak Tau 🤯 #roblox #shorts"
+  },
+  {
+   "t": "2026-12-07 12:01",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Fakta Gila Roblox Yang Kamu Gak Tau 🤯 #roblox #shorts"
   }
  ],
  "reviews": [
@@ -156,6 +193,15 @@
     "Asla kış, kar veya Noel teması kullanma; Endonezya'nın hava durumu (yağmur sezonu) ve yerel kültürüne odaklan.",
     "Fiyat/indirim (deal) videolarını tamamen durdur, çünkü izlenme getirmiyor.",
     "Tebak-tebakan (tahmin oyunu) ve 'fakta unik' (ilginç gerçekler) formatlarına ağırlık ver."
+   ]
+  },
+  {
+   "date": "2026-12-07T11:55",
+   "summary": "Son verilerimiz, kar ve Noel temalı ile 'deal' (fırsat) odaklı videoların Endonezya kitlesinde karşılık bulmadığını, buna karşılık 'didyouknow' ve bulmaca/tahmin formatlarının istikrarlı bir şekilde daha yüksek izlenme çektiğini gösteriyor. Aralık ayının yağmurlu sezonuna ve yerel mobil oyun/teknoloji trendlerine (MLBB, Roblox, akıllı telefon kamera testleri) odaklanarak saf eğlence ve merak unsurlarını öne çıkarmalıyız.",
+   "decisions": [
+    "Kar, buz ve Noel görsellerini/temalarını kesinlikle kullanma, Endonezya'nın gerçekliği olan yağmur sezonu ve tropikal öğelere odaklan.",
+    "Fiyat, indirim ve 'deal' odaklı videoları tamamen bırak; çünkü Shorts algoritmasında izlenme getirmiyor.",
+    "'Didyouknow' (fakta unik) ve bulmaca/tahmin formatlarına ağırlık vererek izleyicinin videoda kalma süresini (watch time) artır."
    ]
   }
  ]
