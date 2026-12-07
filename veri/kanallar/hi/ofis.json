@@ -1,16 +1,16 @@
 {
  "strategy": {
-  "summary_tr": "Bugün yayınlanan Minecraft, GTA San Andreas ve Winter Edition Quiz videolarımız henüz çok yeni ve düşük izlenmelerde kaldı. Ancak veri odaklı analizimize göre mobil öncelikli devasa kitlemiz (GTA, Minecraft) en büyük potansiyele sahip. Aralık ayının kış ve şenlik havasını popüler oyun serileriyle birleştirerek ivme yakalamalıyız.",
+  "summary_tr": "Dün yayınlanan Minecraft ve GTA içeriklerimiz henüz taze ve ilk saatlerinde düşük izlenmelerde. Ancak global/yerel trendlerde GTA 6 ve bütçe dostu mobil donanım/telefon içerikleri (örneğin ucuz akıllı telefonla oyun oynama ve proje cihazları) milyonlarca izlenme potansiyeline sahip. Mobil öncelikli kitlemizin Aralık ayı kış atmosferi ve cihaz merakını birleştirerek ivme yakalayacağız.",
   "decisions_tr": [
-   "Sıfır maliyetli veya ucuz anlaşma (deal) odaklı içerikleri tamamen bırakıyoruz, çünkü izlenme getirmiyorlar.",
-   "GTA ve Minecraft odaklı 'didyouknow' ve '3things' formatlarına ağırlık vereceğiz.",
-   "Kış sezonu (winter/christmas) ve mobil trendleri başlık ve kapaklarda daha agresif kullanacağız."
+   "Fiyat/indirim (deal) odaklı videoları tamamen kesiyoruz; kitlemiz saf oyun sırları ve mobil donanım performansına odaklanıyor.",
+   "GTA 6 oynanış fizik bilgileri ve bütçe dostu telefonların ağır oyunları çalıştırma kapasitesi (didyouknow ve 3things formatında) önceliklendirilecek.",
+   "Başlıklarda ve görsellerde kış teması (❄️) ile birlikte yüksek etkileşimli mobil cihaz kıyaslamalarını harmanlayacağız."
   ],
   "today_themes": [
    "GTA 6 Physics Secrets You Missed in the Latest Gameplay",
-   "Minecraft Winter Update Hidden Easter Eggs",
-   "Can a Budget Phone Run GTA San Andreas at Max Settings?",
-   "Top 3 Mobile Games to Play This December Winter Nights",
+   "Can a ₹2,000 Budget Phone Run GTA San Andreas at Max Settings?",
+   "Minecraft Winter Update Hidden Easter Eggs You Didn't Notice",
+   "Top 3 Mobile Gaming Tech Hacks for North Indian Winter Nights",
    "Guess the Game: Mobile & PC Winter Edition Quiz"
   ],
   "evergreen_topics": [
@@ -18,7 +18,8 @@
    "Minecraft",
    "Grand Theft Auto: San Andreas",
    "Free Fire",
-   "Mobile gaming"
+   "Mobile gaming",
+   "Smartphone"
   ],
   "focus": [
    "GTA",
@@ -27,8 +28,8 @@
    "Winter Gaming Trends"
   ],
   "avoid": [
-   "Plain product deals/prices",
-   "Low-performing generic quizzes without strong hooks"
+   "Plain product deals and price tags",
+   "Low-performing generic emojis without strong visual hooks"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -36,12 +37,12 @@
    "quiz-emoji"
   ],
   "hook_tips": [
-   "İzleyicinin ilk 2 saniyede merakını uyandıracak şaşırtıcı bir soru veya sır ile başla."
+   "İlk 2 saniyede 'Bu oyunda bunu biliyor muydunuz?' veya 'Bu ucuz telefon GTA açar mı?' tarzı şoke edici bir soru veya meydan okuma ile başla."
   ],
   "title_tips": [
-   "Emoji (❄️, 🎮) ve 'raza' / 'secrets' gibi merak uyandırıcı Hinglish kelimeler kullan."
+   "Başlıklarda kış emojileri (❄️, 🎮) ve 'Secret', 'Ráz', 'Hax' gibi merak uyandıran Hinglish/İngilizce kelimeler kullan."
   ],
-  "date": "2026-12-06T20:15"
+  "date": "2026-12-07T11:46"
  },
  "videos": [
   {
@@ -53,8 +54,8 @@
    "score": 4,
    "kind": "evergreen",
    "date": "2026-12-06 18:31",
-   "views": 28,
-   "checked": "2026-12-06 20:15"
+   "views": 38,
+   "checked": "2026-12-07 11:46"
   },
   {
    "id": "v-Ut2k9ReoE",
@@ -65,8 +66,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-06 18:37",
-   "views": 1,
-   "checked": "2026-12-06 20:15"
+   "views": 7,
+   "checked": "2026-12-07 11:46"
   },
   {
    "id": "zJMngrv6xyU",
@@ -77,8 +78,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 18:39",
-   "views": 21,
-   "checked": "2026-12-06 20:15"
+   "views": 35,
+   "checked": "2026-12-07 11:46"
   },
   {
    "id": "eVbtUyjmxn8",
@@ -89,6 +90,29 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-07 02:40",
+   "views": 0,
+   "checked": "2026-12-07 11:46"
+  },
+  {
+   "id": "WZIoSkOVe9I",
+   "title": "Only 1% Get 5/5 In This Game Emoji Quiz 🎮 #shorts #gaming",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-07 11:47",
+   "views": 0
+  },
+  {
+   "id": "U5R4r2hh9O0",
+   "title": "GTA 6 का ऐसा क्रेज! 🎮❄️ #gta6 #gaming #shorts",
+   "format": "3things",
+   "topic": "GTA 6 PS5 shortage pre-booking",
+   "deal": true,
+   "score": 4,
+   "kind": "news",
+   "date": "2026-12-07 11:54",
    "views": 0
   }
  ],
@@ -132,6 +156,31 @@
    "t": "2026-12-07 02:40",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Guess The Game From Emojis (Hard!) #shorts #gaming"
+  },
+  {
+   "t": "2026-12-07 11:46",
+   "role": "Veri Analisti",
+   "text": "4 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-07 11:46",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Fiyat/indirim (deal) odaklı videoları tamamen kesiyoruz; kitlemiz saf oyun sırları ve mobil donanım performansına odaklanıyor.; GTA 6 oynanış fizik bilgileri ve bütçe dostu telefonların ağır oyunları çalıştırma kapasitesi (didyouknow ve 3things formatında) önceliklendiril"
+  },
+  {
+   "t": "2026-12-07 11:47",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Only 1% Get 5/5 In This Game Emoji Quiz 🎮 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-07 11:48",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains English characters ('GTA 6', '#gta6', '#gaming', '#shorts') which violates the strict rule: 'The title, script and description must be written entirely in Hindi; any other language in the title is an automatic score of 4.'; Hook strength in the"
+  },
+  {
+   "t": "2026-12-07 11:54",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: GTA 6 का ऐसा क्रेज! 🎮❄️ #gta6 #gaming #shorts"
   }
  ],
  "reviews": [
@@ -142,6 +191,15 @@
     "Sıfır maliyetli veya ucuz anlaşma (deal) odaklı içerikleri tamamen bırakıyoruz, çünkü izlenme getirmiyorlar.",
     "GTA ve Minecraft odaklı 'didyouknow' ve '3things' formatlarına ağırlık vereceğiz.",
     "Kış sezonu (winter/christmas) ve mobil trendleri başlık ve kapaklarda daha agresif kullanacağız."
+   ]
+  },
+  {
+   "date": "2026-12-07T11:46",
+   "summary": "Dün yayınlanan Minecraft ve GTA içeriklerimiz henüz taze ve ilk saatlerinde düşük izlenmelerde. Ancak global/yerel trendlerde GTA 6 ve bütçe dostu mobil donanım/telefon içerikleri (örneğin ucuz akıllı telefonla oyun oynama ve proje cihazları) milyonlarca izlenme potansiyeline sahip. Mobil öncelikli kitlemizin Aralık ayı kış atmosferi ve cihaz merakını birleştirerek ivme yakalayacağız.",
+   "decisions": [
+    "Fiyat/indirim (deal) odaklı videoları tamamen kesiyoruz; kitlemiz saf oyun sırları ve mobil donanım performansına odaklanıyor.",
+    "GTA 6 oynanış fizik bilgileri ve bütçe dostu telefonların ağır oyunları çalıştırma kapasitesi (didyouknow ve 3things formatında) önceliklendirilecek.",
+    "Başlıklarda ve görsellerde kış teması (❄️) ile birlikte yüksek etkileşimli mobil cihaz kıyaslamalarını harmanlayacağız."
    ]
   }
  ]
