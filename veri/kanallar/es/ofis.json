@@ -1,48 +1,48 @@
 {
  "strategy": {
-  "summary_tr": "Quiz-emoji ve breaking formatındaki GTA 6 ile Iron Man içerikleri 1,000+ izlenmeyi rahatça aşarak kitlenin en çok etkileşime girdiği alanlar oldu. Saf teklif (deal) veya düz teknik uyarı videoları ise dipte kaldı; bu yüzden fırsatları 'breaking' veya 'didyouknow' formatlarına yedirerek sunacağız.",
+  "summary_tr": "Quiz-emoji, breaking ve didyouknow formatındaki GTA 6 ile teknoloji/telefon karşılaştırma videolarımız (1,000+ ve 7M+ potansiyelli küresel trendlerle) en yüksek etkileşimi alırken, saf ürün teklifleri ve geç saatlerde atılan kopyalar sıfır çekti. Gündemdeki yerel nabzı (Chivas biletleri/maçları, telefon kamera trendleri ve GTA 6 çılgınlığı) breaking ve didyouknow formatlarıyla harmanlayarak izlenme ve watch-time'ı patlatacağız.",
   "decisions_tr": [
-   "Quiz-emoji ve breaking formatlarına ağırlık vererek kitleyi ekranda tutacağız.",
-   "Ürün fırsatlarını tek başına değil, breaking ve didyouknow haberlerinin içine entegre edeceğiz.",
-   "GTA 6, teknoloji trendleri (Samsung S27 Ultra / telefonlar) ve futbol/oyun kavşaklarındaki gündemleri işleyeceğiz."
+   "Saf ve tek başına sunulan ürün/fiyat videolarını tamamen bırakıp, fırsatları didyouknow ve breaking formatlarının içine gizleyeceğiz.",
+   "GTA 6, akıllı telefon kamera teknolojileri (Samsung S27 Ultra trendi) ve futbol-oyun kavşağındaki konulara ağırlık vereceğiz.",
+   "Aralık ayı posada ve tatil dönemine girerken, kitleyi ekranda tutacak hızlı tempoda didyouknow ve breaking içerikler üreteceğiz."
   ],
   "today_themes": [
-   "GTA 6 Without Breaking Any Laws: What the 25M-view record means for players",
-   "Thibaut Courtois & Real Madrid gaming crossover / sports tech",
-   "Samsung Galaxy S27 Ultra camera features vs best mobile stabilization tech",
-   "Skibidi Toilet & Gaming trends dominating Latin America right now",
-   "Getafe vs Valencia match day tech & football gaming highlights"
+   "GTA 6 Without Breaking Any Laws: What the massive view count means for players",
+   "Samsung Galaxy S27 Ultra camera stabilization vs top mobile tech trends in Latin America",
+   "Chivas de Guadalajara match tickets & football gaming crossover hype",
+   "Did you know? The hidden secrets behind phone camera stabilization dominating YouTube right now",
+   "GTA 6 PS5 maintenance & performance reality check for Latin American gamers"
   ],
   "evergreen_topics": [
    "Grand Theft Auto VI",
-   "Thibaut Courtois",
-   "Samsung Galaxy S",
-   "Skibidi Toilet",
-   "Association football"
+   "Samsung Galaxy",
+   "Club Deportivo Guadalajara",
+   "Mobile photography",
+   "PlayStation 5"
   ],
   "focus": [
    "GTA 6",
-   "Mobile Tech & Cameras",
-   "Quiz & Trivia",
-   "Football & Gaming Crossovers"
+   "Mobile Tech & Camera Stabilization",
+   "Football & Gaming Crossovers (Chivas / Liga MX)",
+   "Did You Know Secrets"
   ],
   "avoid": [
-   "Saf ve tek başına sunulan ürün deal videoları",
-   "Düşük etkileşimli teknik uyarılar"
+   "Saf ve tek başına sunulan ürün/fiyat deal videoları",
+   "Gece geç saatlerde atılan kopya/düşük eforlu test short'ları"
   ],
   "prefer_formats": [
    "breaking",
    "didyouknow"
   ],
   "hook_tips": [
-   "İlk 2 saniyede GTA 6 veya dev bir telefon kamerasını gösterip şaşırtıcı bir veriyle açılış yap.",
-   "İzleyicinin akışta kalması için hızlı ve vurucu bir soru sor."
+   "İlk 2 saniyede GTA 6 rekorunu veya uçuk bir telefon kamera testini göstererek 'Bunu gördün mü?' de.",
+   "İzleyicinin yerel alışkanlıklarına (telefon değiştirme, Chivas heyecanı veya GTA 6 bekleyişi) doğrudan hitap eden şaşırtıcı bir soruyla başla."
   ],
   "title_tips": [
-   "Başlıklarda dikkat çekici emojiler kullan ve popüler marka adlarını öne çıkar.",
-   "Oyuncuyu merakta bırakacak kısa ve net sorular sor."
+   "Başlıklarda emoji kullan ve merak uyandıran kelimeler (Gizli, Tehlike, Şok) seç.",
+   "İspanyolca yerel bağlamı (Chivas, Telefonazo, GTA 6) hashtag ve başlıkta güçlü tut."
   ],
-  "date": "2026-12-06T20:13"
+  "date": "2026-12-07T11:21"
  },
  "videos": [
   {
@@ -54,7 +54,7 @@
    "score": 7,
    "date": "2026-11-26 23:12",
    "views": 934,
-   "checked": "2026-12-06 20:13"
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "egd7tx9AjX0",
@@ -65,7 +65,7 @@
    "score": 3,
    "date": "2026-11-29 01:36",
    "views": 657,
-   "checked": "2026-12-06 20:13"
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "gsZDp6Czdbg",
@@ -76,7 +76,7 @@
    "score": 9,
    "date": "2026-11-29 06:21",
    "views": 805,
-   "checked": "2026-12-06 20:13"
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "HfBhcSJxias",
@@ -87,7 +87,7 @@
    "score": 7,
    "date": "2026-11-30 01:49",
    "views": 433,
-   "checked": "2026-12-06 20:13"
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "GfZ8hcOIU9M",
@@ -98,7 +98,7 @@
    "score": 7,
    "date": "2026-11-30 06:47",
    "views": 232,
-   "checked": "2026-12-06 20:13"
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "w1UzuQ8cbsg",
@@ -110,7 +110,7 @@
    "kind": "news",
    "date": "2026-12-01 02:34",
    "views": 17,
-   "checked": "2026-12-06 20:13"
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "vyF6nXzpCdA",
@@ -122,7 +122,7 @@
    "kind": "quiz",
    "date": "2026-12-01 05:36",
    "views": 904,
-   "checked": "2026-12-06 20:13"
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "7NzuJSF5BOk",
@@ -134,7 +134,7 @@
    "kind": "quiz",
    "date": "2026-12-01 20:18",
    "views": 1089,
-   "checked": "2026-12-06 20:13"
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "qYAiqzYGatU",
@@ -146,7 +146,7 @@
    "kind": "evergreen",
    "date": "2026-12-02 20:55",
    "views": 1014,
-   "checked": "2026-12-06 20:13"
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "RdNJP3UMagY",
@@ -157,8 +157,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-03 01:44",
-   "views": 23,
-   "checked": "2026-12-06 20:13"
+   "views": 24,
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "qG5Di_feZhI",
@@ -169,8 +169,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-03 12:00",
-   "views": 1146,
-   "checked": "2026-12-06 20:13"
+   "views": 1148,
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "KNXup1A2Otw",
@@ -181,8 +181,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-04 09:59",
-   "views": 803,
-   "checked": "2026-12-06 20:13"
+   "views": 798,
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "IboPR_Egqh4",
@@ -194,7 +194,7 @@
    "kind": "quiz",
    "date": "2026-12-04 19:05",
    "views": 763,
-   "checked": "2026-12-06 20:13"
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "ENoK3g87CDQ",
@@ -205,8 +205,8 @@
    "score": 3,
    "kind": "news",
    "date": "2026-12-05 02:23",
-   "views": 385,
-   "checked": "2026-12-06 20:13"
+   "views": 390,
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "HcVvD_PNfws",
@@ -217,8 +217,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-05 10:57",
-   "views": 44,
-   "checked": "2026-12-06 20:13"
+   "views": 53,
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "tlIerz_38YI",
@@ -229,8 +229,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-05 20:20",
-   "views": 323,
-   "checked": "2026-12-06 20:13"
+   "views": 331,
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "ysILUSHRzN0",
@@ -241,8 +241,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-06 02:24",
-   "views": 595,
-   "checked": "2026-12-06 20:13"
+   "views": 645,
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "YMvR7TSOawo",
@@ -253,8 +253,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-06 10:47",
-   "views": 156,
-   "checked": "2026-12-06 20:13"
+   "views": 262,
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "dltxnPXTupA",
@@ -265,8 +265,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 17:19",
-   "views": 614,
-   "checked": "2026-12-06 20:13"
+   "views": 831,
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "myPdHfgJ198",
@@ -277,8 +277,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 17:20",
-   "views": 591,
-   "checked": "2026-12-06 20:13"
+   "views": 751,
+   "checked": "2026-12-07 11:20"
   },
   {
    "id": "xIMclXmz6TU",
@@ -290,7 +290,7 @@
    "kind": "quiz",
    "date": "2026-12-06 17:22",
    "views": 0,
-   "checked": "2026-12-06 20:13"
+   "checked": "2026-12-07 11:21"
   },
   {
    "id": "eY92THQCvpM",
@@ -301,8 +301,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 17:45",
-   "views": 1,
-   "checked": "2026-12-06 20:13"
+   "views": 2,
+   "checked": "2026-12-07 11:21"
   },
   {
    "id": "P_dr5Fks_DA",
@@ -313,6 +313,29 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-07 02:29",
+   "views": 0,
+   "checked": "2026-12-07 11:21"
+  },
+  {
+   "id": "IXLVX2WzyI0",
+   "title": "Messi en GTA VI: ¿Verdad o Ficción? 🤯 #gta6 #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "Lionel Messi en GTA 6",
+   "deal": false,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-07 11:27",
+   "views": 0
+  },
+  {
+   "id": "Lo5cGb9odBI",
+   "title": "El nombre secreto de Minecraft 🧱 #minecraft #christmas #shorts",
+   "format": "didyouknow",
+   "topic": "Minecraft",
+   "deal": false,
+   "score": 10,
+   "kind": "evergreen",
+   "date": "2026-12-07 11:32",
    "views": 0
   }
  ],
@@ -606,6 +629,41 @@
    "t": "2026-12-07 02:29",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: El secreto del Samsung Galaxy S 🥶 #tech #shorts"
+  },
+  {
+   "t": "2026-12-07 11:21",
+   "role": "Veri Analisti",
+   "text": "23 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-07 11:21",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Saf ve tek başına sunulan ürün/fiyat videolarını tamamen bırakıp, fırsatları didyouknow ve breaking formatlarının içine gizleyeceğiz.; GTA 6, akıllı telefon kamera teknolojileri (Samsung S27 Ultra trendi) ve futbol-oyun kavşağındaki konulara ağırlık vereceğiz.; Aralık ayı"
+  },
+  {
+   "t": "2026-12-07 11:22",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (El título usa inglés ('GTA 6') en lugar del formato oficial del juego en español ('GTA VI' o 'Grand Theft Auto VI') y falta la tilde en '¿Messi en GTA VI?'.; Falta de seguridad fáctica: el guion da por sentado que Messi aparece en el juego y 'cómo cruza con l"
+  },
+  {
+   "t": "2026-12-07 11:22",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Messi en GTA VI: ¿Verdad o Ficción? 🤯 #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-07 11:27",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Messi en GTA VI: ¿Verdad o Ficción? 🤯 #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-07 11:27",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "10/10 ile onaylandı: El nombre secreto de Minecraft 🧱 #minecraft #christmas #shorts"
+  },
+  {
+   "t": "2026-12-07 11:32",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: El nombre secreto de Minecraft 🧱 #minecraft #christmas #shorts"
   }
  ],
  "reviews": [
@@ -670,6 +728,15 @@
     "Quiz-emoji ve breaking formatlarına ağırlık vererek kitleyi ekranda tutacağız.",
     "Ürün fırsatlarını tek başına değil, breaking ve didyouknow haberlerinin içine entegre edeceğiz.",
     "GTA 6, teknoloji trendleri (Samsung S27 Ultra / telefonlar) ve futbol/oyun kavşaklarındaki gündemleri işleyeceğiz."
+   ]
+  },
+  {
+   "date": "2026-12-07T11:21",
+   "summary": "Quiz-emoji, breaking ve didyouknow formatındaki GTA 6 ile teknoloji/telefon karşılaştırma videolarımız (1,000+ ve 7M+ potansiyelli küresel trendlerle) en yüksek etkileşimi alırken, saf ürün teklifleri ve geç saatlerde atılan kopyalar sıfır çekti. Gündemdeki yerel nabzı (Chivas biletleri/maçları, telefon kamera trendleri ve GTA 6 çılgınlığı) breaking ve didyouknow formatlarıyla harmanlayarak izlenme ve watch-time'ı patlatacağız.",
+   "decisions": [
+    "Saf ve tek başına sunulan ürün/fiyat videolarını tamamen bırakıp, fırsatları didyouknow ve breaking formatlarının içine gizleyeceğiz.",
+    "GTA 6, akıllı telefon kamera teknolojileri (Samsung S27 Ultra trendi) ve futbol-oyun kavşağındaki konulara ağırlık vereceğiz.",
+    "Aralık ayı posada ve tatil dönemine girerken, kitleyi ekranda tutacak hızlı tempoda didyouknow ve breaking içerikler üreteceğiz."
    ]
   }
  ]
