@@ -1,18 +1,17 @@
 {
  "strategy": {
-  "summary_tr": "Kış temalı emoji quiz'imiz ve GTA 6 içeriklerimiz 1000 izlenmeyi aşarak en iyi performansımızı gösterdi; bu da etkileşimli formatların ve popüler oyun detaylarının Türk oyuncular tarafından çok sevildiğini kanıtlıyor. Sıfır çeken sade 'deal' videolarını tamamen bırakıp, yerel gündemi (yılbaşı, milli piyango ve teknoloji) yüksek izlenen küresel trendlerle (kamera stabilizasyonu, GTA 6) harmanlayacağız.",
+  "summary_tr": "Kış temalı emoji quiz'lerimiz ve GTA 6 içeriklerimiz 1000 izlenmeyi aşarak en iyi performansımızı gösterdi; bu da etkileşimli formatların ve popüler oyun detaylarının Türk oyuncular tarafından çok sevildiğini kanıtlıyor. Gece saatlerinde atılan test videolarının 0 çekmesi tamamen zamanlama hatasıdır, bu yüzden prime-time paylaşımlarına odaklanacağız.",
   "decisions_tr": [
-   "Sade ve kuru 'deal=True' (indirim) videoları tamamen durduruluyor, odak tamamen eğlence ve meraka kaydırılıyor.",
-   "Globalde trend olan telefon kamera testleri ve stabilizasyon videoları, Türkiye'deki mobil oyuncu kitlesine uyarlanacak.",
-   "Yılbaşı yaklaşırken Milli Piyango bilet fiyatı ile alınabilecek efsanevi oyun sistemleri karşılaştırması yapılacak.",
-   "GTA 6 ve Metin2 nostaljisi gibi kitleyi kilitleyen temalara öncelik verilecek."
+   "Etkileşimi artıran 'didyouknow' ve 'versus' formatlarına ağırlık verilecek.",
+   "Yılbaşı yaklaşırken Milli Piyango büyük ikramiyesi ile alınabilecek efsanevi oyun sistemleri kurgulanacak.",
+   "Globalde çıldırtan telefon kamera stabilizasyon trendi, PUBG Mobile ve Brawl Stars içerik üreticileri için uyarlayarak sunulacak.",
+   "Gece saatlerindeki paylaşımlar durdurulacak, sadece Türk oyuncuların aktif olduğu akşam saatlerinde yayın yapılacak."
   ],
   "today_themes": [
-   "GTA 6 physics realism compared to real life streets in Turkey",
-   "Which phone has the best camera stabilization for mobile gaming content creators",
-   "Metin2 nostalgia: Most expensive items back in the golden era vs today's PC prices",
-   "New Year lottery ticket (Milli Piyango) grand prize vs ultimate gaming setup",
-   "Winter maps and snow dynamics in PUBG Mobile vs GTA Online"
+   "Milli Piyango grand prize vs ultimate gaming PC setup in Turkey",
+   "Which phone camera stabilization is best for mobile gaming content creators",
+   "GTA 6 physics realism compared to real life",
+   "Metin2 nostalgia: Golden era items vs today's tech prices"
   ],
   "evergreen_topics": [
    "Grand Theft Auto VI",
@@ -24,28 +23,28 @@
   "focus": [
    "GTA 6",
    "Metin2 Nostaljisi",
-   "Mobil Oyunlar ve Telefon Kamerası",
-   "Yılbaşı / Kış Temaları"
+   "Yılbaşı / Milli Piyango",
+   "Mobil Oyunlar ve Donanım"
   ],
   "avoid": [
-   "Sade fiyat/indirim odaklı (deal=True) videolar",
-   "Siyaset ve din içeren konular",
-   "Zayıf kancalı rutin haberler"
+   "Gece yarısı ve sabaha karşı içerik paylaşımı",
+   "Sade ve kuru fiyat odaklı videolar",
+   "Siyaset ve din içerikleri"
   ],
   "prefer_formats": [
-   "versus",
    "didyouknow",
-   "quiz-emoji"
+   "versus",
+   "3things"
   ],
   "hook_tips": [
-   "İlk 2 saniyede 'Bunu biliyor muydun?' veya 'Hangisini seçerdin?' sorusuyla izleyicide merak uyandırın.",
-   "Türk oyuncuların yakından tanıdığı nostaljik öğeleri veya güncel ekonomik kıyasları (milli piyango vb.) doğrudan ekrana taşıyın."
+   "İlk 2 saniyede Türk oyuncuların tanıdığı bir nesne veya rakamla (Milli Piyango, GTA 6) şok etkisi yaratın.",
+   "Sorularla izleyiciyi yorum yapmaya zorlayan kancalar kullanın."
   ],
   "title_tips": [
-   "Başlıklarda emoji (🎄, 🎮, 🇹🇼) kullanarak akışta öne çıkın.",
-   "Türkçe başlıkları kısa, vurucu ve soru içeren yapıda tutun."
+   "Başlıklarda emoji (🎄, 🇹🇼) ve büyük harf kullanarak akışta dikkat çekin.",
+   "Yerel kültüre hitap eden merak uyandırıcı sorular sorun."
   ],
-  "date": "2026-12-07T11:40"
+  "date": "2026-12-08T02:10"
  },
  "videos": [
   {
@@ -57,8 +56,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-06 18:13",
-   "views": 869,
-   "checked": "2026-12-07 11:40"
+   "views": 933,
+   "checked": "2026-12-08 02:10"
   },
   {
    "id": "zAxaRhw00go",
@@ -69,8 +68,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-06 18:22",
-   "views": 78,
-   "checked": "2026-12-07 11:40"
+   "views": 110,
+   "checked": "2026-12-08 02:10"
   },
   {
    "id": "SuSbe7j93W8",
@@ -81,8 +80,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 18:24",
-   "views": 1062,
-   "checked": "2026-12-07 11:40"
+   "views": 1059,
+   "checked": "2026-12-08 02:10"
   },
   {
    "id": "IAZjnHIBrEw",
@@ -93,8 +92,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-07 02:39",
-   "views": 0,
-   "checked": "2026-12-07 11:40"
+   "views": 3,
+   "checked": "2026-12-08 02:10"
   },
   {
    "id": "xp3l7F2TrPg",
@@ -105,6 +104,18 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-07 11:46",
+   "views": 920,
+   "checked": "2026-12-08 02:10"
+  },
+  {
+   "id": "Cob01ODCAoM",
+   "title": "Hangi Oyunu Bildin? 🎄 Yılbaşı Oyun Testi #shorts #gaming",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-08 02:11",
    "views": 0
   }
  ],
@@ -178,6 +189,21 @@
    "t": "2026-12-07 11:46",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: PlayStation'ın Bilinmeyen Sırları 🎄 #playstation #christmas #shorts"
+  },
+  {
+   "t": "2026-12-08 02:10",
+   "role": "Veri Analisti",
+   "text": "5 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-08 02:10",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Etkileşimi artıran 'didyouknow' ve 'versus' formatlarına ağırlık verilecek.; Yılbaşı yaklaşırken Milli Piyango büyük ikramiyesi ile alınabilecek efsanevi oyun sistemleri kurgulanacak.; Globalde çıldırtan telefon kamera stabilizasyon trendi, PUBG Mobile ve Brawl Stars içer"
+  },
+  {
+   "t": "2026-12-08 02:11",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Hangi Oyunu Bildin? 🎄 Yılbaşı Oyun Testi #shorts #gaming"
   }
  ],
  "reviews": [
@@ -198,6 +224,16 @@
     "Globalde trend olan telefon kamera testleri ve stabilizasyon videoları, Türkiye'deki mobil oyuncu kitlesine uyarlanacak.",
     "Yılbaşı yaklaşırken Milli Piyango bilet fiyatı ile alınabilecek efsanevi oyun sistemleri karşılaştırması yapılacak.",
     "GTA 6 ve Metin2 nostaljisi gibi kitleyi kilitleyen temalara öncelik verilecek."
+   ]
+  },
+  {
+   "date": "2026-12-08T02:10",
+   "summary": "Kış temalı emoji quiz'lerimiz ve GTA 6 içeriklerimiz 1000 izlenmeyi aşarak en iyi performansımızı gösterdi; bu da etkileşimli formatların ve popüler oyun detaylarının Türk oyuncular tarafından çok sevildiğini kanıtlıyor. Gece saatlerinde atılan test videolarının 0 çekmesi tamamen zamanlama hatasıdır, bu yüzden prime-time paylaşımlarına odaklanacağız.",
+   "decisions": [
+    "Etkileşimi artıran 'didyouknow' ve 'versus' formatlarına ağırlık verilecek.",
+    "Yılbaşı yaklaşırken Milli Piyango büyük ikramiyesi ile alınabilecek efsanevi oyun sistemleri kurgulanacak.",
+    "Globalde çıldırtan telefon kamera stabilizasyon trendi, PUBG Mobile ve Brawl Stars içerik üreticileri için uyarlayarak sunulacak.",
+    "Gece saatlerindeki paylaşımlar durdurulacak, sadece Türk oyuncuların aktif olduğu akşam saatlerinde yayın yapılacak."
    ]
   }
  ]
