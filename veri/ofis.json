@@ -901,19 +901,20 @@
    "kind": "evergreen",
    "date": "2026-12-07 13:01",
    "views": 0
+  },
+  {
+   "id": "Hd6XVtj20Mw",
+   "title": "Ocean Waves That Sound Fake 🤯 #winter #shorts",
+   "format": "didyouknow",
+   "topic": "Tsunami",
+   "deal": false,
+   "score": 9,
+   "kind": "evergreen",
+   "date": "2026-12-07 17:59",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-01 20:28",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "9/10 ile onaylandı: Minecraft's Wildest Hidden Secrets ⛏️ #minecraft #gaming #shorts"
-  },
-  {
-   "t": "2026-12-01 20:33",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Minecraft's Wildest Hidden Secrets ⛏️ #minecraft #gaming #shorts"
-  },
   {
    "t": "2026-12-02 00:56",
    "role": "Veri Analisti",
@@ -1303,6 +1304,16 @@
    "t": "2026-12-07 13:01",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: The Gold Fact That Sounds Fake 🤯 #winter #shorts"
+  },
+  {
+   "t": "2026-12-07 17:49",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: Ocean Waves That Sound Fake 🤯 #winter #shorts"
+  },
+  {
+   "t": "2026-12-07 17:59",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Ocean Waves That Sound Fake 🤯 #winter #shorts"
   }
  ],
  "reviews": [
