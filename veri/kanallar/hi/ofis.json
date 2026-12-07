@@ -1,48 +1,49 @@
 {
  "strategy": {
-  "summary_tr": "Dün yayınlanan Minecraft ve GTA içeriklerimiz henüz taze ve ilk saatlerinde düşük izlenmelerde. Ancak global/yerel trendlerde GTA 6 ve bütçe dostu mobil donanım/telefon içerikleri (örneğin ucuz akıllı telefonla oyun oynama ve proje cihazları) milyonlarca izlenme potansiyeline sahip. Mobil öncelikli kitlemizin Aralık ayı kış atmosferi ve cihaz merakını birleştirerek ivme yakalayacağız.",
+  "summary_tr": "Son yayınlanan Minecraft ve GTA içeriklerimiz 39 izlenme ile kanal ortalamasının üzerine çıkarak kitlemizin bu serilere olan ilgisini kanıtladı; emoji quizleri ise düşük performans gösterdi. Küresel trendlerde GTA 6 oynanış videoları ve akıllı telefon kamera/pil karşılaştırmaları milyonlar izlenirken, saf indirim/fiyat videoları kitlemizde karşılık bulmuyor. Bu doğrultuda quiz formatını azaltıp, yüksek izlenen GTA ve mobil teknoloji odaklı didyouknow ve 3things formatlarına ağırlık vereceğiz.",
   "decisions_tr": [
-   "Fiyat/indirim (deal) odaklı videoları tamamen kesiyoruz; kitlemiz saf oyun sırları ve mobil donanım performansına odaklanıyor.",
-   "GTA 6 oynanış fizik bilgileri ve bütçe dostu telefonların ağır oyunları çalıştırma kapasitesi (didyouknow ve 3things formatında) önceliklendirilecek.",
-   "Başlıklarda ve görsellerde kış teması (❄️) ile birlikte yüksek etkileşimli mobil cihaz kıyaslamalarını harmanlayacağız."
+   "Düşük izlenen genel emoji quiz formatına ara verip, kitlemizin kanıtlanmış favorisi olan GTA ve Minecraft sırlarına odaklanıyoruz.",
+   "Mobil öncelikli kitlemizin ilgisini çekmek için akıllı telefon pil/donanım kıyaslamalarını oyun kültürüyle birleştiriyoruz.",
+   "Başlıklarda kış temasını (❄️) ve sansasyonel mobil teknoloji merakını (iPhone/Samsung vs) kullanarak tıklama oranını artırıyoruz."
   ],
   "today_themes": [
-   "GTA 6 Physics Secrets You Missed in the Latest Gameplay",
-   "Can a ₹2,000 Budget Phone Run GTA San Andreas at Max Settings?",
-   "Minecraft Winter Update Hidden Easter Eggs You Didn't Notice",
-   "Top 3 Mobile Gaming Tech Hacks for North Indian Winter Nights",
-   "Guess the Game: Mobile & PC Winter Edition Quiz"
+   "GTA 6 Gameplay Physics Secrets You Missed in New Footage 🎮❄️",
+   "Can Flagship Phones Handle Extreme Mobile Gaming Without Melting? 🔥📱",
+   "Minecraft Winter Update Hidden Easter Eggs You Didn't Notice ❄️",
+   "Top 3 Smartphone Tech Hacks Every Mobile Gamer Needs in Winter 🧊",
+   "GTA San Andreas Secret Details That Still Shock Players Today 🤫"
   ],
   "evergreen_topics": [
    "Grand Theft Auto VI",
    "Minecraft",
    "Grand Theft Auto: San Andreas",
-   "Free Fire",
-   "Mobile gaming",
+   "Mobile game",
    "Smartphone"
   ],
   "focus": [
    "GTA",
    "Minecraft",
    "Mobile Gaming Tech",
-   "Winter Gaming Trends"
+   "Smartphone Comparisons"
   ],
   "avoid": [
    "Plain product deals and price tags",
-   "Low-performing generic emojis without strong visual hooks"
+   "Low-performing generic emoji quizzes without strong visual hooks"
   ],
   "prefer_formats": [
    "didyouknow",
    "3things",
-   "quiz-emoji"
+   "versus"
   ],
   "hook_tips": [
-   "İlk 2 saniyede 'Bu oyunda bunu biliyor muydunuz?' veya 'Bu ucuz telefon GTA açar mı?' tarzı şoke edici bir soru veya meydan okuma ile başla."
+   "İlk 2 saniyede doğrudan ekrandaki şaşırtıcı bir oyun detayını veya telefon özelliğini gösterin.",
+   "Kış temasını ve yerel mobil oyuncuların günlük alışkanlıklarını kancaya entegre edin."
   ],
   "title_tips": [
-   "Başlıklarda kış emojileri (❄️, 🎮) ve 'Secret', 'Ráz', 'Hax' gibi merak uyandıran Hinglish/İngilizce kelimeler kullan."
+   "Başlıklarda merak uyandıran emoji kombinasyonları (❄️, 🤯, 🎮) kullanın.",
+   "Aşırı iddialı veya gizli kalmış detayları vurgulayan Hinglish ifadeler tercih edin."
   ],
-  "date": "2026-12-07T11:46"
+  "date": "2026-12-08T02:12"
  },
  "videos": [
   {
@@ -54,8 +55,8 @@
    "score": 4,
    "kind": "evergreen",
    "date": "2026-12-06 18:31",
-   "views": 38,
-   "checked": "2026-12-07 11:46"
+   "views": 39,
+   "checked": "2026-12-08 02:12"
   },
   {
    "id": "v-Ut2k9ReoE",
@@ -66,8 +67,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-06 18:37",
-   "views": 7,
-   "checked": "2026-12-07 11:46"
+   "views": 12,
+   "checked": "2026-12-08 02:12"
   },
   {
    "id": "zJMngrv6xyU",
@@ -78,8 +79,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 18:39",
-   "views": 35,
-   "checked": "2026-12-07 11:46"
+   "views": 36,
+   "checked": "2026-12-08 02:12"
   },
   {
    "id": "eVbtUyjmxn8",
@@ -91,7 +92,7 @@
    "kind": "quiz",
    "date": "2026-12-07 02:40",
    "views": 0,
-   "checked": "2026-12-07 11:46"
+   "checked": "2026-12-08 02:12"
   },
   {
    "id": "WZIoSkOVe9I",
@@ -102,7 +103,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-07 11:47",
-   "views": 0
+   "views": 39,
+   "checked": "2026-12-08 02:12"
   },
   {
    "id": "U5R4r2hh9O0",
@@ -113,6 +115,18 @@
    "score": 4,
    "kind": "news",
    "date": "2026-12-07 11:54",
+   "views": 7,
+   "checked": "2026-12-08 02:12"
+  },
+  {
+   "id": "q4pHPeC7TZo",
+   "title": "Guess The Game Emojis Challenge! Only 1% Get 5/5 🤯 #shorts #gaming",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-08 02:13",
    "views": 0
   }
  ],
@@ -181,6 +195,21 @@
    "t": "2026-12-07 11:54",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: GTA 6 का ऐसा क्रेज! 🎮❄️ #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-08 02:12",
+   "role": "Veri Analisti",
+   "text": "6 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-08 02:12",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Düşük izlenen genel emoji quiz formatına ara verip, kitlemizin kanıtlanmış favorisi olan GTA ve Minecraft sırlarına odaklanıyoruz.; Mobil öncelikli kitlemizin ilgisini çekmek için akıllı telefon pil/donanım kıyaslamalarını oyun kültürüyle birleştiriyoruz.; Başlıklarda kış"
+  },
+  {
+   "t": "2026-12-08 02:13",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Guess The Game Emojis Challenge! Only 1% Get 5/5 🤯 #shorts #gaming"
   }
  ],
  "reviews": [
@@ -200,6 +229,15 @@
     "Fiyat/indirim (deal) odaklı videoları tamamen kesiyoruz; kitlemiz saf oyun sırları ve mobil donanım performansına odaklanıyor.",
     "GTA 6 oynanış fizik bilgileri ve bütçe dostu telefonların ağır oyunları çalıştırma kapasitesi (didyouknow ve 3things formatında) önceliklendirilecek.",
     "Başlıklarda ve görsellerde kış teması (❄️) ile birlikte yüksek etkileşimli mobil cihaz kıyaslamalarını harmanlayacağız."
+   ]
+  },
+  {
+   "date": "2026-12-08T02:12",
+   "summary": "Son yayınlanan Minecraft ve GTA içeriklerimiz 39 izlenme ile kanal ortalamasının üzerine çıkarak kitlemizin bu serilere olan ilgisini kanıtladı; emoji quizleri ise düşük performans gösterdi. Küresel trendlerde GTA 6 oynanış videoları ve akıllı telefon kamera/pil karşılaştırmaları milyonlar izlenirken, saf indirim/fiyat videoları kitlemizde karşılık bulmuyor. Bu doğrultuda quiz formatını azaltıp, yüksek izlenen GTA ve mobil teknoloji odaklı didyouknow ve 3things formatlarına ağırlık vereceğiz.",
+   "decisions": [
+    "Düşük izlenen genel emoji quiz formatına ara verip, kitlemizin kanıtlanmış favorisi olan GTA ve Minecraft sırlarına odaklanıyoruz.",
+    "Mobil öncelikli kitlemizin ilgisini çekmek için akıllı telefon pil/donanım kıyaslamalarını oyun kültürüyle birleştiriyoruz.",
+    "Başlıklarda kış temasını (❄️) ve sansasyonel mobil teknoloji merakını (iPhone/Samsung vs) kullanarak tıklama oranını artırıyoruz."
    ]
   }
  ]
