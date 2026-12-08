@@ -37,14 +37,14 @@
    "3things"
   ],
   "hook_tips": [
-   "İlk 2 saniyede ekranda şoke edici bir rakam veya görsel çelişki göster",
-   "Türk oyuncuların yakından tanıdığı nostaljik veya güncel bir detayla başla"
+   "İlk 2 saniyede izleyicinin bildiği bir detayı sorgulayın veya şaşırtıcı bir soru sînin.",
+   "Türk oyuncuların nostaljik hislerine veya güncel ekonomik durumuna (Milli Piyango, telefon fiyatları) doğrudan atıfta bulunun."
   ],
   "title_tips": [
-   "Merak uyandıran ve soru sormayan, doğrudan iddialı cümleler kur",
-   "Türkçe hashtag'leri ve popüler terimleri başlığın sonuna ekle"
+   "Başlıklarda emoji kullanarak dikkat çekin ve yerel kitleye hitap eden hashtag'ler (#shorts, #gaming) ekleyin.",
+   "Merak uyandıran, 'Bunu biliyor muydun?' tarzı net ifadeler kullanın."
   ],
-  "date": "2026-12-08T11:30"
+  "date": "2026-12-08T23:57"
  },
  "videos": [
   {
@@ -56,8 +56,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-06 18:13",
-   "views": 941,
-   "checked": "2026-12-08 11:30"
+   "views": 977,
+   "checked": "2026-12-08 23:57"
   },
   {
    "id": "zAxaRhw00go",
@@ -68,8 +68,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-06 18:22",
-   "views": 110,
-   "checked": "2026-12-08 11:30"
+   "views": 111,
+   "checked": "2026-12-08 23:57"
   },
   {
    "id": "SuSbe7j93W8",
@@ -80,8 +80,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 18:24",
-   "views": 1059,
-   "checked": "2026-12-08 11:30"
+   "views": 1067,
+   "checked": "2026-12-08 23:57"
   },
   {
    "id": "IAZjnHIBrEw",
@@ -93,7 +93,7 @@
    "kind": "quiz",
    "date": "2026-12-07 02:39",
    "views": 3,
-   "checked": "2026-12-08 11:30"
+   "checked": "2026-12-08 23:57"
   },
   {
    "id": "xp3l7F2TrPg",
@@ -104,8 +104,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-07 11:46",
-   "views": 922,
-   "checked": "2026-12-08 11:30"
+   "views": 915,
+   "checked": "2026-12-08 23:57"
   },
   {
    "id": "Cob01ODCAoM",
@@ -116,8 +116,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-08 02:11",
-   "views": 271,
-   "checked": "2026-12-08 11:30"
+   "views": 357,
+   "checked": "2026-12-08 23:57"
   },
   {
    "id": "OIF3oxbSxBs",
@@ -128,7 +128,8 @@
    "score": 4,
    "kind": "news",
    "date": "2026-12-08 11:37",
-   "views": 0
+   "views": 3,
+   "checked": "2026-12-08 23:57"
   }
  ],
  "log": [
@@ -236,6 +237,16 @@
    "t": "2026-12-08 11:37",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Taksidini Ödemeyen Telefonlar Kapanacak 📱 #apple #iphone #shorts"
+  },
+  {
+   "t": "2026-12-08 23:57",
+   "role": "Veri Analisti",
+   "text": "7 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-08 23:57",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Gece paylaşımları tamamen durdurulacak, sadece akşam prime-time saatlerinde yayın yapılacak.; Yılbaşı yaklaşırken Milli Piyango büyük ikramiyesi ile alınabilecek efsanevi oyun sistemleri kurgulanacak.; Globalde trend olan telefon kamera stabilizasyonu ve dayanıklılık test"
   }
  ],
  "reviews": [
@@ -270,6 +281,16 @@
   },
   {
    "date": "2026-12-08T11:30",
+   "summary": "PlayStation sırları ve GTA 6 içeriklerimiz 1000 izlenmeyi aşarak en yüksek etkileşimi sağlarken, gece saatlerinde atılan test videoları düşük izlenmede kaldı. Bu durum, Türk oyuncuların prime-time saatlerinde interaktif didyouknow ve versus formatlarına yoğun ilgi gösterdiğini, kuru fiyat veya gece paylaşımlarının ise başarısız olduğunu net bir şekilde kanıtlıyor.",
+   "decisions": [
+    "Gece paylaşımları tamamen durdurulacak, sadece akşam prime-time saatlerinde yayın yapılacak.",
+    "Yılbaşı yaklaşırken Milli Piyango büyük ikramiyesi ile alınabilecek efsanevi oyun sistemleri kurgulanacak.",
+    "Globalde trend olan telefon kamera stabilizasyonu ve dayanıklılık testleri, PUBG Mobile ve mobil oyuncular için uyarlanacak.",
+    "GTA 6 fizik detayları ve gerçek hayat karşılaştırmaları didyouknow formatıyla işlenecek."
+   ]
+  },
+  {
+   "date": "2026-12-08T23:57",
    "summary": "PlayStation sırları ve GTA 6 içeriklerimiz 1000 izlenmeyi aşarak en yüksek etkileşimi sağlarken, gece saatlerinde atılan test videoları düşük izlenmede kaldı. Bu durum, Türk oyuncuların prime-time saatlerinde interaktif didyouknow ve versus formatlarına yoğun ilgi gösterdiğini, kuru fiyat veya gece paylaşımlarının ise başarısız olduğunu net bir şekilde kanıtlıyor.",
    "decisions": [
     "Gece paylaşımları tamamen durdurulacak, sadece akşam prime-time saatlerinde yayın yapılacak.",
