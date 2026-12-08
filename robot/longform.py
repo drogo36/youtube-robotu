@@ -317,8 +317,17 @@ Rules (retention + honesty):
 Reply ONLY with JSON:
 {{"title": "...", "thumbnail_text": "...", "description": "...", "tags": ["..."],
  "chapters": [{{"heading": "...", "script": "...", "queries": ["...", "...", "..."]}}]}}"""
-    data = writer._json(writer.ask_claude(prompt, 7000, writer.SYSTEM))
-    chapters = [c for c in data.get("chapters", []) if str(c.get("script", "")).strip()]
+    data, chapters = {}, []
+    for attempt in range(4):     # hafif model bazen bozuk JSON veriyor: yeniden iste
+        try:
+            data = writer._json(writer.ask_claude(prompt + ("\nIMPORTANT: output must be strictly valid JSON "
+                                                             "(double quotes, no trailing commas, no comments)."
+                                                             if attempt else ""), 7000, writer.SYSTEM))
+            chapters = [c for c in data.get("chapters", []) if str(c.get("script", "")).strip()]
+            if len(chapters) >= 5:
+                break
+        except Exception as e:
+            log.warning(f"Konu senaryosu okunamadı (deneme {attempt + 1}/4): {e}")
     if len(chapters) < 5:
         raise ValueError("Konu videosu senaryosu çok kısa geldi")
     for i, ch in enumerate(chapters):
