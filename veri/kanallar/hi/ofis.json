@@ -1,50 +1,51 @@
 {
  "strategy": {
-  "summary_tr": "Minecraft ve GTA içeriklerimiz 39-40 izlenme ile kanal ortalamamızın üzerine çıkarak kitlemizin bu serilere olan ilgisini kanıtladı; genel emoji quizleri ise düşük performans gösterdi. Küresel ve yerel trendlerde GTA 6 oynanış videoları ile akıllı telefon kamera/pil karşılaştırmaları milyonlar izlenirken, saf indirim/fiyat videoları kitlemizde karşılık bulmuyor. Bu doğrultuda quiz formatlarına ara verip, yüksek izlenen GTA ve mobil teknoloji odaklı didyouknow ve 3things formatlarına ağırlık vereceğiz.",
+  "summary_tr": "En iyi performans gösteren videolarımız GTA (82 izlenme ile GTA 6 vs iPhone) ve Minecraft (39-40 izlenme) odaklı içerikler oldu; genel emoji quizleri ise düşük kaldı. Küresel trendlerde GTA 6 oynanış videoları ve akıllı telefon pil/donanım kıyaslamaları milyonlar izlenirken, saf fiyat/indirim odaklı içerikler kitlemizden ilgi görmüyor. Bu doğrultuda quiz ve deal formatlarını bırakıp, kitlemizin kanıtlanmış favorisi olan GTA ve amiral gemisi telefon kıyaslamalarına odaklanacağız.",
   "decisions_tr": [
-   "Düşük izlenen genel emoji quiz formatlarına ara verip, kitlemizin kanıtlanmış favorisi olan GTA ve mobil teknoloji sırlarına odaklanıyoruz.",
-   "Mobil öncelikli Hindistan kitlesinin ilgisini çekmek için akıllı telefon pil/donanım kıyaslamalarını ve popüler mobil oyun dinamiklerini birleştiriyoruz.",
-   "Başlıklarda kış temasını (❄️) ve sansasyonel mobil teknoloji merakını (iPhone/Samsung vs) kullanarak tıklama oranını artırıyoruz."
+   "Düşük izlenen genel quiz formatlarını tamamen bırakıp, en çok etkileşim alan GTA ve akıllı telefon kıyaslama dinamiklerine odaklanıyoruz.",
+   "Hindistan mobil pazarının devasa ilgisini çekmek için GTA 6 beklentisi ile yeni nesil akıllı telefon donanım karşılaştırmalarını (örneğin iPhone vs Samsung) birleştiriyoruz.",
+   "Başlıklarda ve kancalarda kış temasını (❄️) ve yüksek merak uyandıran 'Only 1%' veya 'Secret' unsurlarını kullanarak izlenme süresini artırıyoruz."
   ],
   "today_themes": [
-   "GTA 6 Physics Secrets From New Gameplay Footage You Missed 🎮❄️",
-   "Can Flagship Phones Handle Extreme Mobile Gaming Without Melting? 🔥📱",
-   "Minecraft Winter Update Hidden Easter Eggs You Didn't Notice ❄️",
-   "Top 3 Smartphone Tech Hacks Every Mobile Gamer Needs in Winter 🧊",
-   "GTA San Andreas Secret Details That Still Shock Players Today 🤫"
+   "GTA 6 Without Breaking Any Laws Challenge: What It Means For Physics 🎮🔥",
+   "iPhone Amiral Gemisi vs Samsung Ultra: Which Phone Has The Best Battery & Stabilization? 🔋",
+   "GTA San Andreas Hidden Details Players Still Miss In Winter ❄️🤫",
+   "Can New Flagship Smartphones Handle Heavy Gaming Without Heating? 📱❄️",
+   "Top 3 Mobile Gaming Tech Secrets Every Phone Gamer Needs Right Now 🧊"
   ],
   "evergreen_topics": [
    "Grand Theft Auto VI",
-   "Minecraft",
    "Grand Theft Auto: San Andreas",
    "Mobile game",
-   "Smartphone"
+   "Smartphone",
+   "Minecraft"
   ],
   "focus": [
-   "GTA",
-   "Minecraft",
+   "GTA 6",
+   "GTA San Andreas",
+   "Smartphone Battery & Camera Stabilization",
    "Mobile Gaming Tech",
-   "Smartphone Comparisons"
+   "Minecraft"
   ],
   "avoid": [
-   "Plain deal and price drop videos",
-   "Generic low-effort emoji quizzes",
-   "Non-gaming general news without context"
+   "Generic emoji quizzes",
+   "Pure deal or price discount videos",
+   "Low-effort duplicate trivia"
   ],
   "prefer_formats": [
    "didyouknow",
-   "3things",
-   "versus"
+   "versus",
+   "3things"
   ],
   "hook_tips": [
-   "Start immediately with a shocking visual or gameplay detail within the first 2 seconds.",
-   "Use familiar local mobile gaming contexts (BGMI/Free Fire performance) to hook Indian viewers instantly."
+   "İlk 2 saniyede doğrudan GTA 6 oynanış görüntüsü veya akıllı telefon karşılaştırma ekranı gösterin.",
+   "İzleyicinin bildiği ezberleri bozan 'Bunu kimse fark etmedi' tarzı iddialı cümleler kullanın."
   ],
   "title_tips": [
-   "Include high-performing franchise keywords (GTA 6, iPhone, Minecraft) right at the beginning.",
-   "Use relevant seasonal and trending emojis (❄️, 🎮, 🔥) to boost CTR on mobile feeds."
+   "Başlıklarda popüler mobil cihazları (iPhone, Samsung) ve GTA markasını kış emojileriyle (❄️, 🔥) birleştirin.",
+   "Merak uyandıran ve tıklama oranını artıran 'Secret' veya 'Without Breaking Any Laws' gibi popüler arama terimlerini kullanın."
   ],
-  "date": "2026-12-08T11:38"
+  "date": "2026-12-08T23:58"
  },
  "videos": [
   {
@@ -57,7 +58,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:31",
    "views": 39,
-   "checked": "2026-12-08 11:37"
+   "checked": "2026-12-08 23:58"
   },
   {
    "id": "v-Ut2k9ReoE",
@@ -69,7 +70,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:37",
    "views": 12,
-   "checked": "2026-12-08 11:37"
+   "checked": "2026-12-08 23:58"
   },
   {
    "id": "zJMngrv6xyU",
@@ -80,8 +81,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 18:39",
-   "views": 36,
-   "checked": "2026-12-08 11:38"
+   "views": 37,
+   "checked": "2026-12-08 23:58"
   },
   {
    "id": "eVbtUyjmxn8",
@@ -93,7 +94,7 @@
    "kind": "quiz",
    "date": "2026-12-07 02:40",
    "views": 0,
-   "checked": "2026-12-08 11:38"
+   "checked": "2026-12-08 23:58"
   },
   {
    "id": "WZIoSkOVe9I",
@@ -105,7 +106,7 @@
    "kind": "quiz",
    "date": "2026-12-07 11:47",
    "views": 39,
-   "checked": "2026-12-08 11:38"
+   "checked": "2026-12-08 23:58"
   },
   {
    "id": "U5R4r2hh9O0",
@@ -117,7 +118,7 @@
    "kind": "news",
    "date": "2026-12-07 11:54",
    "views": 7,
-   "checked": "2026-12-08 11:38"
+   "checked": "2026-12-08 23:58"
   },
   {
    "id": "q4pHPeC7TZo",
@@ -128,8 +129,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-08 02:13",
-   "views": 40,
-   "checked": "2026-12-08 11:38"
+   "views": 50,
+   "checked": "2026-12-08 23:58"
   },
   {
    "id": "eewn8Li4av0",
@@ -140,7 +141,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-08 11:39",
-   "views": 0
+   "views": 82,
+   "checked": "2026-12-08 23:58"
   },
   {
    "id": "cJ1sg_yZknc",
@@ -151,6 +153,29 @@
    "score": 6,
    "kind": "evergreen",
    "date": "2026-12-08 11:44",
+   "views": 3,
+   "checked": "2026-12-08 23:58"
+  },
+  {
+   "id": "_y_rpBLU33A",
+   "title": "बिना कानून तोड़े खेलें GTA 6? 🎮🔥 #shorts #GTA6",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-09 00:04",
+   "views": 0
+  },
+  {
+   "id": "VshIE_BtVzU",
+   "title": "पबजी के अनसुने और हैरान करने वाले रहस्य",
+   "format": "didyouknow",
+   "topic": "PUBG: Battlegrounds",
+   "deal": true,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-09 00:10",
    "views": 0
   }
  ],
@@ -259,6 +284,36 @@
    "t": "2026-12-08 11:44",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Smartphone Facts You Never Knew 📱 #tech #shorts"
+  },
+  {
+   "t": "2026-12-08 23:58",
+   "role": "Veri Analisti",
+   "text": "9 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-08 23:58",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Düşük izlenen genel quiz formatlarını tamamen bırakıp, en çok etkileşim alan GTA ve akıllı telefon kıyaslama dinamiklerine odaklanıyoruz.; Hindistan mobil pazarının devasa ilgisini çekmek için GTA 6 beklentisi ile yeni nesil akıllı telefon donanım karşılaştırmalarını (örn"
+  },
+  {
+   "t": "2026-12-09 00:04",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: बिना कानून तोड़े खेलें GTA 6? 🎮🔥 #shorts #GTA6"
+  },
+  {
+   "t": "2026-12-09 00:05",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Language constraint violation: The title contains English characters and hashtags ('❄️ #pubg #gaming #shorts'), making the title not written entirely in Hindi.; Factual inaccuracy/safety issue: The script states PUBG's first milestone was 2 million concurrent"
+  },
+  {
+   "t": "2026-12-09 00:05",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: पबजी के अनसुने और हैरान करने वाले रहस्य"
+  },
+  {
+   "t": "2026-12-09 00:10",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: पबजी के अनसुने और हैरान करने वाले रहस्य"
   }
  ],
  "reviews": [
@@ -296,6 +351,15 @@
     "Düşük izlenen genel emoji quiz formatlarına ara verip, kitlemizin kanıtlanmış favorisi olan GTA ve mobil teknoloji sırlarına odaklanıyoruz.",
     "Mobil öncelikli Hindistan kitlesinin ilgisini çekmek için akıllı telefon pil/donanım kıyaslamalarını ve popüler mobil oyun dinamiklerini birleştiriyoruz.",
     "Başlıklarda kış temasını (❄️) ve sansasyonel mobil teknoloji merakını (iPhone/Samsung vs) kullanarak tıklama oranını artırıyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-08T23:58",
+   "summary": "En iyi performans gösteren videolarımız GTA (82 izlenme ile GTA 6 vs iPhone) ve Minecraft (39-40 izlenme) odaklı içerikler oldu; genel emoji quizleri ise düşük kaldı. Küresel trendlerde GTA 6 oynanış videoları ve akıllı telefon pil/donanım kıyaslamaları milyonlar izlenirken, saf fiyat/indirim odaklı içerikler kitlemizden ilgi görmüyor. Bu doğrultuda quiz ve deal formatlarını bırakıp, kitlemizin kanıtlanmış favorisi olan GTA ve amiral gemisi telefon kıyaslamalarına odaklanacağız.",
+   "decisions": [
+    "Düşük izlenen genel quiz formatlarını tamamen bırakıp, en çok etkileşim alan GTA ve akıllı telefon kıyaslama dinamiklerine odaklanıyoruz.",
+    "Hindistan mobil pazarının devasa ilgisini çekmek için GTA 6 beklentisi ile yeni nesil akıllı telefon donanım karşılaştırmalarını (örneğin iPhone vs Samsung) birleştiriyoruz.",
+    "Başlıklarda ve kancalarda kış temasını (❄️) ve yüksek merak uyandıran 'Only 1%' veya 'Secret' unsurlarını kullanarak izlenme süresini artırıyoruz."
    ]
   }
  ]
