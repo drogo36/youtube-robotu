@@ -290,3 +290,139 @@ def make_weekly(upload=True, task=""):
         return final
     finally:
         shutil.rmtree(work, ignore_errors=True)
+
+
+# ------------------------------------------------------------------ konu videosu (ör. para kazanmak)
+def write_topic(topic):
+    lang = writer.LANG_NAME.get(config.LANGUAGE, "English")
+    words = int(config.LONG_MINUTES * 150)
+    prompt = f"""Write a YouTube long-form video (about {config.LONG_MINUTES} minutes, ~{words} words of narration) in {lang},
+for this audience: {config.COUNTRY_PROFILE}
+TOPIC (the owner's assignment, may be written in Turkish): {topic}
+
+Rules (retention + honesty):
+- Cold open (~50 words): a strong hook and a promise of what they will learn; tease the most useful method for the end.
+- 8 to 9 chapters of ~140-170 words. Each chapter = one concrete, legal, realistic method or lesson, with: what it is,
+  first steps for a beginner, realistic expectations, and one common mistake. Order them so the best one comes last.
+- One chapter must warn about scams (get-rich-quick, "double your money", pyramid/MLM, fake jobs that ask for fees).
+- HONESTY: never promise or guarantee income, never invent statistics, earnings figures or platform rules; no investing,
+  crypto, betting or gambling advice; only mention world-famous, well-known platforms (or none). Say plainly that
+  results take time and effort.
+- Last chapter (~70 words): recap, ask viewers to comment which method they will try first, and subscribe.
+- For each chapter give 3 ENGLISH stock-footage search terms with motion (people working on laptops, city, money
+  counting hands, etc.; no brand names).
+- title in {lang}: max 65 characters, curiosity + benefit, honest, 1 emoji. thumbnail_text in {lang}: 2-4 HUGE words.
+- description in {lang}: 3 sentences + the line "This video is educational, not financial advice." translated.
+- tags: 15 search tags in {lang} and English.
+Reply ONLY with JSON:
+{{"title": "...", "thumbnail_text": "...", "description": "...", "tags": ["..."],
+ "chapters": [{{"heading": "...", "script": "...", "queries": ["...", "...", "..."]}}]}}"""
+    data = writer._json(writer.ask_claude(prompt, 7000, writer.SYSTEM))
+    chapters = [c for c in data.get("chapters", []) if str(c.get("script", "")).strip()]
+    if len(chapters) < 5:
+        raise ValueError("Konu videosu senaryosu çok kısa geldi")
+    for i, ch in enumerate(chapters):
+        target = 50 if i == 0 else (70 if i == len(chapters) - 1 else 150)
+        if len(ch["script"].split()) >= target * 0.8:
+            continue
+        try:
+            more = writer.ask_claude(
+                f"Rewrite this YouTube narration chapter titled \"{ch['heading']}\" in {lang} to about {target} words. "
+                f"Add practical beginner steps and realistic expectations; never add income figures, statistics or "
+                f"guarantees. Short, energetic sentences. Reply with the narration text only.\n\n{ch['script']}",
+                1500, writer.SYSTEM).strip().strip('"')
+            if len(more.split()) > len(ch["script"].split()):
+                ch["script"] = more
+        except Exception as e:
+            log.warning(f"Bölüm genişletilemedi: {e}")
+    data["chapters"] = chapters
+    return data
+
+
+def _emoji(ch, size):
+    from PIL import ImageFont
+    f = ImageFont.truetype("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf", 109)
+    im = Image.new("RGBA", (140, 130), (0, 0, 0, 0))
+    ImageDraw.Draw(im).text((0, 0), ch, font=f, embedded_color=True)
+    im = im.crop(im.getbbox() or (0, 0, 140, 130))
+    return im.resize((size, int(size * im.height / im.width)), Image.LANCZOS)
+
+
+def money_thumbnail(text, frame_src, path):
+    """Göze çarpan kapak: canlı zemin, dev emoji, sarı-beyaz kalın yazı, kırmızı ok."""
+    from PIL import ImageEnhance
+    try:
+        _ff(["-ss", "8", "-i", frame_src, "-frames:v", "1", path.with_suffix(".frame.jpg")])
+        bg = Image.open(path.with_suffix(".frame.jpg")).convert("RGB").resize((1280, 720))
+        bg = ImageEnhance.Brightness(ImageEnhance.Color(bg).enhance(1.5)).enhance(0.55).filter(ImageFilter.GaussianBlur(3))
+    except Exception:
+        bg = Image.new("RGB", (1280, 720), (20, 90, 40))
+    glow = Image.new("RGBA", (1280, 720), (0, 0, 0, 0))
+    gd = ImageDraw.Draw(glow)
+    gd.ellipse((760, 60, 1300, 600), fill=(0, 255, 120, 90))
+    bg.paste(glow.filter(ImageFilter.GaussianBlur(60)), (0, 0), glow.filter(ImageFilter.GaussianBlur(60)))
+    try:
+        e = _emoji("🤑", 430)
+        bg.paste(e, (800, 120), e)
+    except Exception as ex:
+        log.warning(f"Kapak emojisi eklenemedi: {ex}")
+    d = ImageDraw.Draw(bg)
+    words = text.upper().split()
+    for size in (124, 110, 96, 84, 74):
+        f = visuals.font(size)
+        lines, cur = [], ""
+        for w in words:
+            t = (cur + " " + w).strip()
+            if f.getlength(t) <= 700:
+                cur = t
+            else:
+                lines.append(cur)
+                cur = w
+        lines.append(cur)
+        lines = [l for l in lines if l]
+        if len(lines) <= 3 and all(f.getlength(l) <= 740 for l in lines):
+            break
+    lines = lines[:4]
+    step = size + 20
+    y = 360 - len(lines) * step // 2
+    for k, ln in enumerate(lines):
+        d.text((50, y), ln, font=f, fill=(255, 230, 0) if k % 2 == 0 else (255, 255, 255),
+               stroke_width=12, stroke_fill=(0, 0, 0))
+        y += step
+    bg.save(path, quality=93)
+    return path
+
+
+def make_topic(topic, upload=True):
+    data = write_topic(topic)
+    log.info(f"Konu videosu: {data['title']} ({len(data['chapters'])} bölüm)")
+    stamp = datetime.now().strftime("%Y%m%d_%H%M")
+    work = config.WORK / f"konu_{stamp}"
+    work.mkdir(parents=True, exist_ok=True)
+    try:
+        parts, t, chapters_desc = [], 0.0, []
+        for i, ch in enumerate(data["chapters"]):
+            out, dur = _render_chapter(i, ch, work)
+            parts.append(out)
+            chapters_desc.append(f"{_ts(t)} {ch['heading']}")
+            t += dur
+            log.info(f"Bölüm {i + 1}/{len(data['chapters'])} hazır ({dur:.0f} sn)")
+        lst = work / "liste.txt"
+        lst.write_text("".join(f"file '{p.name}'\n" for p in parts), encoding="utf-8")
+        final = config.OUTPUT / f"{stamp}_konu.mp4"
+        _ff(["-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", "-movflags", "+faststart", final])
+        chapters_desc[0] = "00:00 " + chapters_desc[0].split(" ", 1)[1]
+        desc = data["description"].strip() + "\n\n" + "\n".join(chapters_desc)
+        thumb = money_thumbnail(data.get("thumbnail_text") or data["title"], parts[min(2, len(parts) - 1)],
+                                work / "kapak.jpg")
+        shutil.copy(thumb, config.OUTPUT / f"{stamp}_kapak.jpg")
+        vid = None
+        if upload:
+            from . import youtube
+            vid = youtube.upload(final, data["title"][:100], desc, data.get("tags", []))
+            youtube.set_thumbnail(vid, thumb)
+        db.add_video("konu", "", data["title"], final, vid, "yuklendi" if vid else "uretildi")
+        log.info(f"Konu videosu tamam: {t / 60:.1f} dk")
+        return final
+    finally:
+        shutil.rmtree(work, ignore_errors=True)

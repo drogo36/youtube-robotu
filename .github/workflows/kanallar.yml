@@ -12,6 +12,10 @@ on:
         type: choice
         options: [hepsi, es, pt, id, tr, hi]
         default: hepsi
+      konu:
+        description: "Doluysa Short yerine bu konuda uzun video yapılır (ör. para kazanmak)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -121,9 +125,11 @@ jobs:
 
       - name: Video üret ve yükle
         if: steps.sira.outputs.go == '1'
-        run: python main.py bulut
+        run: |
+          if [ -n "$TOPIC" ]; then python main.py konu; else python main.py bulut; fi
         env:
           FORCE: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+          TOPIC: ${{ inputs.konu }}
 
       - name: Hafızayı kaydet
         if: always() && steps.sira.outputs.go == '1'

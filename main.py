@@ -128,6 +128,13 @@ def main():
         print(f"\n🎬 Uzun video: {out}" if out else "\nUzun video üretilmedi (loglara bak).")
         if not out:
             sys.exit(1)
+    elif cmd == "konu":
+        # Sahibin verdiği konuda uzun video (ör. para kazanmak), kanalın kendi dilinde ve göze çarpan kapakla
+        from robot import longform
+        out = longform.make_topic(os.environ.get("TOPIC", "").strip() or "How to make money online, honestly")
+        print(f"\n🎬 Konu videosu: {out}" if out else "\nKonu videosu üretilmedi.")
+        if not out:
+            sys.exit(1)
     elif cmd == "bulut":
         # GitHub Actions her tetiklendiğinde 1 video üretip yükler (günlük sınırı aşmadan)
         from robot import office, pipeline

@@ -23,8 +23,12 @@ on:
       mode:
         description: "kisa = Shorts, uzun = haftalık uzun video, bilgi = 'bunu bilmiyordun' Short'u"
         type: choice
-        options: [kisa, uzun, bilgi, oyun, sirala]
+        options: [kisa, uzun, bilgi, oyun, sirala, konu]
         default: kisa
+      konu:
+        description: "mode=konu ise uzun videonun konusu (ör. para kazanmak)"
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -72,13 +76,16 @@ jobs:
 
       - name: Video üret ve yükle
         run: |
-          if [ "${{ github.event.schedule }}" = "0 12 * * 0" ] || [ "${{ inputs.mode }}" = "uzun" ] || echo "$TASK" | grep -qi "uzun"; then
+          if [ "${{ inputs.mode }}" = "konu" ]; then
+            python main.py konu
+          elif [ "${{ github.event.schedule }}" = "0 12 * * 0" ] || [ "${{ inputs.mode }}" = "uzun" ] || echo "$TASK" | grep -qi "uzun"; then
             python main.py uzun
           else
             python main.py bulut
           fi
         env:
           FORCE: ${{ (github.event_name == 'workflow_dispatch' || github.event_name == 'issues') && '1' || '0' }}
+          TOPIC: ${{ inputs.konu }}
           TASK: ${{ github.event.issue.body || github.event.issue.title }}
           EVERGREEN_SHARE: ${{ inputs.mode == 'bilgi' && '1' || '' }}
           QUIZ_SHARE: ${{ inputs.mode == 'oyun' && '1' || (inputs.mode == 'bilgi' && '0' || '') }}
