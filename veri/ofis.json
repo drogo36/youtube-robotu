@@ -1,32 +1,32 @@
 {
  "strategy": {
-  "summary_tr": "Verilerimiz, 'didyouknow' ve 'quiz-emoji' formatlarındaki bilim, tarih, hayvanlar alemi ve kış/tatil temalı içeriklerin yüksek performans gösterdiğini kanıtlıyor. Saf duyuru, ürün fiyatı veya affiliate içeren içerikler düşük performans gösterdiği için tamamen terk edilmiş, tüm güç organik viral bilgilere ve etkileşimli testlere yönlendirilmiştir.",
+  "summary_tr": "Verilerimiz, 'didyouknow' formatındaki bilim, tarih ve doğa temalı içeriklerin (özellikle okyanuslar, hayvanlar ve insan psikolojisi üzerine) en yüksek istikrarlı izlenmeyi getirdiğini kanıtlıyor. Saf fiyat veya ürün duyuruları tamamen çökerken, kış/tatil temalı interaktif içerikler ve şaşırtıcı bilim gerçekleri kanalın ana motoru haline gelmiştir.",
   "decisions_tr": [
-   "İzlenme rekorları kıran 'didyouknow' ve 'quiz-emoji' formatlarına tam gaz devam edeceğiz.",
-   "Aralık ayı ve kış sezonu momentumunu artırmak için tatil/kış temalı şaşırtıcı gerçeklere öncelik vereceğiz.",
-   "Saf duyuru, ürün fiyatı veya affiliate içeren içerikleri tamamen kesip tüm gücü viral bilgilere vereceğiz."
+   "İzlenme rekorları kıran 'didyouknow' ve etkileşimli '3things' formatlarına ağırlık vereceğiz.",
+   "Aralık ayı ve kış sezonu momentumunu en üst düzeye çıkarmak için kış bilimleri, kar/fırtına fizik kuralları ve tatil gizemlerine odaklanacağız.",
+   "Güncel arama trendlerinden ilham alarak siber güvenlik/teknoloji sınırları ve altın/ekonomi tabanlı şaşırtıcı tarih gerçeklerini entegre edeceğiz."
   ],
   "today_themes": [
-   "The Bizarre Secret History and Science Behind The Grinch & Holiday Weather 🎄 #history #science #shorts",
-   "Washington DC's Craziest Hidden Underground Secrets That Sound Fake 🏛️ #history #secrets #shorts",
-   "The Insane Physics Behind Winter Snowstorms and Thunderstorms That Sound Fake ⚡❄️ #science #weather #shorts",
-   "Liam Neeson's Most Mind-Blowing Movie Set Records That Sound Fake 🎬 #liamneeson #movies #shorts",
+   "The Bizarre Secret History and Science Behind Winter Snowstorms That Sound Fake ❄️ #science #weather #shorts",
+   "Jeff Bezos' First Major Business Venture Secrets Most People Never Knew 💸 #history #business #shorts",
+   "The Insane Cyber Attack History That Changed The Internet Forever 💻 #tech #history #shorts",
+   "Gold's Craziest Hidden Universe Facts That Sound Fake 🟡 #science #gold #shorts",
    "Can You Beat This Ultimate Winter & Holiday Emoji Quiz? ❄️🧠 Only 1% Get 5/5 #shorts #quiz"
   ],
   "evergreen_topics": [
-   "Winter solstice",
-   "Thunderstorm",
-   "Washington, D.C.",
-   "Liam Neeson",
+   "Snowstorm",
+   "Jeff Bezos",
+   "Cyberattack",
+   "Gold",
    "Human brain"
   ],
   "focus": [
-   "Şaşırtıcı bilim, doğa, uzay ve tarih gerçekleri",
-   "Kış, Noel ve Aralık ayı temalı eğlenceli emoji testleri ve viral gerçekler"
+   "Şaşırtıcı bilim, kış doğa olayları, teknoloji tarihi ve insan psikolojisi gerçekleri",
+   "Aralık ayı ve kış sezonu temalı viral bilgi paketleri"
   ],
   "avoid": [
-   "Saf ürün incelemeleri, fiyat odaklı içerikler ve affiliate bağlantıları",
-   "Düşük etkileşimli düz haber formatları"
+   "Saf ürün fiyat duyuruları, affiliate veya reklam kokan içerikler",
+   "Düşük etkileşimli karmaşık oyun haberleri"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -34,12 +34,12 @@
    "breaking"
   ],
   "hook_tips": [
-   "İlk 2 saniyede izleyicinin inanamayacağı ters köşe bir iddia veya soru kullanın."
+   "İlk 2 saniyede izleyicinin bildiği ezberleri bozan şaşırtıcı bir soru veya imkansız bir detayla başlayın."
   ],
   "title_tips": [
-   "Başlıklarda 'That Sound Fake 🤯' gibi merak uyandırıcı ifadeler ve hedef kitleye uygun emojiler kullanın."
+   "Başlıklarda 'That Sound Fake 🤯' veya 'Most People Never Knew' kalıplarını kullanarak merak unsurunu zirvede tutun."
   ],
-  "date": "2026-12-08T03:30"
+  "date": "2026-12-08T11:40"
  },
  "videos": [
   {
@@ -949,11 +949,6 @@
  "log": [
   {
    "t": "2026-12-02 21:36",
-   "role": "Veri Analisti",
-   "text": "39 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-02 21:36",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Saf fiyat ve indirim odaklı videoları tamamen bırakıp, en iyi fırsatları sadece büyük oyun haberleri ve sızıntıların içine organik olarak entegre edeceğiz.; Minecraft, GTA 6 ve Nintendo Switch 2 gibi en yüksek performans gösteren kilit başlıklara ve 'didyouknow' ile 'brea"
   },
@@ -1346,6 +1341,11 @@
    "t": "2026-12-08 09:12",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Winter Science Facts #shorts #science"
+  },
+  {
+   "t": "2026-12-08 11:40",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: İzlenme rekorları kıran 'didyouknow' ve etkileşimli '3things' formatlarına ağırlık vereceğiz.; Aralık ayı ve kış sezonu momentumunu en üst düzeye çıkarmak için kış bilimleri, kar/fırtına fizik kuralları ve tatil gizemlerine odaklanacağız.; Güncel arama trendlerinden ilham"
   }
  ],
  "reviews": [
@@ -1500,6 +1500,15 @@
     "İzlenme rekorları kıran 'didyouknow' ve 'quiz-emoji' formatlarına tam gaz devam edeceğiz.",
     "Aralık ayı ve kış sezonu momentumunu artırmak için tatil/kış temalı şaşırtıcı gerçeklere öncelik vereceğiz.",
     "Saf duyuru, ürün fiyatı veya affiliate içeren içerikleri tamamen kesip tüm gücü viral bilgilere vereceğiz."
+   ]
+  },
+  {
+   "date": "2026-12-08T11:40",
+   "summary": "Verilerimiz, 'didyouknow' formatındaki bilim, tarih ve doğa temalı içeriklerin (özellikle okyanuslar, hayvanlar ve insan psikolojisi üzerine) en yüksek istikrarlı izlenmeyi getirdiğini kanıtlıyor. Saf fiyat veya ürün duyuruları tamamen çökerken, kış/tatil temalı interaktif içerikler ve şaşırtıcı bilim gerçekleri kanalın ana motoru haline gelmiştir.",
+   "decisions": [
+    "İzlenme rekorları kıran 'didyouknow' ve etkileşimli '3things' formatlarına ağırlık vereceğiz.",
+    "Aralık ayı ve kış sezonu momentumunu en üst düzeye çıkarmak için kış bilimleri, kar/fırtına fizik kuralları ve tatil gizemlerine odaklanacağız.",
+    "Güncel arama trendlerinden ilham alarak siber güvenlik/teknoloji sınırları ve altın/ekonomi tabanlı şaşırtıcı tarih gerçeklerini entegre edeceğiz."
    ]
   }
  ]
