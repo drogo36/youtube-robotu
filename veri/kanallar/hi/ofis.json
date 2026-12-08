@@ -1,13 +1,13 @@
 {
  "strategy": {
-  "summary_tr": "Son yayınlanan Minecraft ve GTA içeriklerimiz 39 izlenme ile kanal ortalamasının üzerine çıkarak kitlemizin bu serilere olan ilgisini kanıtladı; emoji quizleri ise düşük performans gösterdi. Küresel trendlerde GTA 6 oynanış videoları ve akıllı telefon kamera/pil karşılaştırmaları milyonlar izlenirken, saf indirim/fiyat videoları kitlemizde karşılık bulmuyor. Bu doğrultuda quiz formatını azaltıp, yüksek izlenen GTA ve mobil teknoloji odaklı didyouknow ve 3things formatlarına ağırlık vereceğiz.",
+  "summary_tr": "Minecraft ve GTA içeriklerimiz 39-40 izlenme ile kanal ortalamamızın üzerine çıkarak kitlemizin bu serilere olan ilgisini kanıtladı; genel emoji quizleri ise düşük performans gösterdi. Küresel ve yerel trendlerde GTA 6 oynanış videoları ile akıllı telefon kamera/pil karşılaştırmaları milyonlar izlenirken, saf indirim/fiyat videoları kitlemizde karşılık bulmuyor. Bu doğrultuda quiz formatlarına ara verip, yüksek izlenen GTA ve mobil teknoloji odaklı didyouknow ve 3things formatlarına ağırlık vereceğiz.",
   "decisions_tr": [
-   "Düşük izlenen genel emoji quiz formatına ara verip, kitlemizin kanıtlanmış favorisi olan GTA ve Minecraft sırlarına odaklanıyoruz.",
-   "Mobil öncelikli kitlemizin ilgisini çekmek için akıllı telefon pil/donanım kıyaslamalarını oyun kültürüyle birleştiriyoruz.",
+   "Düşük izlenen genel emoji quiz formatlarına ara verip, kitlemizin kanıtlanmış favorisi olan GTA ve mobil teknoloji sırlarına odaklanıyoruz.",
+   "Mobil öncelikli Hindistan kitlesinin ilgisini çekmek için akıllı telefon pil/donanım kıyaslamalarını ve popüler mobil oyun dinamiklerini birleştiriyoruz.",
    "Başlıklarda kış temasını (❄️) ve sansasyonel mobil teknoloji merakını (iPhone/Samsung vs) kullanarak tıklama oranını artırıyoruz."
   ],
   "today_themes": [
-   "GTA 6 Gameplay Physics Secrets You Missed in New Footage 🎮❄️",
+   "GTA 6 Physics Secrets From New Gameplay Footage You Missed 🎮❄️",
    "Can Flagship Phones Handle Extreme Mobile Gaming Without Melting? 🔥📱",
    "Minecraft Winter Update Hidden Easter Eggs You Didn't Notice ❄️",
    "Top 3 Smartphone Tech Hacks Every Mobile Gamer Needs in Winter 🧊",
@@ -27,8 +27,9 @@
    "Smartphone Comparisons"
   ],
   "avoid": [
-   "Plain product deals and price tags",
-   "Low-performing generic emoji quizzes without strong visual hooks"
+   "Plain deal and price drop videos",
+   "Generic low-effort emoji quizzes",
+   "Non-gaming general news without context"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -36,14 +37,14 @@
    "versus"
   ],
   "hook_tips": [
-   "İlk 2 saniyede doğrudan ekrandaki şaşırtıcı bir oyun detayını veya telefon özelliğini gösterin.",
-   "Kış temasını ve yerel mobil oyuncuların günlük alışkanlıklarını kancaya entegre edin."
+   "Start immediately with a shocking visual or gameplay detail within the first 2 seconds.",
+   "Use familiar local mobile gaming contexts (BGMI/Free Fire performance) to hook Indian viewers instantly."
   ],
   "title_tips": [
-   "Başlıklarda merak uyandıran emoji kombinasyonları (❄️, 🤯, 🎮) kullanın.",
-   "Aşırı iddialı veya gizli kalmış detayları vurgulayan Hinglish ifadeler tercih edin."
+   "Include high-performing franchise keywords (GTA 6, iPhone, Minecraft) right at the beginning.",
+   "Use relevant seasonal and trending emojis (❄️, 🎮, 🔥) to boost CTR on mobile feeds."
   ],
-  "date": "2026-12-08T02:12"
+  "date": "2026-12-08T11:38"
  },
  "videos": [
   {
@@ -56,7 +57,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:31",
    "views": 39,
-   "checked": "2026-12-08 02:12"
+   "checked": "2026-12-08 11:37"
   },
   {
    "id": "v-Ut2k9ReoE",
@@ -68,7 +69,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:37",
    "views": 12,
-   "checked": "2026-12-08 02:12"
+   "checked": "2026-12-08 11:37"
   },
   {
    "id": "zJMngrv6xyU",
@@ -80,7 +81,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:39",
    "views": 36,
-   "checked": "2026-12-08 02:12"
+   "checked": "2026-12-08 11:38"
   },
   {
    "id": "eVbtUyjmxn8",
@@ -92,7 +93,7 @@
    "kind": "quiz",
    "date": "2026-12-07 02:40",
    "views": 0,
-   "checked": "2026-12-08 02:12"
+   "checked": "2026-12-08 11:38"
   },
   {
    "id": "WZIoSkOVe9I",
@@ -104,7 +105,7 @@
    "kind": "quiz",
    "date": "2026-12-07 11:47",
    "views": 39,
-   "checked": "2026-12-08 02:12"
+   "checked": "2026-12-08 11:38"
   },
   {
    "id": "U5R4r2hh9O0",
@@ -116,7 +117,7 @@
    "kind": "news",
    "date": "2026-12-07 11:54",
    "views": 7,
-   "checked": "2026-12-08 02:12"
+   "checked": "2026-12-08 11:38"
   },
   {
    "id": "q4pHPeC7TZo",
@@ -127,6 +128,29 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-08 02:13",
+   "views": 40,
+   "checked": "2026-12-08 11:38"
+  },
+  {
+   "id": "eewn8Li4av0",
+   "title": "GTA 6 vs iPhone 17! Only 1% Get 5/5 🤯 #shorts #gta6",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-08 11:39",
+   "views": 0
+  },
+  {
+   "id": "cJ1sg_yZknc",
+   "title": "Smartphone Facts You Never Knew 📱 #tech #shorts",
+   "format": "didyouknow",
+   "topic": "Smartphone",
+   "deal": false,
+   "score": 6,
+   "kind": "evergreen",
+   "date": "2026-12-08 11:44",
    "views": 0
   }
  ],
@@ -210,6 +234,31 @@
    "t": "2026-12-08 02:13",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Guess The Game Emojis Challenge! Only 1% Get 5/5 🤯 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-08 11:38",
+   "role": "Veri Analisti",
+   "text": "7 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-08 11:38",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Düşük izlenen genel emoji quiz formatlarına ara verip, kitlemizin kanıtlanmış favorisi olan GTA ve mobil teknoloji sırlarına odaklanıyoruz.; Mobil öncelikli Hindistan kitlesinin ilgisini çekmek için akıllı telefon pil/donanım kıyaslamalarını ve popüler mobil oyun dinamikl"
+  },
+  {
+   "t": "2026-12-08 11:39",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: GTA 6 vs iPhone 17! Only 1% Get 5/5 🤯 #shorts #gta6"
+  },
+  {
+   "t": "2026-12-08 11:39",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "6/10 — geri çevrildi, yeniden yazılıyor (The first 6 words ('क्या आप जानते हैं स्मार्टफोन इस्तेमाल') are a generic cliché hook rather than a high-impact, surprising fact.; The transition between Cobalt mining (implied by 'लेम्पी माइनिंग', likely a typo for Cobalt/Coltan or Lithium mining) and gaming"
+  },
+  {
+   "t": "2026-12-08 11:44",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Smartphone Facts You Never Knew 📱 #tech #shorts"
   }
  ],
  "reviews": [
@@ -237,6 +286,15 @@
    "decisions": [
     "Düşük izlenen genel emoji quiz formatına ara verip, kitlemizin kanıtlanmış favorisi olan GTA ve Minecraft sırlarına odaklanıyoruz.",
     "Mobil öncelikli kitlemizin ilgisini çekmek için akıllı telefon pil/donanım kıyaslamalarını oyun kültürüyle birleştiriyoruz.",
+    "Başlıklarda kış temasını (❄️) ve sansasyonel mobil teknoloji merakını (iPhone/Samsung vs) kullanarak tıklama oranını artırıyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-08T11:38",
+   "summary": "Minecraft ve GTA içeriklerimiz 39-40 izlenme ile kanal ortalamamızın üzerine çıkarak kitlemizin bu serilere olan ilgisini kanıtladı; genel emoji quizleri ise düşük performans gösterdi. Küresel ve yerel trendlerde GTA 6 oynanış videoları ile akıllı telefon kamera/pil karşılaştırmaları milyonlar izlenirken, saf indirim/fiyat videoları kitlemizde karşılık bulmuyor. Bu doğrultuda quiz formatlarına ara verip, yüksek izlenen GTA ve mobil teknoloji odaklı didyouknow ve 3things formatlarına ağırlık vereceğiz.",
+   "decisions": [
+    "Düşük izlenen genel emoji quiz formatlarına ara verip, kitlemizin kanıtlanmış favorisi olan GTA ve mobil teknoloji sırlarına odaklanıyoruz.",
+    "Mobil öncelikli Hindistan kitlesinin ilgisini çekmek için akıllı telefon pil/donanım kıyaslamalarını ve popüler mobil oyun dinamiklerini birleştiriyoruz.",
     "Başlıklarda kış temasını (❄️) ve sansasyonel mobil teknoloji merakını (iPhone/Samsung vs) kullanarak tıklama oranını artırıyoruz."
    ]
   }
