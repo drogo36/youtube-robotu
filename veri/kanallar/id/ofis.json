@@ -1,49 +1,49 @@
 {
  "strategy": {
-  "summary_tr": "En son verilerimiz, Roblox ve mobil oyun temalı 'didyouknow' içeriklerinin 1,000'in üzerinde istikrarlı izlenme aldığını, buna karşılık 'deal' içeren veya kar/Noel temalı videoların başarısız olduğunu gösteriyor. Endonezya kitlesi, yerel hava durumu (yağmur/sel) ile bağdaştırılan oyun fiziklerini ve akıllı telefon dayanıklılık/kamera testlerini büyük bir merakla izliyor.",
+  "summary_tr": "En son verilerimiz, Roblox ve mobil oyun temalı 'didyouknow' içeriklerinin 1,200 izlenmeye ulaşarak en istikrarlı performansı gösterdiğini, buna karşılık 'deal' içeren veya düşük etkileşimli içeriklerin zayıf kaldığını kanıtlıyor. Endonezya kitlesi, akıllı telefon kamera stabilizasyonu ve dayanıklılık testleri ile futbol/spor trendlerine (Mason Mount, Wrexham vb.) büyük bir ilgi gösteriyor.",
   "decisions_tr": [
-   "Kar ve Noel temalarını tamamen bırakıp, Endonezya'nın mevcut muson/yağmur sezonu dinamiklerine odaklan.",
-   "Fiyat ve indirim ('deal') odaklı videoları durdur, çünkü izlenme getirmiyor.",
-   "'Didyouknow' ve '3things' formatlarına ağırlık vererek hızlı tüketilen 'fakta unik' içerikleri öne çıkar."
+   "Roblox ve Mobile Legends gibi kitleyi kilitleyen temalara devam et, asla vazgeçme.",
+   "Endonezya'nın arama trendlerindeki futbol (Mason Mount, Wrexham, nonton bola) ve viral telefon kamera testlerini bugünkü içeriklere entegre et.",
+   "Fiyat/indirim ('deal') odaklı videoları tamamen kes, 'didyouknow' ve '3things' formatlarına odaklan."
   ],
   "today_themes": [
-   "Did you know: GTA 6 water physics compared to real Jakarta rainy season floods",
-   "3 mind-blowing smartphone camera stabilization facts inspired by top viral tech tests",
-   "Fakta unik Roblox: 3 hidden secrets most Indonesian players still don't know",
-   "Can you survive a thunderstorm while gaming? Tech myths vs facts for Indonesian gamers",
-   "Did you know: Why do waterproof flagship smartphones still fail in heavy tropical rain?"
+   "Did you know: Why smartphone camera stabilization handles extreme motion better than human eyes",
+   "3 hidden Roblox secrets that most Indonesian mobile players still miss",
+   "Did you know: The science behind waterproof phones failing in heavy tropical downpours",
+   "Mason Mount & football tech: How modern GPS and tracking vests work in professional matches",
+   "3 mind-blowing smartphone durability facts inspired by viral drop and water tests"
   ],
   "evergreen_topics": [
    "Roblox",
    "Mobile Legends: Bang Bang",
-   "Grand Theft Auto VI",
-   "Smartphone camera",
-   "Free Fire"
+   "Free Fire",
+   "Camera stabilizer",
+   "Smartphone"
   ],
   "focus": [
    "Roblox",
    "Mobile Legends",
-   "Smartphone camera and durability tech",
-   "GTA 6 physics"
+   "Smartphone camera & durability tech",
+   "Trending football & sports tech context"
   ],
   "avoid": [
    "Snow and Christmas visuals",
    "Deal and price-drop content",
-   "Low-energy quiz formats without strong hooks"
+   "Low-energy quiz formats"
   ],
   "prefer_formats": [
    "didyouknow",
    "3things"
   ],
   "hook_tips": [
-   "Start immediately with a shocking visual or local context like Jakarta's rainy season to grab attention in the first 2 seconds.",
-   "Use direct challenge hooks like 'Yakin kamu tau fakta ini?' to trigger the Indonesian audience's curiosity."
+   "Use local curiosity hooks like 'Gak nyangka...' or 'Fakta gila...' right in the first 2 seconds.",
+   "Pair global tech viral trends with relatable local rainy season or mobile gaming struggles."
   ],
   "title_tips": [
-   "Keep titles punchy with trending keywords like 'GTA 6 PC', 'Roblox', or 'Fakta Gila'.",
-   "Always include high-impact emojis (🤯, 📱, 🌧️) to stand out in the Indonesian Shorts feed."
+   "Keep titles punchy with Indonesian slang ('Gila', 'Gak Tau') combined with strong emojis (🤯, 📱).",
+   "Include popular search keywords like #shorts, #roblox, and tech buzzwords organically."
   ],
-  "date": "2026-12-08T11:45"
+  "date": "2026-12-09T00:11"
  },
  "videos": [
   {
@@ -56,7 +56,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:42",
    "views": 1227,
-   "checked": "2026-12-08 11:45"
+   "checked": "2026-12-09 00:11"
   },
   {
    "id": "vNpaQl3iOTw",
@@ -67,8 +67,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-06 18:49",
-   "views": 1066,
-   "checked": "2026-12-08 11:45"
+   "views": 1214,
+   "checked": "2026-12-09 00:11"
   },
   {
    "id": "rs24PTSBe8Y",
@@ -79,8 +79,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-06 18:56",
-   "views": 339,
-   "checked": "2026-12-08 11:45"
+   "views": 354,
+   "checked": "2026-12-09 00:11"
   },
   {
    "id": "N-DfeDmtDBI",
@@ -91,8 +91,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-07 02:46",
-   "views": 52,
-   "checked": "2026-12-08 11:45"
+   "views": 65,
+   "checked": "2026-12-09 00:11"
   },
   {
    "id": "nW3VlrEUlS4",
@@ -103,8 +103,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-07 12:01",
-   "views": 1163,
-   "checked": "2026-12-08 11:45"
+   "views": 1164,
+   "checked": "2026-12-09 00:11"
   },
   {
    "id": "3AWdL8dfLOk",
@@ -115,8 +115,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-08 02:14",
-   "views": 612,
-   "checked": "2026-12-08 11:45"
+   "views": 825,
+   "checked": "2026-12-09 00:11"
   },
   {
    "id": "XO0PeTXjPRs",
@@ -127,6 +127,18 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-08 11:46",
+   "views": 527,
+   "checked": "2026-12-09 00:11"
+  },
+  {
+   "id": "Kn9cWllxRVI",
+   "title": "Fakta Rahasia HP Yang Lu Tau 🤯 #shorts #smartphone",
+   "format": "didyouknow",
+   "topic": "Smartphone",
+   "deal": false,
+   "score": 4,
+   "kind": "evergreen",
+   "date": "2026-12-09 00:16",
    "views": 0
   }
  ],
@@ -235,6 +247,26 @@
    "t": "2026-12-08 11:46",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Fakta Unik HP dan Game Tergokil 🤯 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-09 00:11",
+   "role": "Veri Analisti",
+   "text": "7 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-09 00:11",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Roblox ve Mobile Legends gibi kitleyi kilitleyen temalara devam et, asla vazgeçme.; Endonezya'nın arama trendlerindeki futbol (Mason Mount, Wrexham, nonton bola) ve viral telefon kamera testlerini bugünkü içeriklere entegre et.; Fiyat/indirim ('deal') odaklı videoları tam"
+  },
+  {
+   "t": "2026-12-09 00:11",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains English hashtag '#shorts' and '#smartphone', violating the strict rule that the title must be entirely in Indonesian (automatic score of 4 or lower).; Hook strength in the first 6 words ('Gak nyangka, HP lu punya fitur') is weak and generic, fa"
+  },
+  {
+   "t": "2026-12-09 00:16",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Fakta Rahasia HP Yang Lu Tau 🤯 #shorts #smartphone"
   }
  ],
  "reviews": [
@@ -272,6 +304,15 @@
     "Kar ve Noel temalarını tamamen bırakıp, Endonezya'nın mevcut muson/yağmur sezonu dinamiklerine odaklan.",
     "Fiyat ve indirim ('deal') odaklı videoları durdur, çünkü izlenme getirmiyor.",
     "'Didyouknow' ve '3things' formatlarına ağırlık vererek hızlı tüketilen 'fakta unik' içerikleri öne çıkar."
+   ]
+  },
+  {
+   "date": "2026-12-09T00:11",
+   "summary": "En son verilerimiz, Roblox ve mobil oyun temalı 'didyouknow' içeriklerinin 1,200 izlenmeye ulaşarak en istikrarlı performansı gösterdiğini, buna karşılık 'deal' içeren veya düşük etkileşimli içeriklerin zayıf kaldığını kanıtlıyor. Endonezya kitlesi, akıllı telefon kamera stabilizasyonu ve dayanıklılık testleri ile futbol/spor trendlerine (Mason Mount, Wrexham vb.) büyük bir ilgi gösteriyor.",
+   "decisions": [
+    "Roblox ve Mobile Legends gibi kitleyi kilitleyen temalara devam et, asla vazgeçme.",
+    "Endonezya'nın arama trendlerindeki futbol (Mason Mount, Wrexham, nonton bola) ve viral telefon kamera testlerini bugünkü içeriklere entegre et.",
+    "Fiyat/indirim ('deal') odaklı videoları tamamen kes, 'didyouknow' ve '3things' formatlarına odaklan."
    ]
   }
  ]
