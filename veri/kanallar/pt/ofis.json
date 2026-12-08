@@ -1,51 +1,51 @@
 {
  "strategy": {
-  "summary_tr": "Son verilerimiz, donanım sağlığı (özellikle PS5 ve yeni nesil telefonlar) ve popüler mobil oyun ipuçlarının saf indirim videolarına kıyasla çok daha yüksek etkileşim aldığını gösteriyor. Brezilya'daki yaz sıcakları ve YouTube'da patlama yapan Samsung S27 Ultra trendini birleştirerek izlenme rekorları hedefliyoruz.",
+  "summary_tr": "En son performans verilerimiz, Drake ve Fortnite temalı Versus formatının (376 izlenme) ve PS5 donanım güvenliği videolarının (8116k küresel popülarite ve kendi kanalımızdaki testler) kitlemizden en yüksek ilgiyi gördüğünü kanıtlıyor. Sıfır veya düşük çeken videoların aksine, popüler kültür ve donanım uyarılarını birleştiren dinamik formatlar izlenme süresini ve etkileşimi doruğa çıkarıyor.",
   "decisions_tr": [
-   "Fiyat ve indirim odaklı (deal) içerikleri tamamen bırakıyoruz, kitlemiz donanım sağlığı ve mobil ipuçları istiyor.",
-   "Brezilya'nın kavurucu yaz sıcaklarını (verão) PS5 ve telefon ısınma sorunlarıyla bağdaştıran acil ipucu videolarına ağırlık veriyoruz.",
-   "Globalde milyarlarca izlenen Samsung Galaxy S27 Ultra ve kamera stabilizasyon testlerini yerel pazara uyarlıyoruz."
+   "Drake ve Fortnite gibi popüler kültür ile oyun dünyasını birleştiren Versus formatlarına ağırlık veriyoruz.",
+   "Brezilya'nın yaz sıcaklarında PS5 ve mobil cihazların (Minecraft/Roblox) aşırı ısınma riskine karşı acil donanım uyarıları üretiyoruz.",
+   "Düşük performans gösteren saf indirim (deal=True) içeriklerini tamamen listeden çıkarıp tamamen izlenme odaklı ipuçları ve trendlere odaklanıyoruz."
   ],
   "today_themes": [
-   "Why your PS5 is at risk in the Brazilian summer heat right now (and how to fix vertical positioning)",
+   "Why your PS5 is at risk in the Brazilian summer heat right now (and how to fix it)",
+   "Drake vs Fortnite record: Can anyone stop this gaming crossover?",
+   "Hidden Minecraft and Roblox performance tricks to stop your phone from lagging in the heat",
    "Samsung Galaxy S27 Ultra camera stabilization put to the ultimate test in blazing sunlight",
-   "Did you know these hidden performance tricks for Roblox and Minecraft on mobile during hot days?",
-   "Can your gaming setup survive the Brazilian summer without melting? Top cooling secrets",
-   "The truth about Samsung Galaxy S27 Ultra Cobalt Violet and Game IQ performance features"
+   "Is your gaming setup melting? Top cooling secrets for Brazilian gamers"
   ],
   "evergreen_topics": [
    "PlayStation 5",
-   "Samsung Galaxy",
+   "Fortnite",
    "Minecraft",
    "Roblox",
-   "Grand Theft Auto VI"
+   "Samsung Galaxy S"
   ],
   "focus": [
-   "Samsung Galaxy S27 Ultra",
    "PlayStation 5 hardware tips for hot weather",
+   "Fortnite",
    "Minecraft",
    "Roblox",
-   "Gaming setups"
+   "Samsung Galaxy S27 Ultra"
   ],
   "avoid": [
    "Plain deal or price-drop videos",
-   "Snow or winter imagery which breaks Brazilian summer reality",
-   "Low-energy titles without emotional hooks"
+   "Dry tech specs without a gaming context",
+   "Zero-hook informational text"
   ],
   "prefer_formats": [
+   "versus",
    "didyouknow",
-   "3things",
-   "versus"
+   "3things"
   ],
   "hook_tips": [
-   "Use shocking local context immediately, like warning about hardware damage from the Brazilian heat.",
-   "Show a high-contrast visual or hardware test in the very first second to capture mobile scrollers."
+   "Start with a shocking question or visual about hardware melting or breaking rules right now",
+   "Use local context like summer heat or celebrity gaming records in the first 2 seconds"
   ],
   "title_tips": [
-   "Keep titles punchy with regional slang or high-impact words like 'Perigo', 'Segredo', or emojis.",
-   "Leverage viral tech terms like 'Samsung S27 Ultra' combined with local excitement."
+   "Keep titles punchy with emojis and high-urgency words like 'perigo' or 'vazou'",
+   "Include familiar game hashtags like #minecraft, #fortnite, and #shorts for algorithm boost"
   ],
-  "date": "2026-12-08T02:04"
+  "date": "2026-12-08T11:24"
  },
  "videos": [
   {
@@ -58,7 +58,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 17:52",
    "views": 98,
-   "checked": "2026-12-08 02:03"
+   "checked": "2026-12-08 11:24"
   },
   {
    "id": "tLGh6IVDPAw",
@@ -69,8 +69,8 @@
    "score": 8,
    "kind": "news",
    "date": "2026-12-06 17:59",
-   "views": 115,
-   "checked": "2026-12-08 02:03"
+   "views": 116,
+   "checked": "2026-12-08 11:24"
   },
   {
    "id": "o9AbuxPuWwE",
@@ -81,8 +81,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-06 18:05",
-   "views": 122,
-   "checked": "2026-12-08 02:03"
+   "views": 126,
+   "checked": "2026-12-08 11:24"
   },
   {
    "id": "KH7hbv9a-zU",
@@ -93,8 +93,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-07 02:37",
-   "views": 4,
-   "checked": "2026-12-08 02:04"
+   "views": 5,
+   "checked": "2026-12-08 11:24"
   },
   {
    "id": "9rlIpaOKCGk",
@@ -105,8 +105,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-07 11:39",
-   "views": 375,
-   "checked": "2026-12-08 02:04"
+   "views": 376,
+   "checked": "2026-12-08 11:24"
   },
   {
    "id": "jwkGebOrtys",
@@ -117,6 +117,18 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-08 02:10",
+   "views": 77,
+   "checked": "2026-12-08 11:24"
+  },
+  {
+   "id": "cT-oKwBc9Y8",
+   "title": "Segredos Ocultos da Samsung Galaxy S 📱 #shorts",
+   "format": "didyouknow",
+   "topic": "Samsung Galaxy S",
+   "deal": true,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-08 11:29",
    "views": 0
   }
  ],
@@ -220,6 +232,31 @@
    "t": "2026-12-08 02:10",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Conserto lotado até 2027 por jogo 🎮 #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-08 11:24",
+   "role": "Veri Analisti",
+   "text": "6 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-08 11:24",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Drake ve Fortnite gibi popüler kültür ile oyun dünyasını birleştiren Versus formatlarına ağırlık veriyoruz.; Brezilya'nın yaz sıcaklarında PS5 ve mobil cihazların (Minecraft/Roblox) aşırı ısınma riskine karşı acil donanım uyarıları üretiyoruz.; Düşük performans gösteren s"
+  },
+  {
+   "t": "2026-12-08 11:24",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "6/10 — geri çevrildi, yeniden yazılıyor (Hook is too weak in the first 6 words: 'A bateria era removível no' is boring and doesn't grab immediate attention.; Lacks original insight / 'Respawn verdict': doesn't explain what these historical shifts mean for the buyer today or analyze the pattern.)"
+  },
+  {
+   "t": "2026-12-08 11:24",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Segredos Ocultos da Samsung Galaxy S 📱 #shorts"
+  },
+  {
+   "t": "2026-12-08 11:29",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Segredos Ocultos da Samsung Galaxy S 📱 #shorts"
   }
  ],
  "reviews": [
@@ -248,6 +285,15 @@
     "Fiyat ve indirim odaklı (deal) içerikleri tamamen bırakıyoruz, kitlemiz donanım sağlığı ve mobil ipuçları istiyor.",
     "Brezilya'nın kavurucu yaz sıcaklarını (verão) PS5 ve telefon ısınma sorunlarıyla bağdaştıran acil ipucu videolarına ağırlık veriyoruz.",
     "Globalde milyarlarca izlenen Samsung Galaxy S27 Ultra ve kamera stabilizasyon testlerini yerel pazara uyarlıyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-08T11:24",
+   "summary": "En son performans verilerimiz, Drake ve Fortnite temalı Versus formatının (376 izlenme) ve PS5 donanım güvenliği videolarının (8116k küresel popülarite ve kendi kanalımızdaki testler) kitlemizden en yüksek ilgiyi gördüğünü kanıtlıyor. Sıfır veya düşük çeken videoların aksine, popüler kültür ve donanım uyarılarını birleştiren dinamik formatlar izlenme süresini ve etkileşimi doruğa çıkarıyor.",
+   "decisions": [
+    "Drake ve Fortnite gibi popüler kültür ile oyun dünyasını birleştiren Versus formatlarına ağırlık veriyoruz.",
+    "Brezilya'nın yaz sıcaklarında PS5 ve mobil cihazların (Minecraft/Roblox) aşırı ısınma riskine karşı acil donanım uyarıları üretiyoruz.",
+    "Düşük performans gösteren saf indirim (deal=True) içeriklerini tamamen listeden çıkarıp tamamen izlenme odaklı ipuçları ve trendlere odaklanıyoruz."
    ]
   }
  ]
