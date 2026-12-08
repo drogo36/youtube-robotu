@@ -289,7 +289,9 @@ def _used_answers():
 def write(kind):
     lang = writer.LANG_NAME.get(config.LANGUAGE, "English")
     used = ", ".join(_used_answers()[-60:]) or "none"
-    common = f"""Language of EVERYTHING the viewer reads or hears: {lang} (natural, how teens talk in that country).
+    common = f"""!!! LANGUAGE: write EVERY text field (screen texts, spoken lines, answers' surrounding words, title,
+description) in {lang}{" (Devanagari script; game names may stay in English)" if config.LANGUAGE == "hi" else ""}. Not English unless {lang} is English.
+Language of EVERYTHING the viewer reads or hears: {lang} (natural, how teens talk in that country).
 Audience: teens and young adults (13-25) who play games. Keep it fun, clean and safe (no violence, no adult themes).
 Also return: "title" (max 50 chars + " #shorts" and 1-2 hashtags, curiosity/challenge style, e.g. "Only 1% Get 5/5 🤯"),
 "description" (2 short sentences in {lang} + 8 relevant hashtags), "tags" (12 search tags).

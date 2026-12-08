@@ -123,5 +123,6 @@ def _produce(story, related, upload, task):
 
 def youtube_upload(path, data):
     from . import youtube
-    desc = data["description"].strip()
-    return youtube.upload(path, data["title"], desc, data["tags"], localizations=writer.localize(data["title"], desc))
+    title, desc = writer.nativize(data["title"], data["description"].strip())
+    data["title"] = title
+    return youtube.upload(path, title, desc, data["tags"], localizations=writer.localize(title, desc))

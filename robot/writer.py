@@ -247,3 +247,44 @@ Reply ONLY with JSON: {{"<lang code>": {{"title": "...", "description": "..."}},
             out[lang] = {"title": t[:100], "description": (d + ("\n\n" + tags if tags else ""))[:4900]}
     log.info(f"Çeviriler hazır: {len(out)} dil")
     return out
+
+
+_EN_WORDS = {"the", "you", "guess", "only", "get", "this", "your", "can", "of", "facts", "game", "games", "never",
+             "knew", "secret", "secrets", "would", "rather", "most", "who", "what", "challenge", "and", "is", "in",
+             "destroys", "sales", "records", "record", "new", "best", "top", "why", "how", "will", "just", "ever",
+             "all", "everyone", "insane", "crazy", "real", "true", "fake", "things", "ways", "make", "money", "teens"}
+
+
+def needs_native(title):
+    """Kanal İngilizce değilse ve başlık o dilde görünmüyorsa True."""
+    import re
+    if config.LANGUAGE == "en":
+        return False
+    if config.LANGUAGE == "hi":
+        return not re.search(r"[\u0900-\u097F]", title)
+    words = re.findall(r"[a-zA-Z']+", re.sub(r"#\w+", "", title).lower())
+    return len(words) >= 2 and sum(w in _EN_WORDS for w in words) >= 2
+
+
+def nativize(title, description):
+    """Başlık/açıklama kanalın dilinde değilse o dilde, yerel izleyicinin arayacağı şekilde yeniden yazar."""
+    if not needs_native(title):
+        return title, description
+    lang = LANG_NAME.get(config.LANGUAGE, "English")
+    hint = (" Use Hindi in Devanagari script; keep well-known English game/brand names (BGMI, Minecraft, GTA) as they are."
+            if config.LANGUAGE == "hi" else "")
+    try:
+        data = _json(ask_claude(f"""Rewrite this YouTube Shorts title and description natively in {lang} for viewers in
+this market: {config.COUNTRY_PROFILE}{hint}
+Keep the meaning, curiosity and emojis; title max 70 characters; end the title with #shorts and 1-2 hashtags that
+people in that country actually use; description: same content + 6 local hashtags. Do not add facts.
+Title: {title}
+Description: {description[:600]}
+Reply ONLY with JSON: {{"title": "...", "description": "..."}}""", 800, SYSTEM))
+        t, d = str(data.get("title", "")).strip(), str(data.get("description", "")).strip()
+        if t and not needs_native(t):
+            log.info(f"Başlık kanalın diline çevrildi: {t}")
+            return t[:100], d or description
+    except Exception as e:
+        log.warning(f"Başlık yerelleştirilemedi: {e}")
+    return title, description

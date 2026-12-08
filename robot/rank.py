@@ -124,6 +124,7 @@ Reply ONLY with JSON: {{"theme_en": "...", "header_lines": ["line 1 in {lang}", 
     items = items[:6]
     facts = "\n\n".join(f"[{i}] {it['wiki']}: {it['source']}" for i, it in enumerate(items))
     data = writer._json(writer.ask_claude(f"""Write the script of a ranking Short in {lang} (natural, for teens).
+!!! Every spoken line, screen_fact, title and description MUST be in {lang}{" (Devanagari script)" if config.LANGUAGE == "hi" else ""}.
 Topic: {plan.get('theme_en')}. Items with their Wikipedia text (use ONLY facts from this text, never add numbers,
 dates or claims that are not in it):
 {facts}
