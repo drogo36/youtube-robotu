@@ -1,36 +1,35 @@
 {
  "strategy": {
-  "summary_tr": "En son performans verilerimiz, Drake ve Fortnite temalı Versus formatının (376 izlenme) ve PS5 donanım güvenliği videolarının (8116k küresel popülarite ve kendi kanalımızdaki testler) kitlemizden en yüksek ilgiyi gördüğünü kanıtlıyor. Sıfır veya düşük çeken videoların aksine, popüler kültür ve donanım uyarılarını birleştiren dinamik formatlar izlenme süresini ve etkileşimi doruğa çıkarıyor.",
+  "summary_tr": "En son verilerimiz, Fortnite gibi popüler kültür odaklı içeriklerin (376 izlenme) ve PS5 donanım uyarılarının (konserto lotado videosu) kitlemiz tarafından en çok ilgi gören formatlar olduğunu kanıtlıyor. Saf indirim videoları düşük performans gösterirken, Brezilya'nın yaz sıcaklarına uygun donanım ve akıllı telefon ipuçları izlenme süresini ve etkileşimi doruğa çıkarıyor.",
   "decisions_tr": [
-   "Drake ve Fortnite gibi popüler kültür ile oyun dünyasını birleştiren Versus formatlarına ağırlık veriyoruz.",
-   "Brezilya'nın yaz sıcaklarında PS5 ve mobil cihazların (Minecraft/Roblox) aşırı ısınma riskine karşı acil donanım uyarıları üretiyoruz.",
-   "Düşük performans gösteren saf indirim (deal=True) içeriklerini tamamen listeden çıkarıp tamamen izlenme odaklı ipuçları ve trendlere odaklanıyoruz."
+   "Düşük izlenen 'deal=True' (saf indirim/fiyat) içeriklerini tamamen bırakıp, izleyicinin hayatını kurtaran pratik ipuçlarına ve sıcak hava uyarılarına odaklanıyoruz.",
+   "Brezilya'daki yaz sıcakları ile PlayStation 5 ve mobil cihazların aşırı ısınma riskini birleştiren acil donanım videoları üretiyoruz.",
+   "En çok izlenen formatlar olan versus ve didyouknow (curiosidades) kalıplarını mobil oyun trendleriyle harmanlayarak kullanıyoruz."
   ],
   "today_themes": [
-   "Why your PS5 is at risk in the Brazilian summer heat right now (and how to fix it)",
-   "Drake vs Fortnite record: Can anyone stop this gaming crossover?",
-   "Hidden Minecraft and Roblox performance tricks to stop your phone from lagging in the heat",
-   "Samsung Galaxy S27 Ultra camera stabilization put to the ultimate test in blazing sunlight",
-   "Is your gaming setup melting? Top cooling secrets for Brazilian gamers"
+   "Why your PS5 and phone are melting in the Brazilian summer heat right now (and how to fix it)",
+   "Samsung Galaxy S27 Ultra camera stabilization tested under blazing Brazilian sunlight",
+   "Minecraft and Roblox performance tricks to stop your mobile phone from lagging in the heat",
+   "Is EA FC and gaming setup overheating your room? Top cooling secrets for Brazilian gamers",
+   "Did you know why playing Free Fire while charging destroys your battery in summer?"
   ],
   "evergreen_topics": [
    "PlayStation 5",
-   "Fortnite",
    "Minecraft",
    "Roblox",
+   "Free Fire",
    "Samsung Galaxy S"
   ],
   "focus": [
    "PlayStation 5 hardware tips for hot weather",
-   "Fortnite",
-   "Minecraft",
-   "Roblox",
-   "Samsung Galaxy S27 Ultra"
+   "Samsung Galaxy S27 Ultra camera and stability",
+   "Minecraft and Roblox mobile performance",
+   "Free Fire gaming tips"
   ],
   "avoid": [
-   "Plain deal or price-drop videos",
-   "Dry tech specs without a gaming context",
-   "Zero-hook informational text"
+   "Plain deal and price-only videos",
+   "Snow or winter themes (remember it is summer in Brazil)",
+   "Low-energy tutorials without a strong visual hook"
   ],
   "prefer_formats": [
    "versus",
@@ -38,14 +37,14 @@
    "3things"
   ],
   "hook_tips": [
-   "Start with a shocking question or visual about hardware melting or breaking rules right now",
-   "Use local context like summer heat or celebrity gaming records in the first 2 seconds"
+   "Start immediately with a shocking visual or hardware danger warning relevant to the Brazilian summer heat.",
+   "Use urgent local phrasing like 'Seu PS5 corre perigo' or 'Cuidado com o seu celular no calor'."
   ],
   "title_tips": [
-   "Keep titles punchy with emojis and high-urgency words like 'perigo' or 'vazou'",
-   "Include familiar game hashtags like #minecraft, #fortnite, and #shorts for algorithm boost"
+   "Keep titles under 50 characters with high-impact emojis (🔥, 🤯, 📱).",
+   "Blend trending hardware names (Galaxy S27, PS5) with urgent survival tips for maximum CTR."
   ],
-  "date": "2026-12-08T11:24"
+  "date": "2026-12-08T23:56"
  },
  "videos": [
   {
@@ -58,7 +57,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 17:52",
    "views": 98,
-   "checked": "2026-12-08 11:24"
+   "checked": "2026-12-08 23:52"
   },
   {
    "id": "tLGh6IVDPAw",
@@ -69,8 +68,8 @@
    "score": 8,
    "kind": "news",
    "date": "2026-12-06 17:59",
-   "views": 116,
-   "checked": "2026-12-08 11:24"
+   "views": 117,
+   "checked": "2026-12-08 23:52"
   },
   {
    "id": "o9AbuxPuWwE",
@@ -82,7 +81,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:05",
    "views": 126,
-   "checked": "2026-12-08 11:24"
+   "checked": "2026-12-08 23:52"
   },
   {
    "id": "KH7hbv9a-zU",
@@ -94,7 +93,7 @@
    "kind": "news",
    "date": "2026-12-07 02:37",
    "views": 5,
-   "checked": "2026-12-08 11:24"
+   "checked": "2026-12-08 23:52"
   },
   {
    "id": "9rlIpaOKCGk",
@@ -106,7 +105,7 @@
    "kind": "news",
    "date": "2026-12-07 11:39",
    "views": 376,
-   "checked": "2026-12-08 11:24"
+   "checked": "2026-12-08 23:52"
   },
   {
    "id": "jwkGebOrtys",
@@ -117,8 +116,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-08 02:10",
-   "views": 77,
-   "checked": "2026-12-08 11:24"
+   "views": 118,
+   "checked": "2026-12-08 23:52"
   },
   {
    "id": "cT-oKwBc9Y8",
@@ -129,7 +128,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-08 11:29",
-   "views": 0
+   "views": 17,
+   "checked": "2026-12-08 23:52"
   }
  ],
  "log": [
@@ -257,6 +257,16 @@
    "t": "2026-12-08 11:29",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Segredos Ocultos da Samsung Galaxy S 📱 #shorts"
+  },
+  {
+   "t": "2026-12-08 23:52",
+   "role": "Veri Analisti",
+   "text": "7 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-08 23:56",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Düşük izlenen 'deal=True' (saf indirim/fiyat) içeriklerini tamamen bırakıp, izleyicinin hayatını kurtaran pratik ipuçlarına ve sıcak hava uyarılarına odaklanıyoruz.; Brezilya'daki yaz sıcakları ile PlayStation 5 ve mobil cihazların aşırı ısınma riskini birleştiren acil do"
   }
  ],
  "reviews": [
@@ -294,6 +304,15 @@
     "Drake ve Fortnite gibi popüler kültür ile oyun dünyasını birleştiren Versus formatlarına ağırlık veriyoruz.",
     "Brezilya'nın yaz sıcaklarında PS5 ve mobil cihazların (Minecraft/Roblox) aşırı ısınma riskine karşı acil donanım uyarıları üretiyoruz.",
     "Düşük performans gösteren saf indirim (deal=True) içeriklerini tamamen listeden çıkarıp tamamen izlenme odaklı ipuçları ve trendlere odaklanıyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-08T23:56",
+   "summary": "En son verilerimiz, Fortnite gibi popüler kültür odaklı içeriklerin (376 izlenme) ve PS5 donanım uyarılarının (konserto lotado videosu) kitlemiz tarafından en çok ilgi gören formatlar olduğunu kanıtlıyor. Saf indirim videoları düşük performans gösterirken, Brezilya'nın yaz sıcaklarına uygun donanım ve akıllı telefon ipuçları izlenme süresini ve etkileşimi doruğa çıkarıyor.",
+   "decisions": [
+    "Düşük izlenen 'deal=True' (saf indirim/fiyat) içeriklerini tamamen bırakıp, izleyicinin hayatını kurtaran pratik ipuçlarına ve sıcak hava uyarılarına odaklanıyoruz.",
+    "Brezilya'daki yaz sıcakları ile PlayStation 5 ve mobil cihazların aşırı ısınma riskini birleştiren acil donanım videoları üretiyoruz.",
+    "En çok izlenen formatlar olan versus ve didyouknow (curiosidades) kalıplarını mobil oyun trendleriyle harmanlayarak kullanıyoruz."
    ]
   }
  ]
