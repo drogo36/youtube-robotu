@@ -1,0 +1,34 @@
+name: Yazı testi
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-dejavu-core fonts-noto-color-emoji fonts-noto-core > /dev/null
+          pip install -q -r requirements.txt
+          ls /usr/share/fonts/truetype/noto/ | grep -i deva || true
+          python -c "from PIL import features;print('raqm', features.check('raqm'))"
+          CHANNEL_KEY=hi LANGUAGE=hi python - <<'PY'
+          from pathlib import Path
+          from robot import visuals, quiz
+          from PIL import Image
+          visuals.caption_png("क्या आप जानते हैं? मिनेक्राफ्ट का राज़", Path("/tmp/c.png")) if hasattr(visuals, "caption_png") else None
+          data = {"screen_title": "खेल पहचानो", "screen_subtitle": "सिर्फ 1% ही 5/5", "intro_emojis": "🎮🤔"}
+          quiz.card_intro(data, quiz.THEMES[0], Path("/tmp/q.png"))
+          a = Image.open("/tmp/q.png").resize((540, 960))
+          out = Image.new("RGB", (1080, 960), (0, 0, 0)); out.paste(a, (0, 0))
+          try:
+              c = Image.open("/tmp/c.png").convert("RGBA"); c.thumbnail((540, 960)); out.paste(c, (540, 300), c)
+          except Exception as e:
+              print("caption", e)
+          out.save("docs/test_hi.png")
+          PY
+          git config user.name "youtube-robotu"; git config user.email "robot@users.noreply.github.com"
+          git add -f docs/test_hi.png && git commit -qm "yazı testi" && git push -q
