@@ -64,13 +64,14 @@ def save(st):
     (BOARD.parent / name).write_text(json.dumps(pub, ensure_ascii=False), encoding="utf-8")
 
 
-DEFAULT_MIX = {"quiz": 0.4, "evergreen": 0.2, "news": 0.4}
+DEFAULT_MIX = {"quiz": 0.3, "rank": 0.25, "evergreen": 0.15, "news": 0.3}
 
 
 def _kind(v):
     if v.get("kind"):
         return v["kind"]
-    return "quiz" if str(v.get("format") or "").startswith("quiz") else "news"
+    f = str(v.get("format") or "")
+    return "rank" if f == "rank" else ("quiz" if f.startswith("quiz") else "news")
 
 
 def format_mix():
@@ -85,7 +86,7 @@ def format_mix():
             continue
         if 20 <= age <= 24 * 14 and v.get("views") is not None:
             stats.setdefault(_kind(v), []).append(v["views"])
-    base = {"quiz": 0.45, "evergreen": 0.55} if config.THEME == "facts" else DEFAULT_MIX
+    base = {"quiz": 0.35, "rank": 0.3, "evergreen": 0.35} if config.THEME == "facts" else DEFAULT_MIX
     mix, means = dict(base), {}
     for k in mix:
         if len(stats.get(k, [])) >= 2:
@@ -168,7 +169,7 @@ def record_video(data, vid, story):
     st.setdefault("videos", []).append({
         "id": vid, "title": data.get("title"), "format": data.get("format"), "topic": story.get("topic"),
         "deal": bool(str(data.get("amazon_query") or "").strip()), "score": data.get("qa_score"),
-        "kind": "quiz" if str(data.get("format") or "").startswith("quiz") else ("evergreen" if story.get("evergreen") else "news"),
+        "kind": "rank" if data.get("format") == "rank" else ("quiz" if str(data.get("format") or "").startswith("quiz") else ("evergreen" if story.get("evergreen") else "news")),
         "date": datetime.now().strftime("%Y-%m-%d %H:%M"), "views": 0})
     note(st, "Yayın Yönetmeni", f"Yayına onay verildi: {data.get('title')}")
     save(st)

@@ -23,7 +23,7 @@ on:
       mode:
         description: "kisa = Shorts, uzun = haftalık uzun video, bilgi = 'bunu bilmiyordun' Short'u"
         type: choice
-        options: [kisa, uzun, bilgi, oyun]
+        options: [kisa, uzun, bilgi, oyun, sirala]
         default: kisa
 
 permissions:
@@ -82,6 +82,7 @@ jobs:
           TASK: ${{ github.event.issue.body || github.event.issue.title }}
           EVERGREEN_SHARE: ${{ inputs.mode == 'bilgi' && '1' || '' }}
           QUIZ_SHARE: ${{ inputs.mode == 'oyun' && '1' || (inputs.mode == 'bilgi' && '0' || '') }}
+          RANK_ONLY: ${{ inputs.mode == 'sirala' && '1' || '' }}
 
       - name: Görevi yanıtla
         if: always() && github.event_name == 'issues'

@@ -210,6 +210,20 @@ def _fit(src, secs, out):
                     f"apad=whole_dur={secs}", "-t", str(secs), "-ar", "44100", "-ac", "2", str(out)], check=True)
 
 
+def concat(segs, work, out_path):
+    """(kart, saniye, ses) parçalarını tek dikey videoya birleştirir."""
+    ff = config.ffmpeg_bin()
+    vlist, alist = work / "v.txt", work / "a.txt"
+    vlist.write_text("".join(f"file '{p.name}'\nduration {s}\n" for p, s, _ in segs) + f"file '{segs[-1][0].name}'\n")
+    alist.write_text("".join(f"file '{w.name}'\n" for _, _, w in segs))
+    subprocess.run([ff, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(alist),
+                    "-c:a", "pcm_s16le", str(work / "ses.wav")], check=True)
+    subprocess.run([ff, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(vlist),
+                    "-i", str(work / "ses.wav"), "-vf", "fps=30,format=yuv420p", "-c:v", "libx264",
+                    "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-shortest",
+                    "-movflags", "+faststart", str(out_path)], check=True)
+
+
 def build(data, kind, work, out_path):
     """Kartları ve sesleri sıralayıp dikey Short üretir."""
     from . import season
@@ -254,16 +268,7 @@ def build(data, kind, work, out_path):
             ticks(lambda p, c, i=i, it=it: card_wyr(data, i, it, p, count=c))
     spoken(data["outro_line"], lambda p: card_outro(data, theme, p), 0.6)
 
-    ff = config.ffmpeg_bin()
-    vlist, alist = work / "v.txt", work / "a.txt"
-    vlist.write_text("".join(f"file '{p.name}'\nduration {s}\n" for p, s, _ in segs) + f"file '{segs[-1][0].name}'\n")
-    alist.write_text("".join(f"file '{w.name}'\n" for _, _, w in segs))
-    subprocess.run([ff, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(alist),
-                    "-c:a", "pcm_s16le", str(work / "ses.wav")], check=True)
-    subprocess.run([ff, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(vlist),
-                    "-i", str(work / "ses.wav"), "-vf", "fps=30,format=yuv420p", "-c:v", "libx264",
-                    "-preset", "veryfast", "-crf", "20", "-c:a", "aac", "-b:a", "160k", "-shortest",
-                    "-movflags", "+faststart", str(out_path)], check=True)
+    concat(segs, work, out_path)
     total = sum(s for _, s, _ in segs)
     season.snow(out_path)
     log.info(f"Etkileşimli video hazır: {out_path.name} ({total:.1f} sn, {len(segs)} kart)")

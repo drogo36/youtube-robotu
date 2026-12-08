@@ -27,9 +27,19 @@ def make_one(upload=True, task=""):
     if os.environ.get("QUIZ_SHARE") or os.environ.get("EVERGREEN_SHARE"):   # elle seçilen tür (oyun / bilgi)
         q, e = config.QUIZ_SHARE, config.EVERGREEN_SHARE
         mix = {"quiz": q, "evergreen": (1 - q) * e, "news": (1 - q) * (1 - e)}
+
+    if os.environ.get("RANK_ONLY") == "1":
+        mix = {"rank": 1.0}
     log.info("Tür karışımı: " + ", ".join(f"{k} %{round(v * 100)}" for k, v in mix.items())
              + (f"  (ortalama izlenme: {means})" if means else ""))
     kind = "news" if task else random.choices(list(mix), weights=list(mix.values()))[0]
+    if kind == "rank":
+        from . import rank
+        try:
+            return rank.make(upload=upload)
+        except Exception as e:
+            log.warning(f"Sıralama videosu yapılamadı ({e}); başka türe geçiliyor")
+            kind = "quiz"
     if kind == "quiz":
         from . import quiz
         try:
