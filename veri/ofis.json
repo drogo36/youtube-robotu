@@ -944,14 +944,20 @@
    "kind": "rank",
    "date": "2026-12-08 09:12",
    "views": 0
+  },
+  {
+   "id": "jkbZ7WZ88mY",
+   "title": "Ultimate Winter Would You Rather ❄️ #shorts #christmas",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-08 15:00",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-02 21:36",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Saf fiyat ve indirim odaklı videoları tamamen bırakıp, en iyi fırsatları sadece büyük oyun haberleri ve sızıntıların içine organik olarak entegre edeceğiz.; Minecraft, GTA 6 ve Nintendo Switch 2 gibi en yüksek performans gösteren kilit başlıklara ve 'didyouknow' ile 'brea"
-  },
   {
    "t": "2026-12-03 01:48",
    "role": "Yayın Kurulu Başkanı",
@@ -1346,6 +1352,11 @@
    "t": "2026-12-08 11:40",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: İzlenme rekorları kıran 'didyouknow' ve etkileşimli '3things' formatlarına ağırlık vereceğiz.; Aralık ayı ve kış sezonu momentumunu en üst düzeye çıkarmak için kış bilimleri, kar/fırtına fizik kuralları ve tatil gizemlerine odaklanacağız.; Güncel arama trendlerinden ilham"
+  },
+  {
+   "t": "2026-12-08 15:00",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Ultimate Winter Would You Rather ❄️ #shorts #christmas"
   }
  ],
  "reviews": [
