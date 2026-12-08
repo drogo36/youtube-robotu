@@ -128,12 +128,12 @@ Topic: {plan.get('theme_en')}. Items with their Wikipedia text (use ONLY facts f
 dates or claims that are not in it):
 {facts}
 
-Rank them 1-6 (1 = most mind-blowing). For each item write a spoken line (max 22 words) that starts with
+Rank them 1-6 (1 = most mind-blowing). For each item write a spoken line (max 15 words, fast and punchy) that starts with
 "Number N" in {lang} and gives its single most surprising fact, and a screen_fact (max 7 words).
 Reply ONLY with JSON: {{"intro_line": "spoken hook, max 12 words, promise that number 1 is unbelievable",
 "items": [{{"index": 0, "rank": 1, "line": "...", "screen_fact": "..."}}] (one per item, ranks 1..{len(items)} unique),
 "outro_line": "spoken, max 14 words: ask which should be number 1 and to comment",
-"title": "max 50 chars + ' #shorts' + 1 hashtag, in {lang}", "description": "2 sentences in {lang} + 8 hashtags",
+"title": "in {lang}, max 50 chars, a ranking title with a curiosity hook and 1 emoji, e.g. 'Ranking The Most Insane Animals On Earth 🤯', then ' #shorts' + 1 hashtag", "description": "2 sentences in {lang} + 8 hashtags",
 "tags": ["12 search tags"]}}""", 2500, None))
     ranked = []
     for x in data.get("items", []):
