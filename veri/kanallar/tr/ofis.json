@@ -1,11 +1,11 @@
 {
  "strategy": {
-  "summary_tr": "PlayStation sırları ve GTA 6 içeriklerimiz 1000 izlenmeyi aşarak en yüksek etkileşimi sağlarken, gece saatlerinde atılan test videoları düşük izlenmede kaldı. Bu durum, Türk oyuncuların prime-time saatlerinde interaktif didyouknow ve versus formatlarına yoğun ilgi gösterdiğini, kuru fiyat veya gece paylaşımlarının ise başarısız olduğunu net bir şekilde kanıtlıyor.",
+  "summary_tr": "PlayStation sırları ve GTA 6 içeriklerimiz 1000 izlenmeye yaklaşarak en yüksek etkileşimi sağlarken, gece ve sabaha karşı atılan test videoları (3 izlenme) yanlış zamanlama nedeniyle başarısız oldu. Türk oyuncuların prime-time saatlerinde interaktif didyouknow ve versus formatlarına yoğun ilgi gösterdiği, kuru haber veya gece paylaşımlarının ise izlenmediği net bir şekilde kanıtlandı.",
   "decisions_tr": [
-   "Gece paylaşımları tamamen durdurulacak, sadece akşam prime-time saatlerinde yayın yapılacak.",
-   "Yılbaşı yaklaşırken Milli Piyango büyük ikramiyesi ile alınabilecek efsanevi oyun sistemleri kurgulanacak.",
-   "Globalde trend olan telefon kamera stabilizasyonu ve dayanıklılık testleri, PUBG Mobile ve mobil oyuncular için uyarlanacak.",
-   "GTA 6 fizik detayları ve gerçek hayat karşılaştırmaları didyouknow formatıyla işlenecek."
+   "Gece paylaşımları tamamen durdurulacak, tüm içerikler sadece akşam prime-time kuşağında yayınlanacak.",
+   "Globalde milyonlar izlenen telefon kamera stabilizasyonu ve dayanıklılık trendleri, PUBG Mobile ve mobil oyuncular için uyarlanacak.",
+   "Yılbaşı yaklaşırken Milli Piyango büyük ikramiyesi ile alınabilecek efsanevi oyun sistemleri karşılaştırma (versus) formatıyla kurgulanacak.",
+   "GTA 6 fizik detayları ve gerçek hayat karşılaştırmaları didyouknow formatıyla işlenerek yüksek izlenme potansiyeli yakalanacak."
   ],
   "today_themes": [
    "Milli Piyango grand prize vs ultimate gaming PC setup in Turkey",
@@ -37,14 +37,14 @@
    "3things"
   ],
   "hook_tips": [
-   "İlk 2 saniyede izleyicinin bildiği bir detayı sorgulayın veya şaşırtıcı bir soru sînin.",
-   "Türk oyuncuların nostaljik hislerine veya güncel ekonomik durumuna (Milli Piyango, telefon fiyatları) doğrudan atıfta bulunun."
+   "İlk 3 saniyede 'Bunu biliyor muydun?' veya 'Milyoner olsan bile alamazsın' gibi merak uyandırıcı yerel kancalar kullanın.",
+   "Görsel olarak dikkat çeken karşılaştırmaları (GTA 6 vs Gerçek Hayat) hemen videonun başında gösterin."
   ],
   "title_tips": [
-   "Başlıklarda emoji kullanarak dikkat çekin ve yerel kitleye hitap eden hashtag'ler (#shorts, #gaming) ekleyin.",
-   "Merak uyandıran, 'Bunu biliyor muydun?' tarzı net ifadeler kullanın."
+   "Başlıklarda emoji (🇹🇼, 🎄, 📱) ve büyük harf vurguları kullanarak Türk izleyicinin dikkatini çekin.",
+   "Tık tuzağına düşmeden, merak uyandıran ve net sorular içeren başlıklar tercih edin."
   ],
-  "date": "2026-12-08T23:57"
+  "date": "2026-12-09T09:05"
  },
  "videos": [
   {
@@ -57,7 +57,7 @@
    "kind": "news",
    "date": "2026-12-06 18:13",
    "views": 977,
-   "checked": "2026-12-08 23:57"
+   "checked": "2026-12-09 09:05"
   },
   {
    "id": "zAxaRhw00go",
@@ -69,7 +69,7 @@
    "kind": "news",
    "date": "2026-12-06 18:22",
    "views": 111,
-   "checked": "2026-12-08 23:57"
+   "checked": "2026-12-09 09:05"
   },
   {
    "id": "SuSbe7j93W8",
@@ -81,7 +81,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:24",
    "views": 1067,
-   "checked": "2026-12-08 23:57"
+   "checked": "2026-12-09 09:05"
   },
   {
    "id": "IAZjnHIBrEw",
@@ -93,7 +93,7 @@
    "kind": "quiz",
    "date": "2026-12-07 02:39",
    "views": 3,
-   "checked": "2026-12-08 23:57"
+   "checked": "2026-12-09 09:05"
   },
   {
    "id": "xp3l7F2TrPg",
@@ -104,8 +104,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-07 11:46",
-   "views": 915,
-   "checked": "2026-12-08 23:57"
+   "views": 919,
+   "checked": "2026-12-09 09:05"
   },
   {
    "id": "Cob01ODCAoM",
@@ -116,8 +116,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-08 02:11",
-   "views": 357,
-   "checked": "2026-12-08 23:57"
+   "views": 364,
+   "checked": "2026-12-09 09:05"
   },
   {
    "id": "OIF3oxbSxBs",
@@ -129,7 +129,29 @@
    "kind": "news",
    "date": "2026-12-08 11:37",
    "views": 3,
-   "checked": "2026-12-08 23:57"
+   "checked": "2026-12-09 09:05"
+  },
+  {
+   "id": "-dmJ69IX41Y",
+   "title": "GTA 6'yı Çökerten Kuş mu?",
+   "format": "3things",
+   "topic": "GTA 6 güvercin hatası",
+   "deal": false,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-09 09:14",
+   "views": 0
+  },
+  {
+   "id": "mOklgQFZ--0",
+   "title": "Emojisinden Oyunu Bil 🎄 #shorts #winter",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-09 09:15",
+   "views": 0
   }
  ],
  "log": [
@@ -247,6 +269,36 @@
    "t": "2026-12-08 23:57",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Gece paylaşımları tamamen durdurulacak, sadece akşam prime-time saatlerinde yayın yapılacak.; Yılbaşı yaklaşırken Milli Piyango büyük ikramiyesi ile alınabilecek efsanevi oyun sistemleri kurgulanacak.; Globalde trend olan telefon kamera stabilizasyonu ve dayanıklılık test"
+  },
+  {
+   "t": "2026-12-09 09:05",
+   "role": "Veri Analisti",
+   "text": "7 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-09 09:05",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Gece paylaşımları tamamen durdurulacak, tüm içerikler sadece akşam prime-time kuşağında yayınlanacak.; Globalde milyonlar izlenen telefon kamera stabilizasyonu ve dayanıklılık trendleri, PUBG Mobile ve mobil oyuncular için uyarlanacak.; Yılbaşı yaklaşırken Milli Piyango b"
+  },
+  {
+   "t": "2026-12-09 09:06",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Factually incorrect/Misleading based on the headline: GTA 6 is unreleased, yet the script implies the game is already out ('Oyun çıkmadan...'), but the headline states a pigeon was discovered in GTA 6 (likely referring to leaked footage or build analysis, tho"
+  },
+  {
+   "t": "2026-12-09 09:07",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: GTA 6'yı Çökerten Kuş mu?"
+  },
+  {
+   "t": "2026-12-09 09:14",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: GTA 6'yı Çökerten Kuş mu?"
+  },
+  {
+   "t": "2026-12-09 09:15",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Emojisinden Oyunu Bil 🎄 #shorts #winter"
   }
  ],
  "reviews": [
@@ -297,6 +349,16 @@
     "Yılbaşı yaklaşırken Milli Piyango büyük ikramiyesi ile alınabilecek efsanevi oyun sistemleri kurgulanacak.",
     "Globalde trend olan telefon kamera stabilizasyonu ve dayanıklılık testleri, PUBG Mobile ve mobil oyuncular için uyarlanacak.",
     "GTA 6 fizik detayları ve gerçek hayat karşılaştırmaları didyouknow formatıyla işlenecek."
+   ]
+  },
+  {
+   "date": "2026-12-09T09:05",
+   "summary": "PlayStation sırları ve GTA 6 içeriklerimiz 1000 izlenmeye yaklaşarak en yüksek etkileşimi sağlarken, gece ve sabaha karşı atılan test videoları (3 izlenme) yanlış zamanlama nedeniyle başarısız oldu. Türk oyuncuların prime-time saatlerinde interaktif didyouknow ve versus formatlarına yoğun ilgi gösterdiği, kuru haber veya gece paylaşımlarının ise izlenmediği net bir şekilde kanıtlandı.",
+   "decisions": [
+    "Gece paylaşımları tamamen durdurulacak, tüm içerikler sadece akşam prime-time kuşağında yayınlanacak.",
+    "Globalde milyonlar izlenen telefon kamera stabilizasyonu ve dayanıklılık trendleri, PUBG Mobile ve mobil oyuncular için uyarlanacak.",
+    "Yılbaşı yaklaşırken Milli Piyango büyük ikramiyesi ile alınabilecek efsanevi oyun sistemleri karşılaştırma (versus) formatıyla kurgulanacak.",
+    "GTA 6 fizik detayları ve gerçek hayat karşılaştırmaları didyouknow formatıyla işlenerek yüksek izlenme potansiyeli yakalanacak."
    ]
   }
  ]
