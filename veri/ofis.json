@@ -1,45 +1,48 @@
 {
  "strategy": {
-  "summary_tr": "Verilerimiz, 'didyouknow' ve 'quiz-wyr' formatlarının istikrarlı bir şekilde 250-400+ izlenme bandına ulaştığını ve kış/bilim temalarının izleyicide büyük karşılık bulduğunu kanıtlıyor. Saf haber, duyuru ve düşük etkileşimli sıfır netlikteki videolar alt sınıfta kalırken; şaşırtıcı bilim gerçekleri, teknoloji tarihi ve interaktif quizler kanalımızın ana büyüme motoru olmaya devam ediyor.",
+  "summary_tr": "Verilerimiz, 'didyouknow' ve etkileşimli kış/bilim temalı 'quiz-emoji' formatlarının 300-400+ izlenme bandına rahatça ulaştığını gösteriyor. Saf haber ve düşük etkileşimli içerikler zayıf kalırken; şaşırtıcı bilim gerçekleri, teknoloji tarihçesi ve kış temalı interaktif quizler kanalımızın en güçlü büyüme motoru olmaya devam ediyor.",
   "decisions_tr": [
-   "Kış sezonu momentumunu ve güncel arama trendlerindeki 'radio', 'fallout shelter' gibi merak uyandıran temaları kanalın şaşırtıcı gerçek formatına entegre edeceğiz.",
-   "Yüksek performans gösteren 'didyouknow' ve '3things' formatlarına ağırlık verirken, etkileşimi düşük kalan saf duyuru ve ürün haberlerinden tamamen kaçınacağız.",
-   "İzleyici tutma oranını artırmak için gizli teknoloji deneyleri, radyo dalgalarının garip fiziği ve kış bilimleri üzerine odaklanacağız."
+   "Güncel arama trendlerinden ilham alarak teknoloji ve tarih merakını tetikleyen 'didyouknow' formatına ağırlık vereceğiz.",
+   "İzleyici tutma oranını tavan yaptıran kış ve uzay/bilim temalı 'quiz-emoji' ve 'didyouknow' kurgularını artıracağız.",
+   "Düşük izlenen saf haberler yerine, kitlenin hemen tepki vereceği şaşırtıcı gerçeklere odaklanacağız."
   ],
   "today_themes": [
-   "The Bizarre Secret History and Science Behind Fall-Out Shelters That Sound Fake ☢️ #history #science #shorts",
-   "Radio Waves Hide This Insane Secret Fact That Sounds Fake 📻 #science #tech #shorts",
-   "The Hidden History and Strange Science Behind Ducks That Sound Fake 🦆 #animals #science #shorts",
-   "Can You Beat This Ultimate Winter & Technology Emoji Quiz? ❄️🧠 Only 1% Get 5/5 #shorts #quiz",
-   "3 Insane Black Panther Hidden Facts Most People Never Knew 🐈‍⬛ #marvel #facts #shorts"
+   "The Bizarre Secret Science and History Behind Earthquakes That Sounds Fake 🌋 #science #earthquake #shorts",
+   "David Bowie's Hidden Sci-Fi Secrets That Sound Fake 🎸 #music #history #shorts",
+   "Princess Diana's Revenge Dress Secret History Most People Never Knew 👗 #history #fashion #shorts",
+   "Can You Beat This Winter & Tech Emoji Quiz? ❄️🧠 Only 1% Get 5/5 #shorts #quiz",
+   "Morse Code Secrets You Can Learn in 10 Seconds 📻 #stem #tech #shorts"
   ],
   "evergreen_topics": [
-   "Fallout shelter",
-   "Radio",
-   "Duck",
-   "Black Panther (comics)",
+   "Earthquake",
+   "David Bowie",
+   "Princess Diana",
+   "Morse code",
    "Blizzard"
   ],
   "focus": [
-   "Şaşırtıcı bilim gerçekleri, kış doğa olayları, teknoloji tarihi, gizli sığınaklar ve hayvanlar alemindeki garip olgular"
+   "Science facts",
+   "Winter and holiday mysteries",
+   "Tech history",
+   "Interactive quiz videos"
   ],
   "avoid": [
-   "Saf ürün duyuruları, fiyat odaklı içerikler ve düşük etkileşimli düz haberler"
+   "Dry corporate news",
+   "Low-engagement price or deal promotions",
+   "Pure announcements without a mind-blowing hook"
   ],
   "prefer_formats": [
    "didyouknow",
    "3things",
-   "hottake"
+   "versus"
   ],
   "hook_tips": [
-   "İlk 2 saniyede izleyicinin bildiği her şeyi sarsacak imkansız bir iddia ortaya koyun.",
-   "Ekranda büyük ve merak uyandırıcı soru işaretleri veya kış/teknoloji ikonları kullanın."
+   "Start immediately with a counter-intuitive statement that challenges common assumptions within the first 2 seconds."
   ],
   "title_tips": [
-   "Başlıklarda 'Sounds Fake' veya 'Most People Never Knew' kalıplarını kullanarak merak gap'i yaratın.",
-   "Emoji destekli, kısa ve net başlık yapısını koruyun."
+   "Use curiosity gaps and power words like 'Sounds Fake' or 'Only 1%' alongside clear emojis to maximize CTR."
   ],
-  "date": "2026-12-09T11:00"
+  "date": "2026-12-09T20:23"
  },
  "videos": [
   {
@@ -538,7 +541,7 @@
    "kind": "evergreen",
    "date": "2026-12-01 12:05",
    "views": 151,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:22"
   },
   {
    "id": "5MeZLTQCZwc",
@@ -550,7 +553,7 @@
    "kind": "evergreen",
    "date": "2026-12-01 15:25",
    "views": 38,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:22"
   },
   {
    "id": "5Mkb9OTnArw",
@@ -562,7 +565,7 @@
    "kind": "evergreen",
    "date": "2026-12-01 20:33",
    "views": 447,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:22"
   },
   {
    "id": "R9wF7zZ_x3U",
@@ -574,7 +577,7 @@
    "kind": "quiz",
    "date": "2026-12-02 00:57",
    "views": 54,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:22"
   },
   {
    "id": "U-egeJfVCQw",
@@ -586,7 +589,7 @@
    "kind": "quiz",
    "date": "2026-12-02 11:58",
    "views": 73,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:22"
   },
   {
    "id": "Qsw3xcB9iMM",
@@ -598,7 +601,7 @@
    "kind": "quiz",
    "date": "2026-12-02 16:05",
    "views": 100,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:22"
   },
   {
    "id": "HYGV3JAEwvE",
@@ -610,7 +613,7 @@
    "kind": "news",
    "date": "2026-12-02 19:53",
    "views": 2,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:22"
   },
   {
    "id": "-lfjYsU8W1s",
@@ -622,7 +625,7 @@
    "kind": "evergreen",
    "date": "2026-12-03 01:52",
    "views": 0,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:22"
   },
   {
    "id": "jrY8bx0R-2Q",
@@ -634,7 +637,7 @@
    "kind": "evergreen",
    "date": "2026-12-03 06:12",
    "views": 10,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:22"
   },
   {
    "id": "XYXG4TY0C1c",
@@ -646,7 +649,7 @@
    "kind": "evergreen",
    "date": "2026-12-03 14:07",
    "views": 19,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:22"
   },
   {
    "id": "EIhxLdkRrZ4",
@@ -658,7 +661,7 @@
    "kind": "quiz",
    "date": "2026-12-03 14:09",
    "views": 101,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:22"
   },
   {
    "id": "1UUwso-OQvY",
@@ -669,8 +672,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-03 20:24",
-   "views": 3,
-   "checked": "2026-12-09 11:00"
+   "views": 4,
+   "checked": "2026-12-09 20:22"
   },
   {
    "id": "QhhSnyv71xc",
@@ -682,7 +685,7 @@
    "kind": "evergreen",
    "date": "2026-12-04 01:26",
    "views": 3,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:22"
   },
   {
    "id": "WvItKz3Jjew",
@@ -694,7 +697,7 @@
    "kind": "evergreen",
    "date": "2026-12-04 05:09",
    "views": 351,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:22"
   },
   {
    "id": "nWlLhWcBVFQ",
@@ -706,7 +709,7 @@
    "kind": "evergreen",
    "date": "2026-12-04 13:52",
    "views": 190,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "lQFElzj47JM",
@@ -718,7 +721,7 @@
    "kind": "evergreen",
    "date": "2026-12-04 22:52",
    "views": 127,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "m-GMA1Wq0YI",
@@ -730,7 +733,7 @@
    "kind": "evergreen",
    "date": "2026-12-05 02:36",
    "views": 200,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "tC3U9gk1-_c",
@@ -742,7 +745,7 @@
    "kind": "evergreen",
    "date": "2026-12-05 05:59",
    "views": 206,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "FZG-BlQdZ9U",
@@ -754,7 +757,7 @@
    "kind": "quiz",
    "date": "2026-12-05 12:11",
    "views": 318,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "c1DG9n8GzXs",
@@ -766,7 +769,7 @@
    "kind": "evergreen",
    "date": "2026-12-05 15:40",
    "views": 248,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "PvvVdDIyOyU",
@@ -778,7 +781,7 @@
    "kind": "quiz",
    "date": "2026-12-05 22:14",
    "views": 263,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "7Gw70Lvie4s",
@@ -790,7 +793,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 01:22",
    "views": 209,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "doLHskTqYiY",
@@ -802,7 +805,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 05:21",
    "views": 299,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "y6xYSD-q7aQ",
@@ -814,7 +817,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 12:01",
    "views": 222,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "40YCQlbNi9U",
@@ -826,7 +829,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 15:39",
    "views": 250,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "dxAxBJztwd8",
@@ -838,7 +841,7 @@
    "kind": "quiz",
    "date": "2026-12-06 17:18",
    "views": 336,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "ktdtCuakRSM",
@@ -850,7 +853,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:17",
    "views": 291,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "itqP-zrndIs",
@@ -862,7 +865,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:20",
    "views": 236,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "Iohv1jKxGG8",
@@ -874,7 +877,7 @@
    "kind": "quiz",
    "date": "2026-12-07 01:23",
    "views": 264,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "szLq1FTOaRg",
@@ -886,7 +889,7 @@
    "kind": "evergreen",
    "date": "2026-12-07 05:33",
    "views": 43,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "PYa9ZSDIUew",
@@ -898,7 +901,7 @@
    "kind": "evergreen",
    "date": "2026-12-07 13:01",
    "views": 43,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "Hd6XVtj20Mw",
@@ -909,8 +912,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-07 17:59",
-   "views": 233,
-   "checked": "2026-12-09 11:00"
+   "views": 234,
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "SElU0geh5UA",
@@ -922,7 +925,7 @@
    "kind": "quiz",
    "date": "2026-12-08 03:31",
    "views": 252,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "0J7IQmcFc_s",
@@ -933,8 +936,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-08 07:32",
-   "views": 93,
-   "checked": "2026-12-09 11:00"
+   "views": 118,
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "QriLqEPfXZ8",
@@ -946,7 +949,7 @@
    "kind": "rank",
    "date": "2026-12-08 09:12",
    "views": 189,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "jkbZ7WZ88mY",
@@ -957,8 +960,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-08 15:00",
-   "views": 265,
-   "checked": "2026-12-09 11:00"
+   "views": 264,
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "u3u7hkjvQgw",
@@ -969,8 +972,8 @@
    "score": 8,
    "kind": "evergreen",
    "date": "2026-12-09 01:27",
-   "views": 418,
-   "checked": "2026-12-09 11:00"
+   "views": 412,
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "6Vjh-mdnHOg",
@@ -982,7 +985,7 @@
    "kind": "quiz",
    "date": "2026-12-09 05:09",
    "views": 163,
-   "checked": "2026-12-09 11:00"
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "XAcUmrhotV4",
@@ -993,8 +996,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-09 08:43",
-   "views": 2,
-   "checked": "2026-12-09 11:00"
+   "views": 44,
+   "checked": "2026-12-09 20:23"
   },
   {
    "id": "R9oDdp9ooVk",
@@ -1005,35 +1008,22 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-09 15:54",
+   "views": 345,
+   "checked": "2026-12-09 20:23"
+  },
+  {
+   "id": "S0bBlGu-Ofg",
+   "title": "Aurora Facts That Sound Fake ❄️ #aurora #winter #shorts",
+   "format": "didyouknow",
+   "topic": "Aurora",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-09 20:34",
    "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-03 20:18",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Hook strength is weak (first 6 words: 'Did you know dreams once carried'), failing to immediately hook teens.; Missing the required 'Respawn verdict' (original insight, context, analysis, what it means for players/people).)"
-  },
-  {
-   "t": "2026-12-03 20:18",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Bizarre Dream Facts Science Can't Explain 🧠 #science #shorts"
-  },
-  {
-   "t": "2026-12-03 20:24",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Bizarre Dream Facts Science Can't Explain 🧠 #science #shorts"
-  },
-  {
-   "t": "2026-12-04 01:21",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "2/10 — geri çevrildi, yeniden yazılıyor (Hook strength is poor; 'Ever realized judges cannot' is clunky and fails to immediately shock.; The script reads like a disjointed word salad of disconnected gaming trivia rather than a cohesive story about judges struggling to define video games.)"
-  },
-  {
-   "t": "2026-12-04 01:21",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: The Supreme Court Battle For Games! 🎮 #gaming #shorts"
-  },
   {
    "t": "2026-12-04 01:26",
    "role": "Yayın Yönetmeni",
@@ -1408,6 +1398,31 @@
    "t": "2026-12-09 15:54",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Can You Beat This Winter Emoji Quiz? ❄️🧠 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-09 20:23",
+   "role": "Veri Analisti",
+   "text": "40 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-09 20:23",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Güncel arama trendlerinden ilham alarak teknoloji ve tarih merakını tetikleyen 'didyouknow' formatına ağırlık vereceğiz.; İzleyici tutma oranını tavan yaptıran kış ve uzay/bilim temalı 'quiz-emoji' ve 'didyouknow' kurgularını artıracağız.; Düşük izlenen saf haberler yerin"
+  },
+  {
+   "t": "2026-12-09 20:28",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "6/10 — geri çevrildi, yeniden yazılıyor (Hook strength is weak in the first 6 words ('Auroras can crackle loudly just')—it lacks immediate punch and curiosity.; Repetitive ending ('Auroras can crackle' is cut off awkwardly at the very end of the script).)"
+  },
+  {
+   "t": "2026-12-09 20:29",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Aurora Facts That Sound Fake ❄️ #aurora #winter #shorts"
+  },
+  {
+   "t": "2026-12-09 20:34",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Aurora Facts That Sound Fake ❄️ #aurora #winter #shorts"
   }
  ],
  "reviews": [
@@ -1589,6 +1604,15 @@
     "Kış sezonu momentumunu ve güncel arama trendlerindeki 'radio', 'fallout shelter' gibi merak uyandıran temaları kanalın şaşırtıcı gerçek formatına entegre edeceğiz.",
     "Yüksek performans gösteren 'didyouknow' ve '3things' formatlarına ağırlık verirken, etkileşimi düşük kalan saf duyuru ve ürün haberlerinden tamamen kaçınacağız.",
     "İzleyici tutma oranını artırmak için gizli teknoloji deneyleri, radyo dalgalarının garip fiziği ve kış bilimleri üzerine odaklanacağız."
+   ]
+  },
+  {
+   "date": "2026-12-09T20:23",
+   "summary": "Verilerimiz, 'didyouknow' ve etkileşimli kış/bilim temalı 'quiz-emoji' formatlarının 300-400+ izlenme bandına rahatça ulaştığını gösteriyor. Saf haber ve düşük etkileşimli içerikler zayıf kalırken; şaşırtıcı bilim gerçekleri, teknoloji tarihçesi ve kış temalı interaktif quizler kanalımızın en güçlü büyüme motoru olmaya devam ediyor.",
+   "decisions": [
+    "Güncel arama trendlerinden ilham alarak teknoloji ve tarih merakını tetikleyen 'didyouknow' formatına ağırlık vereceğiz.",
+    "İzleyici tutma oranını tavan yaptıran kış ve uzay/bilim temalı 'quiz-emoji' ve 'didyouknow' kurgularını artıracağız.",
+    "Düşük izlenen saf haberler yerine, kitlenin hemen tepki vereceği şaşırtıcı gerçeklere odaklanacağız."
    ]
   }
  ]
