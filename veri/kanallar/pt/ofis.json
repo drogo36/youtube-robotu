@@ -1,50 +1,46 @@
 {
  "strategy": {
-  "summary_tr": "En son verilerimiz, Fortnite gibi popüler kültür odaklı içeriklerin (376 izlenme) ve PS5 donanım uyarılarının (konserto lotado videosu) kitlemiz tarafından en çok ilgi gören formatlar olduğunu kanıtlıyor. Saf indirim videoları düşük performans gösterirken, Brezilya'nın yaz sıcaklarına uygun donanım ve akıllı telefon ipuçları izlenme süresini ve etkileşimi doruğa çıkarıyor.",
+  "summary_tr": "En son performans verilerimiz, Fortnite ve konsol donanım uyarıları içeren videoların (379 ve 140 izlenme) saf indirim odaklı içeriklere göre çok daha iyi etkileşim aldığını gösteriyor. Brezilya'daki aşırı yaz sıcakları ile popüler akıllı telefon kameraları (Galaxy S27 Ultra) ve oyun trendlerini birleştiren içerikler, izlenme süresini ve kitleyi artırmak için en güçlü kozumuz.",
   "decisions_tr": [
-   "Düşük izlenen 'deal=True' (saf indirim/fiyat) içeriklerini tamamen bırakıp, izleyicinin hayatını kurtaran pratik ipuçlarına ve sıcak hava uyarılarına odaklanıyoruz.",
-   "Brezilya'daki yaz sıcakları ile PlayStation 5 ve mobil cihazların aşırı ısınma riskini birleştiren acil donanım videoları üretiyoruz.",
-   "En çok izlenen formatlar olan versus ve didyouknow (curiosidades) kalıplarını mobil oyun trendleriyle harmanlayarak kullanıyoruz."
+   "Saf indirim/fiyat (deal=True) odaklı düşük performanslı formatları tamamen durduruyoruz, bunun yerine donanım ipuçları ve 'curiosidades' formatına odaklanıyoruz.",
+   "Brezilya'daki mevcut yaz sıcakları ile akıllı telefon kamera stabilizasyonu ve performansını (Samsung Galaxy S27 Ultra trendi) birleştiren acil içerikler üretiyoruz.",
+   "Popüler arama trendlerinden 'gta 6 na tv samsung' ve telefon kamera stabilizasyonu trendini birleştirerek izleyicinin anlık merakını yakalıyoruz."
   ],
   "today_themes": [
-   "Why your PS5 and phone are melting in the Brazilian summer heat right now (and how to fix it)",
-   "Samsung Galaxy S27 Ultra camera stabilization tested under blazing Brazilian sunlight",
-   "Minecraft and Roblox performance tricks to stop your mobile phone from lagging in the heat",
-   "Is EA FC and gaming setup overheating your room? Top cooling secrets for Brazilian gamers",
-   "Did you know why playing Free Fire while charging destroys your battery in summer?"
+   "Why your phone camera and Galaxy S27 Ultra struggle with stabilization in the blazing Brazilian summer heat",
+   "Can you really play GTA 6 via cloud on a Samsung TV in Brazil without lag?",
+   "Did you know why charging your Free Fire mobile phone in the summer heat destroys your battery life?",
+   "Minecraft and Roblox performance tricks to stop your mobile from overheating in December",
+   "Samsung Galaxy S27 Ultra vs iPhone 18 Pro Max: Which camera survives extreme Brazilian sunlight?"
   ],
   "evergreen_topics": [
    "PlayStation 5",
    "Minecraft",
    "Roblox",
    "Free Fire",
-   "Samsung Galaxy S"
+   "Samsung Galaxy"
   ],
   "focus": [
-   "PlayStation 5 hardware tips for hot weather",
-   "Samsung Galaxy S27 Ultra camera and stability",
-   "Minecraft and Roblox mobile performance",
-   "Free Fire gaming tips"
+   "Samsung Galaxy S series and camera features",
+   "Mobile gaming performance in hot weather",
+   "GTA 6 tech integration (Samsung TV streaming)"
   ],
   "avoid": [
-   "Plain deal and price-only videos",
-   "Snow or winter themes (remember it is summer in Brazil)",
-   "Low-energy tutorials without a strong visual hook"
+   "Pure discount or deal-only price videos",
+   "Snow or winter themes (fails the Brazilian summer reality)"
   ],
   "prefer_formats": [
-   "versus",
    "didyouknow",
+   "versus",
    "3things"
   ],
   "hook_tips": [
-   "Start immediately with a shocking visual or hardware danger warning relevant to the Brazilian summer heat.",
-   "Use urgent local phrasing like 'Seu PS5 corre perigo' or 'Cuidado com o seu celular no calor'."
+   "Start with an immediate local pain point or shock factor like 'O calor do Brasil está destruindo seu celular...' within the first 2 seconds."
   ],
   "title_tips": [
-   "Keep titles under 50 characters with high-impact emojis (🔥, 🤯, 📱).",
-   "Blend trending hardware names (Galaxy S27, PS5) with urgent survival tips for maximum CTR."
+   "Use high-curiosity local hooks combined with trending terms like Samsung, GTA 6, and gaming emojis (🔥, 🤯)."
   ],
-  "date": "2026-12-08T23:56"
+  "date": "2026-12-09T09:03"
  },
  "videos": [
   {
@@ -56,8 +52,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-06 17:52",
-   "views": 98,
-   "checked": "2026-12-08 23:52"
+   "views": 99,
+   "checked": "2026-12-09 09:03"
   },
   {
    "id": "tLGh6IVDPAw",
@@ -69,7 +65,7 @@
    "kind": "news",
    "date": "2026-12-06 17:59",
    "views": 117,
-   "checked": "2026-12-08 23:52"
+   "checked": "2026-12-09 09:03"
   },
   {
    "id": "o9AbuxPuWwE",
@@ -81,7 +77,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:05",
    "views": 126,
-   "checked": "2026-12-08 23:52"
+   "checked": "2026-12-09 09:03"
   },
   {
    "id": "KH7hbv9a-zU",
@@ -93,7 +89,7 @@
    "kind": "news",
    "date": "2026-12-07 02:37",
    "views": 5,
-   "checked": "2026-12-08 23:52"
+   "checked": "2026-12-09 09:03"
   },
   {
    "id": "9rlIpaOKCGk",
@@ -104,8 +100,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-07 11:39",
-   "views": 376,
-   "checked": "2026-12-08 23:52"
+   "views": 379,
+   "checked": "2026-12-09 09:03"
   },
   {
    "id": "jwkGebOrtys",
@@ -116,8 +112,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-08 02:10",
-   "views": 118,
-   "checked": "2026-12-08 23:52"
+   "views": 140,
+   "checked": "2026-12-09 09:03"
   },
   {
    "id": "cT-oKwBc9Y8",
@@ -128,8 +124,30 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-08 11:29",
-   "views": 17,
-   "checked": "2026-12-08 23:52"
+   "views": 24,
+   "checked": "2026-12-09 09:03"
+  },
+  {
+   "id": "qWoAcCkqvz8",
+   "title": "A Tecnologia Por Trás Dos Seus Jogos 📱🔥 #shorts #tech",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-09 09:04",
+   "views": 0
+  },
+  {
+   "id": "WNJ2gz798_I",
+   "title": "Fenômenos Naturais Mais Insanos do Mundo 🤯 #shorts #curiosidades",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-09 09:05",
+   "views": 0
   }
  ],
  "log": [
@@ -267,6 +285,26 @@
    "t": "2026-12-08 23:56",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Düşük izlenen 'deal=True' (saf indirim/fiyat) içeriklerini tamamen bırakıp, izleyicinin hayatını kurtaran pratik ipuçlarına ve sıcak hava uyarılarına odaklanıyoruz.; Brezilya'daki yaz sıcakları ile PlayStation 5 ve mobil cihazların aşırı ısınma riskini birleştiren acil do"
+  },
+  {
+   "t": "2026-12-09 09:03",
+   "role": "Veri Analisti",
+   "text": "7 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-09 09:03",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Saf indirim/fiyat (deal=True) odaklı düşük performanslı formatları tamamen durduruyoruz, bunun yerine donanım ipuçları ve 'curiosidades' formatına odaklanıyoruz.; Brezilya'daki mevcut yaz sıcakları ile akıllı telefon kamera stabilizasyonu ve performansını (Samsung Galaxy "
+  },
+  {
+   "t": "2026-12-09 09:04",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: A Tecnologia Por Trás Dos Seus Jogos 📱🔥 #shorts #tech"
+  },
+  {
+   "t": "2026-12-09 09:05",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Fenômenos Naturais Mais Insanos do Mundo 🤯 #shorts #curiosidades"
   }
  ],
  "reviews": [
@@ -313,6 +351,15 @@
     "Düşük izlenen 'deal=True' (saf indirim/fiyat) içeriklerini tamamen bırakıp, izleyicinin hayatını kurtaran pratik ipuçlarına ve sıcak hava uyarılarına odaklanıyoruz.",
     "Brezilya'daki yaz sıcakları ile PlayStation 5 ve mobil cihazların aşırı ısınma riskini birleştiren acil donanım videoları üretiyoruz.",
     "En çok izlenen formatlar olan versus ve didyouknow (curiosidades) kalıplarını mobil oyun trendleriyle harmanlayarak kullanıyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-09T09:03",
+   "summary": "En son performans verilerimiz, Fortnite ve konsol donanım uyarıları içeren videoların (379 ve 140 izlenme) saf indirim odaklı içeriklere göre çok daha iyi etkileşim aldığını gösteriyor. Brezilya'daki aşırı yaz sıcakları ile popüler akıllı telefon kameraları (Galaxy S27 Ultra) ve oyun trendlerini birleştiren içerikler, izlenme süresini ve kitleyi artırmak için en güçlü kozumuz.",
+   "decisions": [
+    "Saf indirim/fiyat (deal=True) odaklı düşük performanslı formatları tamamen durduruyoruz, bunun yerine donanım ipuçları ve 'curiosidades' formatına odaklanıyoruz.",
+    "Brezilya'daki mevcut yaz sıcakları ile akıllı telefon kamera stabilizasyonu ve performansını (Samsung Galaxy S27 Ultra trendi) birleştiren acil içerikler üretiyoruz.",
+    "Popüler arama trendlerinden 'gta 6 na tv samsung' ve telefon kamera stabilizasyonu trendini birleştirerek izleyicinin anlık merakını yakalıyoruz."
    ]
   }
  ]
