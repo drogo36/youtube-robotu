@@ -967,14 +967,20 @@
    "kind": "evergreen",
    "date": "2026-12-09 01:27",
    "views": 0
+  },
+  {
+   "id": "6Vjh-mdnHOg",
+   "title": "Can You Pass This Winter Emoji Quiz? ❄️ #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-09 05:09",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-03 06:12",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Free Fire Did This? 3 Shocking Facts #freefire #shorts"
-  },
   {
    "t": "2026-12-03 14:02",
    "role": "Yayın Kurulu Başkanı",
@@ -1369,6 +1375,11 @@
    "t": "2026-12-09 01:27",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Real Diamonds Rain Down Like Snow ❄️ #science #winter #shorts"
+  },
+  {
+   "t": "2026-12-09 05:09",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Can You Pass This Winter Emoji Quiz? ❄️ #shorts #christmas"
   }
  ],
  "reviews": [
