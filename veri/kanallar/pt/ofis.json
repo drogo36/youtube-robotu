@@ -1,46 +1,48 @@
 {
  "strategy": {
-  "summary_tr": "En son performans verilerimiz, Fortnite ve konsol donanım uyarıları içeren videoların (379 ve 140 izlenme) saf indirim odaklı içeriklere göre çok daha iyi etkileşim aldığını gösteriyor. Brezilya'daki aşırı yaz sıcakları ile popüler akıllı telefon kameraları (Galaxy S27 Ultra) ve oyun trendlerini birleştiren içerikler, izlenme süresini ve kitleyi artırmak için en güçlü kozumuz.",
+  "summary_tr": "En iyi performans gösteren videolarımız, popüler akıllı telefon trendlerini (Galaxy S27 serisi) ve oyun dünyasını (Fortnite, GTA, Minecraft) birleştiren formatlar oldu; 379 izlenmeye ulaşan versus/gaming kancalı içerikler açık ara önde. Sadece kuru fiyat/indirim odaklı (deal=True) videolarımız dip yaparken, oyun performansını ve yaz sıcaklarında telefon sağlığını merkeze alan dinamik içerikler kitleyi tutuyor.",
   "decisions_tr": [
-   "Saf indirim/fiyat (deal=True) odaklı düşük performanslı formatları tamamen durduruyoruz, bunun yerine donanım ipuçları ve 'curiosidades' formatına odaklanıyoruz.",
-   "Brezilya'daki mevcut yaz sıcakları ile akıllı telefon kamera stabilizasyonu ve performansını (Samsung Galaxy S27 Ultra trendi) birleştiren acil içerikler üretiyoruz.",
-   "Popüler arama trendlerinden 'gta 6 na tv samsung' ve telefon kamera stabilizasyonu trendini birleştirerek izleyicinin anlık merakını yakalıyoruz."
+   "Kuru ve sıkıcı indirim (deal=True) duyurularını tamamen bırakıyoruz; bunun yerine akıllı telefon kameraları, stabilizasyon trendleri ve oyunları birleştiriyoruz.",
+   "Brezilya'nın kavurucu Aralık yaz sıcaklarında Free Fire ve mobil oyun oynarken telefonların aşırı ısınmasını önleyen ipuçlarına (didyouknow ve 3things formatında) odaklanıyoruz.",
+   "Globalde ve YouTube'da patlayan Samsung Galaxy S27 Ultra kamera trendlerini Brezilya mobil oyuncularının ilgisini çekecek şekilde uyarlıyoruz."
   ],
   "today_themes": [
-   "Why your phone camera and Galaxy S27 Ultra struggle with stabilization in the blazing Brazilian summer heat",
-   "Can you really play GTA 6 via cloud on a Samsung TV in Brazil without lag?",
-   "Did you know why charging your Free Fire mobile phone in the summer heat destroys your battery life?",
-   "Minecraft and Roblox performance tricks to stop your mobile from overheating in December",
-   "Samsung Galaxy S27 Ultra vs iPhone 18 Pro Max: Which camera survives extreme Brazilian sunlight?"
+   "Why the Samsung Galaxy S27 Ultra camera stabilization is breaking YouTube records and what it means for mobile gaming",
+   "Free Fire and Roblox survival guide: How to stop your phone from overheating in the blazing Brazilian summer heat",
+   "Did you know why charging your phone in the December heat destroys your battery life faster than gaming?",
+   "Samsung Galaxy S27 Ultra vs iPhone 18 Pro Max: Which display and camera king survives the intense Brazilian sunlight?",
+   "Can your mobile phone handle high-end gaming in 40-degree Brazilian summer without dropping frames?"
   ],
   "evergreen_topics": [
-   "PlayStation 5",
+   "Samsung Galaxy",
+   "Free Fire",
    "Minecraft",
    "Roblox",
-   "Free Fire",
-   "Samsung Galaxy"
+   "PlayStation 5"
   ],
   "focus": [
-   "Samsung Galaxy S series and camera features",
-   "Mobile gaming performance in hot weather",
-   "GTA 6 tech integration (Samsung TV streaming)"
+   "Samsung Galaxy S27 Ultra camera and performance trends",
+   "Mobile gaming optimization for hot weather",
+   "Fortnite and Minecraft gaming secrets"
   ],
   "avoid": [
-   "Pure discount or deal-only price videos",
-   "Snow or winter themes (fails the Brazilian summer reality)"
+   "Dry price-only deals without entertainment value",
+   "Snow, winter clothing, or non-local seasonal references"
   ],
   "prefer_formats": [
-   "didyouknow",
    "versus",
+   "didyouknow",
    "3things"
   ],
   "hook_tips": [
-   "Start with an immediate local pain point or shock factor like 'O calor do Brasil está destruindo seu celular...' within the first 2 seconds."
+   "Start with a shocking visual comparison or a relatable problem like a boiling hot phone during a Free Fire match.",
+   "Use immediate questions about current viral tech trends (like the Galaxy S27 Ultra) to stop the scroll."
   ],
   "title_tips": [
-   "Use high-curiosity local hooks combined with trending terms like Samsung, GTA 6, and gaming emojis (🔥, 🤯)."
+   "Include high-performing tech/gaming keywords and viral emojis (📱🔥, 🤯).",
+   "Keep titles punchy and relevant to what Brazilians are searching for right now on mobile."
   ],
-  "date": "2026-12-09T09:03"
+  "date": "2026-12-10T00:26"
  },
  "videos": [
   {
@@ -53,7 +55,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 17:52",
    "views": 99,
-   "checked": "2026-12-09 09:03"
+   "checked": "2026-12-10 00:25"
   },
   {
    "id": "tLGh6IVDPAw",
@@ -64,8 +66,8 @@
    "score": 8,
    "kind": "news",
    "date": "2026-12-06 17:59",
-   "views": 117,
-   "checked": "2026-12-09 09:03"
+   "views": 118,
+   "checked": "2026-12-10 00:25"
   },
   {
    "id": "o9AbuxPuWwE",
@@ -77,7 +79,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:05",
    "views": 126,
-   "checked": "2026-12-09 09:03"
+   "checked": "2026-12-10 00:25"
   },
   {
    "id": "KH7hbv9a-zU",
@@ -89,7 +91,7 @@
    "kind": "news",
    "date": "2026-12-07 02:37",
    "views": 5,
-   "checked": "2026-12-09 09:03"
+   "checked": "2026-12-10 00:25"
   },
   {
    "id": "9rlIpaOKCGk",
@@ -101,7 +103,7 @@
    "kind": "news",
    "date": "2026-12-07 11:39",
    "views": 379,
-   "checked": "2026-12-09 09:03"
+   "checked": "2026-12-10 00:25"
   },
   {
    "id": "jwkGebOrtys",
@@ -112,8 +114,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-08 02:10",
-   "views": 140,
-   "checked": "2026-12-09 09:03"
+   "views": 145,
+   "checked": "2026-12-10 00:25"
   },
   {
    "id": "cT-oKwBc9Y8",
@@ -124,8 +126,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-08 11:29",
-   "views": 24,
-   "checked": "2026-12-09 09:03"
+   "views": 25,
+   "checked": "2026-12-10 00:25"
   },
   {
    "id": "qWoAcCkqvz8",
@@ -136,7 +138,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-09 09:04",
-   "views": 0
+   "views": 12,
+   "checked": "2026-12-10 00:25"
   },
   {
    "id": "WNJ2gz798_I",
@@ -147,6 +150,18 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-09 09:05",
+   "views": 55,
+   "checked": "2026-12-10 00:25"
+  },
+  {
+   "id": "8yoa1STx7ow",
+   "title": "Roblox transmite o TGA! 🤯 #roblox #tga #shorts",
+   "format": "breaking",
+   "topic": "Roblox The Game Awards 2026",
+   "deal": false,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-10 00:32",
    "views": 0
   }
  ],
@@ -305,6 +320,31 @@
    "t": "2026-12-09 09:05",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Fenômenos Naturais Mais Insanos do Mundo 🤯 #shorts #curiosidades"
+  },
+  {
+   "t": "2026-12-10 00:25",
+   "role": "Veri Analisti",
+   "text": "9 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-10 00:26",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Kuru ve sıkıcı indirim (deal=True) duyurularını tamamen bırakıyoruz; bunun yerine akıllı telefon kameraları, stabilizasyon trendleri ve oyunları birleştiriyoruz.; Brezilya'nın kavurucu Aralık yaz sıcaklarında Free Fire ve mobil oyun oynarken telefonların aşırı ısınmasını "
+  },
+  {
+   "t": "2026-12-10 00:26",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "6/10 — geri çevrildi, yeniden yazılıyor (A phrase 'Mas espere para ver os prêmios exclusivos que rolam dentro do evento' implies speculation or unconfirmed features beyond the verified headline about the livestream.; The hook is a bit dry for the first 6 words ('O Roblox vai transmitir o The Game Aw"
+  },
+  {
+   "t": "2026-12-10 00:26",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Roblox transmite o TGA! 🤯 #roblox #tga #shorts"
+  },
+  {
+   "t": "2026-12-10 00:32",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Roblox transmite o TGA! 🤯 #roblox #tga #shorts"
   }
  ],
  "reviews": [
@@ -360,6 +400,15 @@
     "Saf indirim/fiyat (deal=True) odaklı düşük performanslı formatları tamamen durduruyoruz, bunun yerine donanım ipuçları ve 'curiosidades' formatına odaklanıyoruz.",
     "Brezilya'daki mevcut yaz sıcakları ile akıllı telefon kamera stabilizasyonu ve performansını (Samsung Galaxy S27 Ultra trendi) birleştiren acil içerikler üretiyoruz.",
     "Popüler arama trendlerinden 'gta 6 na tv samsung' ve telefon kamera stabilizasyonu trendini birleştirerek izleyicinin anlık merakını yakalıyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-10T00:26",
+   "summary": "En iyi performans gösteren videolarımız, popüler akıllı telefon trendlerini (Galaxy S27 serisi) ve oyun dünyasını (Fortnite, GTA, Minecraft) birleştiren formatlar oldu; 379 izlenmeye ulaşan versus/gaming kancalı içerikler açık ara önde. Sadece kuru fiyat/indirim odaklı (deal=True) videolarımız dip yaparken, oyun performansını ve yaz sıcaklarında telefon sağlığını merkeze alan dinamik içerikler kitleyi tutuyor.",
+   "decisions": [
+    "Kuru ve sıkıcı indirim (deal=True) duyurularını tamamen bırakıyoruz; bunun yerine akıllı telefon kameraları, stabilizasyon trendleri ve oyunları birleştiriyoruz.",
+    "Brezilya'nın kavurucu Aralık yaz sıcaklarında Free Fire ve mobil oyun oynarken telefonların aşırı ısınmasını önleyen ipuçlarına (didyouknow ve 3things formatında) odaklanıyoruz.",
+    "Globalde ve YouTube'da patlayan Samsung Galaxy S27 Ultra kamera trendlerini Brezilya mobil oyuncularının ilgisini çekecek şekilde uyarlıyoruz."
    ]
   }
  ]
