@@ -1,17 +1,17 @@
 {
  "strategy": {
-  "summary_tr": "En son verilerimiz, Roblox ve mobil oyun temalı 'didyouknow' içeriklerinin 1,200 izlenmeye ulaşarak en istikrarlı performansı gösterdiğini, buna karşılık 'deal' içeren veya düşük etkileşimli içeriklerin zayıf kaldığını kanıtlıyor. Endonezya kitlesi, akıllı telefon kamera stabilizasyonu ve dayanıklılık testleri ile futbol/spor trendlerine (Mason Mount, Wrexham vb.) büyük bir ilgi gösteriyor.",
+  "summary_tr": "Verilerimiz, 'didyouknow' formatlı Roblox ve mobil oyun içeriklerinin 1,200+ izlenme ile en istikrarlı kitleyi çektiğini, düz 'deal' (indirim) odaklı veya gece yarısı atılan videoların ise dip yaptığını gösteriyor. Endonezya'da şu an akıllı telefon kamera teknolojileri, dayanıklılık testleri ve yerel futbol rekabetleri (PSIM vs PSS) devasa arama hacmine sahip.",
   "decisions_tr": [
-   "Roblox ve Mobile Legends gibi kitleyi kilitleyen temalara devam et, asla vazgeçme.",
-   "Endonezya'nın arama trendlerindeki futbol (Mason Mount, Wrexham, nonton bola) ve viral telefon kamera testlerini bugünkü içeriklere entegre et.",
-   "Fiyat/indirim ('deal') odaklı videoları tamamen kes, 'didyouknow' ve '3things' formatlarına odaklan."
+   "Roblox ve Mobile Legends gibi kitleyi kilitleyen mobil oyun temalarına 'didyouknow' formatıyla tam gaz devam et.",
+   "Endonezya'nın sıcak gündemi olan akıllı telefon kamera stabilizasyonu ve dayanıklılık testlerini (viral video trendleri) teknoloji içeriklerine entegre et.",
+   "Fiyat/indirim ('deal') formatını ve gece yarısı paylaşımlarını tamamen durdur; prime-time (akşam saatleri) paylaşım disiplinine sadık kal."
   ],
   "today_themes": [
-   "Did you know: Why smartphone camera stabilization handles extreme motion better than human eyes",
+   "Did you know: Why smartphone camera stabilization handles extreme motion and tropical downpours better than human eyes",
    "3 hidden Roblox secrets that most Indonesian mobile players still miss",
-   "Did you know: The science behind waterproof phones failing in heavy tropical downpours",
-   "Mason Mount & football tech: How modern GPS and tracking vests work in professional matches",
-   "3 mind-blowing smartphone durability facts inspired by viral drop and water tests"
+   "PSIM vs PSS: The tech and stats behind Indonesia's fiercest local football rivalries",
+   "Did you know: How viral smartphone drop and water resistance tests actually work behind the scenes",
+   "3 mind-blowing facts about Antam gold price trends and tech gadget investments in Indonesia"
   ],
   "evergreen_topics": [
    "Roblox",
@@ -24,26 +24,27 @@
    "Roblox",
    "Mobile Legends",
    "Smartphone camera & durability tech",
-   "Trending football & sports tech context"
+   "Local Indonesian sports & trending search context"
   ],
   "avoid": [
-   "Snow and Christmas visuals",
-   "Deal and price-drop content",
-   "Low-energy quiz formats"
+   "Snow, winter, and Christmas visuals (not locally relevant for Indonesia)",
+   "Plain deal and discount videos",
+   "Late night or early morning uploads"
   ],
   "prefer_formats": [
    "didyouknow",
-   "3things"
+   "3things",
+   "versus"
   ],
   "hook_tips": [
-   "Use local curiosity hooks like 'Gak nyangka...' or 'Fakta gila...' right in the first 2 seconds.",
-   "Pair global tech viral trends with relatable local rainy season or mobile gaming struggles."
+   "Start with an unbelievable local visual or shocking tech stat in the first 2 seconds.",
+   "Use Indonesian slang ('Lu tau gak', 'Gokil') to hook mobile-first viewers instantly."
   ],
   "title_tips": [
-   "Keep titles punchy with Indonesian slang ('Gila', 'Gak Tau') combined with strong emojis (🤯, 📱).",
-   "Include popular search keywords like #shorts, #roblox, and tech buzzwords organically."
+   "Keep titles under 50 characters with high-impact emojis (🤯, 📱, 🔥).",
+   "Frame titles as unbelievable facts or direct challenges to the viewer."
   ],
-  "date": "2026-12-09T00:11"
+  "date": "2026-12-09T09:19"
  },
  "videos": [
   {
@@ -56,7 +57,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:42",
    "views": 1227,
-   "checked": "2026-12-09 00:11"
+   "checked": "2026-12-09 09:19"
   },
   {
    "id": "vNpaQl3iOTw",
@@ -68,7 +69,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:49",
    "views": 1214,
-   "checked": "2026-12-09 00:11"
+   "checked": "2026-12-09 09:19"
   },
   {
    "id": "rs24PTSBe8Y",
@@ -79,8 +80,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-06 18:56",
-   "views": 354,
-   "checked": "2026-12-09 00:11"
+   "views": 353,
+   "checked": "2026-12-09 09:19"
   },
   {
    "id": "N-DfeDmtDBI",
@@ -91,8 +92,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-07 02:46",
-   "views": 65,
-   "checked": "2026-12-09 00:11"
+   "views": 66,
+   "checked": "2026-12-09 09:19"
   },
   {
    "id": "nW3VlrEUlS4",
@@ -103,8 +104,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-07 12:01",
-   "views": 1164,
-   "checked": "2026-12-09 00:11"
+   "views": 1161,
+   "checked": "2026-12-09 09:19"
   },
   {
    "id": "3AWdL8dfLOk",
@@ -115,8 +116,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-08 02:14",
-   "views": 825,
-   "checked": "2026-12-09 00:11"
+   "views": 849,
+   "checked": "2026-12-09 09:19"
   },
   {
    "id": "XO0PeTXjPRs",
@@ -127,8 +128,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-08 11:46",
-   "views": 527,
-   "checked": "2026-12-09 00:11"
+   "views": 561,
+   "checked": "2026-12-09 09:19"
   },
   {
    "id": "Kn9cWllxRVI",
@@ -139,6 +140,18 @@
    "score": 4,
    "kind": "evergreen",
    "date": "2026-12-09 00:16",
+   "views": 155,
+   "checked": "2026-12-09 09:19"
+  },
+  {
+   "id": "jLZA_liIVrE",
+   "title": "Fakta Teknologi dan Sepak Bola Paling Gila 🤯 #shorts #fakta",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-09 09:20",
    "views": 0
   }
  ],
@@ -267,6 +280,21 @@
    "t": "2026-12-09 00:16",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Fakta Rahasia HP Yang Lu Tau 🤯 #shorts #smartphone"
+  },
+  {
+   "t": "2026-12-09 09:19",
+   "role": "Veri Analisti",
+   "text": "8 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-09 09:19",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Roblox ve Mobile Legends gibi kitleyi kilitleyen mobil oyun temalarına 'didyouknow' formatıyla tam gaz devam et.; Endonezya'nın sıcak gündemi olan akıllı telefon kamera stabilizasyonu ve dayanıklılık testlerini (viral video trendleri) teknoloji içeriklerine entegre et.; F"
+  },
+  {
+   "t": "2026-12-09 09:20",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Fakta Teknologi dan Sepak Bola Paling Gila 🤯 #shorts #fakta"
   }
  ],
  "reviews": [
@@ -313,6 +341,15 @@
     "Roblox ve Mobile Legends gibi kitleyi kilitleyen temalara devam et, asla vazgeçme.",
     "Endonezya'nın arama trendlerindeki futbol (Mason Mount, Wrexham, nonton bola) ve viral telefon kamera testlerini bugünkü içeriklere entegre et.",
     "Fiyat/indirim ('deal') odaklı videoları tamamen kes, 'didyouknow' ve '3things' formatlarına odaklan."
+   ]
+  },
+  {
+   "date": "2026-12-09T09:19",
+   "summary": "Verilerimiz, 'didyouknow' formatlı Roblox ve mobil oyun içeriklerinin 1,200+ izlenme ile en istikrarlı kitleyi çektiğini, düz 'deal' (indirim) odaklı veya gece yarısı atılan videoların ise dip yaptığını gösteriyor. Endonezya'da şu an akıllı telefon kamera teknolojileri, dayanıklılık testleri ve yerel futbol rekabetleri (PSIM vs PSS) devasa arama hacmine sahip.",
+   "decisions": [
+    "Roblox ve Mobile Legends gibi kitleyi kilitleyen mobil oyun temalarına 'didyouknow' formatıyla tam gaz devam et.",
+    "Endonezya'nın sıcak gündemi olan akıllı telefon kamera stabilizasyonu ve dayanıklılık testlerini (viral video trendleri) teknoloji içeriklerine entegre et.",
+    "Fiyat/indirim ('deal') formatını ve gece yarısı paylaşımlarını tamamen durdur; prime-time (akşam saatleri) paylaşım disiplinine sadık kal."
    ]
   }
  ]
