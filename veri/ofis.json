@@ -995,14 +995,20 @@
    "date": "2026-12-09 08:43",
    "views": 2,
    "checked": "2026-12-09 11:00"
+  },
+  {
+   "id": "R9oDdp9ooVk",
+   "title": "Can You Beat This Winter Emoji Quiz? ❄️🧠 #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-09 15:54",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-03 14:09",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Can you guess all 5? 🧠 #shorts #quiz"
-  },
   {
    "t": "2026-12-03 20:18",
    "role": "Yayın Kurulu Başkanı",
@@ -1397,6 +1403,11 @@
    "t": "2026-12-09 11:00",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Kış sezonu momentumunu ve güncel arama trendlerindeki 'radio', 'fallout shelter' gibi merak uyandıran temaları kanalın şaşırtıcı gerçek formatına entegre edeceğiz.; Yüksek performans gösteren 'didyouknow' ve '3things' formatlarına ağırlık verirken, etkileşimi düşük kalan "
+  },
+  {
+   "t": "2026-12-09 15:54",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Can You Beat This Winter Emoji Quiz? ❄️🧠 #shorts #christmas"
   }
  ],
  "reviews": [
