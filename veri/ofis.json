@@ -978,24 +978,20 @@
    "kind": "quiz",
    "date": "2026-12-09 05:09",
    "views": 0
+  },
+  {
+   "id": "XAcUmrhotV4",
+   "title": "Rainbows Have Seven Colors Because of Math 🌈 #science #facts",
+   "format": "didyouknow",
+   "topic": "Rainbow",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-09 08:43",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-03 14:02",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Topic mismatch: The headline provided is 'Moon: facts that sound fake but are true', but the script and title pivot entirely to Minecraft ('Minecraft Secret Moon Facts You Didn't Know'), inventing a premise not supported by the headline.; Factual safety: The "
-  },
-  {
-   "t": "2026-12-03 14:02",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: The Moon Is Wilder Than You Think 🌕 #space #science #shorts"
-  },
-  {
-   "t": "2026-12-03 14:07",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: The Moon Is Wilder Than You Think 🌕 #space #science #shorts"
-  },
   {
    "t": "2026-12-03 14:08",
    "role": "Veri Analisti",
@@ -1380,6 +1376,21 @@
    "t": "2026-12-09 05:09",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Can You Pass This Winter Emoji Quiz? ❄️ #shorts #christmas"
+  },
+  {
+   "t": "2026-12-09 08:37",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains a Christmas emoji ('❄️') and hashtag ('#christmas') which makes no logical sense for a general science fact about rainbows, violating the strict relevance and tonal criteria.; The hook ('Rainbows are never actually seven fixed') is 7 words inst"
+  },
+  {
+   "t": "2026-12-09 08:37",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Rainbows Have Seven Colors Because of Math 🌈 #science #facts"
+  },
+  {
+   "t": "2026-12-09 08:43",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Rainbows Have Seven Colors Because of Math 🌈 #science #facts"
   }
  ],
  "reviews": [
