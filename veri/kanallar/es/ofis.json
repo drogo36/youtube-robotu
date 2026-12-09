@@ -1,36 +1,35 @@
 {
  "strategy": {
-  "summary_tr": "Mevcut verilerimiz, 'quiz-emoji' ve 'didyouknow' formatlarının (özellikle Minecraft ve GTA 6 gibi dev kitleli konularda) 1,000 izlenmeyi rahatça aştığını, düz ürün/fırsat odaklı videoların ise dipte kaldığını gösteriyor. Aralık ayı posadas ve kış tatili dönemiyle birlikte izleyiciler hızlı, eğlenceli ve merak uyandırıcı teknoloji-oyun içeriklerine yöneliyor. Milyonlar izlenen Samsung kamera/stabilizasyon trendini ve yerel teknoloji merakını oyun odaklı süzgeçten geçirerek ana akışımıza entegre edeceğiz.",
+  "summary_tr": "Verilerimiz, 'quiz-emoji' ve 'didyouknow' formatlarının (özellikle Minecraft, GTA 6 ve mobil oyun teknolojileri) 1,000 izlenmeyi rahatça aştığını, düz ürün veya fırsat odaklı videoların ise dipte kaldığını gösteriyor. Aralık ayı posadas ve kış tatili dönemiyle birlikte izleyiciler hızlı, eğlenceli ve merak uyandırıcı teknoloji-oyun içeriklerine yöneliyor; bu nedenle saf deal/fiyat videolarını tamamen kesip, teknoloji ve mobil oyun performansını birleştiren içeriklere odaklanacağız.",
   "decisions_tr": [
-   "Saf 'deal' (fırsat/fiyat) odaklı videoları tamamen kesiyoruz; ticari unsurları sadece 'didyouknow' formatının içerisine merak uyandırıcı bir detay olarak gizleyeceğiz.",
-   "YouTube genelinde milyonlar izlenen Samsung Galaxy / telefon kamera stabilizasyonu trendini, mobil oyun performans testleriyle birleştirip 'didyouknow' formatında sunacağız.",
-   "Aralık ayı posadas ve kış tatili temposuna uygun olarak, hızlı tempolu GTA 6 fizik detayları, Minecraft ve mobil cihaz optimizasyonlarına odaklanacağız."
+   "Saf 'deal' (fiyat/indirim) odaklı videoları tamamen sonlandırıyoruz çünkü izlenme getirmiyor.",
+   "YouTube genelinde milyondan fazla izlenen Samsung Galaxy/telefon ekran ve performans trendini, Free Fire ve Fortnite gibi mobil oyun optimizasyonlarıyla birleştirip 'didyouknow' formatında işleyeceğiz.",
+   "Aralık ayı posadas ve kış tatili dönemine giren Latin Amerika kitlesi için hızlı tempolu GTA 6 detayları ve konsol bakım/performans hack'lerine ağırlık vereceğiz."
   ],
   "today_themes": [
-   "Why Samsung Galaxy's camera stabilization and Game IQ tech matter for mobile gamers in Latin America",
-   "Did you know? The hidden phone settings that instantly fix lag in Free Fire and Fortnite",
-   "PS5 full maintenance reality check: Is your console ready for the December gaming marathon?",
-   "GTA 6 physics and map secrets you missed: What the latest update means for players",
-   "Winter break tech setup: Best hidden features on your smartphone for mobile gaming"
+   "Why Samsung Galaxy's Game IQ tech and high refresh rate matter for Free Fire and Fortnite players in Latin America",
+   "Did you know? The hidden phone settings that instantly fix lag in mobile gaming during the winter break",
+   "PS5 full maintenance reality check: Is your console ready for the heavy December gaming marathon?",
+   "GTA 6 physics and map secrets: What the latest leaks mean for players ahead of the holidays",
+   "Winter break tech setup: Best hidden smartphone features for mobile gamers"
   ],
   "evergreen_topics": [
    "Grand Theft Auto VI",
    "Minecraft",
    "Samsung Galaxy",
    "PlayStation 5",
-   "Free Fire",
-   "Fortnite"
+   "Free Fire"
   ],
   "focus": [
    "GTA 6",
    "Minecraft",
-   "Samsung Galaxy tech & camera stabilization",
-   "Mobile gaming tips (Free Fire, Fortnite)"
+   "Mobile Gaming Performance",
+   "Samsung Galaxy Tech"
   ],
   "avoid": [
-   "Pure price/deal videos without a gaming or tech curiosity hook",
-   "Repetitive back-to-back templates that lack unique framing",
-   "Over-complicated technical jargon that kills short-form retention"
+   "Pure price/deal videos",
+   "Low-effort clickbait without context",
+   "Outdated tech news"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -38,14 +37,14 @@
    "3things"
   ],
   "hook_tips": [
-   "Start with a direct visual or performance flex ('¿Sabías que tu celular hace esto?' or 'El secreto que nadie te dijo de...').",
-   "Hook within the first 2 seconds using high-search local terms like GTA 6, Samsung, or Free Fire."
+   "Start with an immediate visual shock or a direct question about mobile lag or GTA 6 secrets within the first 2 seconds.",
+   "Use high-contrast local text overlays that target Latin American gamers instantly."
   ],
   "title_tips": [
-   "Keep titles punchy under 50 characters, utilizing relevant emojis (#shorts, 🤯, 📱).",
-   "Blend high-interest local search keywords with mystery or urgency to drive immediate CTR."
+   "Keep titles punchy under 50 characters, utilizing viral gaming emojis (🔥, 😱, 🎮) and regional slang appeal.",
+   "Highlight hidden secrets or urgent performance warnings to spike curiosity."
   ],
-  "date": "2026-12-08T23:35"
+  "date": "2026-12-09T08:52"
  },
  "videos": [
   {
@@ -57,7 +56,7 @@
    "score": 7,
    "date": "2026-11-26 23:12",
    "views": 934,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "egd7tx9AjX0",
@@ -68,7 +67,7 @@
    "score": 3,
    "date": "2026-11-29 01:36",
    "views": 657,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "gsZDp6Czdbg",
@@ -79,7 +78,7 @@
    "score": 9,
    "date": "2026-11-29 06:21",
    "views": 805,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "HfBhcSJxias",
@@ -90,7 +89,7 @@
    "score": 7,
    "date": "2026-11-30 01:49",
    "views": 433,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "GfZ8hcOIU9M",
@@ -101,7 +100,7 @@
    "score": 7,
    "date": "2026-11-30 06:47",
    "views": 232,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "w1UzuQ8cbsg",
@@ -113,7 +112,7 @@
    "kind": "news",
    "date": "2026-12-01 02:34",
    "views": 17,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "vyF6nXzpCdA",
@@ -125,7 +124,7 @@
    "kind": "quiz",
    "date": "2026-12-01 05:36",
    "views": 904,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "7NzuJSF5BOk",
@@ -137,7 +136,7 @@
    "kind": "quiz",
    "date": "2026-12-01 20:18",
    "views": 1089,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "qYAiqzYGatU",
@@ -148,8 +147,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-02 20:55",
-   "views": 1014,
-   "checked": "2026-12-08 23:35"
+   "views": 1015,
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "RdNJP3UMagY",
@@ -161,7 +160,7 @@
    "kind": "news",
    "date": "2026-12-03 01:44",
    "views": 24,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "qG5Di_feZhI",
@@ -173,7 +172,7 @@
    "kind": "news",
    "date": "2026-12-03 12:00",
    "views": 1149,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "KNXup1A2Otw",
@@ -185,7 +184,7 @@
    "kind": "quiz",
    "date": "2026-12-04 09:59",
    "views": 799,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "IboPR_Egqh4",
@@ -197,7 +196,7 @@
    "kind": "quiz",
    "date": "2026-12-04 19:05",
    "views": 762,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "ENoK3g87CDQ",
@@ -209,7 +208,7 @@
    "kind": "news",
    "date": "2026-12-05 02:23",
    "views": 390,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "HcVvD_PNfws",
@@ -221,7 +220,7 @@
    "kind": "evergreen",
    "date": "2026-12-05 10:57",
    "views": 56,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "tlIerz_38YI",
@@ -233,7 +232,7 @@
    "kind": "evergreen",
    "date": "2026-12-05 20:20",
    "views": 339,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "ysILUSHRzN0",
@@ -245,7 +244,7 @@
    "kind": "news",
    "date": "2026-12-06 02:24",
    "views": 653,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "YMvR7TSOawo",
@@ -256,8 +255,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-06 10:47",
-   "views": 278,
-   "checked": "2026-12-08 23:35"
+   "views": 280,
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "dltxnPXTupA",
@@ -268,8 +267,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 17:19",
-   "views": 835,
-   "checked": "2026-12-08 23:35"
+   "views": 836,
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "myPdHfgJ198",
@@ -281,7 +280,7 @@
    "kind": "quiz",
    "date": "2026-12-06 17:20",
    "views": 746,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "xIMclXmz6TU",
@@ -293,7 +292,7 @@
    "kind": "quiz",
    "date": "2026-12-06 17:22",
    "views": 0,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "eY92THQCvpM",
@@ -305,7 +304,7 @@
    "kind": "quiz",
    "date": "2026-12-06 17:45",
    "views": 2,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "P_dr5Fks_DA",
@@ -317,7 +316,7 @@
    "kind": "evergreen",
    "date": "2026-12-07 02:29",
    "views": 1,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "IXLVX2WzyI0",
@@ -329,7 +328,7 @@
    "kind": "news",
    "date": "2026-12-07 11:27",
    "views": 9,
-   "checked": "2026-12-08 23:35"
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "Lo5cGb9odBI",
@@ -340,8 +339,8 @@
    "score": 10,
    "kind": "evergreen",
    "date": "2026-12-07 11:32",
-   "views": 820,
-   "checked": "2026-12-08 23:35"
+   "views": 818,
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "v_4xjw9NPxg",
@@ -352,8 +351,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-08 02:03",
-   "views": 28,
-   "checked": "2026-12-08 23:35"
+   "views": 29,
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "BCiVc-jB2-M",
@@ -364,8 +363,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-08 11:22",
-   "views": 137,
-   "checked": "2026-12-08 23:35"
+   "views": 228,
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "uj8fhRffEUU",
@@ -376,8 +375,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-08 11:23",
-   "views": 437,
-   "checked": "2026-12-08 23:35"
+   "views": 683,
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "9kVHtU6Q1bg",
@@ -388,7 +387,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-08 23:42",
-   "views": 0
+   "views": 33,
+   "checked": "2026-12-09 08:52"
   },
   {
    "id": "_co6lhfskNQ",
@@ -399,45 +399,44 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-08 23:52",
+   "views": 2,
+   "checked": "2026-12-09 08:52"
+  },
+  {
+   "id": "x2clsxiSzs4",
+   "title": "Adivina el videojuego navideño 🎮🎄 #shorts #gaming",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-09 08:54",
+   "views": 0
+  },
+  {
+   "id": "21FwhoXsFb8",
+   "title": "GTA 6 en tu tele sin consola? 😱 Rumor #gta6 #xbox #latam",
+   "format": "breaking",
+   "topic": "gta 6 xbox cloud gaming",
+   "deal": true,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-09 09:01",
+   "views": 0
+  },
+  {
+   "id": "a4TBjf5VRRU",
+   "title": "Adivina el Juego Navideño 🎄 #shorts #gaming",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-09 09:02",
    "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-11-29 01:30",
-   "role": "Veri Analisti",
-   "text": "1 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-11-29 01:31",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "3/10 — geri çevrildi, yeniden yazılıyor (Factually incorrect based on the provided headline: The headline is entirely satirical or fabricated misinformation, as Team Cherry has not announced any 'Sea of Sorrow' DLC for December 11, and Vandal never published this. The prompt violates the strict rule"
-  },
-  {
-   "t": "2026-11-29 01:36",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: ¿Silksong ya tiene fecha de DLC? 🤯 #Silksong #Nintendo #shorts"
-  },
-  {
-   "t": "2026-11-29 03:32",
-   "role": "Veri Analisti",
-   "text": "2 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-11-29 06:14",
-   "role": "Veri Analisti",
-   "text": "2 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-11-29 06:15",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "9/10 ile onaylandı: ¡Peligro en tu iPhone! 📱 #telegram #tech #shorts"
-  },
-  {
-   "t": "2026-11-29 06:21",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: ¡Peligro en tu iPhone! 📱 #telegram #tech #shorts"
-  },
   {
    "t": "2026-11-30 01:44",
    "role": "Veri Analisti",
@@ -802,6 +801,41 @@
    "t": "2026-12-08 23:52",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Secretos Ocultos Del Samsung Galaxy 📱 #samsung #mobilegaming #latam"
+  },
+  {
+   "t": "2026-12-09 08:52",
+   "role": "Veri Analisti",
+   "text": "30 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-09 08:52",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Saf 'deal' (fiyat/indirim) odaklı videoları tamamen sonlandırıyoruz çünkü izlenme getirmiyor.; YouTube genelinde milyondan fazla izlenen Samsung Galaxy/telefon ekran ve performans trendini, Free Fire ve Fortnite gibi mobil oyun optimizasyonlarıyla birleştirip 'didyouknow'"
+  },
+  {
+   "t": "2026-12-09 08:54",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Adivina el videojuego navideño 🎮🎄 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-09 08:55",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Factual error based on the headline: The headline mentions playing GTA 6 via Xbox Cloud Gaming without a console, but GTA 6 is not even released yet and definitely not officially playable on Xbox Cloud Gaming as stated in the script. This violates the 'never "
+  },
+  {
+   "t": "2026-12-09 08:55",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: GTA 6 en tu tele sin consola? 😱 Rumor #gta6 #xbox #latam"
+  },
+  {
+   "t": "2026-12-09 09:01",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: GTA 6 en tu tele sin consola? 😱 Rumor #gta6 #xbox #latam"
+  },
+  {
+   "t": "2026-12-09 09:02",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Adivina el Juego Navideño 🎄 #shorts #gaming"
   }
  ],
  "reviews": [
@@ -902,6 +936,15 @@
     "Saf 'deal' (fırsat/fiyat) odaklı videoları tamamen kesiyoruz; ticari unsurları sadece 'didyouknow' formatının içerisine merak uyandırıcı bir detay olarak gizleyeceğiz.",
     "YouTube genelinde milyonlar izlenen Samsung Galaxy / telefon kamera stabilizasyonu trendini, mobil oyun performans testleriyle birleştirip 'didyouknow' formatında sunacağız.",
     "Aralık ayı posadas ve kış tatili temposuna uygun olarak, hızlı tempolu GTA 6 fizik detayları, Minecraft ve mobil cihaz optimizasyonlarına odaklanacağız."
+   ]
+  },
+  {
+   "date": "2026-12-09T08:52",
+   "summary": "Verilerimiz, 'quiz-emoji' ve 'didyouknow' formatlarının (özellikle Minecraft, GTA 6 ve mobil oyun teknolojileri) 1,000 izlenmeyi rahatça aştığını, düz ürün veya fırsat odaklı videoların ise dipte kaldığını gösteriyor. Aralık ayı posadas ve kış tatili dönemiyle birlikte izleyiciler hızlı, eğlenceli ve merak uyandırıcı teknoloji-oyun içeriklerine yöneliyor; bu nedenle saf deal/fiyat videolarını tamamen kesip, teknoloji ve mobil oyun performansını birleştiren içeriklere odaklanacağız.",
+   "decisions": [
+    "Saf 'deal' (fiyat/indirim) odaklı videoları tamamen sonlandırıyoruz çünkü izlenme getirmiyor.",
+    "YouTube genelinde milyondan fazla izlenen Samsung Galaxy/telefon ekran ve performans trendini, Free Fire ve Fortnite gibi mobil oyun optimizasyonlarıyla birleştirip 'didyouknow' formatında işleyeceğiz.",
+    "Aralık ayı posadas ve kış tatili dönemine giren Latin Amerika kitlesi için hızlı tempolu GTA 6 detayları ve konsol bakım/performans hack'lerine ağırlık vereceğiz."
    ]
   }
  ]
