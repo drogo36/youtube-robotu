@@ -1,35 +1,33 @@
 {
  "strategy": {
-  "summary_tr": "En yüksek etkileşimi GTA (GTA 6 vs iPhone ve GTA 6 zorlukları) ve akıllı telefon kıyaslama/özellik videolarımız aldı; genel quiz formatları ve saf deal içerikleri düşük performans gösterdi. Küresel trendlerde akıllı telefon kamera stabilizasyonu, pil ömürleri ve sonraki nesil amiral gemisi cihazlar milyonlar izlenirken, kitlemiz doğrudan oyun-teknoloji entegrasyonuna en iyi tepkiyi veriyor. Bu doğrultuda zayıf kalan genel quiz formatlarını bırakarak, kanıtlanmış kazananlar olan GTA ve akıllı telefon kıyaslama/teknoloji dinamiklerine odaklanacağız.",
+  "summary_tr": "En yüksek etkileşimi 76 izlenme ile GTA 6 ve akıllı telefon kıyaslamalarını içeren 'versus' formatındaki videolarımız aldı; saf deal/fiyat videoları ve genel quizler ise neredeyse hiç izlenmedi. Küresel trendlerde akıllı telefon kamera stabilizasyonu ve amiral gemisi telefonlar milyonlar izlenirken, kitlemiz doğrudan telefon ve oyun karşılaştırmalarına en iyi tepkiyi veriyor. Bu doğrultuda düşük performans gösteren saf deal ve genel quiz formatlarını bırakarak, kanıtlanmış kazananlar olan GTA ve amiral gemisi telefon kıyaslamalarına odaklanacağız.",
   "decisions_tr": [
-   "Düşük performans gösteren genel emoji quiz formatlarını tamamen bırakıyor, izleyicinin favorisi olan GTA ve amiral gemisi telefon kıyaslamalarına odaklanıyoruz.",
-   "Hindistan pazarındaki devasa akıllı telefon ve mobil oyun ilgisini yakalamak için 'Versus' ve 'Did You Know' formatlarını önceliklendiriyoruz.",
-   "Başlıklarda yüksek merak uyandıran 'Only 1%' ve görsel karşılaştırma unsurlarını (pil, kamera, performans) kullanarak izlenme süresini maksimuma çıkarıyoruz."
+   "Düşük performans gösteren saf deal ve genel quiz formatlarını tamamen bırakıyor, izleyicinin favorisi olan GTA ve amiral gemisi telefon kıyaslamalarına odaklanıyoruz.",
+   "Hindistan pazarındaki devasa akıllı telefon ve mobil oyun ilgisini yakalamak için 'versus' ve 'didyouknow' formatlarını önceliklendiriyoruz.",
+   "Başlıklarda yüksek merak uyandıran 'Only 1%' ve görsel karşılaştırma unsurlarını (kamera stabilizasyonu, performans) kullanarak izlenme süresini maksimuma çıkarıyoruz."
   ],
   "today_themes": [
-   "iPhone 18 Pro Max vs Samsung Ultra: Who Wins The Ultimate Camera Stabilization & Battery War? 🔋",
-   "Can Next-Gen Flagship Phones Handle Heavy Mobile Gaming Without Melting? 📱❄️",
-   "GTA 6 Physics Secret: Why Players Are Shocked By This Detail 🎮🔥",
-   "Top 3 Smartphone Tech Secrets Every Mobile Gamer Needs Right Now 🧊",
-   "GTA San Andreas Winter Easter Eggs You Still Haven't Found ❄️🤫"
+   "iPhone Camera Stabilization vs Next-Gen Flagship: Which Phone Wins The Ultimate Test? 📱🔥",
+   "GTA 6 Physics vs Mobile Open-World Limits: Can Smartphones Handle It? 🎮🧊",
+   "Top 3 Smartphone Tech Secrets Every Mobile Gamer Needs Right Now ❄️",
+   "Champions League Tech: How Modern Stadium Cameras Track Every Play ⚽🎥",
+   "Did You Know? Why High-End Phones Heat Up During Heavy Gaming 📱🔥"
   ],
   "evergreen_topics": [
    "Grand Theft Auto VI",
-   "Grand Theft Auto: San Andreas",
-   "Mobile game",
    "Smartphone",
-   "IPhone",
-   "Samsung Galaxy"
+   "Mobile game",
+   "UEFA Champions League",
+   "Digital camera"
   ],
   "focus": [
-   "GTA franchise",
-   "Smartphone hardware comparisons",
+   "GTA 6",
+   "Smartphone comparison & camera stabilization",
    "Mobile gaming tech"
   ],
   "avoid": [
-   "Generic emoji quizzes",
-   "Pure price/deal videos",
-   "Low-effort repetitive titles"
+   "Plain deal and price-drop shorts",
+   "Generic emoji quizzes without gaming/tech context"
   ],
   "prefer_formats": [
    "versus",
@@ -37,14 +35,14 @@
    "3things"
   ],
   "hook_tips": [
-   "Start immediately with a shocking contrast or high-stakes question like 'Only 1% know this!'",
-   "Use familiar visual cues right in the first 2 seconds (GTA logo or iPhone/Samsung clash)."
+   "Görsel bir meydan okuma veya şaşırtıcı bir teknoloji detayıyla ilk 2 saniyede 'kim kazanacak' sorusunu sor.",
+   "Hindistan'daki mobil oyuncuların ve telefon meraklılarının doğrudan bağ kurabileceği 'kızışma' veya 'donma' gibi kronik sorunları öne çıkar."
   ],
   "title_tips": [
-   "Keep titles punchy with Hinglish flavor and viral emojis (🔥, ❄️, 🔋).",
-   "Combine two trending pillars in one title (e.g., GTA 6 + iPhone) to capture overlapping audiences."
+   "Başlıklarda 'Only 1%' ve 'vs' ifadelerini kullanarak merak ve rekabet duygusunu tetikle.",
+   "Hinglish ve popüler emojileri (🔥, 📱, 🎮, ❄️) başlıkta mutlaka kullanarak tık oranını artır."
   ],
-  "date": "2026-12-09T09:16"
+  "date": "2026-12-10T00:36"
  },
  "videos": [
   {
@@ -57,7 +55,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:31",
    "views": 39,
-   "checked": "2026-12-09 09:16"
+   "checked": "2026-12-10 00:35"
   },
   {
    "id": "v-Ut2k9ReoE",
@@ -69,7 +67,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:37",
    "views": 12,
-   "checked": "2026-12-09 09:16"
+   "checked": "2026-12-10 00:35"
   },
   {
    "id": "zJMngrv6xyU",
@@ -81,7 +79,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:39",
    "views": 37,
-   "checked": "2026-12-09 09:16"
+   "checked": "2026-12-10 00:35"
   },
   {
    "id": "eVbtUyjmxn8",
@@ -93,7 +91,7 @@
    "kind": "quiz",
    "date": "2026-12-07 02:40",
    "views": 0,
-   "checked": "2026-12-09 09:16"
+   "checked": "2026-12-10 00:35"
   },
   {
    "id": "WZIoSkOVe9I",
@@ -105,7 +103,7 @@
    "kind": "quiz",
    "date": "2026-12-07 11:47",
    "views": 39,
-   "checked": "2026-12-09 09:16"
+   "checked": "2026-12-10 00:35"
   },
   {
    "id": "U5R4r2hh9O0",
@@ -117,7 +115,7 @@
    "kind": "news",
    "date": "2026-12-07 11:54",
    "views": 6,
-   "checked": "2026-12-09 09:16"
+   "checked": "2026-12-10 00:35"
   },
   {
    "id": "q4pHPeC7TZo",
@@ -129,7 +127,7 @@
    "kind": "quiz",
    "date": "2026-12-08 02:13",
    "views": 50,
-   "checked": "2026-12-09 09:16"
+   "checked": "2026-12-10 00:35"
   },
   {
    "id": "eewn8Li4av0",
@@ -140,8 +138,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-08 11:39",
-   "views": 82,
-   "checked": "2026-12-09 09:16"
+   "views": 76,
+   "checked": "2026-12-10 00:35"
   },
   {
    "id": "cJ1sg_yZknc",
@@ -152,8 +150,8 @@
    "score": 6,
    "kind": "evergreen",
    "date": "2026-12-08 11:44",
-   "views": 3,
-   "checked": "2026-12-09 09:16"
+   "views": 5,
+   "checked": "2026-12-10 00:35"
   },
   {
    "id": "_y_rpBLU33A",
@@ -164,8 +162,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-09 00:04",
-   "views": 8,
-   "checked": "2026-12-09 09:16"
+   "views": 13,
+   "checked": "2026-12-10 00:35"
   },
   {
    "id": "VshIE_BtVzU",
@@ -176,8 +174,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-09 00:10",
-   "views": 0,
-   "checked": "2026-12-09 09:16"
+   "views": 2,
+   "checked": "2026-12-10 00:35"
   },
   {
    "id": "l5c8gc-h3r0",
@@ -188,6 +186,18 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-09 09:19",
+   "views": 7,
+   "checked": "2026-12-10 00:35"
+  },
+  {
+   "id": "88lZxElIs1o",
+   "title": "सिर्फ 1% लोग कर पाएँगे 5/5! 🎮🔥 #shorts #BGMI",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-10 00:38",
    "views": 0
   }
  ],
@@ -341,6 +351,21 @@
    "t": "2026-12-09 09:19",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: टॉप गेमिंग और टेक फैक्ट्स 🎮 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-10 00:35",
+   "role": "Veri Analisti",
+   "text": "12 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-10 00:36",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Düşük performans gösteren saf deal ve genel quiz formatlarını tamamen bırakıyor, izleyicinin favorisi olan GTA ve amiral gemisi telefon kıyaslamalarına odaklanıyoruz.; Hindistan pazarındaki devasa akıllı telefon ve mobil oyun ilgisini yakalamak için 'versus' ve 'didyoukno"
+  },
+  {
+   "t": "2026-12-10 00:38",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: सिर्फ 1% लोग कर पाएँगे 5/5! 🎮🔥 #shorts #BGMI"
   }
  ],
  "reviews": [
@@ -396,6 +421,15 @@
     "Düşük performans gösteren genel emoji quiz formatlarını tamamen bırakıyor, izleyicinin favorisi olan GTA ve amiral gemisi telefon kıyaslamalarına odaklanıyoruz.",
     "Hindistan pazarındaki devasa akıllı telefon ve mobil oyun ilgisini yakalamak için 'Versus' ve 'Did You Know' formatlarını önceliklendiriyoruz.",
     "Başlıklarda yüksek merak uyandıran 'Only 1%' ve görsel karşılaştırma unsurlarını (pil, kamera, performans) kullanarak izlenme süresini maksimuma çıkarıyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-10T00:36",
+   "summary": "En yüksek etkileşimi 76 izlenme ile GTA 6 ve akıllı telefon kıyaslamalarını içeren 'versus' formatındaki videolarımız aldı; saf deal/fiyat videoları ve genel quizler ise neredeyse hiç izlenmedi. Küresel trendlerde akıllı telefon kamera stabilizasyonu ve amiral gemisi telefonlar milyonlar izlenirken, kitlemiz doğrudan telefon ve oyun karşılaştırmalarına en iyi tepkiyi veriyor. Bu doğrultuda düşük performans gösteren saf deal ve genel quiz formatlarını bırakarak, kanıtlanmış kazananlar olan GTA ve amiral gemisi telefon kıyaslamalarına odaklanacağız.",
+   "decisions": [
+    "Düşük performans gösteren saf deal ve genel quiz formatlarını tamamen bırakıyor, izleyicinin favorisi olan GTA ve amiral gemisi telefon kıyaslamalarına odaklanıyoruz.",
+    "Hindistan pazarındaki devasa akıllı telefon ve mobil oyun ilgisini yakalamak için 'versus' ve 'didyouknow' formatlarını önceliklendiriyoruz.",
+    "Başlıklarda yüksek merak uyandıran 'Only 1%' ve görsel karşılaştırma unsurlarını (kamera stabilizasyonu, performans) kullanarak izlenme süresini maksimuma çıkarıyoruz."
    ]
   }
  ]
