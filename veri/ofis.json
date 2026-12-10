@@ -1079,14 +1079,20 @@
    "kind": "quiz",
    "date": "2026-12-10 18:34",
    "views": 0
+  },
+  {
+   "id": "6DvOv3UL20w",
+   "title": "How a Snowflake Is Born ❄️ (in 24 seconds) #shorts",
+   "format": "anim",
+   "kind": "anim",
+   "topic": "anim:kar-tanesi",
+   "deal": false,
+   "score": null,
+   "date": "2026-12-10 20:32",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-04 22:52",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: The Internet Hides This 🤫 #internet #tech #shorts"
-  },
   {
    "t": "2026-12-05 02:32",
    "role": "Yayın Kurulu Başkanı",
@@ -1481,6 +1487,11 @@
    "t": "2026-12-10 18:34",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Only 1% Get 5/5 Winter Emoji Quiz ❄️🧠 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-10 20:32",
+   "role": "Animasyon Stüdyosu",
+   "text": "Yeni animasyonlu Short yayında: How a Snowflake Is Born ❄️ (in 24 seconds) #shorts (https://youtu.be/6DvOv3UL20w)"
   }
  ],
  "reviews": [
