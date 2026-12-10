@@ -1,16 +1,17 @@
 {
  "strategy": {
-  "summary_tr": "PlayStation sırları, GTA 6 içerikleri ve emoji testleri 1000 izlenmeyi aşarak en yüksek etkileşimi getirirken, gece saatlerinde paylaşılan videolar sıfır çekti. Türk oyuncuların prime-time saatlerinde interaktif didyouknow ve emoji-quiz formatlarına yoğun ilgi gösterdiği, kuru haber veya gece paylaşımlarının ise başarısız olduğu netleşti.",
+  "summary_tr": "PlayStation sırları ve emoji testleri 1000'in üzerinde izlenme alarak kitle etkileşiminde zirveye ulaştı; buna karşın gece saatlerinde yapılan paylaşımlar sıfır çekti. Yılbaşı yaklaşırken Türk izleyicinin mobil teknoloji, telefon karşılaştırmaları ve oyun nostaljisine (Metin2/GTA 6) prime-time saatlerinde yoğun ilgi gösterdiği netleşti.",
   "decisions_tr": [
-   "Gece paylaşımları tamamen durdurulacak, tüm içerikler sadece akşam prime-time kuşağında yayınlanacak.",
-   "Küresel trendlerdeki telefon donanım ve kamera testleri, PUBG Mobile ve mobil oyuncular için uyarlanacak.",
-   "Yılbaşı yaklaşırken Milli Piyango ikramiyesi ile alınabilecek efsanevi oyun sistemleri ve Xiaomi 18 gibi yeni teknoloji trendleri karşılaştırma formatıyla kurgulanacak."
+   "Gece ve sabaha karşı içerik yüklemelerine kesinlikle son verilecek, tüm Shorts videoları prime-time kuşağında servis edilecek.",
+   "Küresel trend olan Samsung ve Xiaomi telefon kamera/donanım testleri, PUBG Mobile ve mobil oyuncuların ilgisini çekecek şekilde uyarılacak.",
+   "Yılbaşı ve Milli Piyango heyecanı, 'Milli Piyango büyük ikramiyesiyle alınabilecek en çılgın efsanevi oyun sistemleri' versus formatıyla kurgulanacak."
   ],
   "today_themes": [
-   "Milli Piyango grand prize vs ultimate gaming PC setup in Turkey",
-   "Xiaomi 18 vs previous flagship phones camera test for mobile gamers",
-   "GTA 6 physics realism compared to real life based on trending breaking laws video",
-   "Metin2 nostalgia: Legendary items cost vs today's top tech prices"
+   "Grand Theft Auto VI physics laws challenge: Can you beat the game without breaking a single law like the viral 54M view video?",
+   "Milli Piyango New Year Grand Prize vs Ultimate Gaming PC Setup: What can you buy in Turkey?",
+   "Samsung Galaxy flagship camera test vs mobile gaming performance for PUBG Mobile players",
+   "Metin2 Nostalgia: How much did legendary +9 items cost back then vs today's top gaming tech prices?",
+   "OpenAI tools and tech trends transforming mobile gaming and app development in 2026"
   ],
   "evergreen_topics": [
    "Grand Theft Auto VI",
@@ -27,20 +28,20 @@
   ],
   "avoid": [
    "Gece yarısı ve sabaha karşı içerik paylaşımı",
-   "Sade ve kuru fiyat haberleri"
+   "Sade, kuru ve manipülatif olmayan fiyat haberleri"
   ],
   "prefer_formats": [
    "didyouknow",
    "versus",
-   "quiz-emoji"
+   "3things"
   ],
   "hook_tips": [
-   "İlk 2 saniyede izleyicinin dikkatini çekecek şaşırtıcı bir soru veya görsel kontrast kullanın."
+   "İlk 2 saniyede Türkiye'deki oyuncuların cebini veya nostaljisini yakalayacak şaşırtıcı bir soru ya da devasa bir rakam (örn. 'Milyonluk ikramiyeyle bu bilgisayar alınır mı?') kullanın."
   ],
   "title_tips": [
-   "Başlıklarda emoji (🎄, 📱) kullanarak merak uyandırın ve yerel trend terimleri entegre edin."
+   "Başlıklarda emoji (🔥, 📱, 🎄) ve Türk oyuncuların aşina olduğu popüler terimleri (GTA 6, Metin2, Yılbaşı) mutlaka öne çıkarın."
   ],
-  "date": "2026-12-10T00:33"
+  "date": "2026-12-10T13:17"
  },
  "videos": [
   {
@@ -52,8 +53,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-06 18:13",
-   "views": 977,
-   "checked": "2026-12-10 00:33"
+   "views": 974,
+   "checked": "2026-12-10 13:17"
   },
   {
    "id": "zAxaRhw00go",
@@ -65,7 +66,7 @@
    "kind": "news",
    "date": "2026-12-06 18:22",
    "views": 112,
-   "checked": "2026-12-10 00:33"
+   "checked": "2026-12-10 13:17"
   },
   {
    "id": "SuSbe7j93W8",
@@ -77,7 +78,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:24",
    "views": 1067,
-   "checked": "2026-12-10 00:33"
+   "checked": "2026-12-10 13:17"
   },
   {
    "id": "IAZjnHIBrEw",
@@ -89,7 +90,7 @@
    "kind": "quiz",
    "date": "2026-12-07 02:39",
    "views": 3,
-   "checked": "2026-12-10 00:33"
+   "checked": "2026-12-10 13:17"
   },
   {
    "id": "xp3l7F2TrPg",
@@ -101,7 +102,7 @@
    "kind": "evergreen",
    "date": "2026-12-07 11:46",
    "views": 1005,
-   "checked": "2026-12-10 00:33"
+   "checked": "2026-12-10 13:17"
   },
   {
    "id": "Cob01ODCAoM",
@@ -112,8 +113,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-08 02:11",
-   "views": 405,
-   "checked": "2026-12-10 00:33"
+   "views": 406,
+   "checked": "2026-12-10 13:17"
   },
   {
    "id": "OIF3oxbSxBs",
@@ -125,7 +126,7 @@
    "kind": "news",
    "date": "2026-12-08 11:37",
    "views": 1,
-   "checked": "2026-12-10 00:33"
+   "checked": "2026-12-10 13:17"
   },
   {
    "id": "-dmJ69IX41Y",
@@ -136,8 +137,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-09 09:14",
-   "views": 183,
-   "checked": "2026-12-10 00:33"
+   "views": 208,
+   "checked": "2026-12-10 13:17"
   },
   {
    "id": "mOklgQFZ--0",
@@ -149,7 +150,7 @@
    "kind": "quiz",
    "date": "2026-12-09 09:15",
    "views": 1049,
-   "checked": "2026-12-10 00:33"
+   "checked": "2026-12-10 13:17"
   },
   {
    "id": "9LPoDFVCbN4",
@@ -160,6 +161,18 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-10 00:35",
+   "views": 153,
+   "checked": "2026-12-10 13:17"
+  },
+  {
+   "id": "hfxZ3LdwtoM",
+   "title": "Milyonluk İkramiye mi Oyuncu PC'si mi? 🎄 #shorts",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-10 13:19",
    "views": 0
   }
  ],
@@ -323,6 +336,21 @@
    "t": "2026-12-10 00:35",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Hangisini Seçerdin? Yılbaşı Gamer Edition 🎄 #shorts"
+  },
+  {
+   "t": "2026-12-10 13:17",
+   "role": "Veri Analisti",
+   "text": "10 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-10 13:17",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Gece ve sabaha karşı içerik yüklemelerine kesinlikle son verilecek, tüm Shorts videoları prime-time kuşağında servis edilecek.; Küresel trend olan Samsung ve Xiaomi telefon kamera/donanım testleri, PUBG Mobile ve mobil oyuncuların ilgisini çekecek şekilde uyarılacak.; Yıl"
+  },
+  {
+   "t": "2026-12-10 13:19",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Milyonluk İkramiye mi Oyuncu PC'si mi? 🎄 #shorts"
   }
  ],
  "reviews": [
@@ -392,6 +420,15 @@
     "Gece paylaşımları tamamen durdurulacak, tüm içerikler sadece akşam prime-time kuşağında yayınlanacak.",
     "Küresel trendlerdeki telefon donanım ve kamera testleri, PUBG Mobile ve mobil oyuncular için uyarlanacak.",
     "Yılbaşı yaklaşırken Milli Piyango ikramiyesi ile alınabilecek efsanevi oyun sistemleri ve Xiaomi 18 gibi yeni teknoloji trendleri karşılaştırma formatıyla kurgulanacak."
+   ]
+  },
+  {
+   "date": "2026-12-10T13:17",
+   "summary": "PlayStation sırları ve emoji testleri 1000'in üzerinde izlenme alarak kitle etkileşiminde zirveye ulaştı; buna karşın gece saatlerinde yapılan paylaşımlar sıfır çekti. Yılbaşı yaklaşırken Türk izleyicinin mobil teknoloji, telefon karşılaştırmaları ve oyun nostaljisine (Metin2/GTA 6) prime-time saatlerinde yoğun ilgi gösterdiği netleşti.",
+   "decisions": [
+    "Gece ve sabaha karşı içerik yüklemelerine kesinlikle son verilecek, tüm Shorts videoları prime-time kuşağında servis edilecek.",
+    "Küresel trend olan Samsung ve Xiaomi telefon kamera/donanım testleri, PUBG Mobile ve mobil oyuncuların ilgisini çekecek şekilde uyarılacak.",
+    "Yılbaşı ve Milli Piyango heyecanı, 'Milli Piyango büyük ikramiyesiyle alınabilecek en çılgın efsanevi oyun sistemleri' versus formatıyla kurgulanacak."
    ]
   }
  ]
