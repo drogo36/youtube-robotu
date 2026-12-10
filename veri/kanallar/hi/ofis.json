@@ -1,33 +1,34 @@
 {
  "strategy": {
-  "summary_tr": "En yüksek etkileşimi 76 izlenme ile GTA 6 ve akıllı telefon kıyaslamalarını içeren 'versus' formatındaki videolarımız aldı; saf deal/fiyat videoları ve genel quizler ise neredeyse hiç izlenmedi. Küresel trendlerde akıllı telefon kamera stabilizasyonu ve amiral gemisi telefonlar milyonlar izlenirken, kitlemiz doğrudan telefon ve oyun karşılaştırmalarına en iyi tepkiyi veriyor. Bu doğrultuda düşük performans gösteren saf deal ve genel quiz formatlarını bırakarak, kanıtlanmış kazananlar olan GTA ve amiral gemisi telefon kıyaslamalarına odaklanacağız.",
+  "summary_tr": "Verilerimiz, 'versus' ve akıllı telefon/oyun kıyaslama formatlarının (örneğin GTA 6 vs telefonlar) en yüksek etkileşimi aldığını, saf deal (fiyat) ve genel emoji quizlerinin ise düşük performans gösterdiğini kanıtlıyor. Türkiye ve Hindistan'daki genel izlenme eğilimleri de kamera stabilizasyonu ve amiral gemisi telefon kapışmalarının (iPhone 18 Pro Max vs S26 Ultra gibi) milyonlar izlendiğini gösteriyor. Bu doğrultuda saf deal ve düz quiz içeriklerini bırakıp, yüksek izlenen telefon-oyun kıyaslamaları ve 'didyouknow' formatlarına odaklanacağız.",
   "decisions_tr": [
-   "Düşük performans gösteren saf deal ve genel quiz formatlarını tamamen bırakıyor, izleyicinin favorisi olan GTA ve amiral gemisi telefon kıyaslamalarına odaklanıyoruz.",
-   "Hindistan pazarındaki devasa akıllı telefon ve mobil oyun ilgisini yakalamak için 'versus' ve 'didyouknow' formatlarını önceliklendiriyoruz.",
-   "Başlıklarda yüksek merak uyandıran 'Only 1%' ve görsel karşılaştırma unsurlarını (kamera stabilizasyonu, performans) kullanarak izlenme süresini maksimuma çıkarıyoruz."
+   "Düşük performans veren saf deal ve genel emoji quiz formatlarını tamamen bırakıyor, kanıtlanmış kazanan 'versus' ve 'didyouknow' formatlarına odaklanıyoruz.",
+   "Hindistan'daki devasa mobil oyun ve akıllı telefon tutkusunu yakalamak için amiral gemisi telefon kıyaslamaları (iPhone vs Samsung) ile oyun dünyası sırlarını birleştiriyoruz.",
+   "Başlıklarda ve kancalarda izleyicinin merakını doruğa çıkaran 'Only 1%' ve rekabetçi 'versus' unsurlarını kullanmaya devam ediyoruz."
   ],
   "today_themes": [
-   "iPhone Camera Stabilization vs Next-Gen Flagship: Which Phone Wins The Ultimate Test? 📱🔥",
-   "GTA 6 Physics vs Mobile Open-World Limits: Can Smartphones Handle It? 🎮🧊",
-   "Top 3 Smartphone Tech Secrets Every Mobile Gamer Needs Right Now ❄️",
-   "Champions League Tech: How Modern Stadium Cameras Track Every Play ⚽🎥",
-   "Did You Know? Why High-End Phones Heat Up During Heavy Gaming 📱🔥"
+   "iPhone 18 Pro Max vs S26 Ultra Camera Stabilization: Which Phone Actually Wins? 📱🔥",
+   "GTA 6 Physics vs Mobile Gaming Limits: Can Your Phone Handle It? 🎮❄️",
+   "Did You Know? Why Pro Mobile Gamers Hate Phone Heating 📱🥶",
+   "Top 3 Hidden Smartphone Features Every Gamer Needs in Winter ❄️🎮",
+   "Mobile Cricket Gaming vs Real IPL Physics: Spot The Difference! 🏏🔥"
   ],
   "evergreen_topics": [
    "Grand Theft Auto VI",
-   "Smartphone",
+   "IPhone",
+   "Samsung Galaxy",
    "Mobile game",
-   "UEFA Champions League",
-   "Digital camera"
+   "Smartphone"
   ],
   "focus": [
    "GTA 6",
-   "Smartphone comparison & camera stabilization",
-   "Mobile gaming tech"
+   "Smartphone Flagships (iPhone & Samsung)",
+   "Mobile Gaming Tech",
+   "Did You Know Facts"
   ],
   "avoid": [
-   "Plain deal and price-drop shorts",
-   "Generic emoji quizzes without gaming/tech context"
+   "Plain price/deal videos",
+   "Generic emoji-only quizzes with no tech/gaming context"
   ],
   "prefer_formats": [
    "versus",
@@ -35,14 +36,14 @@
    "3things"
   ],
   "hook_tips": [
-   "Görsel bir meydan okuma veya şaşırtıcı bir teknoloji detayıyla ilk 2 saniyede 'kim kazanacak' sorusunu sor.",
-   "Hindistan'daki mobil oyuncuların ve telefon meraklılarının doğrudan bağ kurabileceği 'kızışma' veya 'donma' gibi kronik sorunları öne çıkar."
+   "İlk 2 saniyede iki popüler cihazı veya oyunu karşı karşıya koyun ('Hangi telefon kral?').",
+   "İzleyicide merak uyandıran 'Sadece %1'in bildiği' vurgusunu kullanın."
   ],
   "title_tips": [
-   "Başlıklarda 'Only 1%' ve 'vs' ifadelerini kullanarak merak ve rekabet duygusunu tetikle.",
-   "Hinglish ve popüler emojileri (🔥, 📱, 🎮, ❄️) başlıkta mutlaka kullanarak tık oranını artır."
+   "Karşılaştırma ve vs (versus) ifadelerini başa yazın.",
+   "Emoticon ve popüler model isimlerini (iPhone 18, S26 Ultra, GTA 6) mutlaka başlığa ekleyin."
   ],
-  "date": "2026-12-10T00:36"
+  "date": "2026-12-10T13:20"
  },
  "videos": [
   {
@@ -55,7 +56,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:31",
    "views": 39,
-   "checked": "2026-12-10 00:35"
+   "checked": "2026-12-10 13:19"
   },
   {
    "id": "v-Ut2k9ReoE",
@@ -67,7 +68,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:37",
    "views": 12,
-   "checked": "2026-12-10 00:35"
+   "checked": "2026-12-10 13:19"
   },
   {
    "id": "zJMngrv6xyU",
@@ -79,7 +80,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:39",
    "views": 37,
-   "checked": "2026-12-10 00:35"
+   "checked": "2026-12-10 13:19"
   },
   {
    "id": "eVbtUyjmxn8",
@@ -91,7 +92,7 @@
    "kind": "quiz",
    "date": "2026-12-07 02:40",
    "views": 0,
-   "checked": "2026-12-10 00:35"
+   "checked": "2026-12-10 13:19"
   },
   {
    "id": "WZIoSkOVe9I",
@@ -103,7 +104,7 @@
    "kind": "quiz",
    "date": "2026-12-07 11:47",
    "views": 39,
-   "checked": "2026-12-10 00:35"
+   "checked": "2026-12-10 13:19"
   },
   {
    "id": "U5R4r2hh9O0",
@@ -115,7 +116,7 @@
    "kind": "news",
    "date": "2026-12-07 11:54",
    "views": 6,
-   "checked": "2026-12-10 00:35"
+   "checked": "2026-12-10 13:19"
   },
   {
    "id": "q4pHPeC7TZo",
@@ -127,7 +128,7 @@
    "kind": "quiz",
    "date": "2026-12-08 02:13",
    "views": 50,
-   "checked": "2026-12-10 00:35"
+   "checked": "2026-12-10 13:19"
   },
   {
    "id": "eewn8Li4av0",
@@ -139,7 +140,7 @@
    "kind": "quiz",
    "date": "2026-12-08 11:39",
    "views": 76,
-   "checked": "2026-12-10 00:35"
+   "checked": "2026-12-10 13:20"
   },
   {
    "id": "cJ1sg_yZknc",
@@ -151,7 +152,7 @@
    "kind": "evergreen",
    "date": "2026-12-08 11:44",
    "views": 5,
-   "checked": "2026-12-10 00:35"
+   "checked": "2026-12-10 13:20"
   },
   {
    "id": "_y_rpBLU33A",
@@ -163,7 +164,7 @@
    "kind": "quiz",
    "date": "2026-12-09 00:04",
    "views": 13,
-   "checked": "2026-12-10 00:35"
+   "checked": "2026-12-10 13:20"
   },
   {
    "id": "VshIE_BtVzU",
@@ -175,7 +176,7 @@
    "kind": "evergreen",
    "date": "2026-12-09 00:10",
    "views": 2,
-   "checked": "2026-12-10 00:35"
+   "checked": "2026-12-10 13:20"
   },
   {
    "id": "l5c8gc-h3r0",
@@ -187,7 +188,7 @@
    "kind": "rank",
    "date": "2026-12-09 09:19",
    "views": 7,
-   "checked": "2026-12-10 00:35"
+   "checked": "2026-12-10 13:20"
   },
   {
    "id": "88lZxElIs1o",
@@ -198,6 +199,29 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-10 00:38",
+   "views": 20,
+   "checked": "2026-12-10 13:20"
+  },
+  {
+   "id": "sL8DsMJBBuc",
+   "title": "GTA 6 से भी कठिन? Guess The Game 🎮 #shorts #gaming",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-10 13:35",
+   "views": 0
+  },
+  {
+   "id": "f6ESP2XxIgY",
+   "title": "GTA 6 vs Mobile Gaming: कौन सा गेम पहचाना? #shorts",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-10 13:38",
    "views": 0
   }
  ],
@@ -366,6 +390,26 @@
    "t": "2026-12-10 00:38",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: सिर्फ 1% लोग कर पाएँगे 5/5! 🎮🔥 #shorts #BGMI"
+  },
+  {
+   "t": "2026-12-10 13:20",
+   "role": "Veri Analisti",
+   "text": "13 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-10 13:20",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Düşük performans veren saf deal ve genel emoji quiz formatlarını tamamen bırakıyor, kanıtlanmış kazanan 'versus' ve 'didyouknow' formatlarına odaklanıyoruz.; Hindistan'daki devasa mobil oyun ve akıllı telefon tutkusunu yakalamak için amiral gemisi telefon kıyaslamaları (i"
+  },
+  {
+   "t": "2026-12-10 13:35",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: GTA 6 से भी कठिन? Guess The Game 🎮 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-10 13:38",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: GTA 6 vs Mobile Gaming: कौन सा गेम पहचाना? #shorts"
   }
  ],
  "reviews": [
@@ -430,6 +474,15 @@
     "Düşük performans gösteren saf deal ve genel quiz formatlarını tamamen bırakıyor, izleyicinin favorisi olan GTA ve amiral gemisi telefon kıyaslamalarına odaklanıyoruz.",
     "Hindistan pazarındaki devasa akıllı telefon ve mobil oyun ilgisini yakalamak için 'versus' ve 'didyouknow' formatlarını önceliklendiriyoruz.",
     "Başlıklarda yüksek merak uyandıran 'Only 1%' ve görsel karşılaştırma unsurlarını (kamera stabilizasyonu, performans) kullanarak izlenme süresini maksimuma çıkarıyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-10T13:20",
+   "summary": "Verilerimiz, 'versus' ve akıllı telefon/oyun kıyaslama formatlarının (örneğin GTA 6 vs telefonlar) en yüksek etkileşimi aldığını, saf deal (fiyat) ve genel emoji quizlerinin ise düşük performans gösterdiğini kanıtlıyor. Türkiye ve Hindistan'daki genel izlenme eğilimleri de kamera stabilizasyonu ve amiral gemisi telefon kapışmalarının (iPhone 18 Pro Max vs S26 Ultra gibi) milyonlar izlendiğini gösteriyor. Bu doğrultuda saf deal ve düz quiz içeriklerini bırakıp, yüksek izlenen telefon-oyun kıyaslamaları ve 'didyouknow' formatlarına odaklanacağız.",
+   "decisions": [
+    "Düşük performans veren saf deal ve genel emoji quiz formatlarını tamamen bırakıyor, kanıtlanmış kazanan 'versus' ve 'didyouknow' formatlarına odaklanıyoruz.",
+    "Hindistan'daki devasa mobil oyun ve akıllı telefon tutkusunu yakalamak için amiral gemisi telefon kıyaslamaları (iPhone vs Samsung) ile oyun dünyası sırlarını birleştiriyoruz.",
+    "Başlıklarda ve kancalarda izleyicinin merakını doruğa çıkaran 'Only 1%' ve rekabetçi 'versus' unsurlarını kullanmaya devam ediyoruz."
    ]
   }
  ]
