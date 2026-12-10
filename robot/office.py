@@ -204,6 +204,10 @@ Our recent videos with their real view counts (newer videos have had less time):
 
 Previous strategy: {json.dumps(st.get('strategy', {}), ensure_ascii=False)[:1500]}
 
+NEW TEAM MEMBER — the Animation Studio: videos with format=anim are hand-made animated story Shorts (cut-paper
+style, drawn in code by Claude, about one a week, e.g. "How a snowflake is born"). They are NOT made by the daily robot.
+Compare their views with our other formats and say plainly in summary_tr whether the studio should make more of them
+and on which subjects (suggest 1-2 subjects in today_themes that would suit a 25-second animated story).
 Judge by the BEST performers: never tell the team to stop a topic/franchise that produced one of our top videos;
 a 0-view video is usually a near-duplicate or bad timing, not proof the topic is dead. Plain deal/price videos
 under-perform badly on Shorts: views come first (no views = no sales either).

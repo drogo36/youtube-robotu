@@ -173,6 +173,10 @@ def main():
         if made == 0:
             print("Bu turda video yapılamadı.")
             sys.exit(1)
+    elif cmd == "anim":
+        # Animasyon Stüdyosu: animasyon/ klasöründeki yeni animasyonları bu kanalın dilinde render edip yükler
+        from robot import anim
+        anim.run()
     elif cmd == "bagla":
         # Kardeş dil kanalını robota bağlar (GitHub'daki "Kanal: es" kaydından gelir)
         from robot import youtube

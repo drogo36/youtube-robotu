@@ -1,0 +1,116 @@
+name: Animasyon Stüdyosu
+
+# animasyon/<parça>/ klasörüne yeni bir animasyon eklendiğinde (Claude'un kodla çizdiği Short'lar)
+# her kanal için o kanalın dilinde render edilir, yüklenir ve kanalın ofisine bildirilir.
+on:
+  push:
+    branches: [main]
+    paths: ["animasyon/**"]
+  workflow_dispatch:
+    inputs:
+      kanal:
+        description: "Hangi kanal?"
+        type: choice
+        options: [hepsi, ana, es, pt, tr, hi, id]
+        default: hepsi
+      onizleme:
+        description: "Sadece render et, yükleme (önizleme)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: animasyon-studyosu
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - { kanal: ana, lang: en, name: "Mind Blown Daily" }
+          - { kanal: es,  lang: es, name: "Respawn Report Español" }
+          - { kanal: pt,  lang: pt, name: "Respawn Report Brasil" }
+          - { kanal: tr,  lang: tr, name: "Respawn Report Türkiye" }
+          - { kanal: hi,  lang: hi, name: "Respawn Report Hindi" }
+          - { kanal: id,  lang: id, name: "Respawn Report Indonesia" }
+    env:
+      TZ: Europe/Istanbul
+      CHANNEL_KEY: ${{ matrix.kanal != 'ana' && matrix.kanal || '' }}
+      LANGUAGE: ${{ matrix.lang }}
+      CHANNEL_NAME: ${{ matrix.name }}
+      THEME: ${{ matrix.kanal == 'ana' && 'facts' || '' }}
+      PRIVACY: public
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ matrix.kanal == 'ana' && secrets.YT_REFRESH_TOKEN || '' }}
+      ANIMATE_SKILL: /tmp/animate/plugins/animate/skills/animate
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sıra bu kanalda mı?
+        id: sira
+        run: |
+          GO=1
+          if [ -n "$CHANNEL_KEY" ] && [ ! -f "veri/kanallar/$CHANNEL_KEY/token.enc" ]; then echo "Kanal bağlı değil."; GO=0; fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            K="${{ inputs.kanal }}"; [ "$K" = "hepsi" ] || [ "$K" = "${{ matrix.kanal }}" ] || GO=0
+          fi
+          echo "go=$GO" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        if: steps.sira.outputs.go == '1'
+        with:
+          python-version: "3.12"
+
+      - uses: actions/setup-node@v4
+        if: steps.sira.outputs.go == '1'
+        with:
+          node-version: "22"
+
+      - name: Programları kur (ffmpeg, yazı tipleri, Chromium, animasyon skill'i)
+        if: steps.sira.outputs.go == '1'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-noto-core fonts-noto-color-emoji fonts-comic-neue > /dev/null
+          pip install -q -r requirements.txt
+          npm i -g playwright@1 > /dev/null
+          npx playwright install --with-deps chromium > /dev/null
+          git clone -q https://github.com/cth9191/animate.git /tmp/animate
+          git -C /tmp/animate checkout -q 7e5eb56feb2dd573f890e1b7b34748af43d58263
+
+      - name: Render et ve yükle
+        if: steps.sira.outputs.go == '1'
+        run: NODE_PATH="$(npm root -g)" python main.py anim
+        env:
+          DRY: ${{ inputs.onizleme && '1' || '0' }}
+
+      - name: Videoyu inceleme için sakla
+        if: always() && steps.sira.outputs.go == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: animasyon-${{ matrix.kanal }}
+          path: anim_out/
+          if-no-files-found: ignore
+          retention-days: 14
+
+      - name: Hafızayı kaydet
+        if: always() && steps.sira.outputs.go == '1'
+        run: |
+          git config user.name "youtube-robotu"
+          git config user.email "robot@users.noreply.github.com"
+          if [ -n "$CHANNEL_KEY" ]; then
+            rm -f "veri/kanallar/$CHANNEL_KEY/youtube_token.json"
+            git add -f "veri/kanallar/$CHANNEL_KEY/ofis.json" "docs/kanal-$CHANNEL_KEY-data.json" 2>/dev/null || true
+          else
+            git add -f veri/ofis.json docs 2>/dev/null || true
+          fi
+          git commit -q -m "animasyon (${{ matrix.kanal }}): ofis hafızası güncellendi" || echo "değişiklik yok"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep $((i*7)); done || echo "push yapılamadı"

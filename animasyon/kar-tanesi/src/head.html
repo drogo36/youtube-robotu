@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How a snowflake is born</title>
+<style>
+  html, body { margin: 0; height: 100%; background: #1b1714; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { height: min(100vh, calc(100vw * 16 / 9)); width: auto; aspect-ratio: 9 / 16; display: block; cursor: pointer; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+"use strict";
+// =====================================================================
+//  HOW A SNOWFLAKE IS BORN — 9:16, 24s @ 120 BPM, 24fps. One hero (a speck of dust that becomes a snowflake),
+//  six eras joined by shape morphs; the loudest hit (the septillion) comes after half a second of silence.
+//  On-screen words come from src/lang.js (TXT), written per channel language by robot/anim.py.
+// =====================================================================
+const FPS = 24, W = 1080, H = 1920;
+const BPM = 120, BEAT = 60 / BPM, E8 = BEAT / 2, E16 = BEAT / 4;
+const DURATION = 24.0;
+const NFRAMES = Math.round(DURATION * FPS);
+const LOOP_T = NFRAMES / FPS;
+const SAFE = { top: 240, bottom: 420, right: 140 };
+const HAND = '"Ink Free", "Segoe Print", "Bradley Hand", "Chalkboard SE", "Comic Sans MS", "Comic Neue", "Noto Sans Devanagari", cursive';
+const CX = 470;
+
+const ERA_LIST = [
+  [0, 4, () => sCloud()], [4, 8, () => sFreeze()], [8, 12, () => sFall()],
+  [12, 16, () => sSame()], [16, 20, () => sMany()], [20, 24, () => sTown()],
+];
+const SHOTS = [
+  ['cloud',  0,  0.0,  4.0, 'a speck of dust drifts into a freezing cloud'],
+  ['freeze', 1,  4.0,  8.0, 'vapour freezes onto it as a hexagon'],
+  ['fall',   2,  8.0, 12.0, 'falling, it grows six arms'],
+  ['same',   3, 12.0, 16.0, 'the six arms feel the same air'],
+  ['many',   4, 16.0, 20.0, 'every flake takes its own path: none alike'],
+  ['town',   5, 20.0, 24.0, '1 septillion a year; ours lands on a cat'],
+];
+const TIMELINE = {
+  width: W, height: H, fps: FPS, bpm: BPM, duration: DURATION, frames: NFRAMES, loop: LOOP_T, safe: SAFE,
+  format: 'morph-chain',
+  shots: SHOTS.map(([key, era, t0, t1, title], i) => ({ id: i + 1, key, era, t0, t1, title })),
+  cuts: [],
+  morphs: [4.0, 8.0, 12.0, 16.0, 20.0],
+  cues: { arrive: 2.5, hex: 4.6, mol: 5.2, arms: 8.4, branches: 9.6, glow: 12.8, flakes: 16.4, silence: 19.5, payoff: 20.0, land: 22.5 },
+  acts: [
+    { name: '1 Seed',   role: 'build', t0: 0.0,  t1: 8.0 },
+    { name: '2 Growth', role: 'build', t0: 8.0,  t1: 16.0 },
+    { name: '3 Many',   role: 'turn',  t0: 16.0, t1: 20.0 },
+    { name: '4 Payoff', role: 'gift',  t0: 20.0, t1: 24.0 },
+  ],
+  board: [
+    { t: 2.8, title: 'dust in a cloud', sound: 'cold pad, the hero motif', next: 'the speck becomes a hexagon' },
+    { t: 6.5, title: 'the hexagon', sound: 'six chimes for six molecules', next: 'hexagon falls' },
+    { t: 11.0, title: 'six arms', sound: 'rising arpeggio', next: 'flake fills the frame' },
+    { t: 14.5, title: 'same air', sound: 'one note six times', next: 'one of many' },
+    { t: 18.5, title: 'none alike', sound: 'riser, then silence', next: 'town' },
+    { t: 21.5, title: 'a septillion', sound: 'the hit', next: 'loops to the cloud' },
+  ],
+  narration: [],
+};
+window.TIMELINE = TIMELINE;
