@@ -1,51 +1,52 @@
 {
  "strategy": {
-  "summary_tr": "Verilerimiz, 'didyouknow' ve 'rank' formatlı içeriklerin 1,200 izlenmeye kadar ulaşarak en iyi etkileşimi aldığını, özellikle Roblox ve akıllı telefon kamera/dayanıklılık trendlerinin kitle tarafından çok sevildiğini gösteriyor. Endonezya'da şu an UEFA Şampiyonlar Ligi (Inter Milan, Atletico Madrid vb.) ve akıllı telefon kamera stabilizasyonu/dayanıklılık testleri devasa arama hacmine sahip. Gece yarısı yapılan paylaşımlar düşük izlenmede kalırken, prime-time odaklı didyouknow formatı ana büyüme motorumuz olmaya devam ediyor.",
+  "summary_tr": "Verilerimiz, 'didyouknow' ve 'rank' formatlı içeriklerin 1,200 izlenmeyi aşarak en istikrarlı etkileşimi aldığını, özellikle Roblox ve akıllı telefon dayanıklılık/kamera teknolojilerinin kitlemiz tarafından çok sevildiğini gösteriyor. Endonezya'da şu an Persib Bandung maçları, telefon kamera stabilizasyonu ve teknoloji karşılaştırmaları devasa ilgi görürken, kar veya Batı tarzı Noel temaları yerel gerçeklikle uyuşmadığı için düşük kalıyor. Prime-time odaklı ve yerel kültüre (futbol/mobil oyunlar) dokunan 'didyouknow' formatı ana büyüme motorumuz olmaya devam ediyor.",
   "decisions_tr": [
-   "Roblox ve akıllı telefon dayanıklılık/kamera teknolojileri temalarında 'didyouknow' formatıyla devam et, çünkü bu kombinasyon kanalın en istikrarlı izleyicisini getiriyor.",
-   "Endonezya'da şu an sıcak olan UEFA Şampiyonlar Ligi ve futbol istatistikleri trendini teknoloji/oyun kültürüyle harmanlayarak '3things' veya 'didyouknow' olarak uyarla.",
-   "Gece saatlerindeki paylaşımları tamamen kes ve izleyicinin aktif olduğu prime-time saatlerine odaklan.",
-   "Saf 'deal' (indirim) odaklı içeriklerden kaçınmaya devam et, çünkü izlenme getirmeyen içerik para da getirmiyor."
+   "Roblox ve akıllı telefon kamera/dayanıklılık testleri temalarında 'didyouknow' formatıyla devam et, çünkü bu kombinasyon kanalın en güvenilir izleyicisini getiriyor.",
+   "Endonezya'da sıcak olan futbol gündemini (Persib vs JDT) teknoloji ve oyun kültürüyle harmanlayarak 'didyouknow' veya '3things' olarak uyarla.",
+   "Kar veya Noel gibi yerel olmayan kış klişelerini tamamen bırak, bunun yerine Endonezya'nın hava koşullarına (yağmur sezonu) ve sıcak aramalara odaklan.",
+   "Saf 'deal' (indirim) odaklı içeriklerden kaçınmaya devam et; izlenme gelmiyorsa para da gelmiyor, önce izlenme ve watch-time odaklı git."
   ],
   "today_themes": [
    "Did you know: Why smartphone camera stabilization handles extreme motion and heavy tropical rain better than you think",
-   "3 mind-blowing facts about the UEFA Champions League standings and top European giants like Inter Milan and Atletico Madrid",
+   "3 wild tech and football facts connecting Persib match fever with mobile gaming performance",
    "Did you know: 3 hidden Roblox secrets that most Indonesian mobile players still miss",
-   "3 wild facts about flagship phone durability tests (JerryRigEverything style) that Indonesian gamers love",
-   "Did you know: How Flashscore and live stats track millions of football fans across Indonesia in real-time"
+   "3 mind-blowing facts about flagship phone durability that even JerryRigEverything couldn't break",
+   "Did you know: How mobile gaming habits change during Indonesia's heavy rainy season"
   ],
   "evergreen_topics": [
    "Roblox",
    "Mobile Legends: Bang Bang",
-   "Camera stabilizer",
-   "UEFA Champions League",
-   "Smartphone"
+   "Smartphone camera",
+   "JerryRigEverything",
+   "Persib Bandung"
   ],
   "focus": [
    "Roblox",
-   "Mobile Legends",
-   "Smartphone camera & durability tech",
-   "UEFA Champions League trending stats"
+   "Smartphone camera & durability",
+   "Local football fever (Persib)",
+   "Mobile gaming"
   ],
   "avoid": [
-   "Pure deal/price drop videos",
-   "Late night uploads (past midnight)",
-   "Snow/winter imagery as local reality"
+   "Snow and Western winter aesthetics",
+   "Pure discount/deal videos",
+   "Late-night posting outside prime-time",
+   "Generic political news without tech/gaming angle"
   ],
   "prefer_formats": [
    "didyouknow",
    "3things",
-   "versus"
+   "rank"
   ],
   "hook_tips": [
-   "Start immediately with a shocking local reality or a visual mystery ('Yakin HP lu tahan air? Cek ini!').",
-   "Use strong Indonesian slang and direct challenges ('Jarang ada yang tau fakta gila Roblox ini!')."
+   "Gunakan visual perbandingan kamera ekstrem atau ketahanan HP di 3 detik pertama untuk menahan penonton",
+   "Mulai hook dengan pertanyaan lokal yang relatable seperti 'Yakin HP mahal tahan air hujan?'"
   ],
   "title_tips": [
-   "Keep titles punchy under 50 characters, utilizing viral terms like 'Fakta Gila', 'Bikin Kaget', and relevant emojis (🤯, 🔥).",
-   "Always append high-traffic local tags like #shorts, #gaming, or specific game/tech hashtags."
+   "Gunakan emoji provokatif seperti ☠️🔥 atau 🤯 di akhir judul",
+   "Kombinasikan topik populer lokal (seperti Persib atau Roblox) dengan fakta tersembunyi"
   ],
-  "date": "2026-12-10T00:39"
+  "date": "2026-12-10T13:38"
  },
  "videos": [
   {
@@ -57,8 +58,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 18:42",
-   "views": 1229,
-   "checked": "2026-12-10 00:39"
+   "views": 1231,
+   "checked": "2026-12-10 13:38"
   },
   {
    "id": "vNpaQl3iOTw",
@@ -69,8 +70,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-06 18:49",
-   "views": 1214,
-   "checked": "2026-12-10 00:39"
+   "views": 1215,
+   "checked": "2026-12-10 13:38"
   },
   {
    "id": "rs24PTSBe8Y",
@@ -82,7 +83,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:56",
    "views": 354,
-   "checked": "2026-12-10 00:39"
+   "checked": "2026-12-10 13:38"
   },
   {
    "id": "N-DfeDmtDBI",
@@ -93,8 +94,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-07 02:46",
-   "views": 69,
-   "checked": "2026-12-10 00:39"
+   "views": 70,
+   "checked": "2026-12-10 13:38"
   },
   {
    "id": "nW3VlrEUlS4",
@@ -106,7 +107,7 @@
    "kind": "evergreen",
    "date": "2026-12-07 12:01",
    "views": 1238,
-   "checked": "2026-12-10 00:39"
+   "checked": "2026-12-10 13:38"
   },
   {
    "id": "3AWdL8dfLOk",
@@ -117,8 +118,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-08 02:14",
-   "views": 913,
-   "checked": "2026-12-10 00:39"
+   "views": 919,
+   "checked": "2026-12-10 13:38"
   },
   {
    "id": "XO0PeTXjPRs",
@@ -129,8 +130,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-08 11:46",
-   "views": 605,
-   "checked": "2026-12-10 00:39"
+   "views": 644,
+   "checked": "2026-12-10 13:38"
   },
   {
    "id": "Kn9cWllxRVI",
@@ -141,8 +142,8 @@
    "score": 4,
    "kind": "evergreen",
    "date": "2026-12-09 00:16",
-   "views": 485,
-   "checked": "2026-12-10 00:39"
+   "views": 551,
+   "checked": "2026-12-10 13:38"
   },
   {
    "id": "jLZA_liIVrE",
@@ -153,8 +154,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-09 09:20",
-   "views": 808,
-   "checked": "2026-12-10 00:39"
+   "views": 962,
+   "checked": "2026-12-10 13:38"
   },
   {
    "id": "fJzTVtItpUM",
@@ -165,6 +166,18 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-10 00:40",
+   "views": 885,
+   "checked": "2026-12-10 13:38"
+  },
+  {
+   "id": "rg-7Vl3ktD8",
+   "title": "Fakta Teknologi Dan Budaya Paling Gila 🤯 #shorts #fakta",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-10 13:39",
    "views": 0
   }
  ],
@@ -323,6 +336,21 @@
    "t": "2026-12-10 00:40",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Fakta Gila Teknologi Dan Sepak Bola 🤯 #shorts #faktabola"
+  },
+  {
+   "t": "2026-12-10 13:38",
+   "role": "Veri Analisti",
+   "text": "10 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-10 13:38",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Roblox ve akıllı telefon kamera/dayanıklılık testleri temalarında 'didyouknow' formatıyla devam et, çünkü bu kombinasyon kanalın en güvenilir izleyicisini getiriyor.; Endonezya'da sıcak olan futbol gündemini (Persib vs JDT) teknoloji ve oyun kültürüyle harmanlayarak 'didy"
+  },
+  {
+   "t": "2026-12-10 13:39",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Fakta Teknologi Dan Budaya Paling Gila 🤯 #shorts #fakta"
   }
  ],
  "reviews": [
@@ -388,6 +416,16 @@
     "Endonezya'da şu an sıcak olan UEFA Şampiyonlar Ligi ve futbol istatistikleri trendini teknoloji/oyun kültürüyle harmanlayarak '3things' veya 'didyouknow' olarak uyarla.",
     "Gece saatlerindeki paylaşımları tamamen kes ve izleyicinin aktif olduğu prime-time saatlerine odaklan.",
     "Saf 'deal' (indirim) odaklı içeriklerden kaçınmaya devam et, çünkü izlenme getirmeyen içerik para da getirmiyor."
+   ]
+  },
+  {
+   "date": "2026-12-10T13:38",
+   "summary": "Verilerimiz, 'didyouknow' ve 'rank' formatlı içeriklerin 1,200 izlenmeyi aşarak en istikrarlı etkileşimi aldığını, özellikle Roblox ve akıllı telefon dayanıklılık/kamera teknolojilerinin kitlemiz tarafından çok sevildiğini gösteriyor. Endonezya'da şu an Persib Bandung maçları, telefon kamera stabilizasyonu ve teknoloji karşılaştırmaları devasa ilgi görürken, kar veya Batı tarzı Noel temaları yerel gerçeklikle uyuşmadığı için düşük kalıyor. Prime-time odaklı ve yerel kültüre (futbol/mobil oyunlar) dokunan 'didyouknow' formatı ana büyüme motorumuz olmaya devam ediyor.",
+   "decisions": [
+    "Roblox ve akıllı telefon kamera/dayanıklılık testleri temalarında 'didyouknow' formatıyla devam et, çünkü bu kombinasyon kanalın en güvenilir izleyicisini getiriyor.",
+    "Endonezya'da sıcak olan futbol gündemini (Persib vs JDT) teknoloji ve oyun kültürüyle harmanlayarak 'didyouknow' veya '3things' olarak uyarla.",
+    "Kar veya Noel gibi yerel olmayan kış klişelerini tamamen bırak, bunun yerine Endonezya'nın hava koşullarına (yağmur sezonu) ve sıcak aramalara odaklan.",
+    "Saf 'deal' (indirim) odaklı içeriklerden kaçınmaya devam et; izlenme gelmiyorsa para da gelmiyor, önce izlenme ve watch-time odaklı git."
    ]
   }
  ]
