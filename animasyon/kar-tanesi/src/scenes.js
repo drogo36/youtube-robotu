@@ -5,6 +5,9 @@
 const L = (k) => (typeof TXT !== 'undefined' && TXT[k] != null ? TXT[k] : k);
 const SNOWC = '#f6fafc';
 const faceS = (b) => b / 33.3;          // face scale for a body of radius b (the spark's proportions)
+// bigger captions than the kit's capStrip (phone-readable), shrunk only when a language's line is long
+const fitSize = (str, size, maxW) => Math.min(size, maxW / (handW(str, 100) / 100 + 0.9));
+const capBig = (str) => { const f = () => tag(str, CX, H - SAFE.bottom - 75, fitSize(str, 70, 800), { rot: 0.012, tape: false, frac: ev(E0 + 0.45, 0.6) }); if (DEFER) DEFER.push(f); else f(); };
 
 function sky(c0, c1, key, extra) {
   cut(rect(-30, -30, W + 60, H + 60, 0), c0, {
@@ -61,12 +64,12 @@ function sCloud() {
   }
   const u = EZ.io(seg(TT, 0.2, TIMELINE.cues.arrive)), wob = Math.sin(TT * 3) * 10 * (1 - u);
   const x = lerp(260, 540, u) + wob, y = lerp(1260, 960, u);
-  cut(ellipsePts(x, y, 34, 32, 0, 20), '#8a6a4a', { key: 'dust', crayon: '#5c4430', crAl: 0.5, sb: 6 });
-  face(x, y + 2, faceS(30), TT < TIMELINE.cues.arrive ? 'smile' : 'wow');
+  cut(ellipsePts(x, y, 54, 50, 0, 24), '#8a6a4a', { key: 'dust', crayon: '#5c4430', crAl: 0.5, sb: 6 });
+  face(x, y + 3, faceS(46), TT < TIMELINE.cues.arrive ? 'smile' : 'wow');
   if (TT >= TIMELINE.cues.arrive) [[470, 900], [612, 910], [590, 1030]].forEach(([sx, sy], i) => sparkle(sx, sy, 12 * (0.6 + 0.4 * ((B + i) % 2)), '#e8f6ff'));
-  if (TT < 3.4) tag(L('hook'), W / 2 - 40, 610, 58, { rot: -0.02, s: popS(0.05) });
+  if (TT < 3.4) tag(L('hook'), W / 2 - 40, 610, fitSize(L('hook'), 72, 860), { rot: -0.02, s: popS(0.05) });
   yearTag(L('t0'));
-  capStrip(L('c0'));
+  capBig(L('c0'));
 }
 
 // ---- 4–8: water vapour freezes onto it as a hexagon; six molecules show why
@@ -91,7 +94,7 @@ function sFreeze() {
   cut(hexPts(cx, cy, rp * 0.72), '#dcebf4', { key: 'hexI', shadow: false, grain: false });
   face(cx, cy + 6, faceS(rp * 0.6), TT < TIMELINE.cues.hex + 0.4 ? 'wow' : 'smile');
   yearTag(L('t1'));
-  capStrip(L('c1'));
+  capBig(L('c1'));
 }
 
 // ---- 8–12: falling, it grows six arms
@@ -108,7 +111,7 @@ function sFall() {
   const g = EZ.o3(seg(TT, TIMELINE.cues.arms, 11.3)), br = EZ.o3(seg(TT, TIMELINE.cues.branches, 11.6));
   flake(x, y, 220, { grow: 0.25 + 0.75 * g, br, key: 'hero', face: TT < 10.5 ? 'wow' : 'happy' });
   yearTag(L('t2'));
-  capStrip(L('c2'));
+  capBig(L('c2'));
 }
 
 // ---- 12–16: every arm feels the same air, so all six match
@@ -129,7 +132,7 @@ function sSame() {
     ink([[cx + Math.cos(a) * 110, cy + Math.sin(a) * 110], [cx + Math.cos(a) * 290, cy + Math.sin(a) * 290]], { w: 30, color: `rgba(246,207,85,${0.75 * k})`, amt: 0.3, key: 'glow' + i });
   }
   yearTag(L('t3'));
-  capStrip(L('c3'));
+  capBig(L('c3'));
 }
 
 // ---- 16–20: billions of flakes, each fell its own way: none alike
@@ -146,7 +149,7 @@ function sMany() {
   });
   flake(540, 940, 130, { rot: Math.sin((TT - 16) * 1.2) * 0.05, key: 'hero', face: 'smile' });
   yearTag(L('t4'));
-  capStrip(L('c4'));
+  capBig(L('c4'));
 }
 
 // ---- 20–24: one septillion fall every year; ours lands on a sleeping cat
@@ -164,6 +167,6 @@ function sTown() {
   for (let i = 0; i < 60; i++) { const x = mod(R.r(0, W) + Math.sin(TT + i) * 20, W), y = mod(R.r(0, 1920) + (TT - 20) * R.r(80, 200), 1500); dot(x, y, R.r(3, 7), 'rgba(255,255,255,0.85)'); }
   const u = EZ.io(seg(TT, 20.4, TIMELINE.cues.land)), fx = lerp(540, cx - 70 * s, u), fy = lerp(1000, cy - 70 * s - 24, u);
   flake(fx, fy, lerp(90, 42, u), { rot: (1 - u) * 1.2, key: 'hero', face: TT < TIMELINE.cues.land ? 'wow' : 'happy' });
-  tag(L('t5'), W / 2 - 40, 600, 92, { rot: -0.03, s: popS(TIMELINE.cues.payoff) });
-  capStrip(L('c5'));
+  tag(L('t5'), W / 2 - 40, 600, fitSize(L('t5'), 100, 860), { rot: -0.03, s: popS(TIMELINE.cues.payoff) });
+  capBig(L('c5'));
 }
