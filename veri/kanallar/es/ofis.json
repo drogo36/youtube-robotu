@@ -485,14 +485,20 @@
    "kind": "evergreen",
    "date": "2026-12-10 13:06",
    "views": 0
+  },
+  {
+   "id": "KAV61nYjxkY",
+   "title": "Así nace un copo de nieve ❄️ (en 24 segundos) #shorts",
+   "format": "anim",
+   "kind": "anim",
+   "topic": "anim:kar-tanesi",
+   "deal": false,
+   "score": null,
+   "date": "2026-12-10 20:37",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-01 05:36",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: ¿Eres un verdadero pro? Adivina el juego 🎮 #shorts #gaming"
-  },
   {
    "t": "2026-12-01 20:18",
    "role": "Yayın Yönetmeni",
@@ -887,6 +893,11 @@
    "t": "2026-12-10 13:06",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Xbox Tuvo Un Accesorio Récord ❄️ #videojuegos #navidad #shorts"
+  },
+  {
+   "t": "2026-12-10 20:37",
+   "role": "Animasyon Stüdyosu",
+   "text": "Yeni animasyonlu Short yayında: Así nace un copo de nieve ❄️ (en 24 segundos) #shorts (https://youtu.be/KAV61nYjxkY)"
   }
  ],
  "reviews": [
