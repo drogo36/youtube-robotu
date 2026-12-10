@@ -1055,14 +1055,20 @@
    "kind": "quiz",
    "date": "2026-12-10 08:42",
    "views": 0
+  },
+  {
+   "id": "F_fa3NRvcFo",
+   "title": "Only 1% Get 5/5 On This Winter Emoji Quiz ❄️🧠 #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-10 12:39",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-04 13:38",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: The Weirdest Gold Facts Ever 🟡 #gold #science #shorts"
-  },
   {
    "t": "2026-12-04 13:52",
    "role": "Yayın Yönetmeni",
@@ -1457,6 +1463,11 @@
    "t": "2026-12-10 08:42",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Only 1% Can Beat This Winter Quiz! ❄️ #shorts #christmas"
+  },
+  {
+   "t": "2026-12-10 12:39",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Only 1% Get 5/5 On This Winter Emoji Quiz ❄️🧠 #shorts #christmas"
   }
  ],
  "reviews": [
