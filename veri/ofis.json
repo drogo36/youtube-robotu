@@ -1,48 +1,46 @@
 {
  "strategy": {
-  "summary_tr": "Verilerimiz, kış ve bilim temalı 'didyouknow' ile interaktif emoji quiz formatlarının 400+ izlenmelere ulaşarak kanalın en güçlü motoru olduğunu kanıtlıyor. Saf haberler ve düşük etkileşimli içerikler zayıf kalırken; teknoloji, yapay zeka ve kış/uzay temalı şaşırtıcı gerçekler izleyici tutma oranını ve etkileşimi doruğa çıkarıyor.",
+  "summary_tr": "Verilerimiz, kış temalı 'didyouknow' içeriklerinin ve interaktif emoji quiz formatlarının (412 izlenmeye ulaşan elmas/kış gerçekleri gibi) kanalın en güvenilir büyüme motoru olduğunu gösteriyor. YouTube'da şu sıralar patlama yapan Morse kodu, klavye/teknoloji sanatları ve tamirat trendlerinden ilham alarak teknoloji-bilim birleşimine odaklanmalıyız. Saf duyurular ve kuru haberler zayıf kaldığı için zihin bükücü gerçeklere ve etkileşime ağırlık veriyoruz.",
   "decisions_tr": [
-   "YouTube'da viral olan teknoloji, Morse kodu ve tamirat trendlerinden ilham alarak 'didyouknow' ve '3things' formatlarına ağırlık vereceğiz.",
-   "Kış ve Aralık ayı atmosferine uygun, izleyicinin yorumlara koşmasını sağlayacak interaktif 'didyouknow' ve 'quiz' kurgularını artıracağız.",
-   "Düşük izlenen saf haberler ve ticari duyurular yerine, kitlenin anında tepki vereceği zihin bükücü bilim ve teknoloji gerçeklerine odaklanacağız."
+   "YouTube'un en çok izlenen trendleri arasında yer alan Morse kodu ve teknoloji restorasyon/sanat öğelerini 'didyouknow' formatıyla harmanlayacağız.",
+   "Kanalın en çok izlenen kış ve bilim temalı içeriklerinin başarı formülünü (400+ görüntülenme) devam ettirerek interaktif quiz ve şaşırtıcı gerçeklere odaklanacağız.",
+   "Düşük izlenen saf haberler, fiyat/ticaret odaklı içerikler yerine izleyicinin hemen yorum yapmasını sağlayan merak uyandırıcı teknik ve bilimsel detayları öne çıkaracağız."
   ],
   "today_themes": [
-   "Morse Code Secrets Hidden in Everyday Tech That Sound Fake 📻 #stem #tech #shorts",
-   "The Insane Science Behind Winter Blizzards That Sounds Fake ❄️ #science #winter #shorts",
+   "Hidden Morse Code Messages Secretly Built Into Everyday Tech That Sound Fake 📻 #stem #tech #shorts",
+   "The Insane Science Behind Winter Blizzards And Snowflakes That Sounds Fake ❄️ #science #winter #shorts",
    "Only 1% Can Beat This Ultimate Winter Tech & Science Emoji Quiz! ❄️🧠 #shorts #quiz",
-   "3 Mind-Blowing Tech Restoration Facts That Sound Fake 🛠️ #tech #shorts",
-   "The Bizarre Secret History of State Cybersecurity and Cyberattacks You Didn't Know 💻 #tech #shorts"
+   "3 Mind-Blowing Tech Restoration Facts That Sound Fake 🛠️ #tech #restoration #shorts",
+   "The Bizarre Secret History of Keyboard Art and Custom Tech You Didn't Know ⌨️ #tech #shorts"
   ],
   "evergreen_topics": [
    "Morse code",
    "Blizzard",
-   "Cyberattack",
-   "Aurora",
-   "Diamond"
+   "Snowflake",
+   "Restoration",
+   "Aurora"
   ],
   "focus": [
    "Mind-blowing science and winter facts",
-   "Tech history and communication secrets",
-   "Interactive winter emoji quizzes"
+   "Tech history, Morse code and communication secrets",
+   "Interactive winter emoji and logic quizzes"
   ],
   "avoid": [
-   "Dry corporate news",
-   "Low-engagement price or deal promotions",
-   "Pure announcements without a mind-blowing hook"
+   "Dry corporate news and plain product deal/price videos",
+   "Topics with zero initial engagement or poorly timed generic updates"
   ],
   "prefer_formats": [
    "didyouknow",
-   "3things"
+   "3things",
+   "hottake"
   ],
   "hook_tips": [
-   "Start immediately with a shocking counter-intuitive statement in the first 2 seconds.",
-   "Leverage popular STEM and tech curiosity hooks to maximize retention."
+   "Start with an impossible-sounding statement ('This everyday tech hides a secret message...') to immediately hook the viewer within 2 seconds."
   ],
   "title_tips": [
-   "Keep titles punchy under 50 characters with strong emojis.",
-   "Use phrases like 'That Sounds Fake' or 'Only 1% Can Pass' to drive click-through rates."
+   "Use curiosity gaps combined with winter or tech emojis like ❄️, 📻, and 🤯 to maximize click-through rates."
   ],
-  "date": "2026-12-10T04:29"
+  "date": "2026-12-10T14:37"
  },
  "videos": [
   {
@@ -601,7 +599,7 @@
    "kind": "quiz",
    "date": "2026-12-02 16:05",
    "views": 100,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "HYGV3JAEwvE",
@@ -613,7 +611,7 @@
    "kind": "news",
    "date": "2026-12-02 19:53",
    "views": 2,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "-lfjYsU8W1s",
@@ -625,7 +623,7 @@
    "kind": "evergreen",
    "date": "2026-12-03 01:52",
    "views": 0,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "jrY8bx0R-2Q",
@@ -637,7 +635,7 @@
    "kind": "evergreen",
    "date": "2026-12-03 06:12",
    "views": 10,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "XYXG4TY0C1c",
@@ -649,7 +647,7 @@
    "kind": "evergreen",
    "date": "2026-12-03 14:07",
    "views": 19,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "EIhxLdkRrZ4",
@@ -661,7 +659,7 @@
    "kind": "quiz",
    "date": "2026-12-03 14:09",
    "views": 101,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "1UUwso-OQvY",
@@ -673,7 +671,7 @@
    "kind": "evergreen",
    "date": "2026-12-03 20:24",
    "views": 4,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "QhhSnyv71xc",
@@ -685,7 +683,7 @@
    "kind": "evergreen",
    "date": "2026-12-04 01:26",
    "views": 3,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "WvItKz3Jjew",
@@ -697,7 +695,7 @@
    "kind": "evergreen",
    "date": "2026-12-04 05:09",
    "views": 351,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "nWlLhWcBVFQ",
@@ -709,7 +707,7 @@
    "kind": "evergreen",
    "date": "2026-12-04 13:52",
    "views": 190,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "lQFElzj47JM",
@@ -721,7 +719,7 @@
    "kind": "evergreen",
    "date": "2026-12-04 22:52",
    "views": 127,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "m-GMA1Wq0YI",
@@ -733,7 +731,7 @@
    "kind": "evergreen",
    "date": "2026-12-05 02:36",
    "views": 200,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "tC3U9gk1-_c",
@@ -745,7 +743,7 @@
    "kind": "evergreen",
    "date": "2026-12-05 05:59",
    "views": 206,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "FZG-BlQdZ9U",
@@ -757,7 +755,7 @@
    "kind": "quiz",
    "date": "2026-12-05 12:11",
    "views": 318,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "c1DG9n8GzXs",
@@ -769,7 +767,7 @@
    "kind": "evergreen",
    "date": "2026-12-05 15:40",
    "views": 248,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "PvvVdDIyOyU",
@@ -781,7 +779,7 @@
    "kind": "quiz",
    "date": "2026-12-05 22:14",
    "views": 263,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "7Gw70Lvie4s",
@@ -793,7 +791,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 01:22",
    "views": 209,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "doLHskTqYiY",
@@ -805,7 +803,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 05:21",
    "views": 299,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "y6xYSD-q7aQ",
@@ -817,7 +815,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 12:01",
    "views": 222,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "40YCQlbNi9U",
@@ -829,7 +827,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 15:39",
    "views": 250,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "dxAxBJztwd8",
@@ -841,7 +839,7 @@
    "kind": "quiz",
    "date": "2026-12-06 17:18",
    "views": 336,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "ktdtCuakRSM",
@@ -853,7 +851,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:17",
    "views": 292,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "itqP-zrndIs",
@@ -865,7 +863,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:20",
    "views": 236,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "Iohv1jKxGG8",
@@ -876,8 +874,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-07 01:23",
-   "views": 264,
-   "checked": "2026-12-10 04:29"
+   "views": 265,
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "szLq1FTOaRg",
@@ -888,8 +886,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-07 05:33",
-   "views": 43,
-   "checked": "2026-12-10 04:29"
+   "views": 42,
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "PYa9ZSDIUew",
@@ -901,7 +899,7 @@
    "kind": "evergreen",
    "date": "2026-12-07 13:01",
    "views": 43,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:36"
   },
   {
    "id": "Hd6XVtj20Mw",
@@ -913,7 +911,7 @@
    "kind": "evergreen",
    "date": "2026-12-07 17:59",
    "views": 234,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:37"
   },
   {
    "id": "SElU0geh5UA",
@@ -925,7 +923,7 @@
    "kind": "quiz",
    "date": "2026-12-08 03:31",
    "views": 253,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:37"
   },
   {
    "id": "0J7IQmcFc_s",
@@ -936,8 +934,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-08 07:32",
-   "views": 131,
-   "checked": "2026-12-10 04:29"
+   "views": 141,
+   "checked": "2026-12-10 14:37"
   },
   {
    "id": "QriLqEPfXZ8",
@@ -949,7 +947,7 @@
    "kind": "rank",
    "date": "2026-12-08 09:12",
    "views": 189,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:37"
   },
   {
    "id": "jkbZ7WZ88mY",
@@ -961,7 +959,7 @@
    "kind": "quiz",
    "date": "2026-12-08 15:00",
    "views": 264,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:37"
   },
   {
    "id": "u3u7hkjvQgw",
@@ -973,7 +971,7 @@
    "kind": "evergreen",
    "date": "2026-12-09 01:27",
    "views": 412,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:37"
   },
   {
    "id": "6Vjh-mdnHOg",
@@ -984,8 +982,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-09 05:09",
-   "views": 134,
-   "checked": "2026-12-10 04:29"
+   "views": 177,
+   "checked": "2026-12-10 14:37"
   },
   {
    "id": "XAcUmrhotV4",
@@ -996,8 +994,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-09 08:43",
-   "views": 49,
-   "checked": "2026-12-10 04:29"
+   "views": 56,
+   "checked": "2026-12-10 14:37"
   },
   {
    "id": "R9oDdp9ooVk",
@@ -1009,7 +1007,7 @@
    "kind": "quiz",
    "date": "2026-12-09 15:54",
    "views": 349,
-   "checked": "2026-12-10 04:29"
+   "checked": "2026-12-10 14:37"
   },
   {
    "id": "S0bBlGu-Ofg",
@@ -1020,8 +1018,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-09 20:34",
-   "views": 170,
-   "checked": "2026-12-10 04:29"
+   "views": 175,
+   "checked": "2026-12-10 14:37"
   },
   {
    "id": "SavpyWVUFEE",
@@ -1032,7 +1030,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-10 04:30",
-   "views": 0
+   "views": 248,
+   "checked": "2026-12-10 14:37"
   },
   {
    "id": "WeYE4PErMrQ",
@@ -1043,7 +1042,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-10 04:36",
-   "views": 0
+   "views": 91,
+   "checked": "2026-12-10 14:37"
   },
   {
    "id": "YWYJFFfHik4",
@@ -1054,7 +1054,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-10 08:42",
-   "views": 0
+   "views": 167,
+   "checked": "2026-12-10 14:37"
   },
   {
    "id": "F_fa3NRvcFo",
@@ -1065,20 +1066,11 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-10 12:39",
-   "views": 0
+   "views": 208,
+   "checked": "2026-12-10 14:37"
   }
  ],
  "log": [
-  {
-   "t": "2026-12-04 13:52",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: The Weirdest Gold Facts Ever 🟡 #gold #science #shorts"
-  },
-  {
-   "t": "2026-12-04 22:42",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Hook is weak and generic ('A woman digging for metal...'); doesn't immediately grab attention in the first 6 words.; Information is completely disjointed, jumping randomly from a woman cutting a cable, to US wiretap laws, to Egypt's Arab Spring blackout with "
-  },
   {
    "t": "2026-12-04 22:42",
    "role": "Baş Senarist",
@@ -1468,6 +1460,16 @@
    "t": "2026-12-10 12:39",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Only 1% Get 5/5 On This Winter Emoji Quiz ❄️🧠 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-10 14:37",
+   "role": "Veri Analisti",
+   "text": "40 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-10 14:37",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: YouTube'un en çok izlenen trendleri arasında yer alan Morse kodu ve teknoloji restorasyon/sanat öğelerini 'didyouknow' formatıyla harmanlayacağız.; Kanalın en çok izlenen kış ve bilim temalı içeriklerinin başarı formülünü (400+ görüntülenme) devam ettirerek interaktif qui"
   }
  ],
  "reviews": [
@@ -1667,6 +1669,15 @@
     "YouTube'da viral olan teknoloji, Morse kodu ve tamirat trendlerinden ilham alarak 'didyouknow' ve '3things' formatlarına ağırlık vereceğiz.",
     "Kış ve Aralık ayı atmosferine uygun, izleyicinin yorumlara koşmasını sağlayacak interaktif 'didyouknow' ve 'quiz' kurgularını artıracağız.",
     "Düşük izlenen saf haberler ve ticari duyurular yerine, kitlenin anında tepki vereceği zihin bükücü bilim ve teknoloji gerçeklerine odaklanacağız."
+   ]
+  },
+  {
+   "date": "2026-12-10T14:37",
+   "summary": "Verilerimiz, kış temalı 'didyouknow' içeriklerinin ve interaktif emoji quiz formatlarının (412 izlenmeye ulaşan elmas/kış gerçekleri gibi) kanalın en güvenilir büyüme motoru olduğunu gösteriyor. YouTube'da şu sıralar patlama yapan Morse kodu, klavye/teknoloji sanatları ve tamirat trendlerinden ilham alarak teknoloji-bilim birleşimine odaklanmalıyız. Saf duyurular ve kuru haberler zayıf kaldığı için zihin bükücü gerçeklere ve etkileşime ağırlık veriyoruz.",
+   "decisions": [
+    "YouTube'un en çok izlenen trendleri arasında yer alan Morse kodu ve teknoloji restorasyon/sanat öğelerini 'didyouknow' formatıyla harmanlayacağız.",
+    "Kanalın en çok izlenen kış ve bilim temalı içeriklerinin başarı formülünü (400+ görüntülenme) devam ettirerek interaktif quiz ve şaşırtıcı gerçeklere odaklanacağız.",
+    "Düşük izlenen saf haberler, fiyat/ticaret odaklı içerikler yerine izleyicinin hemen yorum yapmasını sağlayan merak uyandırıcı teknik ve bilimsel detayları öne çıkaracağız."
    ]
   }
  ]
