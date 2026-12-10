@@ -1044,14 +1044,20 @@
    "kind": "evergreen",
    "date": "2026-12-10 04:36",
    "views": 0
+  },
+  {
+   "id": "YWYJFFfHik4",
+   "title": "Only 1% Can Beat This Winter Quiz! ❄️ #shorts #christmas",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-10 08:42",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-04 13:38",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Fails the hook strength criteria: first 6 words are 'Gold light actually looks greenish blue', which is confusing rather than captivating.; Missing the required original insight ('Respawn verdict' / context and what it means for players/people).)"
-  },
   {
    "t": "2026-12-04 13:38",
    "role": "Baş Senarist",
@@ -1446,6 +1452,11 @@
    "t": "2026-12-10 04:36",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Morse Code Secrets That Sound Fake"
+  },
+  {
+   "t": "2026-12-10 08:42",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Only 1% Can Beat This Winter Quiz! ❄️ #shorts #christmas"
   }
  ],
  "reviews": [
