@@ -112,5 +112,6 @@ jobs:
           else
             git add -f veri/ofis.json docs 2>/dev/null || true
           fi
+          if ls anim_out/*.png >/dev/null 2>&1; then mkdir -p docs/anim-onizleme && cp anim_out/*.png docs/anim-onizleme/ && git add -f docs/anim-onizleme; fi
           git commit -q -m "animasyon (${{ matrix.kanal }}): ofis hafızası güncellendi" || echo "değişiklik yok"
           for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && break; sleep $((i*7)); done || echo "push yapılamadı"

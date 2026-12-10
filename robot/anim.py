@@ -60,6 +60,9 @@ def publish(piece):
     if DRY:
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(mp4), "-vf", "fps=1/3,scale=270:-1,tile=8x1",
                         "-frames:v", "1", str(keep / f"{piece.name}-{config.CHANNEL_KEY or 'en'}-kareler.png")])
+        for t in (1.5, 6.5, 10.8, 14.6, 18.8, 21.5, 23.5):   # büyük önizleme kareleri
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-ss", str(t), "-i", str(mp4), "-frames:v", "1",
+                            "-vf", "scale=540:-1", str(keep / f"{piece.name}-{config.CHANNEL_KEY or 'en'}-{t}.png")])
         print(f"Önizleme hazır (yüklenmedi): {mp4}")
         return None
     vid = youtube.upload(mp4, lang["title"], lang["description"], lang.get("tags", []))
