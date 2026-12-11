@@ -1,17 +1,18 @@
 {
  "strategy": {
-  "summary_tr": "Verilerimiz, 'GTA 6 vs Mobile Gaming' (140 izlenme) ve emoji/versus quizlerinin en yüksek performansı verdiğini gösteriyor; animasyon stüdyomuzun ilk denemesi ise (bif faresi/kar tanesi temalı) 0 izlenme aldı, bu nedenle animasyonlara şimdilik ara verip kanıtlanmış oyun kıyaslama ve di̇d-you-know formatlarına odaklanmalıyız. Hindistan'daki devasa mobil oyun (BGMI/Free Fire) ve amiral gemisi telefon trendini (Samsung S26 vs iPhone 18 Pro) kullanarak rekabetçi içerikler üreteceğiz.",
+  "summary_tr": "Verilerimiz, emoji quizleri, versus formatları ve GTA 6 gibi devasa oyun kıyaslamalarının (örn. 144 izlenme alan 'GTA 6 vs Mobile Gaming') en yüksek performansı verdiğini gösteriyor. 0 izlenme alan animasyon videosu (anim) formatı yanlış zamanlama veya kötü kancadan kaynaklanmış olabilir; ancak animasyon stüdyomuz için kış temalı kısa hikayelerle 1-2 deneme daha yapabiliriz. Fiyat/deal odaklı videolar izlenme alamadığı için tamamen bırakılıp, kitleyi ekran başında tutan kıyaslama ve bilgi (didyouknow) formatlarına odaklanmalıyız.",
   "decisions_tr": [
-   "0 izlenme alan animasyon (anim) formatını şimdilik askıya alıp, yüksek etkileşim alan versus ve quiz formatlarına odaklanıyoruz.",
-   "Hindistan pazarındaki büyük telefon (Samsung S26 / iPhone 18 Pro) ve kriket/oyun merakını birleştiren kıyaslama içeriklerine öncelik veriyoruz.",
-   "Saf fiyat/deal videolarını tamamen bırakarak, izleyicinin merak duygusunu tetikleyen 'didyouknow' ve 'versus' kancalarını güçlendiriyoruz."
+   "Yüksek izlenme getiren quiz-emoji, versus ve didyouknow formatlarına tam odaklanıyoruz.",
+   "Animasyon (anim) formatını tamamen çöpe atmıyoruz; kış/kar temalı kısa bir animasyon ile tekrar test ediyoruz.",
+   "Saf ürün fiyatı/deal videolarını izlenme getimediği için tamamen kaldırıyoruz.",
+   "Güncel trend olan amiral gemisi telefonlar (Samsung S26 / iPhone 18 Pro) ve GTA 6 kıyaslamalarını artırıyoruz."
   ],
   "today_themes": [
-   "iPhone 18 Pro Max vs S26 Ultra: Which Display & Gaming King Wins in 2026? 📱🔥",
-   "GTA 6 Graphics vs Mobile Gaming Limits: Can Your Phone Handle It? 🎮❄️",
-   "Did You Know? Why Pro Mobile Gamers in India Hate Phone Heating 📱🥶",
-   "Virat Kohli & Tech: Which Smartphone Does Cricket King Use? 🏏📱",
-   "BGMI vs Real Physics: Can You Spot The Glitch? 🎮🔥"
+   "Samsung Galaxy S26 Ultra vs iPhone 18 Pro Max: Ultimate Gaming Display Test 📱🔥",
+   "GTA 6 Mobile Port Rumors: Can Android & iOS Ever Run It? 🎮❄️",
+   "Did You Know? The Real Reason Why Smartphones Heat Up During BGMI 📱🥶",
+   "GPT-6.3 Astra AI: What Does OpenAI's New Tech Mean For Mobile Gamers? 🤖📱",
+   "Virat Kohli's Tech Secrets: What's Inside The Cricket King's Smartphone? 🏏📱"
   ],
   "evergreen_topics": [
    "Grand Theft Auto VI",
@@ -21,14 +22,13 @@
    "Cricket"
   ],
   "focus": [
-   "Mobile gaming vs console physics",
+   "Mobile gaming vs console graphics",
    "Amiral gemisi telefon kıyaslamaları",
-   "Did you know gaming secrets"
+   "Viral oyun quizleri ve testler"
   ],
   "avoid": [
-   "anim",
-   "Saf fiyat/indirim (deal) odaklı videolar",
-   "Düz emoji quizleri"
+   "Saf ürün fiyatı ve ucuz 'deal' videoları",
+   "Aşırı karmaşık veya uzun süren anlatımlar"
   ],
   "prefer_formats": [
    "versus",
@@ -36,14 +36,14 @@
    "3things"
   ],
   "hook_tips": [
-   "'Only 1%' veya 'Sadece %1 kişi biliyor' gibi rekabetçi kancalar kullanın.",
-   "Ekranın başında ilk 2 saniyede şoke edici bir görsel veya soruyla başlayın."
+   "İlk 2 saniyede 'Sadece %1'i bildi' veya 'Cihazın patlayacak' gibi şoke edici kancalar kullanın.",
+   "Hintçe ve İngilizce (Hinglish) kelimeleri yerel izleyicinin hemen anlayacağı şekilde harmanlayın."
   ],
   "title_tips": [
-   "Başlıklarda mobil oyun (BGMI/GTA) ve amiral gemisi telefon (iPhone/Samsung) isimlerini mutlaka yan yana getirin.",
-   "Emoji ve soru işaretleri ile merak uyandırın."
+   "Başlıklarda emoji (🔥, 📱, 🎮, ❄️) ve 'Sadece %1' gibi rekabetçi ifadeler kullanın.",
+   "İzleyicide merak uyandıracak soru işaretleri bırakın."
   ],
-  "date": "2026-12-11T06:54"
+  "date": "2026-12-12T00:13"
  },
  "videos": [
   {
@@ -56,7 +56,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:31",
    "views": 39,
-   "checked": "2026-12-11 06:54"
+   "checked": "2026-12-12 00:13"
   },
   {
    "id": "v-Ut2k9ReoE",
@@ -68,7 +68,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:37",
    "views": 12,
-   "checked": "2026-12-11 06:54"
+   "checked": "2026-12-12 00:13"
   },
   {
    "id": "zJMngrv6xyU",
@@ -80,7 +80,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:39",
    "views": 37,
-   "checked": "2026-12-11 06:54"
+   "checked": "2026-12-12 00:13"
   },
   {
    "id": "eVbtUyjmxn8",
@@ -92,7 +92,7 @@
    "kind": "quiz",
    "date": "2026-12-07 02:40",
    "views": 0,
-   "checked": "2026-12-11 06:54"
+   "checked": "2026-12-12 00:13"
   },
   {
    "id": "WZIoSkOVe9I",
@@ -104,7 +104,7 @@
    "kind": "quiz",
    "date": "2026-12-07 11:47",
    "views": 39,
-   "checked": "2026-12-11 06:54"
+   "checked": "2026-12-12 00:13"
   },
   {
    "id": "U5R4r2hh9O0",
@@ -116,7 +116,7 @@
    "kind": "news",
    "date": "2026-12-07 11:54",
    "views": 6,
-   "checked": "2026-12-11 06:54"
+   "checked": "2026-12-12 00:13"
   },
   {
    "id": "q4pHPeC7TZo",
@@ -128,7 +128,7 @@
    "kind": "quiz",
    "date": "2026-12-08 02:13",
    "views": 50,
-   "checked": "2026-12-11 06:54"
+   "checked": "2026-12-12 00:13"
   },
   {
    "id": "eewn8Li4av0",
@@ -140,7 +140,7 @@
    "kind": "quiz",
    "date": "2026-12-08 11:39",
    "views": 76,
-   "checked": "2026-12-11 06:54"
+   "checked": "2026-12-12 00:13"
   },
   {
    "id": "cJ1sg_yZknc",
@@ -152,7 +152,7 @@
    "kind": "evergreen",
    "date": "2026-12-08 11:44",
    "views": 5,
-   "checked": "2026-12-11 06:54"
+   "checked": "2026-12-12 00:13"
   },
   {
    "id": "_y_rpBLU33A",
@@ -164,7 +164,7 @@
    "kind": "quiz",
    "date": "2026-12-09 00:04",
    "views": 14,
-   "checked": "2026-12-11 06:54"
+   "checked": "2026-12-12 00:13"
   },
   {
    "id": "VshIE_BtVzU",
@@ -176,7 +176,7 @@
    "kind": "evergreen",
    "date": "2026-12-09 00:10",
    "views": 2,
-   "checked": "2026-12-11 06:54"
+   "checked": "2026-12-12 00:13"
   },
   {
    "id": "l5c8gc-h3r0",
@@ -188,7 +188,7 @@
    "kind": "rank",
    "date": "2026-12-09 09:19",
    "views": 8,
-   "checked": "2026-12-11 06:54"
+   "checked": "2026-12-12 00:13"
   },
   {
    "id": "88lZxElIs1o",
@@ -199,8 +199,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-10 00:38",
-   "views": 27,
-   "checked": "2026-12-11 06:54"
+   "views": 41,
+   "checked": "2026-12-12 00:13"
   },
   {
    "id": "sL8DsMJBBuc",
@@ -211,8 +211,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-10 13:35",
-   "views": 71,
-   "checked": "2026-12-11 06:54"
+   "views": 76,
+   "checked": "2026-12-12 00:13"
   },
   {
    "id": "f6ESP2XxIgY",
@@ -223,8 +223,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-10 13:38",
-   "views": 140,
-   "checked": "2026-12-11 06:54"
+   "views": 144,
+   "checked": "2026-12-12 00:13"
   },
   {
    "id": "CgnWIXLPupU",
@@ -236,7 +236,7 @@
    "score": null,
    "date": "2026-12-10 20:46",
    "views": 0,
-   "checked": "2026-12-11 06:54"
+   "checked": "2026-12-12 00:13"
   },
   {
    "id": "rBG4dIyBto8",
@@ -247,7 +247,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-11 06:55",
-   "views": 0
+   "views": 14,
+   "checked": "2026-12-12 00:13"
   },
   {
    "id": "bj6bVOXj2LA",
@@ -258,6 +259,18 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-11 06:55",
+   "views": 56,
+   "checked": "2026-12-12 00:13"
+  },
+  {
+   "id": "FEmOJdR6s68",
+   "title": "सिर्फ 1GB में नया BGMI Air! 📱🔥 #bgmi #gaming #shorts",
+   "format": "3things",
+   "topic": "BGMI Air launch",
+   "deal": false,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-12 00:20",
    "views": 0
   }
  ],
@@ -471,6 +484,31 @@
    "t": "2026-12-11 06:55",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: गेम पहचानो चैलेंज! सिर्फ 1% प्रो गेमर 5/5 🤯 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-12 00:13",
+   "role": "Veri Analisti",
+   "text": "18 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-12 00:13",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Yüksek izlenme getiren quiz-emoji, versus ve didyouknow formatlarına tam odaklanıyoruz.; Animasyon (anim) formatını tamamen çöpe atmıyoruz; kış/kar temalı kısa bir animasyon ile tekrar test ediyoruz.; Saf ürün fiyatı/deal videolarını izlenme getimediği için tamamen kaldır"
+  },
+  {
+   "t": "2026-12-12 00:14",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains a major spelling error: 'सर्फ' is used instead of 'सिर्फ', which triggers the automatic failure condition for spelling/grammar.; The source headline mentions 'BGMI Air', but the script presents it as a confirmed official launch without clarifyi"
+  },
+  {
+   "t": "2026-12-12 00:14",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: सिर्फ 1GB में नया BGMI Air! 📱🔥 #bgmi #gaming #shorts"
+  },
+  {
+   "t": "2026-12-12 00:20",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: सिर्फ 1GB में नया BGMI Air! 📱🔥 #bgmi #gaming #shorts"
   }
  ],
  "reviews": [
@@ -553,6 +591,16 @@
     "0 izlenme alan animasyon (anim) formatını şimdilik askıya alıp, yüksek etkileşim alan versus ve quiz formatlarına odaklanıyoruz.",
     "Hindistan pazarındaki büyük telefon (Samsung S26 / iPhone 18 Pro) ve kriket/oyun merakını birleştiren kıyaslama içeriklerine öncelik veriyoruz.",
     "Saf fiyat/deal videolarını tamamen bırakarak, izleyicinin merak duygusunu tetikleyen 'didyouknow' ve 'versus' kancalarını güçlendiriyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-12T00:13",
+   "summary": "Verilerimiz, emoji quizleri, versus formatları ve GTA 6 gibi devasa oyun kıyaslamalarının (örn. 144 izlenme alan 'GTA 6 vs Mobile Gaming') en yüksek performansı verdiğini gösteriyor. 0 izlenme alan animasyon videosu (anim) formatı yanlış zamanlama veya kötü kancadan kaynaklanmış olabilir; ancak animasyon stüdyomuz için kış temalı kısa hikayelerle 1-2 deneme daha yapabiliriz. Fiyat/deal odaklı videolar izlenme alamadığı için tamamen bırakılıp, kitleyi ekran başında tutan kıyaslama ve bilgi (didyouknow) formatlarına odaklanmalıyız.",
+   "decisions": [
+    "Yüksek izlenme getiren quiz-emoji, versus ve didyouknow formatlarına tam odaklanıyoruz.",
+    "Animasyon (anim) formatını tamamen çöpe atmıyoruz; kış/kar temalı kısa bir animasyon ile tekrar test ediyoruz.",
+    "Saf ürün fiyatı/deal videolarını izlenme getimediği için tamamen kaldırıyoruz.",
+    "Güncel trend olan amiral gemisi telefonlar (Samsung S26 / iPhone 18 Pro) ve GTA 6 kıyaslamalarını artırıyoruz."
    ]
   }
  ]
