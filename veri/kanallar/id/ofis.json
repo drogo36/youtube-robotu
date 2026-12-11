@@ -1,35 +1,36 @@
 {
  "strategy": {
-  "summary_tr": "Analizlerimiz, 'didyouknow' ve akıllı telefon/Roblox odaklı içeriklerin kanalın en istikrarlı izlenmesini getirdiğini gösteriyor. Yeni Animasyon Stüdyosu'nun 'Begini Kepingan Salju Lahir' videosu 0 izlenmede kaldı; çünkü Endonezya'nın yerel iklimine (musim hujan) uymadı ve yanlış zamanda yüklendi. Stüdyonun bu formatta devam etmesi için kar teması yerine tropikal yağmur veya yerel popüler kültür temalarına yönelmesi gerekiyor, ancak ana büyüme motorumuz olan hızlı 'didyouknow' ve '3things' mobil teknoloji/oyun videolarına tam gaz devam edeceğiz.",
+  "summary_tr": "Analizlerimiz, Roblox ve akıllı telefon odaklı 'didyouknow' içeriklerinin 1200+ izlenme ile kanalın en istikrarlı büyüme motoru olduğunu gösteriyor. Animasyon stüdyosunun kar temalı ilk videosu (0 izlenme) tamamen yerel iklim hatasından kaynaklandı; stüdyo kapatılmamalı, muson yağmurları (musim hujan) veya dayanıklılık testleri gibi Endonezya'ya uygun temalarla haftada 1 kez devam etmelidir. Saf deal videoları izlenmediği için tamamen bırakılmış olup, odak noktası yüksek etkileşimli mobil oyun ve amiral gemisi telefon karşılaştırmalarıdır.",
   "decisions_tr": [
-   "Animasyon stüdyosunun (format=anim) başarısız olan kar temasını tamamen bırakmasını ve Endonezya'nın musim hujan (yağmur sezonu) ile futbol/teknoloji temalarına odaklanmasını sağla.",
-   "Akıllı telefon kamera stabilizasyonu ve dayanıklılık testleri (JerryRigEverything tarzı) ile Roblox 'didyouknow' içeriklerine ağırlık ver, çünkü kitle bu kombinasyonda en yüksek etkileşimi veriyor.",
-   "Saf 'deal' (indirim) ve yerel gerçeklikle uyuşmayan Batılı kış klişelerini kesinlikle yapma; izlenme gelmeyen içerik türlerini anında ele.",
-   "Endonezya'nın sıcak aramaları olan futbol (Persebaya vs Dewa United) ve mobil oyunları teknoloji ile harmanlayarak 'didyouknow' formatında kurgula."
+   "Animasyon stüdyosunun (format=anim) kar temasını bırakıp Endonezya'nın musim hujan (yağmur sezonu) veya aşırı dayanıklılık testleri temalarıyla devam etmesini sağla.",
+   "Roblox ve amiral gemisi akıllı telefon karşılaştırmaları (Samsung vs iPhone kamera/dayanıklılık) içeren 'didyouknow' ve '3things' formatlarına ağırlık ver.",
+   "Endonezya'nın güncel futbol aramaları (Sevilla, yerel lig heyecanı) ile mobil oyun trendlerini birleştiren hızlı kancalar kullan.",
+   "Saf indirim (deal) ve yerel kültürle uyuşmayan Batılı kış/kar klişelerini kesinlikle yapma."
   ],
   "today_themes": [
    "Did you know: Why modern smartphone camera stabilization handles extreme tropical heavy rain and shaky motion better than ever",
-   "3 wild facts connecting Persebaya match fever with high-refresh-rate mobile gaming screens",
-   "Did you know: 3 hidden Roblox secrets that most Indonesian mobile players still miss",
-   "Did you know: How smartphone cooling systems survive intense gaming sessions during hot and humid rainy days",
-   "3 mind-blowing facts about smartphone camera zoom and sensor technology dominating the charts"
+   "3 wild facts connecting weekend football match fever with high-refresh-rate mobile gaming screens",
+   "Did you know: The secret engineering behind phones that survive JerryRigEverything durability tests",
+   "3 hidden Roblox facts that will shock Indonesian players this rainy weekend",
+   "Did you know: How mobile gaming performance drops during heavy tropical thunderstorms"
   ],
   "evergreen_topics": [
    "Roblox",
    "Mobile Legends: Bang Bang",
-   "Image stabilization",
-   "Persebaya Surabaya",
-   "Smartphone camera"
+   "Smartphone",
+   "JerryRigEverything",
+   "Camera stabilizer"
   ],
   "focus": [
    "Roblox",
-   "Smartphone camera technology & durability",
-   "Mobile gaming & football culture crossover"
+   "Mobile Legends",
+   "Smartphone durability & camera tests",
+   "Tech & gaming did-you-know facts"
   ],
   "avoid": [
-   "Snow/winter themes",
-   "Pure deal/price promotional shorts",
-   "Low-performing animation topics disconnected from local reality"
+   "Snow and winter holiday themes",
+   "Pure deal/price drop videos",
+   "Outdated topics with zero local relevance"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -37,14 +38,14 @@
    "versus"
   ],
   "hook_tips": [
-   "Görsel bir kanıt veya şoke edici bir soruyla ilk 2 saniyede yakala (örn: 'Yakin HP mahalmu tahan air hujan?')",
-   "Endonezyalı oyuncuların ve teknoloji meraklılarının yakından bildği popüler terimleri (Roblox, Kamera HP) ilk cümlede kullan."
+   "Start with a shocking visual or hardware torture test within the first 2 seconds",
+   "Use familiar local slang and urgent tone tailored for mobile-first Indonesian youth"
   ],
   "title_tips": [
-   "İlgi çekici emojiler (🔥, 🤯) ve 'Fakta Gila' kalıbını kullanarak tıklama oranını artır",
-   "Yerel dil ve trend arama terimlerini (musim hujan, HP, gaming) başlığa akıllıca entegre et"
+   "Keep titles punchy under 50 characters using high-impact emojis like ☠️🔥🤯",
+   "Combine gaming/phone brands with words like 'Fakta Gila' or 'Tebak'"
   ],
-  "date": "2026-12-11T06:57"
+  "date": "2026-12-12T00:21"
  },
  "videos": [
   {
@@ -57,7 +58,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:42",
    "views": 1231,
-   "checked": "2026-12-11 06:57"
+   "checked": "2026-12-12 00:20"
   },
   {
    "id": "vNpaQl3iOTw",
@@ -69,7 +70,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:49",
    "views": 1215,
-   "checked": "2026-12-11 06:57"
+   "checked": "2026-12-12 00:20"
   },
   {
    "id": "rs24PTSBe8Y",
@@ -81,7 +82,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:56",
    "views": 354,
-   "checked": "2026-12-11 06:57"
+   "checked": "2026-12-12 00:20"
   },
   {
    "id": "N-DfeDmtDBI",
@@ -92,8 +93,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-07 02:46",
-   "views": 70,
-   "checked": "2026-12-11 06:57"
+   "views": 72,
+   "checked": "2026-12-12 00:20"
   },
   {
    "id": "nW3VlrEUlS4",
@@ -105,7 +106,7 @@
    "kind": "evergreen",
    "date": "2026-12-07 12:01",
    "views": 1239,
-   "checked": "2026-12-11 06:57"
+   "checked": "2026-12-12 00:20"
   },
   {
    "id": "3AWdL8dfLOk",
@@ -117,7 +118,7 @@
    "kind": "quiz",
    "date": "2026-12-08 02:14",
    "views": 919,
-   "checked": "2026-12-11 06:57"
+   "checked": "2026-12-12 00:20"
   },
   {
    "id": "XO0PeTXjPRs",
@@ -129,7 +130,7 @@
    "kind": "rank",
    "date": "2026-12-08 11:46",
    "views": 644,
-   "checked": "2026-12-11 06:57"
+   "checked": "2026-12-12 00:20"
   },
   {
    "id": "Kn9cWllxRVI",
@@ -140,8 +141,8 @@
    "score": 4,
    "kind": "evergreen",
    "date": "2026-12-09 00:16",
-   "views": 599,
-   "checked": "2026-12-11 06:57"
+   "views": 597,
+   "checked": "2026-12-12 00:20"
   },
   {
    "id": "jLZA_liIVrE",
@@ -152,8 +153,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-09 09:20",
-   "views": 1061,
-   "checked": "2026-12-11 06:57"
+   "views": 1082,
+   "checked": "2026-12-12 00:20"
   },
   {
    "id": "fJzTVtItpUM",
@@ -164,8 +165,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-10 00:40",
-   "views": 1028,
-   "checked": "2026-12-11 06:57"
+   "views": 1158,
+   "checked": "2026-12-12 00:20"
   },
   {
    "id": "rg-7Vl3ktD8",
@@ -176,8 +177,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-10 13:39",
-   "views": 370,
-   "checked": "2026-12-11 06:57"
+   "views": 389,
+   "checked": "2026-12-12 00:20"
   },
   {
    "id": "aAExj_BkMKw",
@@ -189,7 +190,7 @@
    "score": null,
    "date": "2026-12-10 20:48",
    "views": 0,
-   "checked": "2026-12-11 06:57"
+   "checked": "2026-12-12 00:20"
   },
   {
    "id": "UCVWZ9JjkWk",
@@ -200,6 +201,18 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-11 06:58",
+   "views": 498,
+   "checked": "2026-12-12 00:20"
+  },
+  {
+   "id": "rUsapgnNw1o",
+   "title": "Fakta Teknologi Paling Gila Bikin Kaget 🤯 #shorts #tech",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-12 00:21",
    "views": 0
   }
  ],
@@ -393,6 +406,21 @@
    "t": "2026-12-11 06:58",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Mending Mana? Pilihan Gamers Paling Greget 🔥 #shorts"
+  },
+  {
+   "t": "2026-12-12 00:20",
+   "role": "Veri Analisti",
+   "text": "13 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-12 00:21",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosunun (format=anim) kar temasını bırakıp Endonezya'nın musim hujan (yağmur sezonu) veya aşırı dayanıklılık testleri temalarıyla devam etmesini sağla.; Roblox ve amiral gemisi akıllı telefon karşılaştırmaları (Samsung vs iPhone kamera/dayanıklılık) içeren '"
+  },
+  {
+   "t": "2026-12-12 00:21",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Fakta Teknologi Paling Gila Bikin Kaget 🤯 #shorts #tech"
   }
  ],
  "reviews": [
@@ -478,6 +506,16 @@
     "Akıllı telefon kamera stabilizasyonu ve dayanıklılık testleri (JerryRigEverything tarzı) ile Roblox 'didyouknow' içeriklerine ağırlık ver, çünkü kitle bu kombinasyonda en yüksek etkileşimi veriyor.",
     "Saf 'deal' (indirim) ve yerel gerçeklikle uyuşmayan Batılı kış klişelerini kesinlikle yapma; izlenme gelmeyen içerik türlerini anında ele.",
     "Endonezya'nın sıcak aramaları olan futbol (Persebaya vs Dewa United) ve mobil oyunları teknoloji ile harmanlayarak 'didyouknow' formatında kurgula."
+   ]
+  },
+  {
+   "date": "2026-12-12T00:21",
+   "summary": "Analizlerimiz, Roblox ve akıllı telefon odaklı 'didyouknow' içeriklerinin 1200+ izlenme ile kanalın en istikrarlı büyüme motoru olduğunu gösteriyor. Animasyon stüdyosunun kar temalı ilk videosu (0 izlenme) tamamen yerel iklim hatasından kaynaklandı; stüdyo kapatılmamalı, muson yağmurları (musim hujan) veya dayanıklılık testleri gibi Endonezya'ya uygun temalarla haftada 1 kez devam etmelidir. Saf deal videoları izlenmediği için tamamen bırakılmış olup, odak noktası yüksek etkileşimli mobil oyun ve amiral gemisi telefon karşılaştırmalarıdır.",
+   "decisions": [
+    "Animasyon stüdyosunun (format=anim) kar temasını bırakıp Endonezya'nın musim hujan (yağmur sezonu) veya aşırı dayanıklılık testleri temalarıyla devam etmesini sağla.",
+    "Roblox ve amiral gemisi akıllı telefon karşılaştırmaları (Samsung vs iPhone kamera/dayanıklılık) içeren 'didyouknow' ve '3things' formatlarına ağırlık ver.",
+    "Endonezya'nın güncel futbol aramaları (Sevilla, yerel lig heyecanı) ile mobil oyun trendlerini birleştiren hızlı kancalar kullan.",
+    "Saf indirim (deal) ve yerel kültürle uyuşmayan Batılı kış/kar klişelerini kesinlikle yapma."
    ]
   }
  ]
