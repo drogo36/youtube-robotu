@@ -1,52 +1,50 @@
 {
  "strategy": {
-  "summary_tr": "Verilerimiz, 'didyouknow' ve 'rank' formatlı içeriklerin 1,200 izlenmeyi aşarak en istikrarlı etkileşimi aldığını, özellikle Roblox ve akıllı telefon dayanıklılık/kamera teknolojilerinin kitlemiz tarafından çok sevildiğini gösteriyor. Endonezya'da şu an Persib Bandung maçları, telefon kamera stabilizasyonu ve teknoloji karşılaştırmaları devasa ilgi görürken, kar veya Batı tarzı Noel temaları yerel gerçeklikle uyuşmadığı için düşük kalıyor. Prime-time odaklı ve yerel kültüre (futbol/mobil oyunlar) dokunan 'didyouknow' formatı ana büyüme motorumuz olmaya devam ediyor.",
+  "summary_tr": "Analizlerimiz, 'didyouknow' ve akıllı telefon/Roblox odaklı içeriklerin kanalın en istikrarlı izlenmesini getirdiğini gösteriyor. Yeni Animasyon Stüdyosu'nun 'Begini Kepingan Salju Lahir' videosu 0 izlenmede kaldı; çünkü Endonezya'nın yerel iklimine (musim hujan) uymadı ve yanlış zamanda yüklendi. Stüdyonun bu formatta devam etmesi için kar teması yerine tropikal yağmur veya yerel popüler kültür temalarına yönelmesi gerekiyor, ancak ana büyüme motorumuz olan hızlı 'didyouknow' ve '3things' mobil teknoloji/oyun videolarına tam gaz devam edeceğiz.",
   "decisions_tr": [
-   "Roblox ve akıllı telefon kamera/dayanıklılık testleri temalarında 'didyouknow' formatıyla devam et, çünkü bu kombinasyon kanalın en güvenilir izleyicisini getiriyor.",
-   "Endonezya'da sıcak olan futbol gündemini (Persib vs JDT) teknoloji ve oyun kültürüyle harmanlayarak 'didyouknow' veya '3things' olarak uyarla.",
-   "Kar veya Noel gibi yerel olmayan kış klişelerini tamamen bırak, bunun yerine Endonezya'nın hava koşullarına (yağmur sezonu) ve sıcak aramalara odaklan.",
-   "Saf 'deal' (indirim) odaklı içeriklerden kaçınmaya devam et; izlenme gelmiyorsa para da gelmiyor, önce izlenme ve watch-time odaklı git."
+   "Animasyon stüdyosunun (format=anim) başarısız olan kar temasını tamamen bırakmasını ve Endonezya'nın musim hujan (yağmur sezonu) ile futbol/teknoloji temalarına odaklanmasını sağla.",
+   "Akıllı telefon kamera stabilizasyonu ve dayanıklılık testleri (JerryRigEverything tarzı) ile Roblox 'didyouknow' içeriklerine ağırlık ver, çünkü kitle bu kombinasyonda en yüksek etkileşimi veriyor.",
+   "Saf 'deal' (indirim) ve yerel gerçeklikle uyuşmayan Batılı kış klişelerini kesinlikle yapma; izlenme gelmeyen içerik türlerini anında ele.",
+   "Endonezya'nın sıcak aramaları olan futbol (Persebaya vs Dewa United) ve mobil oyunları teknoloji ile harmanlayarak 'didyouknow' formatında kurgula."
   ],
   "today_themes": [
-   "Did you know: Why smartphone camera stabilization handles extreme motion and heavy tropical rain better than you think",
-   "3 wild tech and football facts connecting Persib match fever with mobile gaming performance",
+   "Did you know: Why modern smartphone camera stabilization handles extreme tropical heavy rain and shaky motion better than ever",
+   "3 wild facts connecting Persebaya match fever with high-refresh-rate mobile gaming screens",
    "Did you know: 3 hidden Roblox secrets that most Indonesian mobile players still miss",
-   "3 mind-blowing facts about flagship phone durability that even JerryRigEverything couldn't break",
-   "Did you know: How mobile gaming habits change during Indonesia's heavy rainy season"
+   "Did you know: How smartphone cooling systems survive intense gaming sessions during hot and humid rainy days",
+   "3 mind-blowing facts about smartphone camera zoom and sensor technology dominating the charts"
   ],
   "evergreen_topics": [
    "Roblox",
    "Mobile Legends: Bang Bang",
-   "Smartphone camera",
-   "JerryRigEverything",
-   "Persib Bandung"
+   "Image stabilization",
+   "Persebaya Surabaya",
+   "Smartphone camera"
   ],
   "focus": [
    "Roblox",
-   "Smartphone camera & durability",
-   "Local football fever (Persib)",
-   "Mobile gaming"
+   "Smartphone camera technology & durability",
+   "Mobile gaming & football culture crossover"
   ],
   "avoid": [
-   "Snow and Western winter aesthetics",
-   "Pure discount/deal videos",
-   "Late-night posting outside prime-time",
-   "Generic political news without tech/gaming angle"
+   "Snow/winter themes",
+   "Pure deal/price promotional shorts",
+   "Low-performing animation topics disconnected from local reality"
   ],
   "prefer_formats": [
    "didyouknow",
    "3things",
-   "rank"
+   "versus"
   ],
   "hook_tips": [
-   "Gunakan visual perbandingan kamera ekstrem atau ketahanan HP di 3 detik pertama untuk menahan penonton",
-   "Mulai hook dengan pertanyaan lokal yang relatable seperti 'Yakin HP mahal tahan air hujan?'"
+   "Görsel bir kanıt veya şoke edici bir soruyla ilk 2 saniyede yakala (örn: 'Yakin HP mahalmu tahan air hujan?')",
+   "Endonezyalı oyuncuların ve teknoloji meraklılarının yakından bildği popüler terimleri (Roblox, Kamera HP) ilk cümlede kullan."
   ],
   "title_tips": [
-   "Gunakan emoji provokatif seperti ☠️🔥 atau 🤯 di akhir judul",
-   "Kombinasikan topik populer lokal (seperti Persib atau Roblox) dengan fakta tersembunyi"
+   "İlgi çekici emojiler (🔥, 🤯) ve 'Fakta Gila' kalıbını kullanarak tıklama oranını artır",
+   "Yerel dil ve trend arama terimlerini (musim hujan, HP, gaming) başlığa akıllıca entegre et"
   ],
-  "date": "2026-12-10T13:38"
+  "date": "2026-12-11T06:57"
  },
  "videos": [
   {
@@ -59,7 +57,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:42",
    "views": 1231,
-   "checked": "2026-12-10 13:38"
+   "checked": "2026-12-11 06:57"
   },
   {
    "id": "vNpaQl3iOTw",
@@ -71,7 +69,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:49",
    "views": 1215,
-   "checked": "2026-12-10 13:38"
+   "checked": "2026-12-11 06:57"
   },
   {
    "id": "rs24PTSBe8Y",
@@ -83,7 +81,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:56",
    "views": 354,
-   "checked": "2026-12-10 13:38"
+   "checked": "2026-12-11 06:57"
   },
   {
    "id": "N-DfeDmtDBI",
@@ -95,7 +93,7 @@
    "kind": "news",
    "date": "2026-12-07 02:46",
    "views": 70,
-   "checked": "2026-12-10 13:38"
+   "checked": "2026-12-11 06:57"
   },
   {
    "id": "nW3VlrEUlS4",
@@ -106,8 +104,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-07 12:01",
-   "views": 1238,
-   "checked": "2026-12-10 13:38"
+   "views": 1239,
+   "checked": "2026-12-11 06:57"
   },
   {
    "id": "3AWdL8dfLOk",
@@ -119,7 +117,7 @@
    "kind": "quiz",
    "date": "2026-12-08 02:14",
    "views": 919,
-   "checked": "2026-12-10 13:38"
+   "checked": "2026-12-11 06:57"
   },
   {
    "id": "XO0PeTXjPRs",
@@ -131,7 +129,7 @@
    "kind": "rank",
    "date": "2026-12-08 11:46",
    "views": 644,
-   "checked": "2026-12-10 13:38"
+   "checked": "2026-12-11 06:57"
   },
   {
    "id": "Kn9cWllxRVI",
@@ -142,8 +140,8 @@
    "score": 4,
    "kind": "evergreen",
    "date": "2026-12-09 00:16",
-   "views": 551,
-   "checked": "2026-12-10 13:38"
+   "views": 599,
+   "checked": "2026-12-11 06:57"
   },
   {
    "id": "jLZA_liIVrE",
@@ -154,8 +152,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-09 09:20",
-   "views": 962,
-   "checked": "2026-12-10 13:38"
+   "views": 1061,
+   "checked": "2026-12-11 06:57"
   },
   {
    "id": "fJzTVtItpUM",
@@ -166,8 +164,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-10 00:40",
-   "views": 885,
-   "checked": "2026-12-10 13:38"
+   "views": 1028,
+   "checked": "2026-12-11 06:57"
   },
   {
    "id": "rg-7Vl3ktD8",
@@ -178,7 +176,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-10 13:39",
-   "views": 0
+   "views": 370,
+   "checked": "2026-12-11 06:57"
   },
   {
    "id": "aAExj_BkMKw",
@@ -189,6 +188,18 @@
    "deal": false,
    "score": null,
    "date": "2026-12-10 20:48",
+   "views": 0,
+   "checked": "2026-12-11 06:57"
+  },
+  {
+   "id": "UCVWZ9JjkWk",
+   "title": "Mending Mana? Pilihan Gamers Paling Greget 🔥 #shorts",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-11 06:58",
    "views": 0
   }
  ],
@@ -367,6 +378,21 @@
    "t": "2026-12-10 20:48",
    "role": "Animasyon Stüdyosu",
    "text": "Yeni animasyonlu Short yayında: Begini Kepingan Salju Lahir ❄️ (dalam 24 detik) #shorts (https://youtu.be/aAExj_BkMKw)"
+  },
+  {
+   "t": "2026-12-11 06:57",
+   "role": "Veri Analisti",
+   "text": "12 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-11 06:57",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosunun (format=anim) başarısız olan kar temasını tamamen bırakmasını ve Endonezya'nın musim hujan (yağmur sezonu) ile futbol/teknoloji temalarına odaklanmasını sağla.; Akıllı telefon kamera stabilizasyonu ve dayanıklılık testleri (JerryRigEverything tarzı) "
+  },
+  {
+   "t": "2026-12-11 06:58",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Mending Mana? Pilihan Gamers Paling Greget 🔥 #shorts"
   }
  ],
  "reviews": [
@@ -442,6 +468,16 @@
     "Endonezya'da sıcak olan futbol gündemini (Persib vs JDT) teknoloji ve oyun kültürüyle harmanlayarak 'didyouknow' veya '3things' olarak uyarla.",
     "Kar veya Noel gibi yerel olmayan kış klişelerini tamamen bırak, bunun yerine Endonezya'nın hava koşullarına (yağmur sezonu) ve sıcak aramalara odaklan.",
     "Saf 'deal' (indirim) odaklı içeriklerden kaçınmaya devam et; izlenme gelmiyorsa para da gelmiyor, önce izlenme ve watch-time odaklı git."
+   ]
+  },
+  {
+   "date": "2026-12-11T06:57",
+   "summary": "Analizlerimiz, 'didyouknow' ve akıllı telefon/Roblox odaklı içeriklerin kanalın en istikrarlı izlenmesini getirdiğini gösteriyor. Yeni Animasyon Stüdyosu'nun 'Begini Kepingan Salju Lahir' videosu 0 izlenmede kaldı; çünkü Endonezya'nın yerel iklimine (musim hujan) uymadı ve yanlış zamanda yüklendi. Stüdyonun bu formatta devam etmesi için kar teması yerine tropikal yağmur veya yerel popüler kültür temalarına yönelmesi gerekiyor, ancak ana büyüme motorumuz olan hızlı 'didyouknow' ve '3things' mobil teknoloji/oyun videolarına tam gaz devam edeceğiz.",
+   "decisions": [
+    "Animasyon stüdyosunun (format=anim) başarısız olan kar temasını tamamen bırakmasını ve Endonezya'nın musim hujan (yağmur sezonu) ile futbol/teknoloji temalarına odaklanmasını sağla.",
+    "Akıllı telefon kamera stabilizasyonu ve dayanıklılık testleri (JerryRigEverything tarzı) ile Roblox 'didyouknow' içeriklerine ağırlık ver, çünkü kitle bu kombinasyonda en yüksek etkileşimi veriyor.",
+    "Saf 'deal' (indirim) ve yerel gerçeklikle uyuşmayan Batılı kış klişelerini kesinlikle yapma; izlenme gelmeyen içerik türlerini anında ele.",
+    "Endonezya'nın sıcak aramaları olan futbol (Persebaya vs Dewa United) ve mobil oyunları teknoloji ile harmanlayarak 'didyouknow' formatında kurgula."
    ]
   }
  ]
