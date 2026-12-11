@@ -1,34 +1,34 @@
 {
  "strategy": {
-  "summary_tr": "Verilerimiz, 'versus' ve akıllı telefon/oyun kıyaslama formatlarının (örneğin GTA 6 vs telefonlar) en yüksek etkileşimi aldığını, saf deal (fiyat) ve genel emoji quizlerinin ise düşük performans gösterdiğini kanıtlıyor. Türkiye ve Hindistan'daki genel izlenme eğilimleri de kamera stabilizasyonu ve amiral gemisi telefon kapışmalarının (iPhone 18 Pro Max vs S26 Ultra gibi) milyonlar izlendiğini gösteriyor. Bu doğrultuda saf deal ve düz quiz içeriklerini bırakıp, yüksek izlenen telefon-oyun kıyaslamaları ve 'didyouknow' formatlarına odaklanacağız.",
+  "summary_tr": "Verilerimiz, 'GTA 6 vs Mobile Gaming' (140 izlenme) ve emoji/versus quizlerinin en yüksek performansı verdiğini gösteriyor; animasyon stüdyomuzun ilk denemesi ise (bif faresi/kar tanesi temalı) 0 izlenme aldı, bu nedenle animasyonlara şimdilik ara verip kanıtlanmış oyun kıyaslama ve di̇d-you-know formatlarına odaklanmalıyız. Hindistan'daki devasa mobil oyun (BGMI/Free Fire) ve amiral gemisi telefon trendini (Samsung S26 vs iPhone 18 Pro) kullanarak rekabetçi içerikler üreteceğiz.",
   "decisions_tr": [
-   "Düşük performans veren saf deal ve genel emoji quiz formatlarını tamamen bırakıyor, kanıtlanmış kazanan 'versus' ve 'didyouknow' formatlarına odaklanıyoruz.",
-   "Hindistan'daki devasa mobil oyun ve akıllı telefon tutkusunu yakalamak için amiral gemisi telefon kıyaslamaları (iPhone vs Samsung) ile oyun dünyası sırlarını birleştiriyoruz.",
-   "Başlıklarda ve kancalarda izleyicinin merakını doruğa çıkaran 'Only 1%' ve rekabetçi 'versus' unsurlarını kullanmaya devam ediyoruz."
+   "0 izlenme alan animasyon (anim) formatını şimdilik askıya alıp, yüksek etkileşim alan versus ve quiz formatlarına odaklanıyoruz.",
+   "Hindistan pazarındaki büyük telefon (Samsung S26 / iPhone 18 Pro) ve kriket/oyun merakını birleştiren kıyaslama içeriklerine öncelik veriyoruz.",
+   "Saf fiyat/deal videolarını tamamen bırakarak, izleyicinin merak duygusunu tetikleyen 'didyouknow' ve 'versus' kancalarını güçlendiriyoruz."
   ],
   "today_themes": [
-   "iPhone 18 Pro Max vs S26 Ultra Camera Stabilization: Which Phone Actually Wins? 📱🔥",
-   "GTA 6 Physics vs Mobile Gaming Limits: Can Your Phone Handle It? 🎮❄️",
-   "Did You Know? Why Pro Mobile Gamers Hate Phone Heating 📱🥶",
-   "Top 3 Hidden Smartphone Features Every Gamer Needs in Winter ❄️🎮",
-   "Mobile Cricket Gaming vs Real IPL Physics: Spot The Difference! 🏏🔥"
+   "iPhone 18 Pro Max vs S26 Ultra: Which Display & Gaming King Wins in 2026? 📱🔥",
+   "GTA 6 Graphics vs Mobile Gaming Limits: Can Your Phone Handle It? 🎮❄️",
+   "Did You Know? Why Pro Mobile Gamers in India Hate Phone Heating 📱🥶",
+   "Virat Kohli & Tech: Which Smartphone Does Cricket King Use? 🏏📱",
+   "BGMI vs Real Physics: Can You Spot The Glitch? 🎮🔥"
   ],
   "evergreen_topics": [
    "Grand Theft Auto VI",
    "IPhone",
    "Samsung Galaxy",
    "Mobile game",
-   "Smartphone"
+   "Cricket"
   ],
   "focus": [
-   "GTA 6",
-   "Smartphone Flagships (iPhone & Samsung)",
-   "Mobile Gaming Tech",
-   "Did You Know Facts"
+   "Mobile gaming vs console physics",
+   "Amiral gemisi telefon kıyaslamaları",
+   "Did you know gaming secrets"
   ],
   "avoid": [
-   "Plain price/deal videos",
-   "Generic emoji-only quizzes with no tech/gaming context"
+   "anim",
+   "Saf fiyat/indirim (deal) odaklı videolar",
+   "Düz emoji quizleri"
   ],
   "prefer_formats": [
    "versus",
@@ -36,14 +36,14 @@
    "3things"
   ],
   "hook_tips": [
-   "İlk 2 saniyede iki popüler cihazı veya oyunu karşı karşıya koyun ('Hangi telefon kral?').",
-   "İzleyicide merak uyandıran 'Sadece %1'in bildiği' vurgusunu kullanın."
+   "'Only 1%' veya 'Sadece %1 kişi biliyor' gibi rekabetçi kancalar kullanın.",
+   "Ekranın başında ilk 2 saniyede şoke edici bir görsel veya soruyla başlayın."
   ],
   "title_tips": [
-   "Karşılaştırma ve vs (versus) ifadelerini başa yazın.",
-   "Emoticon ve popüler model isimlerini (iPhone 18, S26 Ultra, GTA 6) mutlaka başlığa ekleyin."
+   "Başlıklarda mobil oyun (BGMI/GTA) ve amiral gemisi telefon (iPhone/Samsung) isimlerini mutlaka yan yana getirin.",
+   "Emoji ve soru işaretleri ile merak uyandırın."
   ],
-  "date": "2026-12-10T13:20"
+  "date": "2026-12-11T06:54"
  },
  "videos": [
   {
@@ -56,7 +56,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:31",
    "views": 39,
-   "checked": "2026-12-10 13:19"
+   "checked": "2026-12-11 06:54"
   },
   {
    "id": "v-Ut2k9ReoE",
@@ -68,7 +68,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:37",
    "views": 12,
-   "checked": "2026-12-10 13:19"
+   "checked": "2026-12-11 06:54"
   },
   {
    "id": "zJMngrv6xyU",
@@ -80,7 +80,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:39",
    "views": 37,
-   "checked": "2026-12-10 13:19"
+   "checked": "2026-12-11 06:54"
   },
   {
    "id": "eVbtUyjmxn8",
@@ -92,7 +92,7 @@
    "kind": "quiz",
    "date": "2026-12-07 02:40",
    "views": 0,
-   "checked": "2026-12-10 13:19"
+   "checked": "2026-12-11 06:54"
   },
   {
    "id": "WZIoSkOVe9I",
@@ -104,7 +104,7 @@
    "kind": "quiz",
    "date": "2026-12-07 11:47",
    "views": 39,
-   "checked": "2026-12-10 13:19"
+   "checked": "2026-12-11 06:54"
   },
   {
    "id": "U5R4r2hh9O0",
@@ -116,7 +116,7 @@
    "kind": "news",
    "date": "2026-12-07 11:54",
    "views": 6,
-   "checked": "2026-12-10 13:19"
+   "checked": "2026-12-11 06:54"
   },
   {
    "id": "q4pHPeC7TZo",
@@ -128,7 +128,7 @@
    "kind": "quiz",
    "date": "2026-12-08 02:13",
    "views": 50,
-   "checked": "2026-12-10 13:19"
+   "checked": "2026-12-11 06:54"
   },
   {
    "id": "eewn8Li4av0",
@@ -140,7 +140,7 @@
    "kind": "quiz",
    "date": "2026-12-08 11:39",
    "views": 76,
-   "checked": "2026-12-10 13:20"
+   "checked": "2026-12-11 06:54"
   },
   {
    "id": "cJ1sg_yZknc",
@@ -152,7 +152,7 @@
    "kind": "evergreen",
    "date": "2026-12-08 11:44",
    "views": 5,
-   "checked": "2026-12-10 13:20"
+   "checked": "2026-12-11 06:54"
   },
   {
    "id": "_y_rpBLU33A",
@@ -163,8 +163,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-09 00:04",
-   "views": 13,
-   "checked": "2026-12-10 13:20"
+   "views": 14,
+   "checked": "2026-12-11 06:54"
   },
   {
    "id": "VshIE_BtVzU",
@@ -176,7 +176,7 @@
    "kind": "evergreen",
    "date": "2026-12-09 00:10",
    "views": 2,
-   "checked": "2026-12-10 13:20"
+   "checked": "2026-12-11 06:54"
   },
   {
    "id": "l5c8gc-h3r0",
@@ -187,8 +187,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-09 09:19",
-   "views": 7,
-   "checked": "2026-12-10 13:20"
+   "views": 8,
+   "checked": "2026-12-11 06:54"
   },
   {
    "id": "88lZxElIs1o",
@@ -199,8 +199,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-10 00:38",
-   "views": 20,
-   "checked": "2026-12-10 13:20"
+   "views": 27,
+   "checked": "2026-12-11 06:54"
   },
   {
    "id": "sL8DsMJBBuc",
@@ -211,7 +211,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-10 13:35",
-   "views": 0
+   "views": 71,
+   "checked": "2026-12-11 06:54"
   },
   {
    "id": "f6ESP2XxIgY",
@@ -222,7 +223,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-10 13:38",
-   "views": 0
+   "views": 140,
+   "checked": "2026-12-11 06:54"
   },
   {
    "id": "CgnWIXLPupU",
@@ -233,6 +235,29 @@
    "deal": false,
    "score": null,
    "date": "2026-12-10 20:46",
+   "views": 0,
+   "checked": "2026-12-11 06:54"
+  },
+  {
+   "id": "rBG4dIyBto8",
+   "title": "विराट कोहली और स्मार्टफोन का हैरान करने वाला सच 🤯 #shorts #viratkohli",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-11 06:55",
+   "views": 0
+  },
+  {
+   "id": "bj6bVOXj2LA",
+   "title": "गेम पहचानो चैलेंज! सिर्फ 1% प्रो गेमर 5/5 🤯 #shorts #gaming",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-11 06:55",
    "views": 0
   }
  ],
@@ -426,6 +451,26 @@
    "t": "2026-12-10 20:46",
    "role": "Animasyon Stüdyosu",
    "text": "Yeni animasyonlu Short yayında: बर्फ का फाहा कैसे बनता है? ❄️ (24 सेकंड में) #shorts (https://youtu.be/CgnWIXLPupU)"
+  },
+  {
+   "t": "2026-12-11 06:54",
+   "role": "Veri Analisti",
+   "text": "16 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-11 06:54",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: 0 izlenme alan animasyon (anim) formatını şimdilik askıya alıp, yüksek etkileşim alan versus ve quiz formatlarına odaklanıyoruz.; Hindistan pazarındaki büyük telefon (Samsung S26 / iPhone 18 Pro) ve kriket/oyun merakını birleştiren kıyaslama içeriklerine öncelik veriyoruz"
+  },
+  {
+   "t": "2026-12-11 06:55",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: विराट कोहली और स्मार्टफोन का हैरान करने वाला सच 🤯 #shorts #viratkohli"
+  },
+  {
+   "t": "2026-12-11 06:55",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: गेम पहचानो चैलेंज! सिर्फ 1% प्रो गेमर 5/5 🤯 #shorts #gaming"
   }
  ],
  "reviews": [
@@ -499,6 +544,15 @@
     "Düşük performans veren saf deal ve genel emoji quiz formatlarını tamamen bırakıyor, kanıtlanmış kazanan 'versus' ve 'didyouknow' formatlarına odaklanıyoruz.",
     "Hindistan'daki devasa mobil oyun ve akıllı telefon tutkusunu yakalamak için amiral gemisi telefon kıyaslamaları (iPhone vs Samsung) ile oyun dünyası sırlarını birleştiriyoruz.",
     "Başlıklarda ve kancalarda izleyicinin merakını doruğa çıkaran 'Only 1%' ve rekabetçi 'versus' unsurlarını kullanmaya devam ediyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-11T06:54",
+   "summary": "Verilerimiz, 'GTA 6 vs Mobile Gaming' (140 izlenme) ve emoji/versus quizlerinin en yüksek performansı verdiğini gösteriyor; animasyon stüdyomuzun ilk denemesi ise (bif faresi/kar tanesi temalı) 0 izlenme aldı, bu nedenle animasyonlara şimdilik ara verip kanıtlanmış oyun kıyaslama ve di̇d-you-know formatlarına odaklanmalıyız. Hindistan'daki devasa mobil oyun (BGMI/Free Fire) ve amiral gemisi telefon trendini (Samsung S26 vs iPhone 18 Pro) kullanarak rekabetçi içerikler üreteceğiz.",
+   "decisions": [
+    "0 izlenme alan animasyon (anim) formatını şimdilik askıya alıp, yüksek etkileşim alan versus ve quiz formatlarına odaklanıyoruz.",
+    "Hindistan pazarındaki büyük telefon (Samsung S26 / iPhone 18 Pro) ve kriket/oyun merakını birleştiren kıyaslama içeriklerine öncelik veriyoruz.",
+    "Saf fiyat/deal videolarını tamamen bırakarak, izleyicinin merak duygusunu tetikleyen 'didyouknow' ve 'versus' kancalarını güçlendiriyoruz."
    ]
   }
  ]
