@@ -1,51 +1,51 @@
 {
  "strategy": {
-  "summary_tr": "En iyi performans gösteren içeriklerimiz Roblox (664 izlenme) ve Drake/Fortnite versus (379 izlenme) temalı videolar oldu. Kar tanesi animasyonumuz (format=anim) sadece 3 izlenme alarak patladı; Animation Studio'nun bu tarz kış temalı içerikleri Brezilya'nın kavurucu Aralık yazında tamamen mantıksız olduğu için bu formatı durdurmalıyız. Düşük izlenen 'deal=True' ve sıfır etkileşimli ucuz içerikleri bırakıp, mobil teknoloji (Samsung S27 Ultra) ve büyük oyun trendlerini birleştiren yüksek tempolu yapımlara odaklanıyoruz.",
+  "summary_tr": "En iyi performans gösteren içeriklerimiz Roblox/TGA (686 izlenme) ve Drake/Fortnite versus (379 izlenme) videoları oldu. Animation Studio'nun kar tanesi animasyonu 9 izlenmeyle düşük kaldı çünkü Brezilya'da Aralık ayı kavurucu bir yazdır ve kış temaları tutmaz; ancak stüdyo tamamen kapatılmamalı, yaz sıcağında telefon aşırı ısınması veya Free Fire/Roblox temalı cut-paper animasyonlarla devam etmelidir. Fiyat ve indirim odaklı (deal=True) içerikler izlenme getirmediği için tamamen bırakılıyor, odak nokta yüksek etkileşimli mobil teknoloji (Samsung S27/iPhone karşılaştırmaları) ve oyun trendleridir.",
   "decisions_tr": [
-   "Animation Studio'nun 'kar tanesi' gibi kış temalı animasyon denemesi Brezilya'da tutmadı (3 izlenme); stüdyo animasyon yapacaksa bunu yaz sıcağında telefon soğutma veya Free Fire/Roblox temalarıyla yapmalı.",
-   "Fiyat ve indirim odaklı (deal=True) videolar izlenmiyor, tamamen kaldırıyoruz; odak tamamen donanım kapışmaları ve oyun trendleri.",
-   "Brezilya'nın Aralık ayındaki kavurucu yaz sıcaklığı (Natal no calor) ile mobil oyun oynama çılgınlığını birleştiren kancalar kullanıyoruz."
+   "Animation Studio kapatılmıyor; kış temaları yerine Brezilya'nın kavurucu yazında 'Free Fire oynarken telefonun 40 derecede patlaması' veya 'Samsung S27 Ultra ekranının güneş altındaki dayanıklılığı' gibi konularla 25 saniyelik cut-paper animasyonlar yapmalı.",
+   "Deal=True (fiyat/indirim) etiketli ucuz içerikler tamamen kaldırılıyor; izleyiciler donanım kıyaslamaları ve büyük oyun trendlerini istiyor.",
+   "Brezilya'nın yaz sıcağı (Natal no calor) ile mobil oyun çılgınlığını birleştiren hızlı kancalar ve Samsung S27 Ultra vs iPhone 18 Pro Max gibi devasa trendlere ağırlık veriliyor."
   ],
   "today_themes": [
    "Samsung Galaxy S27 Ultra Cobalt Violet vs iPhone 18 Pro Max: Which display king survives the scorching Brazilian summer sun?",
-   "Why charging your phone while playing Free Fire or Roblox in the 40-degree Brazilian heat is destroying your battery life",
-   "Did you know why top mobile gamers in Brazil are obsessed with the new Samsung S27 Ultra camera results?",
-   "Can your phone handle GTA RP and mobile gaming without melting in the December heat? 3 essential cooling tricks",
-   "Avengers Doomsday and FromSoftware leaks: What blockbuster games and movies mean for Brazilian gamers this December"
+   "Why playing Free Fire and Roblox in 40-degree Brazilian summer heat is melting your phone battery",
+   "Did you know why top Brazilian mobile gamers are obsessed with the new Samsung S27 Ultra camera results?",
+   "Can your phone handle heavy mobile gaming and GTA RP without exploding in December's heatwave?",
+   "The 2026 Game Awards fallout: What Roblox streaming TGA means for mobile and PC players in Brazil"
   ],
   "evergreen_topics": [
-   "Lithium-ion battery",
-   "Smartphone",
-   "Mobile game",
-   "Free Fire",
+   "Samsung Galaxy S",
    "Roblox",
-   "Thermal management (electronics)"
+   "Free Fire",
+   "The Game Awards",
+   "Smart phone battery"
   ],
   "focus": [
-   "Mobile tech vs gaming",
-   "Samsung Galaxy S27 Ultra",
-   "Roblox & Free Fire trends",
-   "Summer heat phone survival"
+   "Samsung S27 Ultra",
+   "Roblox",
+   "Free Fire",
+   "Mobile gaming tech",
+   "Versus and breaking news formats"
   ],
   "avoid": [
-   "Snow and winter themes",
-   "deal=True / price-focused videos",
-   "Low-energy educational animations about cold weather"
+   "Deal/price focused videos",
+   "Winter or snow themed content in summer",
+   "Low-effort text-only didyouknow with deal=True"
   ],
   "prefer_formats": [
    "versus",
-   "3things",
-   "didyouknow"
+   "breaking",
+   "3things"
   ],
   "hook_tips": [
-   "Use high-contrast local framing (e.g. 40-degree Brazilian summer vs phone melting).",
-   "Start immediately with visual proof or a shocking tech comparison."
+   "Start with a bold question about Brazilian summer heat and phone performance",
+   "Use high-contrast visual comparisons right in the first second"
   ],
   "title_tips": [
-   "Use emojis like ☠️🔥 and 📱 to match top Brazilian tech shorts.",
-   "Keep titles punchy under 50 characters with strong local gaming/tech keywords."
+   "Keep titles punchy with trending tech keywords like Samsung S27 Ultra and viral emojis",
+   "Incorporate local gaming slang and massive view drivers like Free Fire and Roblox"
   ],
-  "date": "2026-12-11T06:45"
+  "date": "2026-12-12T00:04"
  },
  "videos": [
   {
@@ -58,7 +58,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 17:52",
    "views": 99,
-   "checked": "2026-12-11 06:44"
+   "checked": "2026-12-12 00:03"
   },
   {
    "id": "tLGh6IVDPAw",
@@ -69,8 +69,8 @@
    "score": 8,
    "kind": "news",
    "date": "2026-12-06 17:59",
-   "views": 118,
-   "checked": "2026-12-11 06:44"
+   "views": 119,
+   "checked": "2026-12-12 00:03"
   },
   {
    "id": "o9AbuxPuWwE",
@@ -82,7 +82,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:05",
    "views": 126,
-   "checked": "2026-12-11 06:44"
+   "checked": "2026-12-12 00:03"
   },
   {
    "id": "KH7hbv9a-zU",
@@ -94,7 +94,7 @@
    "kind": "news",
    "date": "2026-12-07 02:37",
    "views": 5,
-   "checked": "2026-12-11 06:44"
+   "checked": "2026-12-12 00:03"
   },
   {
    "id": "9rlIpaOKCGk",
@@ -106,7 +106,7 @@
    "kind": "news",
    "date": "2026-12-07 11:39",
    "views": 379,
-   "checked": "2026-12-11 06:44"
+   "checked": "2026-12-12 00:03"
   },
   {
    "id": "jwkGebOrtys",
@@ -118,7 +118,7 @@
    "kind": "news",
    "date": "2026-12-08 02:10",
    "views": 152,
-   "checked": "2026-12-11 06:44"
+   "checked": "2026-12-12 00:03"
   },
   {
    "id": "cT-oKwBc9Y8",
@@ -130,7 +130,7 @@
    "kind": "evergreen",
    "date": "2026-12-08 11:29",
    "views": 27,
-   "checked": "2026-12-11 06:45"
+   "checked": "2026-12-12 00:03"
   },
   {
    "id": "qWoAcCkqvz8",
@@ -142,7 +142,7 @@
    "kind": "rank",
    "date": "2026-12-09 09:04",
    "views": 32,
-   "checked": "2026-12-11 06:45"
+   "checked": "2026-12-12 00:03"
   },
   {
    "id": "WNJ2gz798_I",
@@ -154,7 +154,7 @@
    "kind": "rank",
    "date": "2026-12-09 09:05",
    "views": 99,
-   "checked": "2026-12-11 06:45"
+   "checked": "2026-12-12 00:03"
   },
   {
    "id": "8yoa1STx7ow",
@@ -165,8 +165,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-10 00:32",
-   "views": 664,
-   "checked": "2026-12-11 06:45"
+   "views": 686,
+   "checked": "2026-12-12 00:04"
   },
   {
    "id": "tV82yUntFDA",
@@ -177,8 +177,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-10 13:17",
-   "views": 26,
-   "checked": "2026-12-11 06:45"
+   "views": 27,
+   "checked": "2026-12-12 00:04"
   },
   {
    "id": "iETVmsQCN4M",
@@ -189,8 +189,8 @@
    "deal": false,
    "score": null,
    "date": "2026-12-10 20:40",
-   "views": 3,
-   "checked": "2026-12-11 06:45"
+   "views": 9,
+   "checked": "2026-12-12 00:04"
   },
   {
    "id": "t83KaNcdZsA",
@@ -201,6 +201,18 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-11 06:51",
+   "views": 58,
+   "checked": "2026-12-12 00:04"
+  },
+  {
+   "id": "sHJXgJufYTw",
+   "title": "O Retorno Absurdo Que Ninguém Esperava 🤯",
+   "format": "3things",
+   "topic": "The Simpsons Hit Run Remake",
+   "deal": true,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-12 00:10",
    "views": 0
   }
  ],
@@ -434,6 +446,31 @@
    "t": "2026-12-11 06:51",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: The Duskbloods Vai Surpreender ☠️ #gaming #nintendo #shorts"
+  },
+  {
+   "t": "2026-12-12 00:04",
+   "role": "Veri Analisti",
+   "text": "13 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-12 00:04",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animation Studio kapatılmıyor; kış temaları yerine Brezilya'nın kavurucu yazında 'Free Fire oynarken telefonun 40 derecede patlaması' veya 'Samsung S27 Ultra ekranının güneş altındaki dayanıklılığı' gibi konularla 25 saniyelik cut-paper animasyonlar yapmalı.; Deal=True (f"
+  },
+  {
+   "t": "2026-12-12 00:05",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "1/10 — geri çevrildi, yeniden yazılıyor (Factual safety violation: The headline states a remake was confirmed at The Game Awards, but the script hallucinates a mobile port, S27 Ultra compatibility, a 2027 release date, and modern GTA-style gameplay not found in the source text.; Rumors/Leaks handlin"
+  },
+  {
+   "t": "2026-12-12 00:05",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: O Retorno Absurdo Que Ninguém Esperava 🤯"
+  },
+  {
+   "t": "2026-12-12 00:10",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: O Retorno Absurdo Que Ninguém Esperava 🤯"
   }
  ],
  "reviews": [
@@ -516,6 +553,15 @@
     "Animation Studio'nun 'kar tanesi' gibi kış temalı animasyon denemesi Brezilya'da tutmadı (3 izlenme); stüdyo animasyon yapacaksa bunu yaz sıcağında telefon soğutma veya Free Fire/Roblox temalarıyla yapmalı.",
     "Fiyat ve indirim odaklı (deal=True) videolar izlenmiyor, tamamen kaldırıyoruz; odak tamamen donanım kapışmaları ve oyun trendleri.",
     "Brezilya'nın Aralık ayındaki kavurucu yaz sıcaklığı (Natal no calor) ile mobil oyun oynama çılgınlığını birleştiren kancalar kullanıyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-12T00:04",
+   "summary": "En iyi performans gösteren içeriklerimiz Roblox/TGA (686 izlenme) ve Drake/Fortnite versus (379 izlenme) videoları oldu. Animation Studio'nun kar tanesi animasyonu 9 izlenmeyle düşük kaldı çünkü Brezilya'da Aralık ayı kavurucu bir yazdır ve kış temaları tutmaz; ancak stüdyo tamamen kapatılmamalı, yaz sıcağında telefon aşırı ısınması veya Free Fire/Roblox temalı cut-paper animasyonlarla devam etmelidir. Fiyat ve indirim odaklı (deal=True) içerikler izlenme getirmediği için tamamen bırakılıyor, odak nokta yüksek etkileşimli mobil teknoloji (Samsung S27/iPhone karşılaştırmaları) ve oyun trendleridir.",
+   "decisions": [
+    "Animation Studio kapatılmıyor; kış temaları yerine Brezilya'nın kavurucu yazında 'Free Fire oynarken telefonun 40 derecede patlaması' veya 'Samsung S27 Ultra ekranının güneş altındaki dayanıklılığı' gibi konularla 25 saniyelik cut-paper animasyonlar yapmalı.",
+    "Deal=True (fiyat/indirim) etiketli ucuz içerikler tamamen kaldırılıyor; izleyiciler donanım kıyaslamaları ve büyük oyun trendlerini istiyor.",
+    "Brezilya'nın yaz sıcağı (Natal no calor) ile mobil oyun çılgınlığını birleştiren hızlı kancalar ve Samsung S27 Ultra vs iPhone 18 Pro Max gibi devasa trendlere ağırlık veriliyor."
    ]
   }
  ]
