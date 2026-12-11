@@ -1,53 +1,52 @@
 {
  "strategy": {
-  "summary_tr": "Verilerimiz, 'quiz-emoji', gizemli 'didyouknow' (Minecraft, GTA 6) ve teknoloji kapışmalarının ('versus') 1,000+ izlenmeye çok rahat ulaştığını, ancak fiyat/fırsat (deal) odaklı veya sıfır etkileşimli videoların neredeyse hiç izlenmediğini net bir şekilde gösteriyor. Aralık ayında posadas ve kış tatili yaklaşırken, izleyicilerimiz hızlı tempolu oyun sızıntıları, mobil oyun optimizasyonları ve yüksek etkileşimli içerikleri (özellikle YouTube genelinde patlama yapan Samsung/iPhone ekran ve Game IQ trendleri) tercih ediyor.",
+  "summary_tr": "En yüksek izlenmelerimizi 'breaking' oyun haberleri (Iron Man, GTA 6/PS5) ve yüksek QA puanlı 'didyouknow' gizemleri (Roblox, Minecraft) getirmeye devam ediyor; saf indirim/fırsat videoları ise dipte kalıyor. Yeni animasyon formatımız (format=anim) yalnızca 1 izlenmede kaldı çünkü jenerik bir kar tanesi hikayesi oyun ve teknoloji kitlemize uymadı; stüdyo devam etmeli ancak 25 saniyelik animasyonlarını kesinlikle oyun mitleri veya ikonik teknoloji hikayelerine (örneğin Creeper'ın kazara doğuşu veya Steve Jobs vs Gates) uyarlamalıdır.",
   "decisions_tr": [
-   "Saf fiyat/fırsat (deal) odaklı ve kuru indirim duyurularını tamamen durduruyoruz; çünkü izlenme getirmeyen içeriklerden kazanç da sağlayamayız.",
-   "YouTube genelinde milyondan fazla izlenen Samsung Galaxy ekran, Game IQ ve akıllı telefon karşılaştırma trendini, Latin Amerika'nın favori mobil oyunları (Free Fire, Roblox) için 'didyouknow' ve 'versus' formatlarıyla harmanlayacağız.",
-   "Aralık kış tatili ve posadas sezonuna giren kitlemiz için GTA 6 detayları, PS5 bakım tüyoları ve popüler oyun sırlarına ağırlık vereceğiz."
+   "Meksika'da trend olan 'The Simpsons Hit & Run' araması fırsata çevrilip GTA benzeri kült oyunun bilinmeyen detayları 'didyouknow' formatında yayınlanacak.",
+   "Trendlerdeki Tim Sweeney (Epic Games) hareketliliği Fortnite ve mobil mağaza savaşları ekseninde acil 'breaking' içerik yapılacak.",
+   "Animasyon stüdyosuna doğa belgeseli yerine oyuncuların bayılacağı 25 saniyelik oyun efsaneleri (Minecraft Creeper hatası vb.) verilecek.",
+   "Doğrudan satış/fırsat (deal=True) videoları yerine YouTube Meksika'da patlayan telefon ekran performansı ve PS5 kış bakımı konuları 'versus' ve 'didyouknow' olarak işlenecek."
   ],
   "today_themes": [
-   "Samsung Galaxy Game IQ vs iPhone: Which display actually wins for Free Fire & Fortnite players in Latin America?",
-   "Did you know? The secret phone settings that instantly fix gaming lag during your winter break",
-   "PS5 Full Maintenance: Is your console ready for the heavy December gaming marathon?",
-   "GTA 6 Map & Physics Secrets: What the latest unconfirmed leaks mean for players ahead of the holidays",
-   "Kelsey Grammer & Xbox: Unexpected gaming crossover rumors decoded for Latin American fans",
-   "Minecraft winter survival hacks: Hidden features you missed for the holiday season"
+   "The Simpsons Hit & Run: Why this GTA rival is blowing up right now and the truth behind remake rumors",
+   "Tim Sweeney breaks silence: What the latest Epic Games move means for Fortnite players in Latin America",
+   "Did You Know? The real reason PS5 consoles overheat during December holiday marathons and how to fix it",
+   "iPhone vs Samsung Game IQ: Which display actually delivers 120 FPS on Free Fire and Roblox?",
+   "Animation Studio Special: The 24-second animated story of how a coding glitch accidentally created Minecraft's Creeper"
   ],
   "evergreen_topics": [
-   "Grand Theft Auto VI",
-   "Minecraft",
-   "Free Fire",
+   "The Simpsons: Hit & Run",
+   "Tim Sweeney (game developer)",
    "PlayStation 5",
-   "Xbox",
-   "Samsung Galaxy"
+   "Grand Theft Auto VI",
+   "Free Fire (video game)"
   ],
   "focus": [
-   "GTA 6",
-   "Minecraft",
-   "Free Fire",
-   "Mobile Gaming & Samsung Tech Trends",
-   "PS5 maintenance & gaming setups"
+   "The Simpsons Hit & Run nostalgia & remake rumors",
+   "Fortnite & Tim Sweeney updates",
+   "GTA 6 & PS5 optimization",
+   "Mobile gaming display performance (Free Fire/Roblox)",
+   "Short animated gaming lore stories"
   ],
   "avoid": [
-   "Pure price/deal announcements without high-energy gaming context",
-   "Zero-interaction standard text slides",
-   "Dry tech specs without gaming relevance"
+   "Generic nature or science themes for animations",
+   "Direct price discount / deal videos without gameplay context",
+   "Repetitive back-to-back quiz formats with low engagement"
   ],
   "prefer_formats": [
+   "breaking",
    "didyouknow",
-   "versus",
-   "breaking"
+   "versus"
   ],
   "hook_tips": [
-   "Use high-contrast visual questions or shocking mobile performance drops in the first 2 seconds.",
-   "Connect massive global tech trends (like phone displays or Game IQ) directly to local player pain points like lag in Free Fire."
+   "Start immediately with high-contrast visuals and direct stakes: 'Si tienes una PS5 para jugar estas vacaciones, cometes este error grave...'",
+   "Call out trending nostalgic titles directly in the first 1.5 seconds: '¿Por qué todo el mundo vuelve a hablar de The Simpsons Hit & Run hoy?'"
   ],
   "title_tips": [
-   "Keep titles punchy under 50 characters with strong local slang or high-impact emojis (😱, 🧊, 🔥).",
-   "Use curiosity gaps and urgent regional relevance to guarantee high CTR."
+   "Combine local trend keywords with curiosity and urgency: '¡Volvió! The Simpsons Hit & Run esconde este secreto 🚗🍩'",
+   "Avoid dull deal titles; frame tech as a gamer superpower: '¿iPhone o Samsung? La verdad para jugar a 120 FPS 📱🎮'"
   ],
-  "date": "2026-12-10T12:44"
+  "date": "2026-12-11T06:36"
  },
  "videos": [
   {
@@ -59,7 +58,7 @@
    "score": 7,
    "date": "2026-11-26 23:12",
    "views": 934,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:33"
   },
   {
    "id": "egd7tx9AjX0",
@@ -70,7 +69,7 @@
    "score": 3,
    "date": "2026-11-29 01:36",
    "views": 657,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:33"
   },
   {
    "id": "gsZDp6Czdbg",
@@ -81,7 +80,7 @@
    "score": 9,
    "date": "2026-11-29 06:21",
    "views": 805,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:33"
   },
   {
    "id": "HfBhcSJxias",
@@ -92,7 +91,7 @@
    "score": 7,
    "date": "2026-11-30 01:49",
    "views": 433,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:33"
   },
   {
    "id": "GfZ8hcOIU9M",
@@ -103,7 +102,7 @@
    "score": 7,
    "date": "2026-11-30 06:47",
    "views": 232,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:33"
   },
   {
    "id": "w1UzuQ8cbsg",
@@ -115,7 +114,7 @@
    "kind": "news",
    "date": "2026-12-01 02:34",
    "views": 18,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "vyF6nXzpCdA",
@@ -127,7 +126,7 @@
    "kind": "quiz",
    "date": "2026-12-01 05:36",
    "views": 904,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "7NzuJSF5BOk",
@@ -139,7 +138,7 @@
    "kind": "quiz",
    "date": "2026-12-01 20:18",
    "views": 1090,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "qYAiqzYGatU",
@@ -151,7 +150,7 @@
    "kind": "evergreen",
    "date": "2026-12-02 20:55",
    "views": 1015,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "RdNJP3UMagY",
@@ -162,8 +161,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-03 01:44",
-   "views": 28,
-   "checked": "2026-12-10 12:44"
+   "views": 34,
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "qG5Di_feZhI",
@@ -175,7 +174,7 @@
    "kind": "news",
    "date": "2026-12-03 12:00",
    "views": 1149,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "KNXup1A2Otw",
@@ -187,7 +186,7 @@
    "kind": "quiz",
    "date": "2026-12-04 09:59",
    "views": 799,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "IboPR_Egqh4",
@@ -199,7 +198,7 @@
    "kind": "quiz",
    "date": "2026-12-04 19:05",
    "views": 762,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "ENoK3g87CDQ",
@@ -211,7 +210,7 @@
    "kind": "news",
    "date": "2026-12-05 02:23",
    "views": 390,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "HcVvD_PNfws",
@@ -223,7 +222,7 @@
    "kind": "evergreen",
    "date": "2026-12-05 10:57",
    "views": 56,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "tlIerz_38YI",
@@ -235,7 +234,7 @@
    "kind": "evergreen",
    "date": "2026-12-05 20:20",
    "views": 339,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "ysILUSHRzN0",
@@ -246,8 +245,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-06 02:24",
-   "views": 654,
-   "checked": "2026-12-10 12:44"
+   "views": 655,
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "YMvR7TSOawo",
@@ -259,7 +258,7 @@
    "kind": "news",
    "date": "2026-12-06 10:47",
    "views": 280,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "dltxnPXTupA",
@@ -271,7 +270,7 @@
    "kind": "quiz",
    "date": "2026-12-06 17:19",
    "views": 836,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "myPdHfgJ198",
@@ -283,7 +282,7 @@
    "kind": "quiz",
    "date": "2026-12-06 17:20",
    "views": 746,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "xIMclXmz6TU",
@@ -295,7 +294,7 @@
    "kind": "quiz",
    "date": "2026-12-06 17:22",
    "views": 0,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "eY92THQCvpM",
@@ -307,7 +306,7 @@
    "kind": "quiz",
    "date": "2026-12-06 17:45",
    "views": 2,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "P_dr5Fks_DA",
@@ -319,7 +318,7 @@
    "kind": "evergreen",
    "date": "2026-12-07 02:29",
    "views": 1,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "IXLVX2WzyI0",
@@ -331,7 +330,7 @@
    "kind": "news",
    "date": "2026-12-07 11:27",
    "views": 9,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "Lo5cGb9odBI",
@@ -342,8 +341,8 @@
    "score": 10,
    "kind": "evergreen",
    "date": "2026-12-07 11:32",
-   "views": 819,
-   "checked": "2026-12-10 12:44"
+   "views": 820,
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "v_4xjw9NPxg",
@@ -355,7 +354,7 @@
    "kind": "news",
    "date": "2026-12-08 02:03",
    "views": 30,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "BCiVc-jB2-M",
@@ -367,7 +366,7 @@
    "kind": "quiz",
    "date": "2026-12-08 11:22",
    "views": 229,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "uj8fhRffEUU",
@@ -379,7 +378,7 @@
    "kind": "quiz",
    "date": "2026-12-08 11:23",
    "views": 683,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "9kVHtU6Q1bg",
@@ -391,7 +390,7 @@
    "kind": "news",
    "date": "2026-12-08 23:42",
    "views": 40,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "_co6lhfskNQ",
@@ -403,7 +402,7 @@
    "kind": "evergreen",
    "date": "2026-12-08 23:52",
    "views": 3,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "x2clsxiSzs4",
@@ -415,7 +414,7 @@
    "kind": "quiz",
    "date": "2026-12-09 08:54",
    "views": 3,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "21FwhoXsFb8",
@@ -426,8 +425,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-09 09:01",
-   "views": 41,
-   "checked": "2026-12-10 12:44"
+   "views": 42,
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "a4TBjf5VRRU",
@@ -438,8 +437,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-09 09:02",
-   "views": 53,
-   "checked": "2026-12-10 12:44"
+   "views": 54,
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "cB_-AJNkjyM",
@@ -451,7 +450,7 @@
    "kind": "quiz",
    "date": "2026-12-10 00:25",
    "views": 0,
-   "checked": "2026-12-10 12:44"
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "9Yz6QE4skic",
@@ -462,7 +461,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-10 12:50",
-   "views": 0
+   "views": 0,
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "j2mmsgf4wN8",
@@ -473,7 +473,8 @@
    "score": 10,
    "kind": "news",
    "date": "2026-12-10 12:56",
-   "views": 0
+   "views": 5,
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "lM4ExXE-9wU",
@@ -484,7 +485,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-10 13:06",
-   "views": 0
+   "views": 4,
+   "checked": "2026-12-11 06:34"
   },
   {
    "id": "KAV61nYjxkY",
@@ -495,40 +497,33 @@
    "deal": false,
    "score": null,
    "date": "2026-12-10 20:37",
+   "views": 1,
+   "checked": "2026-12-11 06:34"
+  },
+  {
+   "id": "KK5sN3IJ-50",
+   "title": "GTA 6 hizo historia en The Game Awards",
+   "format": "breaking",
+   "topic": "The Game Awards 2026 ganadores",
+   "deal": false,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-11 06:42",
+   "views": 0
+  },
+  {
+   "id": "_939UNyOzdY",
+   "title": "¡Imposible! ¿Qué eliges este diciembre? 🎄 #shorts",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-11 06:44",
    "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-01 20:18",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: ¿Adivinas los 5 juegos? 🎮 #shorts #gaming"
-  },
-  {
-   "t": "2026-12-02 20:50",
-   "role": "Veri Analisti",
-   "text": "8 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-02 20:50",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Quiz-emoji ve breaking formatlarını ana içerik sütunumuz yapıyoruz.; GTA 6, Silksong ve popüler oyun serileri etrafındaki acil gelişmelere odaklanıyoruz.; Gece saatlerindeki düşük performanslı slotlardan kaçınıp en verimli saatlerde yayın yapacağız."
-  },
-  {
-   "t": "2026-12-02 20:50",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "9/10 ile onaylandı: Roblox Se Llamaba Muy Ristre 🎮 #roblox #gaming #shorts"
-  },
-  {
-   "t": "2026-12-02 20:55",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Roblox Se Llamaba Muy Ristre 🎮 #roblox #gaming #shorts"
-  },
-  {
-   "t": "2026-12-03 01:40",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "5/10 — geri çevrildi, yeniden yazılıyor (Factual error: The script states players can play it 'gratis' (free), which is factually incorrect as Xbox Game Pass is a paid subscription service.; Missing accent mark: The word 'Pagaras' in the script is missing its required tilde ('Pagarás').)"
-  },
   {
    "t": "2026-12-03 01:40",
    "role": "Baş Senarist",
@@ -898,6 +893,36 @@
    "t": "2026-12-10 20:37",
    "role": "Animasyon Stüdyosu",
    "text": "Yeni animasyonlu Short yayında: Así nace un copo de nieve ❄️ (en 24 segundos) #shorts (https://youtu.be/KAV61nYjxkY)"
+  },
+  {
+   "t": "2026-12-11 06:34",
+   "role": "Veri Analisti",
+   "text": "38 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-11 06:36",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Meksika'da trend olan 'The Simpsons Hit & Run' araması fırsata çevrilip GTA benzeri kült oyunun bilinmeyen detayları 'didyouknow' formatında yayınlanacak.; Trendlerdeki Tim Sweeney (Epic Games) hareketliliği Fortnite ve mobil mağaza savaşları ekseninde acil 'breaking' içe"
+  },
+  {
+   "t": "2026-12-11 06:37",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Uso de hashtags en el título ('#thegameawards #gaming #shorts'), lo cual viola la norma estricta de que el título debe estar escrito enteramente en español latino sin elementos extraños o metadatos de plataforma.; El gancho en los primeros 6 palabras ('¿Sabía"
+  },
+  {
+   "t": "2026-12-11 06:37",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: GTA 6 hizo historia en The Game Awards"
+  },
+  {
+   "t": "2026-12-11 06:42",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: GTA 6 hizo historia en The Game Awards"
+  },
+  {
+   "t": "2026-12-11 06:44",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¡Imposible! ¿Qué eliges este diciembre? 🎄 #shorts"
   }
  ],
  "reviews": [
@@ -1025,6 +1050,16 @@
     "Saf fiyat/fırsat (deal) odaklı ve kuru indirim duyurularını tamamen durduruyoruz; çünkü izlenme getirmeyen içeriklerden kazanç da sağlayamayız.",
     "YouTube genelinde milyondan fazla izlenen Samsung Galaxy ekran, Game IQ ve akıllı telefon karşılaştırma trendini, Latin Amerika'nın favori mobil oyunları (Free Fire, Roblox) için 'didyouknow' ve 'versus' formatlarıyla harmanlayacağız.",
     "Aralık kış tatili ve posadas sezonuna giren kitlemiz için GTA 6 detayları, PS5 bakım tüyoları ve popüler oyun sırlarına ağırlık vereceğiz."
+   ]
+  },
+  {
+   "date": "2026-12-11T06:36",
+   "summary": "En yüksek izlenmelerimizi 'breaking' oyun haberleri (Iron Man, GTA 6/PS5) ve yüksek QA puanlı 'didyouknow' gizemleri (Roblox, Minecraft) getirmeye devam ediyor; saf indirim/fırsat videoları ise dipte kalıyor. Yeni animasyon formatımız (format=anim) yalnızca 1 izlenmede kaldı çünkü jenerik bir kar tanesi hikayesi oyun ve teknoloji kitlemize uymadı; stüdyo devam etmeli ancak 25 saniyelik animasyonlarını kesinlikle oyun mitleri veya ikonik teknoloji hikayelerine (örneğin Creeper'ın kazara doğuşu veya Steve Jobs vs Gates) uyarlamalıdır.",
+   "decisions": [
+    "Meksika'da trend olan 'The Simpsons Hit & Run' araması fırsata çevrilip GTA benzeri kült oyunun bilinmeyen detayları 'didyouknow' formatında yayınlanacak.",
+    "Trendlerdeki Tim Sweeney (Epic Games) hareketliliği Fortnite ve mobil mağaza savaşları ekseninde acil 'breaking' içerik yapılacak.",
+    "Animasyon stüdyosuna doğa belgeseli yerine oyuncuların bayılacağı 25 saniyelik oyun efsaneleri (Minecraft Creeper hatası vb.) verilecek.",
+    "Doğrudan satış/fırsat (deal=True) videoları yerine YouTube Meksika'da patlayan telefon ekran performansı ve PS5 kış bakımı konuları 'versus' ve 'didyouknow' olarak işlenecek."
    ]
   }
  ]
