@@ -1,17 +1,17 @@
 {
  "strategy": {
-  "summary_tr": "Animasyon formatımız (0 izlenme) şimdilik başarısız olsa da, el yapımı cut-paper animasyon stüdyosu tamamen kapatılmamalı; bunun yerine kitlemizin sevdiği nostalji ve ilginç bilgiler konularına odaklanarak ayda bire düşürülmelidir. Kitlemiz fiyat/deal odaklı içerikler yerine emoji testleri, PlayStation sırları ve mobil kıyaslamalara çok daha yüksek etkileşim veriyor.",
+  "summary_tr": "Animasyon stüdyomuzun 'Kar Tanesi' videosu 0 izlenmede kaldı; ancak bu format tamamen kapatılmamalı, sadece görsel ve nostaljik hikayelere odaklanarak seyreltilmelidir. Kitlemiz genel olarak emoji testleri, PlayStation sırları ve mobil cihaz kıyaslamalarına yüksek etkileşim verirken, kuru fiyat/deal videoları ciddi şekilde düşük izlenme almaktadır.",
   "decisions_tr": [
-   "Animasyon stüdyosu tamamen kapatılmayacak, ancak üretim sıklığı azaltılarak sadece nostaljik ve görsel hikayelere (örn. Metin2'nin ilk günü veya Kar Tanesi) yönlendirilecek.",
-   "Fiyat/deal odaklı videolar yerine izlenme getiren yüksek etkileşimli kancalara ve kıyaslama (versus) formatlarına öncelik verilecek.",
-   "Türkiye gündemindeki Samsung amiral gemisi ve bildirim sesi trendleri ile PlayStation sırları günün prime-time saatlerinde yayına alınacak."
+   "Animasyon stüdyosu tamamen kapatılmayacak, ayda bire düşürülerek sadece nostaljik temalara (örn. Metin2 ilk günleri) odaklanacak.",
+   "Fiyat ve deal odaklı içerikler yerine izlenme getiren yüksek etkileşimli kancalara ve versus/didyouknow formatlarına öncelik verilecek.",
+   "Türkiye'deki güncel Samsung/mobil trendleri ve PlayStation sırları günün prime-time saatlerinde yayına alınacak."
   ],
   "today_themes": [
-   "Samsung Galaxy flagship vs iPhone notification sounds and camera comparison trend adapted for Turkish tech users",
-   "PlayStation secret features and hardware easter eggs you didn't know",
-   "Metin2 legendary +9 items nostalgia vs modern mobile gaming reality",
-   "Milli Piyango New Year Grand Prize vs Ultimate Gaming PC Setup dilemma in Turkey",
-   "PUBG Mobile and Valorant mobile performance tweaks on latest smartphones"
+   "Samsung S27 Ultra vs iPhone Camera & Notification Sound Comparison Trend in Turkey",
+   "PlayStation Hidden Hardware Secrets You Never Knew",
+   "Metin2 Legendary +9 Items Nostalgia vs Modern Mobile Gaming",
+   "Milli Piyango New Year Grand Prize vs Ultimate Gaming PC Setup Dilemma",
+   "PUBG Mobile and Valorant Mobile Performance Tweaks on New Flagships"
   ],
   "evergreen_topics": [
    "Grand Theft Auto VI",
@@ -21,15 +21,15 @@
    "Samsung Galaxy"
   ],
   "focus": [
-   "PlayStation Sırları",
-   "Mobil Cihazlar ve Kıyaslamalar",
-   "Nostalji (Metin2)",
-   "Yılbaşı ve Milli Piyango Gamer Dilemmas"
+   "PlayStation Sırları ve Paskalya Yumurtaları",
+   "Mobil Cihaz Kıyaslamaları (Samsung/iPhone ses ve kamera)",
+   "Nostaljik Oyun Anıları (Metin2)",
+   "Yılbaşı İkramiyesi vs Oyuncu Bilgisayarı İkilemleri"
   ],
   "avoid": [
-   "Deal ve fiyat odaklı doğrudan satış videoları",
-   "Sabaha karşı ve gece saatlerinde video yüklemek",
-   "Aşırı sık ve aceleci animasyon stüdyosu denemeleri"
+   "Kuru fiyat ve deal odaklı içerikler",
+   "Tekrar eden ve yanlış zamanlanmış animasyon denemeleri",
+   "Siyaset ve din içeren konular"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -37,14 +37,12 @@
    "3things"
   ],
   "hook_tips": [
-   "İlk 3 saniyede izleyicinin bildiği bir alışkanlığı veya cihazı sorgulayın (örn: 'Telefonunun bu sesini değiştir!').",
-   "Türk oyuncuların yakından tanıdığı nostaljik ögeleri veya güncel telefon trendlerini doğrudan kancaya taşıyın."
+   "İlk 2 saniyede yerel kitleye hitap eden bir soru sorun veya şaşırtıcı bir teknoloji detayı gösterin."
   ],
   "title_tips": [
-   "Merak uyandıran ve soru soran başlıklar kullanın (örn: 'PlayStation'ın bu sırrını biliyor musun?').",
-   "Popüler arama trendlerini ve emoji/yılbaşı ikonlarını başlıkta mutlaka barındırın."
+   "Başlıklarda emoji kullanın, merak uyandıran ve 'Bunu biliyor musun?' hissi veren ifadeler seçin."
   ],
-  "date": "2026-12-12T00:11"
+  "date": "2026-12-12T14:27"
  },
  "videos": [
   {
@@ -57,7 +55,7 @@
    "kind": "news",
    "date": "2026-12-06 18:13",
    "views": 975,
-   "checked": "2026-12-12 00:10"
+   "checked": "2026-12-12 14:27"
   },
   {
    "id": "zAxaRhw00go",
@@ -68,8 +66,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-06 18:22",
-   "views": 112,
-   "checked": "2026-12-12 00:10"
+   "views": 113,
+   "checked": "2026-12-12 14:27"
   },
   {
    "id": "SuSbe7j93W8",
@@ -80,8 +78,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-06 18:24",
-   "views": 1068,
-   "checked": "2026-12-12 00:10"
+   "views": 1069,
+   "checked": "2026-12-12 14:27"
   },
   {
    "id": "IAZjnHIBrEw",
@@ -92,8 +90,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-07 02:39",
-   "views": 4,
-   "checked": "2026-12-12 00:10"
+   "views": 5,
+   "checked": "2026-12-12 14:27"
   },
   {
    "id": "xp3l7F2TrPg",
@@ -104,8 +102,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-07 11:46",
-   "views": 1008,
-   "checked": "2026-12-12 00:10"
+   "views": 1009,
+   "checked": "2026-12-12 14:27"
   },
   {
    "id": "Cob01ODCAoM",
@@ -116,8 +114,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-08 02:11",
-   "views": 407,
-   "checked": "2026-12-12 00:10"
+   "views": 408,
+   "checked": "2026-12-12 14:27"
   },
   {
    "id": "OIF3oxbSxBs",
@@ -128,8 +126,8 @@
    "score": 4,
    "kind": "news",
    "date": "2026-12-08 11:37",
-   "views": 5,
-   "checked": "2026-12-12 00:10"
+   "views": 6,
+   "checked": "2026-12-12 14:27"
   },
   {
    "id": "-dmJ69IX41Y",
@@ -140,8 +138,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-09 09:14",
-   "views": 255,
-   "checked": "2026-12-12 00:10"
+   "views": 257,
+   "checked": "2026-12-12 14:27"
   },
   {
    "id": "mOklgQFZ--0",
@@ -152,8 +150,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-09 09:15",
-   "views": 1075,
-   "checked": "2026-12-12 00:10"
+   "views": 1077,
+   "checked": "2026-12-12 14:27"
   },
   {
    "id": "9LPoDFVCbN4",
@@ -164,8 +162,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-10 00:35",
-   "views": 752,
-   "checked": "2026-12-12 00:10"
+   "views": 772,
+   "checked": "2026-12-12 14:27"
   },
   {
    "id": "hfxZ3LdwtoM",
@@ -176,8 +174,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-10 13:19",
-   "views": 394,
-   "checked": "2026-12-12 00:10"
+   "views": 415,
+   "checked": "2026-12-12 14:27"
   },
   {
    "id": "FbhpYoGLz0M",
@@ -189,7 +187,7 @@
    "score": null,
    "date": "2026-12-10 20:43",
    "views": 0,
-   "checked": "2026-12-12 00:10"
+   "checked": "2026-12-12 14:27"
   },
   {
    "id": "RIn4NUKboL4",
@@ -200,8 +198,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-11 06:54",
-   "views": 879,
-   "checked": "2026-12-12 00:10"
+   "views": 907,
+   "checked": "2026-12-12 14:27"
   },
   {
    "id": "k46XIeoTLNc",
@@ -212,6 +210,18 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-12 00:12",
+   "views": 496,
+   "checked": "2026-12-12 14:27"
+  },
+  {
+   "id": "9dJuuCUNGk0",
+   "title": "En Çılgın Kış Olayları Sıralaması 🤯 #shorts #doğa",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-12 14:28",
    "views": 0
   }
  ],
@@ -425,6 +435,21 @@
    "t": "2026-12-12 00:12",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Hangi Oyunu Emojilerden Bildin? 🎄 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-12 14:27",
+   "role": "Veri Analisti",
+   "text": "14 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-12 14:27",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu tamamen kapatılmayacak, ayda bire düşürülerek sadece nostaljik temalara (örn. Metin2 ilk günleri) odaklanacak.; Fiyat ve deal odaklı içerikler yerine izlenme getiren yüksek etkileşimli kancalara ve versus/didyouknow formatlarına öncelik verilecek.; Türk"
+  },
+  {
+   "t": "2026-12-12 14:28",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: En Çılgın Kış Olayları Sıralaması 🤯 #shorts #doğa"
   }
  ],
  "reviews": [
@@ -521,6 +546,15 @@
     "Animasyon stüdyosu tamamen kapatılmayacak, ancak üretim sıklığı azaltılarak sadece nostaljik ve görsel hikayelere (örn. Metin2'nin ilk günü veya Kar Tanesi) yönlendirilecek.",
     "Fiyat/deal odaklı videolar yerine izlenme getiren yüksek etkileşimli kancalara ve kıyaslama (versus) formatlarına öncelik verilecek.",
     "Türkiye gündemindeki Samsung amiral gemisi ve bildirim sesi trendleri ile PlayStation sırları günün prime-time saatlerinde yayına alınacak."
+   ]
+  },
+  {
+   "date": "2026-12-12T14:27",
+   "summary": "Animasyon stüdyomuzun 'Kar Tanesi' videosu 0 izlenmede kaldı; ancak bu format tamamen kapatılmamalı, sadece görsel ve nostaljik hikayelere odaklanarak seyreltilmelidir. Kitlemiz genel olarak emoji testleri, PlayStation sırları ve mobil cihaz kıyaslamalarına yüksek etkileşim verirken, kuru fiyat/deal videoları ciddi şekilde düşük izlenme almaktadır.",
+   "decisions": [
+    "Animasyon stüdyosu tamamen kapatılmayacak, ayda bire düşürülerek sadece nostaljik temalara (örn. Metin2 ilk günleri) odaklanacak.",
+    "Fiyat ve deal odaklı içerikler yerine izlenme getiren yüksek etkileşimli kancalara ve versus/didyouknow formatlarına öncelik verilecek.",
+    "Türkiye'deki güncel Samsung/mobil trendleri ve PlayStation sırları günün prime-time saatlerinde yayına alınacak."
    ]
   }
  ]
