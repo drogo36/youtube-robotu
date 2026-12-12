@@ -1176,14 +1176,20 @@
    "kind": "quiz",
    "date": "2026-12-12 07:16",
    "views": 0
+  },
+  {
+   "id": "PWxtGRweWhE",
+   "title": "Ranking The Craziest Winter Science Facts 🧊 #shorts #physics",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-12 10:41",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-06 12:01",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Sugar Pills Can Trick Your Body 🧠 #science #shorts"
-  },
   {
    "t": "2026-12-06 15:34",
    "role": "Yayın Kurulu Başkanı",
@@ -1578,6 +1584,11 @@
    "t": "2026-12-12 07:16",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Can You Beat This Winter Emoji Quiz? 🎄 #shorts #winter"
+  },
+  {
+   "t": "2026-12-12 10:41",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Ranking The Craziest Winter Science Facts 🧊 #shorts #physics"
   }
  ],
  "reviews": [
