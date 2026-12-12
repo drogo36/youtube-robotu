@@ -1201,24 +1201,20 @@
    "date": "2026-12-12 14:03",
    "views": 60,
    "checked": "2026-12-12 15:31"
+  },
+  {
+   "id": "2wIB5mOVB-g",
+   "title": "Coffee Facts That Sound Fake",
+   "format": "didyouknow",
+   "topic": "Coffee",
+   "deal": true,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-12 18:45",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-06 18:12",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains an emoji which violates strict formatting expectations in some automated pipelines, but more importantly, the script completely lacks the 'Respawn verdict' (original value/context for players/viewers) required by the system instructions.; The t"
-  },
-  {
-   "t": "2026-12-06 18:12",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: The Weirdest Holiday Secrets 🤫 #christmas #winter #shorts"
-  },
-  {
-   "t": "2026-12-06 18:17",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: The Weirdest Holiday Secrets 🤫 #christmas #winter #shorts"
-  },
   {
    "t": "2026-12-06 18:19",
    "role": "Veri Analisti",
@@ -1603,6 +1599,21 @@
    "t": "2026-12-12 15:31",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Animasyon Stüdyosu haftalık üretim hızını koruyacak; sonraki projeler için bugünkü temalardan 'Petrichor' veya 'Diamond rain' seçilerek 25 saniyelik mikro süreç animasyonu hazırlanacak.; ABD gündemindeki teknoloji merakı (Morse kodu, donanım trendleri) ve viral uzay/bilim"
+  },
+  {
+   "t": "2026-12-12 18:39",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (The title contains extraneous tags ('#winter #christmas') in non-English or irrelevant context, and the script cuts off mid-sentence at the end ('because dark roast coffee has').; Hook strength is weak; starting with 'Dark roast coffee has...' lacks immediate"
+  },
+  {
+   "t": "2026-12-12 18:39",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Coffee Facts That Sound Fake"
+  },
+  {
+   "t": "2026-12-12 18:45",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Coffee Facts That Sound Fake"
   }
  ],
  "reviews": [
