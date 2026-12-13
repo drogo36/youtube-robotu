@@ -1249,19 +1249,20 @@
    "kind": "rank",
    "date": "2026-12-13 09:41",
    "views": 0
+  },
+  {
+   "id": "bHY8zr4rGS4",
+   "title": "The Coldest Village On Earth 🥶 #winter #shorts",
+   "format": "didyouknow",
+   "topic": "Oymyakon",
+   "deal": false,
+   "score": 8,
+   "kind": "evergreen",
+   "date": "2026-12-13 13:26",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-07 05:28",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "3/10 — geri çevrildi, yeniden yazılıyor (Fails the headline premise completely: The headline is about Dream (the creator/facts about dreams), but the script dives into brain science and flight cancellations instead of verifiable facts specifically tied to the approved topic.; Missing the required 'R"
-  },
-  {
-   "t": "2026-12-07 05:28",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Your Brain Convinces You Dreams Are Real 🧠 #shorts"
-  },
   {
    "t": "2026-12-07 05:33",
    "role": "Yayın Yönetmeni",
@@ -1651,6 +1652,16 @@
    "t": "2026-12-13 09:41",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Ranking Winter And Space Phenomena That Sound Fake 🤯 #shorts #science"
+  },
+  {
+   "t": "2026-12-13 13:20",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "8/10 ile onaylandı: The Coldest Village On Earth 🥶 #winter #shorts"
+  },
+  {
+   "t": "2026-12-13 13:26",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: The Coldest Village On Earth 🥶 #winter #shorts"
   }
  ],
  "reviews": [
