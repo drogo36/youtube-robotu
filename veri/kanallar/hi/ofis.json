@@ -1,15 +1,15 @@
 {
  "strategy": {
-  "summary_tr": "En yüksek performans, 145 izlenme alan 'GTA 6 vs Mobile Gaming' gibi kıyaslama ve emoji quiz formatlarından geliyor. 0 izlenme alan animasyon (anim) videosu kötü zamanlama kurbanı olmuştur, bu yüzden tamamen silmek yerine kış ve doğa temalı hikayelerle haftada 1 kez test etmeye devam edebiliriz. Saf fiyat/indirim odaklı videolar izlenme getirmediği için tamamen bırakılmalı ve kitleyi tutan kıyaslama, bilgi ile quiz formatlarına odaklanılmalıdır.",
+  "summary_tr": "En yüksek performans, 'S26 Ultra ya iPhone 18?' (152 izlenme) ve 'GTA 6 vs Mobile Gaming' (145 izlenme) gibi Versus ve Quiz formatlarından geliyor. 0 izlenme alan animasyon videosu (anim) düşük performans gösterdi, ancak kış temalı doğa hikayeleriyle 1 kez daha test edilebilir. Saf indirim ve fiyat odaklı videolar düşük izlenme getirdiği için tamamen bırakılıp, yüksek etkileşimli kıyaslama ve bilgi formatlarına odaklanılmalıdır.",
   "decisions_tr": [
-   "Animasyon stüdyosunun yaptığı 0 izli video tekil bir hataydı; kış ve kar temalı kısa hikayelerle 1-2 animasyon denemesi daha yapıyoruz.",
+   "Animasyon stüdyosunun 0 izli videosu kötü zamanlama kurbanıydı; kış temasıyla 1 animasyon denemesi daha yapıyoruz.",
    "Saf fiyat ve 'deal' odaklı videolar izlenme getirmediği için programdan tamamen çıkarılıyor.",
-   "Yerel nabız ve trendlere uygun olarak Shubman Gill, Virat Kohli ve amiral gemisi akıllı telefon karşılaştırmalarına ağırlık veriyoruz.",
+   "Yerel nabız ve trendler (Samsung S26, iPhone 18, Virat Kohli ve mobil oyunlar) üzerine versus ve didyouknow formatlarına ağırlık veriyoruz.",
    "Yüksek etkileşim sağlayan versus, didyouknow ve 3things formatlarını ana strateji olarak belirliyoruz."
   ],
   "today_themes": [
-   "Shubman Gill vs Virat Kohli: Which Cricket Star Has The Better Tech & Gaming Setup? 🏏📱",
    "Samsung Galaxy S26 Ultra vs iPhone 18 Pro Max: Ultimate Mobile Gaming Display Test 📱🔥",
+   "Virat Kohli's Tech Secrets: What's Inside India Cricket Star's Custom Phone Setup? 🏏📱",
    "Did You Know? Why Indian Smartphones Heat Up Faster During Winter BGMI Sessions 📱🥶",
    "GTA 6 Mobile Port Rumors: Can Android & iOS Ever Run Rockstar's Masterpiece? 🎮❄️",
    "How A Snowflake Is Formed In The Himalayas ❄️ (Animated Winter Story) #shorts"
@@ -19,18 +19,17 @@
    "IPhone",
    "Samsung Galaxy",
    "Mobile game",
-   "Cricket",
-   "Snowflake"
+   "Virat Kohli"
   ],
   "focus": [
-   "Mobile gaming vs console graphics",
-   "Cricket stars tech & phones",
-   "Amiral gemisi telefon kıyaslamaları",
-   "Winter tech facts and animations"
+   "Smartphone comparisons",
+   "GTA 6",
+   "Mobile gaming (BGMI, Free Fire)",
+   "Cricket star tech"
   ],
   "avoid": [
-   "Saf ürün fiyatı ve ucuz 'deal' duyuruları",
-   "Düşük kancalı ve zayıf zamanlı animasyon denemeleri"
+   "Pure price/deal videos",
+   "Low-effort animations without a strong winter/nature hook"
   ],
   "prefer_formats": [
    "versus",
@@ -38,12 +37,14 @@
    "3things"
   ],
   "hook_tips": [
-   "İzleyicinin ilk 2 saniyede ekran başında kalmasını sağlayacak 'Sadece %1'i biliyor' veya 'Şok edici gerçek' kancalarını kullanın."
+   "İlk 2 saniyede iki popüler cihazı veya karakteri karşılaştırarak başla.",
+   "Türkçe veya Hinglish kanca kullanarak yerel izleyicinin dikkatini hemen çek."
   ],
   "title_tips": [
-   "Başlıklarda sansasyonel Hinglish ifadeler, emoji kombinasyonları ve popüler nişler (GTA 6, Virat Kohli, S26 Ultra) mutlaka yer alsın."
+   "Emoji ve rakip markaları başlıkta kullanarak merak uyandır.",
+   "'Sadece %1' veya 'Hangisi kazandı?' gibi meydan okuma ifadeleri ekle."
   ],
-  "date": "2026-12-12T14:29"
+  "date": "2026-12-13T06:15"
  },
  "videos": [
   {
@@ -56,7 +57,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:31",
    "views": 39,
-   "checked": "2026-12-12 14:29"
+   "checked": "2026-12-13 06:14"
   },
   {
    "id": "v-Ut2k9ReoE",
@@ -68,7 +69,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:37",
    "views": 12,
-   "checked": "2026-12-12 14:29"
+   "checked": "2026-12-13 06:14"
   },
   {
    "id": "zJMngrv6xyU",
@@ -80,7 +81,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:39",
    "views": 37,
-   "checked": "2026-12-12 14:29"
+   "checked": "2026-12-13 06:14"
   },
   {
    "id": "eVbtUyjmxn8",
@@ -92,7 +93,7 @@
    "kind": "quiz",
    "date": "2026-12-07 02:40",
    "views": 0,
-   "checked": "2026-12-12 14:29"
+   "checked": "2026-12-13 06:14"
   },
   {
    "id": "WZIoSkOVe9I",
@@ -104,7 +105,7 @@
    "kind": "quiz",
    "date": "2026-12-07 11:47",
    "views": 39,
-   "checked": "2026-12-12 14:29"
+   "checked": "2026-12-13 06:15"
   },
   {
    "id": "U5R4r2hh9O0",
@@ -116,7 +117,7 @@
    "kind": "news",
    "date": "2026-12-07 11:54",
    "views": 6,
-   "checked": "2026-12-12 14:29"
+   "checked": "2026-12-13 06:15"
   },
   {
    "id": "q4pHPeC7TZo",
@@ -128,7 +129,7 @@
    "kind": "quiz",
    "date": "2026-12-08 02:13",
    "views": 50,
-   "checked": "2026-12-12 14:29"
+   "checked": "2026-12-13 06:15"
   },
   {
    "id": "eewn8Li4av0",
@@ -140,7 +141,7 @@
    "kind": "quiz",
    "date": "2026-12-08 11:39",
    "views": 76,
-   "checked": "2026-12-12 14:29"
+   "checked": "2026-12-13 06:15"
   },
   {
    "id": "cJ1sg_yZknc",
@@ -152,7 +153,7 @@
    "kind": "evergreen",
    "date": "2026-12-08 11:44",
    "views": 5,
-   "checked": "2026-12-12 14:29"
+   "checked": "2026-12-13 06:15"
   },
   {
    "id": "_y_rpBLU33A",
@@ -164,7 +165,7 @@
    "kind": "quiz",
    "date": "2026-12-09 00:04",
    "views": 14,
-   "checked": "2026-12-12 14:29"
+   "checked": "2026-12-13 06:15"
   },
   {
    "id": "VshIE_BtVzU",
@@ -176,7 +177,7 @@
    "kind": "evergreen",
    "date": "2026-12-09 00:10",
    "views": 2,
-   "checked": "2026-12-12 14:29"
+   "checked": "2026-12-13 06:15"
   },
   {
    "id": "l5c8gc-h3r0",
@@ -188,7 +189,7 @@
    "kind": "rank",
    "date": "2026-12-09 09:19",
    "views": 8,
-   "checked": "2026-12-12 14:29"
+   "checked": "2026-12-13 06:15"
   },
   {
    "id": "88lZxElIs1o",
@@ -200,7 +201,7 @@
    "kind": "quiz",
    "date": "2026-12-10 00:38",
    "views": 41,
-   "checked": "2026-12-12 14:29"
+   "checked": "2026-12-13 06:15"
   },
   {
    "id": "sL8DsMJBBuc",
@@ -212,7 +213,7 @@
    "kind": "quiz",
    "date": "2026-12-10 13:35",
    "views": 77,
-   "checked": "2026-12-12 14:29"
+   "checked": "2026-12-13 06:15"
   },
   {
    "id": "f6ESP2XxIgY",
@@ -224,7 +225,7 @@
    "kind": "quiz",
    "date": "2026-12-10 13:38",
    "views": 145,
-   "checked": "2026-12-12 14:29"
+   "checked": "2026-12-13 06:15"
   },
   {
    "id": "CgnWIXLPupU",
@@ -236,7 +237,7 @@
    "score": null,
    "date": "2026-12-10 20:46",
    "views": 0,
-   "checked": "2026-12-12 14:29"
+   "checked": "2026-12-13 06:15"
   },
   {
    "id": "rBG4dIyBto8",
@@ -247,8 +248,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-11 06:55",
-   "views": 16,
-   "checked": "2026-12-12 14:29"
+   "views": 21,
+   "checked": "2026-12-13 06:15"
   },
   {
    "id": "bj6bVOXj2LA",
@@ -259,8 +260,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-11 06:55",
-   "views": 69,
-   "checked": "2026-12-12 14:29"
+   "views": 93,
+   "checked": "2026-12-13 06:15"
   },
   {
    "id": "FEmOJdR6s68",
@@ -271,8 +272,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-12 00:20",
-   "views": 8,
-   "checked": "2026-12-12 14:29"
+   "views": 10,
+   "checked": "2026-12-13 06:15"
   },
   {
    "id": "-RVsy8WTxcA",
@@ -283,7 +284,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-12 14:30",
-   "views": 0
+   "views": 163,
+   "checked": "2026-12-13 06:15"
   },
   {
    "id": "2X6Lp8w-HnM",
@@ -294,6 +296,29 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-12 14:31",
+   "views": 152,
+   "checked": "2026-12-13 06:15"
+  },
+  {
+   "id": "vs8AlFnx2uc",
+   "title": "GTA 6 ने तोड़े सारे रिकॉर्ड! 🎮 #gta6 #gaming #shorts",
+   "format": "3things",
+   "topic": "GTA 6 Game of the Year 2026",
+   "deal": true,
+   "score": 4,
+   "kind": "news",
+   "date": "2026-12-13 06:23",
+   "views": 0
+  },
+  {
+   "id": "RODD_vZ_4Eo",
+   "title": "सिर्फ 1% लोग कर पाए सही! 🤯 #shorts #gaming",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-13 06:23",
    "views": 0
   }
  ],
@@ -552,6 +577,31 @@
    "t": "2026-12-12 14:31",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: S26 Ultra या iPhone 18? 🤯 गेमर 'Would You Rather' #shorts #gaming"
+  },
+  {
+   "t": "2026-12-13 06:15",
+   "role": "Veri Analisti",
+   "text": "21 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-13 06:15",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosunun 0 izli videosu kötü zamanlama kurbanıydı; kış temasıyla 1 animasyon denemesi daha yapıyoruz.; Saf fiyat ve 'deal' odaklı videolar izlenme getirmediği için programdan tamamen çıkarılıyor.; Yerel nabız ve trendler (Samsung S26, iPhone 18, Virat Kohli v"
+  },
+  {
+   "t": "2026-12-13 06:16",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Fact discrepancy: Headline mentions 8 awards, but script claims 'nine me se aath' (eight out of nine), which introduces unverified/altered facts not supported by the headline.; Fact discrepancy: Headline mentions 'The Game Awards 2026', but the timeline is ch"
+  },
+  {
+   "t": "2026-12-13 06:23",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: GTA 6 ने तोड़े सारे रिकॉर्ड! 🎮 #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-13 06:23",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: सिर्फ 1% लोग कर पाए सही! 🤯 #shorts #gaming"
   }
  ],
  "reviews": [
@@ -653,6 +703,16 @@
     "Animasyon stüdyosunun yaptığı 0 izli video tekil bir hataydı; kış ve kar temalı kısa hikayelerle 1-2 animasyon denemesi daha yapıyoruz.",
     "Saf fiyat ve 'deal' odaklı videolar izlenme getirmediği için programdan tamamen çıkarılıyor.",
     "Yerel nabız ve trendlere uygun olarak Shubman Gill, Virat Kohli ve amiral gemisi akıllı telefon karşılaştırmalarına ağırlık veriyoruz.",
+    "Yüksek etkileşim sağlayan versus, didyouknow ve 3things formatlarını ana strateji olarak belirliyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-13T06:15",
+   "summary": "En yüksek performans, 'S26 Ultra ya iPhone 18?' (152 izlenme) ve 'GTA 6 vs Mobile Gaming' (145 izlenme) gibi Versus ve Quiz formatlarından geliyor. 0 izlenme alan animasyon videosu (anim) düşük performans gösterdi, ancak kış temalı doğa hikayeleriyle 1 kez daha test edilebilir. Saf indirim ve fiyat odaklı videolar düşük izlenme getirdiği için tamamen bırakılıp, yüksek etkileşimli kıyaslama ve bilgi formatlarına odaklanılmalıdır.",
+   "decisions": [
+    "Animasyon stüdyosunun 0 izli videosu kötü zamanlama kurbanıydı; kış temasıyla 1 animasyon denemesi daha yapıyoruz.",
+    "Saf fiyat ve 'deal' odaklı videolar izlenme getirmediği için programdan tamamen çıkarılıyor.",
+    "Yerel nabız ve trendler (Samsung S26, iPhone 18, Virat Kohli ve mobil oyunlar) üzerine versus ve didyouknow formatlarına ağırlık veriyoruz.",
     "Yüksek etkileşim sağlayan versus, didyouknow ve 3things formatlarını ana strateji olarak belirliyoruz."
    ]
   }
