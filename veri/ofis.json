@@ -1238,14 +1238,20 @@
    "kind": "quiz",
    "date": "2026-12-13 05:57",
    "views": 0
+  },
+  {
+   "id": "iGncgBqKku0",
+   "title": "Ranking Winter And Space Phenomena That Sound Fake 🤯 #shorts #science",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-13 09:41",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-07 04:22",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Açık arayla en çok izlenen 'didyouknow' ve 'quiz-emoji' formatlarına tam odaklanarak devam edeceğiz.; 0 çeken veya düşük kalan konuları tamamen silmek yerine, kancayı (hook) ve başlığı çok daha sarsıcı bir ters köşe ile güncelleyerek tekrar test edeceğiz.; Saf duyuru, ürü"
-  },
   {
    "t": "2026-12-07 05:28",
    "role": "Yayın Kurulu Başkanı",
@@ -1640,6 +1646,11 @@
    "t": "2026-12-13 05:57",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Only 1% Get 5/5 Winter Edition ❄️ #shorts"
+  },
+  {
+   "t": "2026-12-13 09:41",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Ranking Winter And Space Phenomena That Sound Fake 🤯 #shorts #science"
   }
  ],
  "reviews": [
