@@ -1,35 +1,37 @@
 {
  "strategy": {
-  "summary_tr": "Roblox/TGA (693 izlenme) ve Fortnite/Drake (379 izlenme) videolarımız en yüksek performansı göstererek büyük oyun etkinlikleri ve popüler kültür kıyaslamalarının kitleyi çektiğini kanıtladı. 11 izlenme alan kar tanesi animasyon videosu Brezilya'nın kavurucu Aralık yazı nedeniyle zayıf kaldı; ancak Animation Studio kesinlikle kapatılmamalı, bunun yerine yaz sıcağı ve telefonların ısınması gibi lokal temalara yönlendirilmelidir. Fiyat/indirim (deal=True) içerikleri düşük izlenme getirdiği için tamamen bırakılıyor, odak noktası yüksek etkileşimli mobil teknoloji ve oyun trendleri oluyor.",
+  "summary_tr": "Roblox/TGA (693 izlenme) ve Drake/Fortnite (381 izlenme) içeriklerimiz büyük etkinlik ve kültür kıyaslamalarının kitleyi çektiğini kanıtladı. 11 izlenme alan kar tanesi animasyon videosu Brezilya'nın yaz sıcalığına ters düştüğü için zayıf kaldı; ancak stüdyo kapatılmıyor, telefonların aşırı ısınması gibi yaz temalarına yönlendiriliyor. Fiyat/indirim (deal=True) içerikleri düşük izlenme getirdiği için tamamen bırakılıyor, odak noktası yüksek etkileşimli mobil teknoloji ve oyun trendleri oluyor.",
   "decisions_tr": [
-   "Animation Studio kapatılmıyor; kış temaları yerine Brezilya'nın yaz sıcağına uyarlanan 'telefonun güneş altında aşırı ısınması' ve 'oyun oynarken eriyen batarya' gibi 25 saniyelik cut-paper animasyonlarla devam ediyor.",
-   "Deal=True (fiyat/indirim/kampanya) etiketli içerikler tamamen kaldırılıyor; kitle donanım kıyaslamaları, kamera testleri ve büyük oyun trendlerini istiyor.",
-   "Brezilya'nın yaz dinamikleri (40 derece sıcaklık, mobil oyunlar) ile Samsung S27 Ultra ve iPhone 18 Pro Max gibi devasa trendler birleştiriliyor."
+   "Animation Studio kapatılmıyor; Brezilya'nın kavurucu yaz sıcağında Free Fire oynarken ısınan telefonlar temalı cut-paper animasyonlarla devam ediyor.",
+   "Deal=True (fiyat/indirim) etiketli içerikler tamamen kaldırılıyor; kitle donanım kıyaslamaları, ekran testleri ve büyük oyun trendlerini istiyor.",
+   "Brezilya'nın mobil öncelikli oyun kültürü (Free Fire, Roblox) ile güncel amiral gemisi telefon kapışmaları (Samsung S27 Ultra vs iPhone) birleştiriliyor."
   ],
   "today_themes": [
-   "Samsung Galaxy S27 Ultra vs iPhone 18 Pro Max: Display test under the scorching Brazilian summer sun",
-   "Why your phone battery melts and drops FPS while playing Free Fire and Roblox in 40-degree heat",
-   "The Game Awards 2026 biggest shocks: What it means for Brazilian gamers on Roblox and mobile",
-   "How smartphone vapor chambers actually cool down your device during intense GTA RP sessions",
-   "Brawl Stars animation secrets: Why Ruby and Rey's love story broke YouTube records in Brazil"
+   "Samsung Galaxy S27 Ultra vs iPhone 18 Pro Max: Display visibility test under the scorching Brazilian summer sun",
+   "Why your phone battery melts and drops FPS while playing Free Fire in 40-degree Brazilian heat",
+   "The Game Awards 2026 fallout: What major gaming announcements mean for mobile and Roblox players in Brazil",
+   "Brawl Stars animation secrets: Why Ruby and Rey Love Story dominated YouTube trends this week",
+   "Can a smartphone vapor chamber survive heavy gaming during a Rio heatwave?"
   ],
   "evergreen_topics": [
-   "Smart-phone battery",
-   "Thermal management (electronics)",
-   "Mobile game",
+   "Free Fire",
    "Roblox",
-   "Free Fire"
+   "The Game Awards",
+   "Smartphone battery",
+   "Mobile game",
+   "Display (device)"
   ],
   "focus": [
-   "Roblox",
-   "Mobile Tech & Camera Comparisons",
-   "Free Fire & Mobile Gaming",
-   "TGA & Major Gaming Events"
+   "Mobile tech",
+   "Samsung vs iPhone",
+   "Free Fire & Roblox",
+   "Gaming trends",
+   "Large event aftermath like TGA"
   ],
   "avoid": [
-   "Deal=True price/discount content",
-   "Winter/Snow themes (Brazil is in summer)",
-   "Low-effort generic trivia without a strong hook"
+   "Deal=True price comparison videos",
+   "Cold winter imagery unsuited for Brazilian summer",
+   "Low-energy tech specs without a gaming or local context"
   ],
   "prefer_formats": [
    "versus",
@@ -37,14 +39,14 @@
    "3things"
   ],
   "hook_tips": [
-   "Start with a shocking contrast or local pain point (like phone overheating in the Brazilian sun).",
-   "Use high-energy visual cues in the first 2 seconds."
+   "Use dramatic visual contrasts like phone screens failing under extreme heat or direct sunlight.",
+   "Start immediately with high-stakes mobile gaming scenarios familiar to Brazilian youth."
   ],
   "title_tips": [
-   "Keep titles punchy with trending emojis (🔥, ☠️, 📱).",
-   "Mention popular games (Roblox, Free Fire, GTA) or flagship tech (Samsung S27, iPhone) directly in the title."
+   "Keep titles punchy with regional slang or high-impact emojis (☠️🔥🤯).",
+   "Highlight massive device face-offs or trending games directly in the title."
   ],
-  "date": "2026-12-13T06:06"
+  "date": "2026-12-13T21:06"
  },
  "videos": [
   {
@@ -57,7 +59,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 17:52",
    "views": 99,
-   "checked": "2026-12-13 06:06"
+   "checked": "2026-12-13 21:06"
   },
   {
    "id": "tLGh6IVDPAw",
@@ -69,7 +71,7 @@
    "kind": "news",
    "date": "2026-12-06 17:59",
    "views": 120,
-   "checked": "2026-12-13 06:06"
+   "checked": "2026-12-13 21:06"
   },
   {
    "id": "o9AbuxPuWwE",
@@ -81,7 +83,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:05",
    "views": 126,
-   "checked": "2026-12-13 06:06"
+   "checked": "2026-12-13 21:06"
   },
   {
    "id": "KH7hbv9a-zU",
@@ -93,7 +95,7 @@
    "kind": "news",
    "date": "2026-12-07 02:37",
    "views": 5,
-   "checked": "2026-12-13 06:06"
+   "checked": "2026-12-13 21:06"
   },
   {
    "id": "9rlIpaOKCGk",
@@ -104,8 +106,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-07 11:39",
-   "views": 379,
-   "checked": "2026-12-13 06:06"
+   "views": 381,
+   "checked": "2026-12-13 21:06"
   },
   {
    "id": "jwkGebOrtys",
@@ -117,7 +119,7 @@
    "kind": "news",
    "date": "2026-12-08 02:10",
    "views": 152,
-   "checked": "2026-12-13 06:06"
+   "checked": "2026-12-13 21:06"
   },
   {
    "id": "cT-oKwBc9Y8",
@@ -129,7 +131,7 @@
    "kind": "evergreen",
    "date": "2026-12-08 11:29",
    "views": 27,
-   "checked": "2026-12-13 06:06"
+   "checked": "2026-12-13 21:06"
   },
   {
    "id": "qWoAcCkqvz8",
@@ -141,7 +143,7 @@
    "kind": "rank",
    "date": "2026-12-09 09:04",
    "views": 32,
-   "checked": "2026-12-13 06:06"
+   "checked": "2026-12-13 21:06"
   },
   {
    "id": "WNJ2gz798_I",
@@ -153,7 +155,7 @@
    "kind": "rank",
    "date": "2026-12-09 09:05",
    "views": 99,
-   "checked": "2026-12-13 06:06"
+   "checked": "2026-12-13 21:06"
   },
   {
    "id": "8yoa1STx7ow",
@@ -165,7 +167,7 @@
    "kind": "news",
    "date": "2026-12-10 00:32",
    "views": 693,
-   "checked": "2026-12-13 06:06"
+   "checked": "2026-12-13 21:06"
   },
   {
    "id": "tV82yUntFDA",
@@ -177,7 +179,7 @@
    "kind": "evergreen",
    "date": "2026-12-10 13:17",
    "views": 33,
-   "checked": "2026-12-13 06:06"
+   "checked": "2026-12-13 21:06"
   },
   {
    "id": "iETVmsQCN4M",
@@ -189,7 +191,7 @@
    "score": null,
    "date": "2026-12-10 20:40",
    "views": 11,
-   "checked": "2026-12-13 06:06"
+   "checked": "2026-12-13 21:06"
   },
   {
    "id": "t83KaNcdZsA",
@@ -200,8 +202,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-11 06:51",
-   "views": 73,
-   "checked": "2026-12-13 06:06"
+   "views": 74,
+   "checked": "2026-12-13 21:06"
   },
   {
    "id": "sHJXgJufYTw",
@@ -212,8 +214,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-12 00:10",
-   "views": 23,
-   "checked": "2026-12-13 06:06"
+   "views": 24,
+   "checked": "2026-12-13 21:06"
   },
   {
    "id": "oJSaoNCIm1E",
@@ -224,8 +226,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-12 14:26",
-   "views": 89,
-   "checked": "2026-12-13 06:06"
+   "views": 106,
+   "checked": "2026-12-13 21:06"
   },
   {
    "id": "oKkNcJGAW_A",
@@ -236,6 +238,29 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-13 06:12",
+   "views": 21,
+   "checked": "2026-12-13 21:06"
+  },
+  {
+   "id": "30o4VIsMyDI",
+   "title": "O Brasil Venceu o Mundial de CS 🔥 #CS2 #Furia #shorts",
+   "format": "versus",
+   "topic": "FURIA campeã mundial de CS em Singapura",
+   "deal": true,
+   "score": 9,
+   "kind": "news",
+   "date": "2026-12-13 21:12",
+   "views": 0
+  },
+  {
+   "id": "sfcgiMoVyxw",
+   "title": "Fatos Insanos Que Vão Bugar Sua Mente 🤯 #shorts #geek",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-13 21:13",
    "views": 0
   }
  ],
@@ -539,6 +564,31 @@
    "t": "2026-12-13 06:12",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Conceito imagina iOS 27 rodando no celular do GTA 6 📱 #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-13 21:06",
+   "role": "Veri Analisti",
+   "text": "16 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-13 21:06",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animation Studio kapatılmıyor; Brezilya'nın kavurucu yaz sıcağında Free Fire oynarken ısınan telefonlar temalı cut-paper animasyonlarla devam ediyor.; Deal=True (fiyat/indirim) etiketli içerikler tamamen kaldırılıyor; kitle donanım kıyaslamaları, ekran testleri ve büyük o"
+  },
+  {
+   "t": "2026-12-13 21:07",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: O Brasil Venceu o Mundial de CS 🔥 #CS2 #Furia #shorts"
+  },
+  {
+   "t": "2026-12-13 21:12",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: O Brasil Venceu o Mundial de CS 🔥 #CS2 #Furia #shorts"
+  },
+  {
+   "t": "2026-12-13 21:13",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Fatos Insanos Que Vão Bugar Sua Mente 🤯 #shorts #geek"
   }
  ],
  "reviews": [
@@ -648,6 +698,15 @@
     "Animation Studio kapatılmıyor; kış temaları yerine Brezilya'nın yaz sıcağına uyarlanan 'telefonun güneş altında aşırı ısınması' ve 'oyun oynarken eriyen batarya' gibi 25 saniyelik cut-paper animasyonlarla devam ediyor.",
     "Deal=True (fiyat/indirim/kampanya) etiketli içerikler tamamen kaldırılıyor; kitle donanım kıyaslamaları, kamera testleri ve büyük oyun trendlerini istiyor.",
     "Brezilya'nın yaz dinamikleri (40 derece sıcaklık, mobil oyunlar) ile Samsung S27 Ultra ve iPhone 18 Pro Max gibi devasa trendler birleştiriliyor."
+   ]
+  },
+  {
+   "date": "2026-12-13T21:06",
+   "summary": "Roblox/TGA (693 izlenme) ve Drake/Fortnite (381 izlenme) içeriklerimiz büyük etkinlik ve kültür kıyaslamalarının kitleyi çektiğini kanıtladı. 11 izlenme alan kar tanesi animasyon videosu Brezilya'nın yaz sıcalığına ters düştüğü için zayıf kaldı; ancak stüdyo kapatılmıyor, telefonların aşırı ısınması gibi yaz temalarına yönlendiriliyor. Fiyat/indirim (deal=True) içerikleri düşük izlenme getirdiği için tamamen bırakılıyor, odak noktası yüksek etkileşimli mobil teknoloji ve oyun trendleri oluyor.",
+   "decisions": [
+    "Animation Studio kapatılmıyor; Brezilya'nın kavurucu yaz sıcağında Free Fire oynarken ısınan telefonlar temalı cut-paper animasyonlarla devam ediyor.",
+    "Deal=True (fiyat/indirim) etiketli içerikler tamamen kaldırılıyor; kitle donanım kıyaslamaları, ekran testleri ve büyük oyun trendlerini istiyor.",
+    "Brezilya'nın mobil öncelikli oyun kültürü (Free Fire, Roblox) ile güncel amiral gemisi telefon kapışmaları (Samsung S27 Ultra vs iPhone) birleştiriliyor."
    ]
   }
  ]
