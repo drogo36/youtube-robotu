@@ -57,7 +57,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:31",
    "views": 39,
-   "checked": "2026-12-13 06:14"
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "v-Ut2k9ReoE",
@@ -69,7 +69,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:37",
    "views": 12,
-   "checked": "2026-12-13 06:14"
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "zJMngrv6xyU",
@@ -81,7 +81,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:39",
    "views": 37,
-   "checked": "2026-12-13 06:14"
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "eVbtUyjmxn8",
@@ -93,7 +93,7 @@
    "kind": "quiz",
    "date": "2026-12-07 02:40",
    "views": 0,
-   "checked": "2026-12-13 06:14"
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "WZIoSkOVe9I",
@@ -105,7 +105,7 @@
    "kind": "quiz",
    "date": "2026-12-07 11:47",
    "views": 39,
-   "checked": "2026-12-13 06:15"
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "U5R4r2hh9O0",
@@ -117,7 +117,7 @@
    "kind": "news",
    "date": "2026-12-07 11:54",
    "views": 6,
-   "checked": "2026-12-13 06:15"
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "q4pHPeC7TZo",
@@ -129,7 +129,7 @@
    "kind": "quiz",
    "date": "2026-12-08 02:13",
    "views": 50,
-   "checked": "2026-12-13 06:15"
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "eewn8Li4av0",
@@ -141,7 +141,7 @@
    "kind": "quiz",
    "date": "2026-12-08 11:39",
    "views": 76,
-   "checked": "2026-12-13 06:15"
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "cJ1sg_yZknc",
@@ -153,7 +153,7 @@
    "kind": "evergreen",
    "date": "2026-12-08 11:44",
    "views": 5,
-   "checked": "2026-12-13 06:15"
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "_y_rpBLU33A",
@@ -165,7 +165,7 @@
    "kind": "quiz",
    "date": "2026-12-09 00:04",
    "views": 14,
-   "checked": "2026-12-13 06:15"
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "VshIE_BtVzU",
@@ -177,7 +177,7 @@
    "kind": "evergreen",
    "date": "2026-12-09 00:10",
    "views": 2,
-   "checked": "2026-12-13 06:15"
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "l5c8gc-h3r0",
@@ -189,7 +189,7 @@
    "kind": "rank",
    "date": "2026-12-09 09:19",
    "views": 8,
-   "checked": "2026-12-13 06:15"
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "88lZxElIs1o",
@@ -201,7 +201,7 @@
    "kind": "quiz",
    "date": "2026-12-10 00:38",
    "views": 41,
-   "checked": "2026-12-13 06:15"
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "sL8DsMJBBuc",
@@ -213,7 +213,7 @@
    "kind": "quiz",
    "date": "2026-12-10 13:35",
    "views": 77,
-   "checked": "2026-12-13 06:15"
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "f6ESP2XxIgY",
@@ -225,7 +225,7 @@
    "kind": "quiz",
    "date": "2026-12-10 13:38",
    "views": 145,
-   "checked": "2026-12-13 06:15"
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "CgnWIXLPupU",
@@ -237,7 +237,7 @@
    "score": null,
    "date": "2026-12-10 20:46",
    "views": 0,
-   "checked": "2026-12-13 06:15"
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "rBG4dIyBto8",
@@ -248,8 +248,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-11 06:55",
-   "views": 21,
-   "checked": "2026-12-13 06:15"
+   "views": 22,
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "bj6bVOXj2LA",
@@ -260,8 +260,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-11 06:55",
-   "views": 93,
-   "checked": "2026-12-13 06:15"
+   "views": 94,
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "FEmOJdR6s68",
@@ -273,7 +273,7 @@
    "kind": "news",
    "date": "2026-12-12 00:20",
    "views": 10,
-   "checked": "2026-12-13 06:15"
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "-RVsy8WTxcA",
@@ -284,8 +284,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-12 14:30",
-   "views": 163,
-   "checked": "2026-12-13 06:15"
+   "views": 170,
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "2X6Lp8w-HnM",
@@ -297,7 +297,7 @@
    "kind": "quiz",
    "date": "2026-12-12 14:31",
    "views": 152,
-   "checked": "2026-12-13 06:15"
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "vs8AlFnx2uc",
@@ -308,7 +308,8 @@
    "score": 4,
    "kind": "news",
    "date": "2026-12-13 06:23",
-   "views": 0
+   "views": 7,
+   "checked": "2026-12-13 21:27"
   },
   {
    "id": "RODD_vZ_4Eo",
@@ -319,6 +320,29 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-13 06:23",
+   "views": 147,
+   "checked": "2026-12-13 21:27"
+  },
+  {
+   "id": "j3PQ1xeCAgQ",
+   "title": "GTA 6 ने तोड़े सारे रिकॉर्ड! 🎮 #gta6 #gaming #shorts",
+   "format": "3things",
+   "topic": "GTA 6 Game of the Year 2026",
+   "deal": true,
+   "score": 3,
+   "kind": "news",
+   "date": "2026-12-13 21:35",
+   "views": 0
+  },
+  {
+   "id": "3bkL9Jww6O8",
+   "title": "हिमालय के सबसे खतरनाक और हैरान करने वाले रहस्य 🏔️ #shorts #himalayas",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-13 21:36",
    "views": 0
   }
  ],
@@ -602,6 +626,31 @@
    "t": "2026-12-13 06:23",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: सिर्फ 1% लोग कर पाए सही! 🤯 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-13 21:27",
+   "role": "Veri Analisti",
+   "text": "23 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-13 21:28",
+   "role": "Kanal Müdürü",
+   "text": "Günlük toplantı yapılamadı: Claude yanıtında JSON bulunamadı"
+  },
+  {
+   "t": "2026-12-13 21:28",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "3/10 — geri çevrildi, yeniden yazılıyor (Factually unsafe/Invention of facts: The headline mentions GTA 6 winning 8 awards at The Game Awards 2026 and GOTY. However, the script introduces a completely new unsourced claim about a Metacritic score of 98 due to 'mixed reviews' (mixed reviews would not "
+  },
+  {
+   "t": "2026-12-13 21:35",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: GTA 6 ने तोड़े सारे रिकॉर्ड! 🎮 #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-13 21:36",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: हिमालय के सबसे खतरनाक और हैरान करने वाले रहस्य 🏔️ #shorts #himalayas"
   }
  ],
  "reviews": [
