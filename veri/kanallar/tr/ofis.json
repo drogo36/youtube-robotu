@@ -1,35 +1,36 @@
 {
  "strategy": {
-  "summary_tr": "Kitlemiz didyouknow, versus ve emoji/WYR quiz formatlarında ortalama 800-1000 izlenmeye ulaşarak istikrarlı bir performans sergilerken, 'Kar Tanesi' gibi saf animasyon denemesi 1 izlenmeyle tamamen çökmüştür. Animasyon stüdyosu kapatılmamalı, ancak günlük robotik üretimden ayrıştırılarak ayda 1 kez Metin2 nostaljisi veya TRT efsaneleri gibi yüksek duygusal bağ kuracak konulara odaklanmalıdır. Fiyat ve deal odaklı içerikler izlenme getirmediği için tamamen terk edilmiştir.",
+  "summary_tr": "Kitlemiz didyouknow, versus ve quiz formatlarında ortalama 800-1000 izlenmeye ulaşarak istikrarlı bir performans sergilerken, saf animasyon denemeleri (örn. Kar Tanesi) düşük izlenme almıştır; ancak animasyon stüdyosu kapatılmayıp ayda 1 kez Metin2 nostaljisi gibi yüksek duygusal bağ kuracak konulara yönlendirilmelidir. Deal/fiyat içerikleri düşük izlendiği için tamamen kaldırılmış, yerine Samsung vs iPhone kamera kıyaslamaları ile PlayStation donanım sırları getirilmiştir.",
   "decisions_tr": [
-   "Animasyon stüdyosu ayda 1 videoya düşürülecek ve 'Metin2 +9 Demir Pala Yakma Travması' veya 'Eski Türk Çizgi Film Nostaljisi' gibi yüksek nostaljik hikayelere odaklanacak.",
-   "Deal ve fiyat odaklı içerikler tamamen kaldırılacak, yerine Samsung vs iPhone kamera ve bildirim sesi kıyaslamaları ile PlayStation donanım sırları getirilecek.",
-   "Süper Lig maçları ve puan durumu gibi güncel trendler, oyun dünyasıyla harmanlanarak 'versus' formatında prime-time saatlerinde test edilecek."
+   "Animasyon stüdyosu ayda 1 videoya düşürülecek ve 'Metin2 +9 Demir Pala Yakma Travması' veya 'Milli Piyango Yılbaşı Çekilişi Travması' gibi yüksek nostaljik/yerel hikayelere odaklanacak.",
+   "Deal ve saf fiyat odaklı içerikler tamamen kaldırılacak; yerine Samsung vs iPhone kamera/bildirim kıyaslamaları ile PlayStation donanım sırları eklenecek.",
+   "Güncel yerel arama trendleri (Victor Osimhen, Kim Milyoner Olmak İster?) oyun dünyası ve teknoloji ile harmanlanarak 'versus' ve 'didyouknow' formatlarında işlenecek."
   ],
   "today_themes": [
-   "Samsung Galaxy S27 Ultra vs iPhone Notification Sound & Camera Stability Test for Turkish Users",
+   "Samsung Galaxy S27 Ultra vs iPhone Camera Stability & Notification Test for Turkish Users",
    "PlayStation Hidden Hardware Secrets Every Turkish Gamer Must Know",
-   "Metin2 Legendary Nostalgia: The Pain of Upgrading +9 Items on Ymir Servers",
-   "Milli Piyango New Year Grand Prize vs Ultimate Gaming PC Dilemma (Turkish Gamer Edition)",
-   "Super Lig Team Standings & Fixture Updates Reimagined as Gaming Stats"
+   "Kim Milyoner Olmak İster? Gaming Edition: Hardest Video Game Trivia",
+   "Victor Osimhen as a FIFA/EA FC 27 Ultimate Team Meta Striker",
+   "Metin2 Legendary Nostalgia: The Psychological Pain of Upgrading +9 Items"
   ],
   "evergreen_topics": [
    "PlayStation",
    "Samsung Galaxy",
    "Metin2",
    "Grand Theft Auto VI",
-   "PUBG Mobile"
+   "Brawl Stars",
+   "Minecraft"
   ],
   "focus": [
-   "PlayStation Sırları",
-   "Samsung vs iPhone Karşılaştırmaları",
-   "Metin2 Nostaljisi",
-   "Emoji ve WYR Quizleri"
+   "PlayStation secrets",
+   "Samsung vs iPhone tech comparisons",
+   "Metin2 & Minecraft nostalgia",
+   "Local Turkish pop culture & football crossover gaming trivia"
   ],
   "avoid": [
-   "Kuru animasyon testleri (Kar Tanesi tarzı)",
-   "Deal ve fiyat odaklı videolar",
-   "Siyaset ve din"
+   "Pure deal and price comparison shorts",
+   "Dry tech specs without emotional or gaming context",
+   "Generic low-effort animation shorts without strong nostalgic narrative"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -37,14 +38,14 @@
    "3things"
   ],
   "hook_tips": [
-   "İlk 2 saniyede Samsung/iPhone bildirim seslerini veya nostaljik bir oyun sesini (Metin2 level up) kullanarak izleyiciyi kitleyin.",
-   "Türk oyuncuların aşina olduğu 'Sadece %1'i bilir' veya 'Hangisini seçerdin?' gibi meydan okuma kancaları kullanın."
+   "Start immediately with a shocking visual comparison or a relatable Turkish gaming trauma.",
+   "Use instant text hooks on screen within the first 2 seconds like 'Bunu sadece %1 biliyor!' or 'Telefonun bu özelliğini biliyor musun?'"
   ],
   "title_tips": [
-   "Başlıklarda emoji (🎄, 📱, 🎮) kullanarak akışta öne çıkın ve 'Sadece %1'i 5/5 Yapabilir' gibi merak uyandıran ifadeler seçin.",
-   "Samsung, iPhone ve PlayStation gibi arama hacmi yüksek anahtar kelimeleri başlığın başında tutun."
+   "Keep titles punchy under 50 characters, incorporating trending local keywords like 'Samsung', 'PlayStation', or 'GTA 6'.",
+   "Use high-curiosity phrasing and emojis suited for the Turkish gaming audience."
   ],
-  "date": "2026-12-13T21:14"
+  "date": "2026-12-14T11:27"
  },
  "videos": [
   {
@@ -57,7 +58,7 @@
    "kind": "news",
    "date": "2026-12-06 18:13",
    "views": 975,
-   "checked": "2026-12-13 21:13"
+   "checked": "2026-12-14 11:27"
   },
   {
    "id": "zAxaRhw00go",
@@ -68,8 +69,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-06 18:22",
-   "views": 114,
-   "checked": "2026-12-13 21:13"
+   "views": 115,
+   "checked": "2026-12-14 11:27"
   },
   {
    "id": "SuSbe7j93W8",
@@ -81,7 +82,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:24",
    "views": 1069,
-   "checked": "2026-12-13 21:13"
+   "checked": "2026-12-14 11:27"
   },
   {
    "id": "IAZjnHIBrEw",
@@ -93,7 +94,7 @@
    "kind": "quiz",
    "date": "2026-12-07 02:39",
    "views": 5,
-   "checked": "2026-12-13 21:13"
+   "checked": "2026-12-14 11:27"
   },
   {
    "id": "xp3l7F2TrPg",
@@ -105,7 +106,7 @@
    "kind": "evergreen",
    "date": "2026-12-07 11:46",
    "views": 1009,
-   "checked": "2026-12-13 21:13"
+   "checked": "2026-12-14 11:27"
   },
   {
    "id": "Cob01ODCAoM",
@@ -117,7 +118,7 @@
    "kind": "quiz",
    "date": "2026-12-08 02:11",
    "views": 408,
-   "checked": "2026-12-13 21:13"
+   "checked": "2026-12-14 11:27"
   },
   {
    "id": "OIF3oxbSxBs",
@@ -129,7 +130,7 @@
    "kind": "news",
    "date": "2026-12-08 11:37",
    "views": 6,
-   "checked": "2026-12-13 21:13"
+   "checked": "2026-12-14 11:27"
   },
   {
    "id": "-dmJ69IX41Y",
@@ -141,7 +142,7 @@
    "kind": "news",
    "date": "2026-12-09 09:14",
    "views": 257,
-   "checked": "2026-12-13 21:13"
+   "checked": "2026-12-14 11:27"
   },
   {
    "id": "mOklgQFZ--0",
@@ -153,7 +154,7 @@
    "kind": "quiz",
    "date": "2026-12-09 09:15",
    "views": 1077,
-   "checked": "2026-12-13 21:13"
+   "checked": "2026-12-14 11:27"
   },
   {
    "id": "9LPoDFVCbN4",
@@ -164,8 +165,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-10 00:35",
-   "views": 771,
-   "checked": "2026-12-13 21:13"
+   "views": 770,
+   "checked": "2026-12-14 11:27"
   },
   {
    "id": "hfxZ3LdwtoM",
@@ -177,7 +178,7 @@
    "kind": "quiz",
    "date": "2026-12-10 13:19",
    "views": 413,
-   "checked": "2026-12-13 21:13"
+   "checked": "2026-12-14 11:27"
   },
   {
    "id": "FbhpYoGLz0M",
@@ -189,7 +190,7 @@
    "score": null,
    "date": "2026-12-10 20:43",
    "views": 1,
-   "checked": "2026-12-13 21:13"
+   "checked": "2026-12-14 11:27"
   },
   {
    "id": "RIn4NUKboL4",
@@ -200,8 +201,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-11 06:54",
-   "views": 907,
-   "checked": "2026-12-13 21:13"
+   "views": 908,
+   "checked": "2026-12-14 11:27"
   },
   {
    "id": "k46XIeoTLNc",
@@ -212,8 +213,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-12 00:12",
-   "views": 928,
-   "checked": "2026-12-13 21:13"
+   "views": 929,
+   "checked": "2026-12-14 11:27"
   },
   {
    "id": "9dJuuCUNGk0",
@@ -224,8 +225,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-12 14:28",
-   "views": 590,
-   "checked": "2026-12-13 21:13"
+   "views": 588,
+   "checked": "2026-12-14 11:27"
   },
   {
    "id": "UaRP4T4gYx0",
@@ -236,8 +237,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-13 06:14",
-   "views": 882,
-   "checked": "2026-12-13 21:14"
+   "views": 888,
+   "checked": "2026-12-14 11:27"
   },
   {
    "id": "hJlMHrYVax8",
@@ -248,7 +249,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-13 21:20",
-   "views": 0
+   "views": 39,
+   "checked": "2026-12-14 11:27"
   },
   {
    "id": "KtKJX6pdhCg",
@@ -259,6 +261,29 @@
    "score": 8,
    "kind": "evergreen",
    "date": "2026-12-13 21:27",
+   "views": 522,
+   "checked": "2026-12-14 11:27"
+  },
+  {
+   "id": "K_iJ4VqU9M4",
+   "title": "PS5'i Uçuran Hızlandırma Sırları ❄️ #playstation #ps5 #shorts",
+   "format": "versus",
+   "topic": "PlayStation 5 hızlandırma",
+   "deal": true,
+   "score": 8,
+   "kind": "news",
+   "date": "2026-12-14 11:33",
+   "views": 0
+  },
+  {
+   "id": "9cE14lckXwQ",
+   "title": "GTA 6 Oyuncuları Neden Banlandı? #gta6 #xbox #shorts",
+   "format": "didyouknow",
+   "topic": "GTA 6",
+   "deal": false,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-14 11:39",
    "views": 0
   }
  ],
@@ -537,6 +562,41 @@
    "t": "2026-12-13 21:27",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Minecraft'ın Saklı Sırları 🎄 #minecraft #winter #shorts"
+  },
+  {
+   "t": "2026-12-14 11:27",
+   "role": "Veri Analisti",
+   "text": "18 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-14 11:27",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu ayda 1 videoya düşürülecek ve 'Metin2 +9 Demir Pala Yakma Travması' veya 'Milli Piyango Yılbaşı Çekilişi Travması' gibi yüksek nostaljik/yerel hikayelere odaklanacak.; Deal ve saf fiyat odaklı içerikler tamamen kaldırılacak; yerine Samsung vs iPhone kam"
+  },
+  {
+   "t": "2026-12-14 11:28",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "8/10 ile onaylandı: PS5'i Uçuran Hızlandırma Sırları ❄️ #playstation #ps5 #shorts"
+  },
+  {
+   "t": "2026-12-14 11:33",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: PS5'i Uçuran Hızlandırma Sırları ❄️ #playstation #ps5 #shorts"
+  },
+  {
+   "t": "2026-12-14 11:34",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "3/10 — geri çevrildi, yeniden yazılıyor (Factual error / Invention: The headline is about GTA 6, but GTA 6 is not released yet. The source headline discusses a bizarre/hypothetical or misunderstood incident, but inventing that players were 'kicked out while in the middle of the game' for GTA 6 viola"
+  },
+  {
+   "t": "2026-12-14 11:34",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: GTA 6 Oyuncuları Neden Banlandı? #gta6 #xbox #shorts"
+  },
+  {
+   "t": "2026-12-14 11:39",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: GTA 6 Oyuncuları Neden Banlandı? #gta6 #xbox #shorts"
   }
  ],
  "reviews": [
@@ -660,6 +720,15 @@
     "Animasyon stüdyosu ayda 1 videoya düşürülecek ve 'Metin2 +9 Demir Pala Yakma Travması' veya 'Eski Türk Çizgi Film Nostaljisi' gibi yüksek nostaljik hikayelere odaklanacak.",
     "Deal ve fiyat odaklı içerikler tamamen kaldırılacak, yerine Samsung vs iPhone kamera ve bildirim sesi kıyaslamaları ile PlayStation donanım sırları getirilecek.",
     "Süper Lig maçları ve puan durumu gibi güncel trendler, oyun dünyasıyla harmanlanarak 'versus' formatında prime-time saatlerinde test edilecek."
+   ]
+  },
+  {
+   "date": "2026-12-14T11:27",
+   "summary": "Kitlemiz didyouknow, versus ve quiz formatlarında ortalama 800-1000 izlenmeye ulaşarak istikrarlı bir performans sergilerken, saf animasyon denemeleri (örn. Kar Tanesi) düşük izlenme almıştır; ancak animasyon stüdyosu kapatılmayıp ayda 1 kez Metin2 nostaljisi gibi yüksek duygusal bağ kuracak konulara yönlendirilmelidir. Deal/fiyat içerikleri düşük izlendiği için tamamen kaldırılmış, yerine Samsung vs iPhone kamera kıyaslamaları ile PlayStation donanım sırları getirilmiştir.",
+   "decisions": [
+    "Animasyon stüdyosu ayda 1 videoya düşürülecek ve 'Metin2 +9 Demir Pala Yakma Travması' veya 'Milli Piyango Yılbaşı Çekilişi Travması' gibi yüksek nostaljik/yerel hikayelere odaklanacak.",
+    "Deal ve saf fiyat odaklı içerikler tamamen kaldırılacak; yerine Samsung vs iPhone kamera/bildirim kıyaslamaları ile PlayStation donanım sırları eklenecek.",
+    "Güncel yerel arama trendleri (Victor Osimhen, Kim Milyoner Olmak İster?) oyun dünyası ve teknoloji ile harmanlanarak 'versus' ve 'didyouknow' formatlarında işlenecek."
    ]
   }
  ]
