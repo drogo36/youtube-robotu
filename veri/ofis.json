@@ -1297,14 +1297,20 @@
    "kind": "evergreen",
    "date": "2026-12-14 05:35",
    "views": 0
+  },
+  {
+   "id": "SsJBHFu3xpc",
+   "title": "Ranking Wild Winter Physics Phenomena ❄️ #shorts #science",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-14 08:39",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-08 03:31",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Only 1% Can Beat This Winter Choice ❄️ #shorts #christmas"
-  },
   {
    "t": "2026-12-08 07:17",
    "role": "Yayın Kurulu Başkanı",
@@ -1699,6 +1705,11 @@
    "t": "2026-12-14 05:35",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Morse Code Secrets That Sound Fake"
+  },
+  {
+   "t": "2026-12-14 08:39",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Ranking Wild Winter Physics Phenomena ❄️ #shorts #science"
   }
  ],
  "reviews": [
