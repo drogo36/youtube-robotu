@@ -1358,24 +1358,31 @@
    "kind": "evergreen",
    "date": "2026-12-15 11:46",
    "views": 0
+  },
+  {
+   "id": "BWxG147STmA",
+   "title": "Bermuda Triangle Secrets That Sound Fake 🌀 #winter #shorts",
+   "format": "didyouknow",
+   "topic": "Bermuda Triangle",
+   "deal": false,
+   "score": 4,
+   "kind": "evergreen",
+   "date": "2026-12-15 15:09",
+   "views": 0
+  },
+  {
+   "id": "4Z9cr7bZRU8",
+   "title": "Can You Beat This Winter Emoji Quiz? 🎄 #shorts",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-15 15:12",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-09 11:00",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-09 11:00",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Kış sezonu momentumunu ve güncel arama trendlerindeki 'radio', 'fallout shelter' gibi merak uyandıran temaları kanalın şaşırtıcı gerçek formatına entegre edeceğiz.; Yüksek performans gösteren 'didyouknow' ve '3things' formatlarına ağırlık verirken, etkileşimi düşük kalan "
-  },
-  {
-   "t": "2026-12-09 15:54",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Can You Beat This Winter Emoji Quiz? ❄️🧠 #shorts #christmas"
-  },
   {
    "t": "2026-12-09 20:23",
    "role": "Veri Analisti",
@@ -1760,6 +1767,21 @@
    "t": "2026-12-15 11:46",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Internet Facts That Sound Fake"
+  },
+  {
+   "t": "2026-12-15 14:58",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (The title contains '#winter', which is a non-English word/tag in the context of the title language rules, resulting in an automatic score cap of 4.; The hook ('Zero unusual activity exists here') is weak and negative, failing to immediately capture a teen/you"
+  },
+  {
+   "t": "2026-12-15 15:09",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Bermuda Triangle Secrets That Sound Fake 🌀 #winter #shorts"
+  },
+  {
+   "t": "2026-12-15 15:12",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Can You Beat This Winter Emoji Quiz? 🎄 #shorts"
   }
  ],
  "reviews": [
