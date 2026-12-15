@@ -1,50 +1,49 @@
 {
  "strategy": {
-  "summary_tr": "Doğa temalı ilk animasyon denememiz 1 izlenmede kalsa da stüdyo kapatılmamalı; çünkü Meksika listelerinde Brawl Stars animasyonları 18+ milyon ile zirvede yer alıyor ve animasyon ekibimiz acilen oyun efsanelerine (Brawl Stars veya Minecraft lore) yönlendirilmelidir. Doğrudan indirim ve satış (deal=True) içeren içerikler tamamen çökerken, telefon karşılaştırmaları (iPhone vs Samsung Galaxy), Minecraft ve GTA 6 gibi popüler kültür içerikleri en yüksek organik kitleyi çekmektedir.",
+  "summary_tr": "Stüdyonun tek animasyon denemesi düşük kalmış olsa da Meksika'da animasyon içerikleri devasa izlenmelere sahip olduğu için kapatılmamalı; Brawl Stars ve Minecraft lore odaklı animasyonlarla devam edilmelidir. Deal=True (satış/indirim) etiketli videolar kitleyi tamamen kaçırırken, yüksek izlenme getiren GTA 6, Minecraft, Brawl Stars ve iPhone/Samsung karşılaştırma formatlarına ağırlık verilmelidir.",
   "decisions_tr": [
-   "Animasyon stüdyosunu kapatmıyoruz; bilim/doğa temalarını derhal bırakıp haftalık 25 saniyelik cut-paper animasyonunu Brawl Stars veya Minecraft'ın doğuşu gibi kült oyun hikayelerine odaklıyoruz.",
-   "Bölgesel trendlerdeki teknoloji çılgınlığını yakalamak için mobil oyunculara yönelik iPhone vs Samsung amiral gemisi testlerini 'versus' formatında öne çıkarıyoruz.",
-   "İndirim/satış odaklı (deal=True) videoları tamamen kesip, 16 Aralık'ta başlayacak Posadas ve Noel öncesi oyuncu ipuçlarını '3things' ve 'didyouknow' formatlarına taşıyoruz."
+   "Animasyon stüdyosunu kapatmıyoruz; doğa temalarını bırakıp Brawl Stars ve Minecraft gibi dev popüler kültür lore'larına odaklanan 25 saniyelik cut-paper animasyonlara geçiyoruz.",
+   "Doğrudan ürün satışı veya indirim içeren (deal=True) tüm içerikleri tamamen kesiyor, izlenmeye ve etkileşime odaklanıyoruz.",
+   "Meksika ve LATAM bölgesinde çılgınlar gibi aranan iPhone vs Samsung rekabeti ve GTA 6 bulut/konsol haberlerini 'versus' ve 'didyouknow' formatlarıyla güncel trendlere entegre ediyoruz."
   ],
   "today_themes": [
-   "Samsung Galaxy S27 vs iPhone: Which Mobile Gaming Beast Wins? (Versus)",
-   "Animated Story (25s): The Tragic Secret Origin of Brawl Stars (Anim)",
-   "3 Things Meta and Mark Zuckerberg are Secretly Building for Mobile Gamers (3things)",
-   "Did You Know You Can Play GTA 6 on Cloud Without Buying a Console? (didyouknow)",
-   "Animated Story (25s): How a Glitch Created the Minecraft Creeper (Anim)"
+   "Animated Story (25s): The Secret Origin of Brawl Stars (Anim)",
+   "Animated Story (25s): How Minecraft's Creepers Were Born by Mistake (Anim)",
+   "iPhone vs Samsung Galaxy: Which Mobile Gaming Beast Wins in 2026? (versus)",
+   "Did You Know You Can Play GTA 6 via Cloud Without a Console? (didyouknow)",
+   "3 Things Mobile Gamers Need to Know Before the Posadas and Christmas Holidays (3things)"
   ],
   "evergreen_topics": [
    "Brawl Stars",
+   "Minecraft",
    "Grand Theft Auto VI",
-   "Samsung Galaxy",
-   "Cloud gaming",
-   "Minecraft"
+   "iPhone",
+   "Samsung Galaxy"
   ],
   "focus": [
-   "iPhone vs Samsung Galaxy mobile gaming showdowns",
-   "Brawl Stars and Minecraft lore animations",
-   "GTA 6 cloud & console updates",
-   "Upcoming Mexican Posadas / holiday gaming guides"
+   "GTA 6",
+   "Minecraft",
+   "Brawl Stars",
+   "Mobile Tech (iPhone vs Samsung)",
+   "Posadas/Christmas gaming prep"
   ],
   "avoid": [
-   "Direct deal/price discount promotions (deal=True)",
-   "Generic nature or science animations unrelated to gaming/tech",
-   "Repetitive low-effort quiz floods that trigger spam filters"
+   "deal=True / price promos",
+   "nature/science animations",
+   "oversaturated generic winter quizzes"
   ],
   "prefer_formats": [
-   "versus",
    "didyouknow",
+   "versus",
    "3things"
   ],
   "hook_tips": [
-   "İlk 2 saniyede doğrudan cihazı veya karakteri ekrana vurup soruyu sor: '¿iPhone o Samsung para jugar este 2026?'",
-   "Meksika argosuna ve heyecanına dokunan, şüphe uyandırıcı kanca cümleleri kur: 'Rockstar te ocultó esto...' veya 'No compres este celular sin saber esto...'"
+   "Use local LATAM curiosity hooks like '¿Sabías que puedes jugar GTA 6 sin consola?' right in the first 2 seconds."
   ],
   "title_tips": [
-   "Merak ve çatışma barındıran net İspanyolca başlıklar seç: 'iPhone vs Samsung: ¿Cuál destruye más FPS? 📱💥'",
-   "Aralık ruhunu ve yerel bağlamı kaçırmadan emojileri 1-2 adetle sınırla: 'Brawl Stars: El secreto más oscuro 😱 #shorts'"
+   "Keep titles under 50 characters, use high-contrast emojis (🔥, 📱, 🎮), and reference mega-franchises or local trends."
   ],
-  "date": "2026-12-14T11:02"
+  "date": "2026-12-15T08:15"
  },
  "videos": [
   {
@@ -196,7 +195,7 @@
    "kind": "quiz",
    "date": "2026-12-04 19:05",
    "views": 763,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:14"
   },
   {
    "id": "ENoK3g87CDQ",
@@ -208,7 +207,7 @@
    "kind": "news",
    "date": "2026-12-05 02:23",
    "views": 390,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:14"
   },
   {
    "id": "HcVvD_PNfws",
@@ -220,7 +219,7 @@
    "kind": "evergreen",
    "date": "2026-12-05 10:57",
    "views": 56,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:14"
   },
   {
    "id": "tlIerz_38YI",
@@ -232,7 +231,7 @@
    "kind": "evergreen",
    "date": "2026-12-05 20:20",
    "views": 340,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:14"
   },
   {
    "id": "ysILUSHRzN0",
@@ -243,8 +242,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-06 02:24",
-   "views": 656,
-   "checked": "2026-12-14 10:59"
+   "views": 657,
+   "checked": "2026-12-15 08:14"
   },
   {
    "id": "YMvR7TSOawo",
@@ -256,7 +255,7 @@
    "kind": "news",
    "date": "2026-12-06 10:47",
    "views": 280,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "dltxnPXTupA",
@@ -268,7 +267,7 @@
    "kind": "quiz",
    "date": "2026-12-06 17:19",
    "views": 837,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "myPdHfgJ198",
@@ -280,7 +279,7 @@
    "kind": "quiz",
    "date": "2026-12-06 17:20",
    "views": 746,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "xIMclXmz6TU",
@@ -292,7 +291,7 @@
    "kind": "quiz",
    "date": "2026-12-06 17:22",
    "views": 0,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "eY92THQCvpM",
@@ -304,7 +303,7 @@
    "kind": "quiz",
    "date": "2026-12-06 17:45",
    "views": 2,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "P_dr5Fks_DA",
@@ -316,7 +315,7 @@
    "kind": "evergreen",
    "date": "2026-12-07 02:29",
    "views": 1,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "IXLVX2WzyI0",
@@ -328,7 +327,7 @@
    "kind": "news",
    "date": "2026-12-07 11:27",
    "views": 9,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "Lo5cGb9odBI",
@@ -339,8 +338,8 @@
    "score": 10,
    "kind": "evergreen",
    "date": "2026-12-07 11:32",
-   "views": 820,
-   "checked": "2026-12-14 10:59"
+   "views": 821,
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "v_4xjw9NPxg",
@@ -352,7 +351,7 @@
    "kind": "news",
    "date": "2026-12-08 02:03",
    "views": 30,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "BCiVc-jB2-M",
@@ -364,7 +363,7 @@
    "kind": "quiz",
    "date": "2026-12-08 11:22",
    "views": 229,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "uj8fhRffEUU",
@@ -376,7 +375,7 @@
    "kind": "quiz",
    "date": "2026-12-08 11:23",
    "views": 683,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "9kVHtU6Q1bg",
@@ -388,7 +387,7 @@
    "kind": "news",
    "date": "2026-12-08 23:42",
    "views": 41,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "_co6lhfskNQ",
@@ -400,7 +399,7 @@
    "kind": "evergreen",
    "date": "2026-12-08 23:52",
    "views": 3,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "x2clsxiSzs4",
@@ -412,7 +411,7 @@
    "kind": "quiz",
    "date": "2026-12-09 08:54",
    "views": 3,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "21FwhoXsFb8",
@@ -424,7 +423,7 @@
    "kind": "news",
    "date": "2026-12-09 09:01",
    "views": 42,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "a4TBjf5VRRU",
@@ -436,7 +435,7 @@
    "kind": "quiz",
    "date": "2026-12-09 09:02",
    "views": 54,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "cB_-AJNkjyM",
@@ -448,7 +447,7 @@
    "kind": "quiz",
    "date": "2026-12-10 00:25",
    "views": 0,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "9Yz6QE4skic",
@@ -460,7 +459,7 @@
    "kind": "rank",
    "date": "2026-12-10 12:50",
    "views": 0,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "j2mmsgf4wN8",
@@ -472,7 +471,7 @@
    "kind": "news",
    "date": "2026-12-10 12:56",
    "views": 5,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "lM4ExXE-9wU",
@@ -484,7 +483,7 @@
    "kind": "evergreen",
    "date": "2026-12-10 13:06",
    "views": 6,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "KAV61nYjxkY",
@@ -496,7 +495,7 @@
    "score": null,
    "date": "2026-12-10 20:37",
    "views": 1,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "KK5sN3IJ-50",
@@ -508,7 +507,7 @@
    "kind": "news",
    "date": "2026-12-11 06:42",
    "views": 26,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "_939UNyOzdY",
@@ -520,7 +519,7 @@
    "kind": "quiz",
    "date": "2026-12-11 06:44",
    "views": 266,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "I51-1vfKfaA",
@@ -532,7 +531,7 @@
    "kind": "quiz",
    "date": "2026-12-12 00:00",
    "views": 98,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "E3a1NynH0fQ",
@@ -544,7 +543,7 @@
    "kind": "rank",
    "date": "2026-12-12 00:01",
    "views": 0,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "nGBsSekO2Y0",
@@ -556,7 +555,7 @@
    "kind": "quiz",
    "date": "2026-12-12 00:03",
    "views": 0,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "IZ9qgM2nRGM",
@@ -568,7 +567,7 @@
    "kind": "evergreen",
    "date": "2026-12-12 14:19",
    "views": 55,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "rFad39_Ri5o",
@@ -579,8 +578,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-13 06:00",
-   "views": 905,
-   "checked": "2026-12-14 10:59"
+   "views": 907,
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "EDJANauMzjw",
@@ -592,7 +591,7 @@
    "kind": "evergreen",
    "date": "2026-12-13 06:05",
    "views": 66,
-   "checked": "2026-12-14 10:59"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "9N73FLvBhho",
@@ -603,8 +602,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-13 20:58",
-   "views": 5,
-   "checked": "2026-12-14 11:00"
+   "views": 7,
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "-hKWG4iAUn0",
@@ -615,8 +614,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-13 21:04",
-   "views": 2,
-   "checked": "2026-12-14 11:00"
+   "views": 6,
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "yIverjYLWDk",
@@ -628,7 +627,7 @@
    "kind": "quiz",
    "date": "2026-12-13 21:05",
    "views": 0,
-   "checked": "2026-12-14 11:00"
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "QtLVNRmnKLM",
@@ -639,7 +638,8 @@
    "score": null,
    "kind": "news",
    "date": "2026-12-14 11:08",
-   "views": 0
+   "views": 1,
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "faAbt_Ccsj4",
@@ -650,7 +650,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-14 11:14",
-   "views": 0
+   "views": 664,
+   "checked": "2026-12-15 08:15"
   },
   {
    "id": "stTcU6FR1Ho",
@@ -661,45 +662,44 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-14 11:20",
+   "views": 2,
+   "checked": "2026-12-15 08:15"
+  },
+  {
+   "id": "V43CpU5sTrY",
+   "title": "¿Adivinas el juego navideño? 🎄 5/5 Imposible #shorts",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-15 08:17",
+   "views": 0
+  },
+  {
+   "id": "f1vaLHQkI6o",
+   "title": "Samsung registró el Galaxy Z Flex 📱 #samsung #shorts",
+   "format": "didyouknow",
+   "topic": "Samsung Galaxy Z Flex",
+   "deal": false,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-15 08:24",
+   "views": 0
+  },
+  {
+   "id": "Ba5mfks-K5s",
+   "title": "¡Ranking de datos que no sabías! 🤯 #shorts #curiosidades",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-15 08:25",
    "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-07 11:22",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Messi en GTA VI: ¿Verdad o Ficción? 🤯 #gta6 #gaming #shorts"
-  },
-  {
-   "t": "2026-12-07 11:27",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Messi en GTA VI: ¿Verdad o Ficción? 🤯 #gta6 #gaming #shorts"
-  },
-  {
-   "t": "2026-12-07 11:27",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "10/10 ile onaylandı: El nombre secreto de Minecraft 🧱 #minecraft #christmas #shorts"
-  },
-  {
-   "t": "2026-12-07 11:32",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: El nombre secreto de Minecraft 🧱 #minecraft #christmas #shorts"
-  },
-  {
-   "t": "2026-12-08 01:56",
-   "role": "Veri Analisti",
-   "text": "25 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-08 01:56",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Saf ürün ve fiyat teklifi içeren videoları tamamen bırakıyor; fırsatları 'didyouknow' formatının içine entegre ediyoruz.; YouTube'da milyonlar izlenen Samsung Galaxy S27 Ultra kamera stabilizasyon trendini mobil teknoloji ve oyun performansıyla harmanlayacağız.; GTA 6, PS"
-  },
-  {
-   "t": "2026-12-08 01:57",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Fact-checking violation: The headline states GTA 6 *broke sales records*, but GTA 6 has not been released yet according to verified real-world facts (as of current verified data, it is scheduled for late 2025). The headline is likely speculative, satirical, o"
-  },
   {
    "t": "2026-12-08 01:57",
    "role": "Baş Senarist",
@@ -1064,6 +1064,41 @@
    "t": "2026-12-14 11:20",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: iPhone 18: ¿La gran trampa de Apple? 📱❄️ #tecnologia #apple"
+  },
+  {
+   "t": "2026-12-15 08:15",
+   "role": "Veri Analisti",
+   "text": "40 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-15 08:15",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosunu kapatmıyoruz; doğa temalarını bırakıp Brawl Stars ve Minecraft gibi dev popüler kültür lore'larına odaklanan 25 saniyelik cut-paper animasyonlara geçiyoruz.; Doğrudan ürün satışı veya indirim içeren (deal=True) tüm içerikleri tamamen kesiyor, izlenmey"
+  },
+  {
+   "t": "2026-12-15 08:17",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¿Adivinas el juego navideño? 🎄 5/5 Imposible #shorts"
+  },
+  {
+   "t": "2026-12-15 08:18",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "5/10 — geri çevrildi, yeniden yazılıyor (The title contains a missing accent mark: 'Oculta Su Celular Enrollable' has no grammatical error, but 'Oculta' is fine; however, the headline mentions 'Z Flex' and 'extensible', yet the script and title introduce 'enrollable' which is a different mechanical "
+  },
+  {
+   "t": "2026-12-15 08:18",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Samsung registró el Galaxy Z Flex 📱 #samsung #shorts"
+  },
+  {
+   "t": "2026-12-15 08:24",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Samsung registró el Galaxy Z Flex 📱 #samsung #shorts"
+  },
+  {
+   "t": "2026-12-15 08:25",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¡Ranking de datos que no sabías! 🤯 #shorts #curiosidades"
   }
  ],
  "reviews": [
@@ -1250,6 +1285,15 @@
     "Animasyon stüdyosunu kapatmıyoruz; bilim/doğa temalarını derhal bırakıp haftalık 25 saniyelik cut-paper animasyonunu Brawl Stars veya Minecraft'ın doğuşu gibi kült oyun hikayelerine odaklıyoruz.",
     "Bölgesel trendlerdeki teknoloji çılgınlığını yakalamak için mobil oyunculara yönelik iPhone vs Samsung amiral gemisi testlerini 'versus' formatında öne çıkarıyoruz.",
     "İndirim/satış odaklı (deal=True) videoları tamamen kesip, 16 Aralık'ta başlayacak Posadas ve Noel öncesi oyuncu ipuçlarını '3things' ve 'didyouknow' formatlarına taşıyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-15T08:15",
+   "summary": "Stüdyonun tek animasyon denemesi düşük kalmış olsa da Meksika'da animasyon içerikleri devasa izlenmelere sahip olduğu için kapatılmamalı; Brawl Stars ve Minecraft lore odaklı animasyonlarla devam edilmelidir. Deal=True (satış/indirim) etiketli videolar kitleyi tamamen kaçırırken, yüksek izlenme getiren GTA 6, Minecraft, Brawl Stars ve iPhone/Samsung karşılaştırma formatlarına ağırlık verilmelidir.",
+   "decisions": [
+    "Animasyon stüdyosunu kapatmıyoruz; doğa temalarını bırakıp Brawl Stars ve Minecraft gibi dev popüler kültür lore'larına odaklanan 25 saniyelik cut-paper animasyonlara geçiyoruz.",
+    "Doğrudan ürün satışı veya indirim içeren (deal=True) tüm içerikleri tamamen kesiyor, izlenmeye ve etkileşime odaklanıyoruz.",
+    "Meksika ve LATAM bölgesinde çılgınlar gibi aranan iPhone vs Samsung rekabeti ve GTA 6 bulut/konsol haberlerini 'versus' ve 'didyouknow' formatlarıyla güncel trendlere entegre ediyoruz."
    ]
   }
  ]
