@@ -1396,24 +1396,20 @@
    "date": "2026-12-15 18:43",
    "views": 11,
    "checked": "2026-12-15 20:05"
+  },
+  {
+   "id": "U36MM6RPyJM",
+   "title": "Gold Facts That Sound Fake",
+   "format": "didyouknow",
+   "topic": "Gold",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-16 02:53",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-10 04:29",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-10 04:29",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: YouTube'da viral olan teknoloji, Morse kodu ve tamirat trendlerinden ilham alarak 'didyouknow' ve '3things' formatlarına ağırlık vereceğiz.; Kış ve Aralık ayı atmosferine uygun, izleyicinin yorumlara koşmasını sağlayacak interaktif 'didyouknow' ve 'quiz' kurgularını artır"
-  },
-  {
-   "t": "2026-12-10 04:30",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Only 1% Can Beat This Winter Quiz! ❄️ #shorts #christmas"
-  },
   {
    "t": "2026-12-10 04:31",
    "role": "Yayın Kurulu Başkanı",
@@ -1798,6 +1794,21 @@
    "t": "2026-12-15 20:10",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Animasyon stüdyosu, aşırı kış soğuklarının teknoloji donanımları ve konsollar üzerindeki etkisini anlatan 25 saniyelik yeni bir cut-paper animasyon üretecek.; ABD arama trendlerindeki PS5 Pro ve donanım teknolojileri ile Morse kodu/STEM gibi yüksek izlenen formatları didy"
+  },
+  {
+   "t": "2026-12-16 02:47",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (The title contains hashtags (#winter #shorts) which violates the rule against other languages/symbols, and the topic of gold facts has nothing to do with winter.; The script cuts off abruptly at the end ('Aztecs literally called gold'), leaving an unfinished "
+  },
+  {
+   "t": "2026-12-16 02:47",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Gold Facts That Sound Fake"
+  },
+  {
+   "t": "2026-12-16 02:53",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Gold Facts That Sound Fake"
   }
  ],
  "reviews": [
