@@ -1,50 +1,48 @@
 {
  "strategy": {
-  "summary_tr": "Verilerimiz, Samsung ve Vivo gibi akıllı telefon kamera stabilizasyonu ve dayanıklılık testleri odaklı içeriklerin en yüksek etkileşimi getirdiğini, 0 çeken animasyon videosunun ise yanlış zamanda yayınlanan kar temasından kaynaklandığını gösteriyor; animasyon stüdyosu kapatılmamalı ve Endonezya'nın muson yağmurları ile akıllı telefon su sızdırmazlığı gibi yerel temalara yönlendirilmelidir. Saf fiyat/indirim (deal) videoları ve yerel iklime uymeyen kış klişeleri düşük performans gösterirken, mobil teknoloji kapışmaları ve futbol odaklı yerel trendler ana büyüme motorumuzdur.",
+  "summary_tr": "Animasyon stüdyosunun sıfır çeken kar temalı videosu, yerel iklime (muson yağmurları) tamamen yabancı olduğu için başarısız oldu; ancak stüdyo kapatılmamalı, bunun yerine tropikal yağmurda telefon dayanıklılığı veya yapay zeka araçlarının (DeepSeek) çalışma mantığı gibi 25 saniyelik kodla çizilen animasyonlara yönlendirilmelidir. Genel performansımız, akıllı telefon kamera karşılaştırmaları, dayanıklılık testleri ve yerel spor-teknoloji harmanlı 'didyouknow' ile 'versus' formatlarının en yüksek etkileşimi (1000+ izlenme) getirdiğini, saf indirim (deal) ve kar/kış klişelerinin ise izlenmediğini net bir şekilde göstermektedir.",
   "decisions_tr": [
-   "Animasyon stüdyosunun kar temasını tamamen bırakıp Endonezya'nın tropikal muson yağmurlarına dayanıklılık ve akıllı telefon su sızdırmazlık testleri gibi konularla haftada 1 kez devam etmesini sağla.",
-   "Samsung vs Vivo/iPhone kamera stabilizasyonu ve amiral gemisi telefon dayanıklılık testleri odaklı 'didyouknow' ve '3things' formatlarına ağırlık ver.",
-   "Endonezya'nın arama trendleri (Persib, Shayne Pattynama, PSIM vs Arema) ile mobil teknolojiyi ve oyun performansını birleştiren yüksek etkileşimsiz kancalar kullan.",
-   "Saf fiyat/indirim (deal) videolarını, kar temalı klişeleri ve Endonezya iklimine uymeyen içerikleri kesinlikle yapma."
+   "Animasyon stüdyosunu kapatmak yerine, kar temasını tamamen bırakıp Endonezya'nın mevcut muson yağmurları ve akıllı telefon su sızdırmazlığı ya da DeepSeek 4.1 Flash gibi yapay zeka animasyonlarına yönlendir (haftada 1 kez).",
+   "Saf fiyat/indirim (deal) odaklı videoları tamamen kes, çünkü izlenme getirmeyen içerik para da kazandırmıyor; odak noktası tamamen yüksek izlenme getiren mobil teknoloji testleri ve yerel trendler olmalı.",
+   "Megawati Hangestri'nin popülaritesini ve mobil oyun/teknoloji merakını birleştiren yüksek merak uyandıran 'didyouknow' ve 'versus' formatlarına ağırlık ver."
   ],
   "today_themes": [
    "Did you know: Why modern smartphone camera stability handles heavy tropical rain and shaky motion better than ever",
-   "3 wild facts connecting weekend Indonesian football matches (Persib vs Sleman) to mobile gaming and live streaming performance",
-   "Can budget phones survive Indonesia's heavy rainy season? A durability reality check",
-   "Shayne Pattynama's gaming setup: What mobile games do Indonesian national team stars play?",
-   "Why bad TV habits (kesalahan kecil merusak TV) ruin screens faster during the rainy season"
+   "3 wild facts connecting Indonesian volleyball star Megawati Hangestri's massive spike power to mobile gaming reflexes",
+   "Versus: DeepSeek 4.1 Flash running locally on mobile vs heavy cloud AI - which one drains your battery faster in the rainy season?",
+   "3 things about Nissan Skyline GTR engineering that mobile racing game developers struggle to code",
+   "Did you know why electrical outlets and smartphone chargers heat up quickly during the Indonesian rainy season storms"
   ],
   "evergreen_topics": [
-   "Image stabilization",
-   "Mobile game",
-   "Rain",
-   "Smart TV",
-   "Durability (engineering)"
+   "Smartphone",
+   "Mobile Legends: Bang Bang",
+   "Nissan Skyline GT-R",
+   "Artificial intelligence",
+   "Volleyball"
   ],
   "focus": [
-   "Smartphone camera stability and durability tests",
-   "Mobile gaming culture in Indonesia",
-   "Football and mobile tech crossovers"
+   "smartphone camera tests",
+   "mobile gaming facts",
+   "local trending figures (Megawati Hangestri)",
+   "AI tech updates (DeepSeek)"
   ],
   "avoid": [
-   "Snow and winter holiday themes",
-   "Pure price/deal videos",
-   "Low-effort duplicates"
+   "snow or winter clichés",
+   "pure price/deal videos",
+   "low-effort duplicates"
   ],
   "prefer_formats": [
    "didyouknow",
-   "3things",
-   "versus"
+   "versus",
+   "3things"
   ],
   "hook_tips": [
-   "Start with a shocking visual or local question like 'Kenapa HP mahalmu bisa rusak pas hujan?'",
-   "Use immediate side-by-side camera or durability comparisons in the first 2 seconds."
+   "Start immediately with a shocking visual comparison or a local trending name in the first 2 seconds."
   ],
   "title_tips": [
-   "Keep titles under 50 characters with high-curiosity words like 'Gila', 'Bahaya', or 'Rahasia'.",
-   "Always include relevant local tags and emojis (#shorts #teknologi)."
+   "Use high-curiosity Indonesian phrasing with emojis like 'Gila!' or 'Gak Tau?' to maximize CTR."
   ],
-  "date": "2026-12-14T11:42"
+  "date": "2026-12-15T08:44"
  },
  "videos": [
   {
@@ -57,7 +55,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:42",
    "views": 1231,
-   "checked": "2026-12-14 11:42"
+   "checked": "2026-12-15 08:43"
   },
   {
    "id": "vNpaQl3iOTw",
@@ -69,7 +67,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:49",
    "views": 1215,
-   "checked": "2026-12-14 11:42"
+   "checked": "2026-12-15 08:43"
   },
   {
    "id": "rs24PTSBe8Y",
@@ -80,8 +78,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-06 18:56",
-   "views": 356,
-   "checked": "2026-12-14 11:42"
+   "views": 357,
+   "checked": "2026-12-15 08:43"
   },
   {
    "id": "N-DfeDmtDBI",
@@ -92,8 +90,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-07 02:46",
-   "views": 79,
-   "checked": "2026-12-14 11:42"
+   "views": 80,
+   "checked": "2026-12-15 08:43"
   },
   {
    "id": "nW3VlrEUlS4",
@@ -105,7 +103,7 @@
    "kind": "evergreen",
    "date": "2026-12-07 12:01",
    "views": 1239,
-   "checked": "2026-12-14 11:42"
+   "checked": "2026-12-15 08:44"
   },
   {
    "id": "3AWdL8dfLOk",
@@ -117,7 +115,7 @@
    "kind": "quiz",
    "date": "2026-12-08 02:14",
    "views": 919,
-   "checked": "2026-12-14 11:42"
+   "checked": "2026-12-15 08:44"
   },
   {
    "id": "XO0PeTXjPRs",
@@ -129,7 +127,7 @@
    "kind": "rank",
    "date": "2026-12-08 11:46",
    "views": 644,
-   "checked": "2026-12-14 11:42"
+   "checked": "2026-12-15 08:44"
   },
   {
    "id": "Kn9cWllxRVI",
@@ -141,7 +139,7 @@
    "kind": "evergreen",
    "date": "2026-12-09 00:16",
    "views": 597,
-   "checked": "2026-12-14 11:42"
+   "checked": "2026-12-15 08:44"
   },
   {
    "id": "jLZA_liIVrE",
@@ -153,7 +151,7 @@
    "kind": "rank",
    "date": "2026-12-09 09:20",
    "views": 1081,
-   "checked": "2026-12-14 11:42"
+   "checked": "2026-12-15 08:44"
   },
   {
    "id": "fJzTVtItpUM",
@@ -165,7 +163,7 @@
    "kind": "rank",
    "date": "2026-12-10 00:40",
    "views": 1157,
-   "checked": "2026-12-14 11:42"
+   "checked": "2026-12-15 08:44"
   },
   {
    "id": "rg-7Vl3ktD8",
@@ -177,7 +175,7 @@
    "kind": "rank",
    "date": "2026-12-10 13:39",
    "views": 389,
-   "checked": "2026-12-14 11:42"
+   "checked": "2026-12-15 08:44"
   },
   {
    "id": "aAExj_BkMKw",
@@ -189,7 +187,7 @@
    "score": null,
    "date": "2026-12-10 20:48",
    "views": 0,
-   "checked": "2026-12-14 11:42"
+   "checked": "2026-12-15 08:44"
   },
   {
    "id": "UCVWZ9JjkWk",
@@ -201,7 +199,7 @@
    "kind": "quiz",
    "date": "2026-12-11 06:58",
    "views": 498,
-   "checked": "2026-12-14 11:42"
+   "checked": "2026-12-15 08:44"
   },
   {
    "id": "rUsapgnNw1o",
@@ -213,7 +211,7 @@
    "kind": "rank",
    "date": "2026-12-12 00:21",
    "views": 0,
-   "checked": "2026-12-14 11:42"
+   "checked": "2026-12-15 08:44"
   },
   {
    "id": "uKzke2BPnUw",
@@ -224,8 +222,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-12 14:32",
-   "views": 885,
-   "checked": "2026-12-14 11:42"
+   "views": 891,
+   "checked": "2026-12-15 08:44"
   },
   {
    "id": "5hFQ6Xp7a6M",
@@ -236,8 +234,8 @@
    "score": 8,
    "kind": "news",
    "date": "2026-12-13 06:30",
-   "views": 1018,
-   "checked": "2026-12-14 11:42"
+   "views": 1021,
+   "checked": "2026-12-15 08:44"
   },
   {
    "id": "rPy5hfdtAmI",
@@ -248,8 +246,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-13 21:38",
-   "views": 158,
-   "checked": "2026-12-14 11:42"
+   "views": 254,
+   "checked": "2026-12-15 08:44"
   },
   {
    "id": "hJKbnAeGaAo",
@@ -260,8 +258,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-13 21:40",
-   "views": 199,
-   "checked": "2026-12-14 11:42"
+   "views": 425,
+   "checked": "2026-12-15 08:44"
   },
   {
    "id": "zLCbHp5puBU",
@@ -272,7 +270,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-14 11:43",
-   "views": 0
+   "views": 286,
+   "checked": "2026-12-15 08:44"
   },
   {
    "id": "KnMmDkvCYLg",
@@ -283,6 +282,29 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-14 11:44",
+   "views": 527,
+   "checked": "2026-12-15 08:44"
+  },
+  {
+   "id": "cXgklgDMkcE",
+   "title": "Peringkat Fakta Paling Gokil Abis 🤯 #shorts #gaming",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-15 08:44",
+   "views": 0
+  },
+  {
+   "id": "nUdyaZKsHSA",
+   "title": "The Witcher 4 Bakal Secantik Ini? 🤯 #TheWitcher #Gaming #shorts",
+   "format": "versus",
+   "topic": "the witcher 4 cdpending",
+   "deal": false,
+   "score": 9,
+   "kind": "news",
+   "date": "2026-12-15 08:50",
    "views": 0
   }
  ],
@@ -566,6 +588,31 @@
    "t": "2026-12-14 11:44",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Gila! Pilih Mana Nih Gamers? 🤯 #shorts"
+  },
+  {
+   "t": "2026-12-15 08:44",
+   "role": "Veri Analisti",
+   "text": "20 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-15 08:44",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosunu kapatmak yerine, kar temasını tamamen bırakıp Endonezya'nın mevcut muson yağmurları ve akıllı telefon su sızdırmazlığı ya da DeepSeek 4.1 Flash gibi yapay zeka animasyonlarına yönlendir (haftada 1 kez).; Saf fiyat/indirim (deal) odaklı videoları tamam"
+  },
+  {
+   "t": "2026-12-15 08:44",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Peringkat Fakta Paling Gokil Abis 🤯 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-15 08:45",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: The Witcher 4 Bakal Secantik Ini? 🤯 #TheWitcher #Gaming #shorts"
+  },
+  {
+   "t": "2026-12-15 08:50",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: The Witcher 4 Bakal Secantik Ini? 🤯 #TheWitcher #Gaming #shorts"
   }
  ],
  "reviews": [
@@ -701,6 +748,15 @@
     "Samsung vs Vivo/iPhone kamera stabilizasyonu ve amiral gemisi telefon dayanıklılık testleri odaklı 'didyouknow' ve '3things' formatlarına ağırlık ver.",
     "Endonezya'nın arama trendleri (Persib, Shayne Pattynama, PSIM vs Arema) ile mobil teknolojiyi ve oyun performansını birleştiren yüksek etkileşimsiz kancalar kullan.",
     "Saf fiyat/indirim (deal) videolarını, kar temalı klişeleri ve Endonezya iklimine uymeyen içerikleri kesinlikle yapma."
+   ]
+  },
+  {
+   "date": "2026-12-15T08:44",
+   "summary": "Animasyon stüdyosunun sıfır çeken kar temalı videosu, yerel iklime (muson yağmurları) tamamen yabancı olduğu için başarısız oldu; ancak stüdyo kapatılmamalı, bunun yerine tropikal yağmurda telefon dayanıklılığı veya yapay zeka araçlarının (DeepSeek) çalışma mantığı gibi 25 saniyelik kodla çizilen animasyonlara yönlendirilmelidir. Genel performansımız, akıllı telefon kamera karşılaştırmaları, dayanıklılık testleri ve yerel spor-teknoloji harmanlı 'didyouknow' ile 'versus' formatlarının en yüksek etkileşimi (1000+ izlenme) getirdiğini, saf indirim (deal) ve kar/kış klişelerinin ise izlenmediğini net bir şekilde göstermektedir.",
+   "decisions": [
+    "Animasyon stüdyosunu kapatmak yerine, kar temasını tamamen bırakıp Endonezya'nın mevcut muson yağmurları ve akıllı telefon su sızdırmazlığı ya da DeepSeek 4.1 Flash gibi yapay zeka animasyonlarına yönlendir (haftada 1 kez).",
+    "Saf fiyat/indirim (deal) odaklı videoları tamamen kes, çünkü izlenme getirmeyen içerik para da kazandırmıyor; odak noktası tamamen yüksek izlenme getiren mobil teknoloji testleri ve yerel trendler olmalı.",
+    "Megawati Hangestri'nin popülaritesini ve mobil oyun/teknoloji merakını birleştiren yüksek merak uyandıran 'didyouknow' ve 'versus' formatlarına ağırlık ver."
    ]
   }
  ]
