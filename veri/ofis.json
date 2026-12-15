@@ -1380,24 +1380,20 @@
    "kind": "quiz",
    "date": "2026-12-15 15:12",
    "views": 0
+  },
+  {
+   "id": "FcWklLPkTDo",
+   "title": "Chess Facts That Sound Fake ♟️ #shorts",
+   "format": "didyouknow",
+   "topic": "Chess",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-15 18:43",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-09 20:23",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-09 20:23",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Güncel arama trendlerinden ilham alarak teknoloji ve tarih merakını tetikleyen 'didyouknow' formatına ağırlık vereceğiz.; İzleyici tutma oranını tavan yaptıran kış ve uzay/bilim temalı 'quiz-emoji' ve 'didyouknow' kurgularını artıracağız.; Düşük izlenen saf haberler yerin"
-  },
-  {
-   "t": "2026-12-09 20:28",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "6/10 — geri çevrildi, yeniden yazılıyor (Hook strength is weak in the first 6 words ('Auroras can crackle loudly just')—it lacks immediate punch and curiosity.; Repetitive ending ('Auroras can crackle' is cut off awkwardly at the very end of the script).)"
-  },
   {
    "t": "2026-12-09 20:29",
    "role": "Baş Senarist",
@@ -1782,6 +1778,21 @@
    "t": "2026-12-15 15:12",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Can You Beat This Winter Emoji Quiz? 🎄 #shorts"
+  },
+  {
+   "t": "2026-12-15 18:33",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "3/10 — geri çevrildi, yeniden yazılıyor (Irrelevant hashtag '#winter' included in the title, which violates the strict focus and adds unnecessary clutter.; Factual confusion in the script: the transition from knight odds to 'a blunder can instantly drop a checkmate trap' and 'notation uses specific "
+  },
+  {
+   "t": "2026-12-15 18:37",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Chess Facts That Sound Fake ♟️ #shorts"
+  },
+  {
+   "t": "2026-12-15 18:43",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Chess Facts That Sound Fake ♟️ #shorts"
   }
  ],
  "reviews": [
