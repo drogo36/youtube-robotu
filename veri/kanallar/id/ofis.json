@@ -1,34 +1,36 @@
 {
  "strategy": {
-  "summary_tr": "Animasyon stüdyosunun kar temalı videosu 0 izlenmede kaldı ve tropikal Endonezya gerçekliğine uymadığı için bu tarz bırakılmalı; ancak animasyon yeteneği muson yağmurlarında telefon dayanıklılığı veya yapay zeka animasyonları için kullanılabilir. Genel verilerimiz 'didyouknow' ve 'versus' formatındaki mobil teknoloji ile oyun karşılaştırmalarının (1000+ izlenme) en yüksek etkileşimi getirdiğini, saf indirim (deal) ve yabancı iklim klişelerinin ise başarısız olduğunu net bir şekilde gösteriyor.",
+  "summary_tr": "Animasyon stüdyosunun kar temalı videosu 0 izlenmede kaldı çünkü tropikal Endonezya gerçekliğine ve yerel arama trendlerine uymuyor; ancak stüdyo kapatılmamalı, muson yağmurlarında telefon dayanıklılığı veya yapay zeka gibi yerel konularla devam etmelidir. Mobil teknoloji karşılaştırmaları, kamera testleri ve popüler oyunlar (Roblox, MLBB, Free Fire) yüksek izlenme getirirken, saf indirim videoları ve kar/kış klişeleri tamamen başarısız olmuştur.",
   "decisions_tr": [
-   "Animasyon stüdyosunu tamamen kapatmak yerine, kar temasını bırakıp Endonezya'nın mevcut muson yağmurları ve yapay zeka (Google Gemini AI) temalı 25 saniyelik kod animasyonlarına yönlendir.",
-   "Saf indirim (deal) odaklı videoları tamamen kes, çünkü hiç izlenme getirmeyen içerik para da kazandırmıyor; odağı tamamen yüksek izlenme getiren mobil teknoloji ve oyun testlerine ver.",
-   "Endonezya'nın güncel arama trendlerini (Google Gemini AI, akıllı telefon kamera testleri ve yağmur dayanıklılığı) yüksek merak uyandıran didyouknow ve versus formatlarıyla harmanla."
+   "Animasyon stüdyosunu tamamen kapatmak yerine, kar temasını bırakıp Endonezya'nın muson yağmurları ve yapay zeka animasyonlarına yönlendir.",
+   "Saf indirim (deal) odaklı videoları tamamen kes, çünkü izlenme getirmeyen içerik para kazandırmıyor; odağı yüksek izlenme getiren mobil teknoloji ve oyun testlerine ver.",
+   "Endonezya'nın güncel arama trendlerini (akıllı telefon kamera testleri, yapay zeka ve yerel futbol/günlük teknoloji merakı) yüksek merak uyandıran didyouknow ve versus formatlarıyla harmanla."
   ],
   "today_themes": [
    "Did you know: Why modern smartphone camera stability handles heavy tropical rain and shaky motion better than ever, inspired by top local tech tests",
-   "Versus: Google Gemini AI vs traditional smartphone assistants—which one actually understands Indonesian slang faster?",
+   "Versus: iPhone vs Samsung camera stability in heavy tropical rain—which one survives the Indonesian rainy season?",
    "3 wild facts about Mobile Legends and Free Fire mechanics that most Indonesian players still get wrong",
-   "Did you know: How electrical outlets and phone chargers actually handle sudden voltage drops during heavy rainy season storms",
-   "3 reasons why high-end gaming phones outperform regular flagships during intense Mobile Legends tournament matches"
+   "Did you know: How CCTV traffic lights and electronic sensors actually work on busy Indonesian streets",
+   "Versus: Google Gemini AI vs traditional smartphone assistants—which one actually understands Indonesian slang faster?"
   ],
   "evergreen_topics": [
    "Mobile Legends: Bang Bang",
    "Free Fire",
-   "Smartphone",
+   "Smartphone camera",
    "Artificial intelligence",
-   "Electric power distribution"
+   "Electric power plug"
   ],
   "focus": [
-   "Mobile gaming (MLBB, Free Fire)",
-   "Smartphone camera stability and durability",
-   "Google Gemini AI and tech facts"
+   "Mobile Legends",
+   "Free Fire",
+   "Roblox",
+   "Smartphone camera tests",
+   "Tech vs Daily life facts"
   ],
   "avoid": [
    "Snow and winter themes",
-   "Pure price/deal promotional videos",
-   "Low-performing generic rank lists without strong hooks"
+   "Pure product price/deal videos",
+   "Generic foreign topics without local context"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -36,14 +38,14 @@
    "3things"
   ],
   "hook_tips": [
-   "Start with a shocking local problem like heavy rain or lagging phone performance in the first 2 seconds.",
-   "Use visual contrast right away (e.g., shaky video vs hyper-stable rainy day footage)."
+   "Start with a shocking local reality or high-stakes question within the first 2 seconds",
+   "Use familiar Indonesian contexts like rainy season or heavy traffic to grab instant attention"
   ],
   "title_tips": [
-   "Keep titles punchy with Indonesian slang like 'Gila', 'Kamu Gak Tau', or 'Bikin Kaget'.",
-   "Include trending tech keywords like HP, AI, or specific game names to catch search traffic."
+   "Use high-curiosity Indonesian phrasing with emojis like 🤯 or 🔥",
+   "Keep titles punchy under 50 characters focusing on local tech and gaming pain points"
   ],
-  "date": "2026-12-16T04:55"
+  "date": "2026-12-17T01:37"
  },
  "videos": [
   {
@@ -668,6 +670,11 @@
    "t": "2026-12-16 18:57",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Fakta Minecraft Yang Bikin Kaget! 🤯 #minecraft #gaming #shorts"
+  },
+  {
+   "t": "2026-12-17 01:37",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosunu tamamen kapatmak yerine, kar temasını bırakıp Endonezya'nın muson yağmurları ve yapay zeka animasyonlarına yönlendir.; Saf indirim (deal) odaklı videoları tamamen kes, çünkü izlenme getirmeyen içerik para kazandırmıyor; odağı yüksek izlenme getiren mo"
   }
  ],
  "reviews": [
@@ -821,6 +828,15 @@
     "Animasyon stüdyosunu tamamen kapatmak yerine, kar temasını bırakıp Endonezya'nın mevcut muson yağmurları ve yapay zeka (Google Gemini AI) temalı 25 saniyelik kod animasyonlarına yönlendir.",
     "Saf indirim (deal) odaklı videoları tamamen kes, çünkü hiç izlenme getirmeyen içerik para da kazandırmıyor; odağı tamamen yüksek izlenme getiren mobil teknoloji ve oyun testlerine ver.",
     "Endonezya'nın güncel arama trendlerini (Google Gemini AI, akıllı telefon kamera testleri ve yağmur dayanıklılığı) yüksek merak uyandıran didyouknow ve versus formatlarıyla harmanla."
+   ]
+  },
+  {
+   "date": "2026-12-17T01:37",
+   "summary": "Animasyon stüdyosunun kar temalı videosu 0 izlenmede kaldı çünkü tropikal Endonezya gerçekliğine ve yerel arama trendlerine uymuyor; ancak stüdyo kapatılmamalı, muson yağmurlarında telefon dayanıklılığı veya yapay zeka gibi yerel konularla devam etmelidir. Mobil teknoloji karşılaştırmaları, kamera testleri ve popüler oyunlar (Roblox, MLBB, Free Fire) yüksek izlenme getirirken, saf indirim videoları ve kar/kış klişeleri tamamen başarısız olmuştur.",
+   "decisions": [
+    "Animasyon stüdyosunu tamamen kapatmak yerine, kar temasını bırakıp Endonezya'nın muson yağmurları ve yapay zeka animasyonlarına yönlendir.",
+    "Saf indirim (deal) odaklı videoları tamamen kes, çünkü izlenme getirmeyen içerik para kazandırmıyor; odağı yüksek izlenme getiren mobil teknoloji ve oyun testlerine ver.",
+    "Endonezya'nın güncel arama trendlerini (akıllı telefon kamera testleri, yapay zeka ve yerel futbol/günlük teknoloji merakı) yüksek merak uyandıran didyouknow ve versus formatlarıyla harmanla."
    ]
   }
  ]
