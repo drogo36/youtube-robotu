@@ -1429,24 +1429,20 @@
    "kind": "evergreen",
    "date": "2026-12-16 12:03",
    "views": 0
+  },
+  {
+   "id": "_2TxgHRzOKM",
+   "title": "Diamond Facts That Sound Fake 💎 #shorts",
+   "format": "didyouknow",
+   "topic": "Diamond",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-16 15:39",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-10 14:37",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: YouTube'un en çok izlenen trendleri arasında yer alan Morse kodu ve teknoloji restorasyon/sanat öğelerini 'didyouknow' formatıyla harmanlayacağız.; Kanalın en çok izlenen kış ve bilim temalı içeriklerinin başarı formülünü (400+ görüntülenme) devam ettirerek interaktif qui"
-  },
-  {
-   "t": "2026-12-10 18:34",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Only 1% Get 5/5 Winter Emoji Quiz ❄️🧠 #shorts #christmas"
-  },
-  {
-   "t": "2026-12-10 20:32",
-   "role": "Animasyon Stüdyosu",
-   "text": "Yeni animasyonlu Short yayında: How a Snowflake Is Born ❄️ (in 24 seconds) #shorts (https://youtu.be/6DvOv3UL20w)"
-  },
   {
    "t": "2026-12-11 07:23",
    "role": "Veri Analisti",
@@ -1831,6 +1827,21 @@
    "t": "2026-12-16 12:03",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: The Moon Is Way Weirder Than You Think 🌕 #space #winter #shorts"
+  },
+  {
+   "t": "2026-12-16 15:34",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Foreign language/tags used in the title (#winter is unrelated to the topic and uses a hashtag format, but more critically, the prompt penalizes extra non-topic elements in the title, and the description is completely missing).; Hook strength is weak in the fi"
+  },
+  {
+   "t": "2026-12-16 15:34",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Diamond Facts That Sound Fake 💎 #shorts"
+  },
+  {
+   "t": "2026-12-16 15:39",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Diamond Facts That Sound Fake 💎 #shorts"
   }
  ],
  "reviews": [
