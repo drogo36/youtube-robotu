@@ -1,10 +1,10 @@
 {
  "strategy": {
-  "summary_tr": "Animasyon stüdyomuzun 'floco de neve' videosu Brezilya'nın yaz realitesine uymadığı için sadece 11 izlenme alırken, Brawl Stars SP (721) ve Roblox/TGA (693) gibi yerel ve mobil odaklı etkinlikler zirve yaptı. Deal=True (fiyat/indirim) içerikler kitle tarafından tamamen görmezden geliniyor; bu yüzden fiyat odaklı işleri kesip mobil oyun performansına, akıllı telefon ekran karşılaştırmalarına ve yerel etkinliklere odaklanıyoruz.",
+  "summary_tr": "Karşılaştırmalı analizimiz, Brawl Stars SP (721 izlenme) ve Roblox/TGA (693 izlenme) gibi yerel etkinlik/mobil odaklı içeriklerin tavan yaptığını, buna karşılık 'floco de neve' gibi Brezilya'nın yaz realitesine uymayan animasyonların (11 izlenme) ve 0 çeken yinelenen içeriklerin düşük kaldığını gösteriyor. Animasyon stüdyomuz, Brezilya yazında eriyen batarya veya aşırı ısınma gibi sıcak yerel temalarla devam etmelidir; fiyat (deal=True) odaklı videolar ise izlenmediği için tamamen kesilmiştir.",
   "decisions_tr": [
-   "Animasyon stüdyosu kapatılmıyor; kitleye uyum sağlamak için sadece Brezilya yazında telefon bataryasının şişmesi gibi yerel ve sıcak temalı cut-paper animasyonlar üretmeye devam edecek.",
-   "Deal=True (fiyat/indirim) etiketli tüm içerikler tamamen kaldırılıyor; izleyiciler donanım kıyaslamaları, ekran testleri ve mobil oyun trendlerini istiyor.",
-   "Brezilya'nın mobil öncelikli oyun kültürü (Free Fire, Roblox, Brawl Stars) ve amiral gemisi telefon kapışmaları (Samsung vs iPhone) içerik stratejisinin merkezine oturtuluyor."
+   "Animasyon stüdyosu kapatılmıyor; kitleye uyum sağlamak için sadece Brezilya'nın 40 derecelik yaz sıcaklığında telefonun aşırı ısınması ve bataryanın şişmesi temalı cut-paper animasyonlar üretecek.",
+   "Deal=True (fiyat/indirim) etiketli tüm içerikler tamamen kaldırılıyor; kitle telefon karşılaştırmaları, ekran testleri ve mobil oyun trendlerini talep ediyor.",
+   "Brezilya'nın mobil öncelikli oyun kültürü (Free Fire, Brawl Stars, Roblox) ve amiral gemisi telefon kapışmaları (Samsung vs iPhone) stratejinin merkezine oturtuluyor."
   ],
   "today_themes": [
    "Samsung Galaxy S27 Ultra vs iPhone: Screen visibility test under the scorching Brazilian summer sun",
@@ -14,38 +14,41 @@
    "Can your phone survive a 40°C Brazilian summer gaming session without exploding?"
   ],
   "evergreen_topics": [
+   "Mobile game",
+   "Smartphone battery",
+   "Screen protector",
    "Free Fire",
-   "Roblox",
    "Brawl Stars",
-   "Smartphones",
-   "Mobile game"
+   "Consumer electronics"
   ],
   "focus": [
+   "Mobile gaming",
+   "Smartphone vs Smartphone",
+   "Brazilian summer tech survival",
    "Free Fire",
-   "Roblox",
    "Brawl Stars",
-   "Samsung Galaxy S27 Ultra",
-   "iPhone vs Samsung local tests"
+   "Roblox"
   ],
   "avoid": [
-   "Deal=True (price and discount promotions)",
-   "Cold weather or snow themes in animation",
-   "Low-performing generic tech quizzes without local hooks"
+   "Deal/price tags",
+   "Cold weather/snow content",
+   "Low-performing duplicate quizzes",
+   "Non-local generic tech news"
   ],
   "prefer_formats": [
-   "breaking",
+   "versus",
    "3things",
-   "versus"
+   "breaking"
   ],
   "hook_tips": [
-   "Start with local pain points like 40°C summer heat and FPS drops in Free Fire.",
-   "Use direct visual comparisons (Samsung vs iPhone screens under the Brazilian sun)."
+   "Start with intense local pain points like 40°C heat or Free Fire lag to instantly capture Brazilian mobile gamers.",
+   "Use bold visual comparisons or direct questions about phone performance under the sun."
   ],
   "title_tips": [
-   "Keep titles punchy with strong local emojis (🔥, 📱, 🎮).",
-   "Reference popular mobile games and current tech hardware directly in the title."
+   "Keep titles punchy with high-impact emojis (🔥, 📱, 🤯) targeting mobile hardware or massive games.",
+   "Incorporate local context or trending smartphone brands to guarantee immediate clicks."
   ],
-  "date": "2026-12-16T04:28"
+  "date": "2026-12-16T16:51"
  },
  "videos": [
   {
@@ -322,19 +325,31 @@
    "kind": "news",
    "date": "2026-12-16 04:33",
    "views": 0
+  },
+  {
+   "id": "ckxNv0M_I34",
+   "title": "Só 1% Consegue Escolher Tudo Certo 🤯 #shorts #freefire",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-16 16:51",
+   "views": 0
+  },
+  {
+   "id": "0ATYcr1q85w",
+   "title": "Brawl Stars Desafio Contraluz Chegou! 🔥 #brawlstars #shorts",
+   "format": "3things",
+   "topic": "Brawl Stars Desafio Contraluz",
+   "deal": false,
+   "score": 9,
+   "kind": "news",
+   "date": "2026-12-16 16:58",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-06 17:46",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Language violation: The title contains English words ('#minecraft', '#christmas', '#shorts'), which triggers the automatic failure condition for language purity.; Headline mismatch: The headline promised 'surprising facts most players never knew', but the scr"
-  },
-  {
-   "t": "2026-12-06 17:46",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Segredos Incríveis Que Você Não Sabia #minecraft #curiosidades #shorts"
-  },
   {
    "t": "2026-12-06 17:52",
    "role": "Yayın Yönetmeni",
@@ -714,6 +729,26 @@
    "t": "2026-12-16 04:33",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Doutor Destino Invade O Fortnite Reload 🔥 #fortnite #gaming #shorts"
+  },
+  {
+   "t": "2026-12-16 16:51",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu kapatılmıyor; kitleye uyum sağlamak için sadece Brezilya'nın 40 derecelik yaz sıcaklığında telefonun aşırı ısınması ve bataryanın şişmesi temalı cut-paper animasyonlar üretecek.; Deal=True (fiyat/indirim) etiketli tüm içerikler tamamen kaldırılıyor; kit"
+  },
+  {
+   "t": "2026-12-16 16:51",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Só 1% Consegue Escolher Tudo Certo 🤯 #shorts #freefire"
+  },
+  {
+   "t": "2026-12-16 16:53",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: Brawl Stars Desafio Contraluz Chegou! 🔥 #brawlstars #shorts"
+  },
+  {
+   "t": "2026-12-16 16:58",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Brawl Stars Desafio Contraluz Chegou! 🔥 #brawlstars #shorts"
   }
  ],
  "reviews": [
@@ -859,6 +894,15 @@
     "Animasyon stüdyosu kapatılmıyor; kitleye uyum sağlamak için sadece Brezilya yazında telefon bataryasının şişmesi gibi yerel ve sıcak temalı cut-paper animasyonlar üretmeye devam edecek.",
     "Deal=True (fiyat/indirim) etiketli tüm içerikler tamamen kaldırılıyor; izleyiciler donanım kıyaslamaları, ekran testleri ve mobil oyun trendlerini istiyor.",
     "Brezilya'nın mobil öncelikli oyun kültürü (Free Fire, Roblox, Brawl Stars) ve amiral gemisi telefon kapışmaları (Samsung vs iPhone) içerik stratejisinin merkezine oturtuluyor."
+   ]
+  },
+  {
+   "date": "2026-12-16T16:51",
+   "summary": "Karşılaştırmalı analizimiz, Brawl Stars SP (721 izlenme) ve Roblox/TGA (693 izlenme) gibi yerel etkinlik/mobil odaklı içeriklerin tavan yaptığını, buna karşılık 'floco de neve' gibi Brezilya'nın yaz realitesine uymayan animasyonların (11 izlenme) ve 0 çeken yinelenen içeriklerin düşük kaldığını gösteriyor. Animasyon stüdyomuz, Brezilya yazında eriyen batarya veya aşırı ısınma gibi sıcak yerel temalarla devam etmelidir; fiyat (deal=True) odaklı videolar ise izlenmediği için tamamen kesilmiştir.",
+   "decisions": [
+    "Animasyon stüdyosu kapatılmıyor; kitleye uyum sağlamak için sadece Brezilya'nın 40 derecelik yaz sıcaklığında telefonun aşırı ısınması ve bataryanın şişmesi temalı cut-paper animasyonlar üretecek.",
+    "Deal=True (fiyat/indirim) etiketli tüm içerikler tamamen kaldırılıyor; kitle telefon karşılaştırmaları, ekran testleri ve mobil oyun trendlerini talep ediyor.",
+    "Brezilya'nın mobil öncelikli oyun kültürü (Free Fire, Brawl Stars, Roblox) ve amiral gemisi telefon kapışmaları (Samsung vs iPhone) stratejinin merkezine oturtuluyor."
    ]
   }
  ]
