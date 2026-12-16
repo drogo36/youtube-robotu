@@ -1,36 +1,38 @@
 {
  "strategy": {
-  "summary_tr": "Kanalımızın performans analizi, didyouknow ve versus formatlarının (özellikle PlayStation sırları ve kamera karşılaştırmaları) 800-1000 bandında istikrarlı izlenme aldığını, buna karşılık saf animasyon denemelerinin (Kar Tanesi) 2 izlenmede kalarak başarısız olduğunu gösteriyor. Animasyon stüdyosu tamamen kapatılmamalı, bunun yerine Türk oyuncuların kalbine dokunacak Metin2 nostaljisi veya Yılbaşı/Milli Piyango temalı yüksek duygusal bağ içeren 25 saniyelik hikayelere kaydırılmalıdır. Deal/fiyat içerikleri düşük izlendiği için tamamen bırakılmış, yerine görsel/teknolojik kıyaslamalar ve sırların olduğu dinamik formatlar benimsenmiştir.",
+  "summary_tr": "Kanal performansımız didyouknow, versus ve quiz-wyr formatlarının (PlayStation sırları, GTA 6 ve nostaljik seçimler) 800-1000 bandında istikrarlı izlenme aldığını, buna karşılık 'Kar Tanesi' gibi saf animasyon denemesinin (2 izlenme) ve düşük kaliteli ürün/deal videolarının başarısız olduğunu gösteriyor. Animasyon stüdyosu kapatılmamalı; ancak veriler popüler animasyonların (Brawl Stars tarzı dev yapımlar) büyük başarı yakaladığını gösterdiğinden, stüdyo bu formatı 'Metin2 +9 İtem Yanması Nostaljisi' veya 'Yılbaşı Milli Piyango Çekilişi Hayalleri' gibi Türk oyuncuların duygularına oynayan 25 saniyelik hikayelere kaydırmalıdır. Deal/fiyat içerikleri tamamen bırakılarak yüksek etkileşimli teknik kıyaslamalar ve oyun sırlarına odaklanılmalıdır.",
   "decisions_tr": [
-   "Animasyon stüdyosu ayda 1 videoya düşürülecek ve 'Metin2 +9 İtem Yanması' ya da 'Yılbaşı Milli Piyango Hayalleri' gibi yüksek nostaljik/yerel hikayelere odaklanacak.",
-   "Deal, fiyat ve ürün satışı odaklı içerikler tamamen kaldırılacak; yerine Samsung Galaxy vs iPhone kamera testleri ve PlayStation donanım sırları gibi yüksek etkileşimli teknik içerikler getirilecek.",
-   "Güncel yerel arama trendleri ve Türkiye'nin kış/yılbaşı atmosferi (Eskişehir, Alanya hava durumu, yılbaşı hazırlıkları), oyun dünyasının popüler yapımlarıyla (GTA 6, Minecraft, Brawl Stars) harmanlanarak 'versus' ve 'didyouknow' formatlarında işlenecek."
+   "Animasyon stüdyosu haftalık üretimini 'Metin2 +9 İtem Yanması' ve 'Yılbaşı Milli Piyango Çekilişi Gamer Hayalleri' gibi yüksek nostaljik/yerel temalı 25 saniyelik hikayelere yönlendirmelidir.",
+   "Deal, fiyat ve ürün satışı odaklı içerikler tamamen kaldırılacak; yerine Samsung Galaxy vs iPhone kamera testleri, bildirim animasyonu estetiği ve PlayStation donanım sırları gibi yüksek izlenme getiren teknik formatlar getirilecek.",
+   "Güncel yerel arama trendleri ve kış/yılbaşı atmosferi, Brawl Stars, Minecraft ve GTA 6 gibi popüler oyunlarla harmanlanarak didyouknow ve versus formatlarında işlenecek."
   ],
   "today_themes": [
-   "Samsung Galaxy vs iPhone Camera Stability & Notification Test for Turkish Users",
+   "Samsung Galaxy vs iPhone Camera Stability & Notification Animation Test for Turkish Gamers",
    "PlayStation Hidden Hardware Secrets Every Turkish Gamer Must Know",
-   "Metin2 Legendary Nostalgia: The Psychological Pain of Upgrading +9 Items",
-   "GTA 6 Winter Weather Physics vs Real Turkish Winter Conditions in Eskişehir and Adana",
-   "Minecraft Turkey Winter Build Ideas Inspired by New Year Eve and Milli Piyango Vibes"
+   "Metin2 Legendary Nostalgia: The Pain of Burning +9 Items in Winter",
+   "Brawl Stars Winter Secrets Inspired by Top Community Animation Hits",
+   "GTA 6 & Minecraft Winter Physics Compared: What Turkish Players Miss"
   ],
   "evergreen_topics": [
    "PlayStation",
-   "Samsung Galaxy",
-   "Metin2",
    "Grand Theft Auto VI",
    "Minecraft",
-   "Brawl Stars"
+   "Brawl Stars",
+   "Metin2",
+   "Smartphone camera"
   ],
   "focus": [
    "PlayStation secrets",
-   "Samsung vs iPhone camera & tech comparisons",
+   "GTA 6",
+   "Minecraft",
+   "Brawl Stars",
    "Metin2 nostalgia",
-   "GTA 6 and Minecraft winter gaming trends in Turkey"
+   "Smartphone camera comparisons"
   ],
   "avoid": [
-   "Pure animation videos without strong emotional or nostalgic hooks (e.g. abstract nature facts like snow flakes)",
-   "Deal and price-tag promotional videos",
-   "Low-energy breaking news without a strong local hook"
+   "Deal and price-tag contents",
+   "Pure abstract nature animations without gaming/local context",
+   "Politics and religion"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -38,14 +40,14 @@
    "3things"
   ],
   "hook_tips": [
-   "Start immediately with a shocking technical comparison or a relatable gaming trauma (e.g. 'Bunu biliyor muydun?' or '+9 item yakma anı').",
-   "Use familiar Turkish tech/gaming jargon right in the first 2 seconds to retain local viewers."
+   "Use strong local emotional hooks like winter nostalgia or familiar phone/console tech comparisons in the first 2 seconds.",
+   "Avoid slow intros; jump straight into the visual contrast or the secret fact."
   ],
   "title_tips": [
-   "Keep titles punchy with high-search keywords like PlayStation, Samsung, GTA 6, and Metin2.",
-   "Add local winter/New Year context (🎄, ❄️) to leverage seasonal search traffic in Turkey."
+   "Keep titles punchy under 50 characters, incorporating trending Turkish gaming habits, emojis (🎄, 📱, 🎮), and high-curiosity words.",
+   "Leverage local familiarity such as 'Metin2' or 'PlayStation' directly in the title."
   ],
-  "date": "2026-12-15T08:28"
+  "date": "2026-12-16T16:59"
  },
  "videos": [
   {
@@ -58,7 +60,7 @@
    "kind": "news",
    "date": "2026-12-06 18:13",
    "views": 975,
-   "checked": "2026-12-16 04:34"
+   "checked": "2026-12-16 16:58"
   },
   {
    "id": "zAxaRhw00go",
@@ -70,7 +72,7 @@
    "kind": "news",
    "date": "2026-12-06 18:22",
    "views": 117,
-   "checked": "2026-12-16 04:34"
+   "checked": "2026-12-16 16:58"
   },
   {
    "id": "SuSbe7j93W8",
@@ -82,7 +84,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:24",
    "views": 1069,
-   "checked": "2026-12-16 04:34"
+   "checked": "2026-12-16 16:58"
   },
   {
    "id": "IAZjnHIBrEw",
@@ -94,7 +96,7 @@
    "kind": "quiz",
    "date": "2026-12-07 02:39",
    "views": 5,
-   "checked": "2026-12-16 04:34"
+   "checked": "2026-12-16 16:59"
   },
   {
    "id": "xp3l7F2TrPg",
@@ -106,7 +108,7 @@
    "kind": "evergreen",
    "date": "2026-12-07 11:46",
    "views": 1009,
-   "checked": "2026-12-16 04:34"
+   "checked": "2026-12-16 16:59"
   },
   {
    "id": "Cob01ODCAoM",
@@ -118,7 +120,7 @@
    "kind": "quiz",
    "date": "2026-12-08 02:11",
    "views": 408,
-   "checked": "2026-12-16 04:34"
+   "checked": "2026-12-16 16:59"
   },
   {
    "id": "OIF3oxbSxBs",
@@ -129,8 +131,8 @@
    "score": 4,
    "kind": "news",
    "date": "2026-12-08 11:37",
-   "views": 6,
-   "checked": "2026-12-16 04:34"
+   "views": 7,
+   "checked": "2026-12-16 16:59"
   },
   {
    "id": "-dmJ69IX41Y",
@@ -142,7 +144,7 @@
    "kind": "news",
    "date": "2026-12-09 09:14",
    "views": 257,
-   "checked": "2026-12-16 04:34"
+   "checked": "2026-12-16 16:59"
   },
   {
    "id": "mOklgQFZ--0",
@@ -154,7 +156,7 @@
    "kind": "quiz",
    "date": "2026-12-09 09:15",
    "views": 1077,
-   "checked": "2026-12-16 04:34"
+   "checked": "2026-12-16 16:59"
   },
   {
    "id": "9LPoDFVCbN4",
@@ -166,7 +168,7 @@
    "kind": "quiz",
    "date": "2026-12-10 00:35",
    "views": 770,
-   "checked": "2026-12-16 04:34"
+   "checked": "2026-12-16 16:59"
   },
   {
    "id": "hfxZ3LdwtoM",
@@ -178,7 +180,7 @@
    "kind": "quiz",
    "date": "2026-12-10 13:19",
    "views": 413,
-   "checked": "2026-12-16 04:34"
+   "checked": "2026-12-16 16:59"
   },
   {
    "id": "FbhpYoGLz0M",
@@ -190,7 +192,7 @@
    "score": null,
    "date": "2026-12-10 20:43",
    "views": 2,
-   "checked": "2026-12-16 04:34"
+   "checked": "2026-12-16 16:59"
   },
   {
    "id": "RIn4NUKboL4",
@@ -202,7 +204,7 @@
    "kind": "quiz",
    "date": "2026-12-11 06:54",
    "views": 909,
-   "checked": "2026-12-16 04:34"
+   "checked": "2026-12-16 16:59"
   },
   {
    "id": "k46XIeoTLNc",
@@ -214,7 +216,7 @@
    "kind": "quiz",
    "date": "2026-12-12 00:12",
    "views": 929,
-   "checked": "2026-12-16 04:34"
+   "checked": "2026-12-16 16:59"
   },
   {
    "id": "9dJuuCUNGk0",
@@ -226,7 +228,7 @@
    "kind": "rank",
    "date": "2026-12-12 14:28",
    "views": 587,
-   "checked": "2026-12-16 04:34"
+   "checked": "2026-12-16 16:59"
   },
   {
    "id": "UaRP4T4gYx0",
@@ -238,7 +240,7 @@
    "kind": "quiz",
    "date": "2026-12-13 06:14",
    "views": 937,
-   "checked": "2026-12-16 04:34"
+   "checked": "2026-12-16 16:59"
   },
   {
    "id": "hJlMHrYVax8",
@@ -250,7 +252,7 @@
    "kind": "evergreen",
    "date": "2026-12-13 21:20",
    "views": 42,
-   "checked": "2026-12-16 04:34"
+   "checked": "2026-12-16 16:59"
   },
   {
    "id": "KtKJX6pdhCg",
@@ -262,7 +264,7 @@
    "kind": "evergreen",
    "date": "2026-12-13 21:27",
    "views": 921,
-   "checked": "2026-12-16 04:34"
+   "checked": "2026-12-16 16:59"
   },
   {
    "id": "K_iJ4VqU9M4",
@@ -273,8 +275,8 @@
    "score": 8,
    "kind": "news",
    "date": "2026-12-14 11:33",
-   "views": 648,
-   "checked": "2026-12-16 04:34"
+   "views": 664,
+   "checked": "2026-12-16 16:59"
   },
   {
    "id": "9cE14lckXwQ",
@@ -286,7 +288,7 @@
    "kind": "news",
    "date": "2026-12-14 11:39",
    "views": 141,
-   "checked": "2026-12-16 04:34"
+   "checked": "2026-12-16 16:59"
   },
   {
    "id": "MlKEnQwwYgo",
@@ -297,8 +299,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-15 08:29",
-   "views": 613,
-   "checked": "2026-12-16 04:34"
+   "views": 618,
+   "checked": "2026-12-16 16:59"
   },
   {
    "id": "O-PinR3yOvA",
@@ -309,8 +311,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-15 08:36",
-   "views": 74,
-   "checked": "2026-12-16 04:34"
+   "views": 76,
+   "checked": "2026-12-16 16:59"
   },
   {
    "id": "6cUNeJ_w83Q",
@@ -321,6 +323,29 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-16 04:46",
+   "views": 77,
+   "checked": "2026-12-16 16:59"
+  },
+  {
+   "id": "d0qW53GmSHA",
+   "title": "GTA 6 Seviyesi Yapay Zeka ile mi? 🎄 #gta6 #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "GTA 6 yapay zeka",
+   "deal": false,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-16 17:25",
+   "views": 0
+  },
+  {
+   "id": "RR2knsaXtbI",
+   "title": "Zor Oyuncu Seçimleri 🎄 #shorts",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-16 17:36",
    "views": 0
   }
  ],
@@ -679,6 +704,36 @@
    "t": "2026-12-16 04:46",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Efsane Nostaljik Teknolojiler 🕹️ #shorts #oyun"
+  },
+  {
+   "t": "2026-12-16 16:59",
+   "role": "Veri Analisti",
+   "text": "23 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-16 16:59",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu haftalık üretimini 'Metin2 +9 İtem Yanması' ve 'Yılbaşı Milli Piyango Çekilişi Gamer Hayalleri' gibi yüksek nostaljik/yerel temalı 25 saniyelik hikayelere yönlendirmelidir.; Deal, fiyat ve ürün satışı odaklı içerikler tamamen kaldırılacak; yerine Samsun"
+  },
+  {
+   "t": "2026-12-16 17:14",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "6/10 — geri çevrildi, yeniden yazılıyor (The hook relies on hype (\"Inanılmaz ama gerçek\") rather than starting directly with the core news fact within the first 6 words.; The phrase \"Epic Games yöneticisi\" is slightly imprecise since the headline specifically notes the COO (Genel Operasyon Sorumlusu"
+  },
+  {
+   "t": "2026-12-16 17:19",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: GTA 6 Seviyesi Yapay Zeka ile mi? 🎄 #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-16 17:25",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: GTA 6 Seviyesi Yapay Zeka ile mi? 🎄 #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-16 17:36",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Zor Oyuncu Seçimleri 🎄 #shorts"
   }
  ],
  "reviews": [
@@ -820,6 +875,15 @@
     "Animasyon stüdyosu ayda 1 videoya düşürülecek ve 'Metin2 +9 İtem Yanması' ya da 'Yılbaşı Milli Piyango Hayalleri' gibi yüksek nostaljik/yerel hikayelere odaklanacak.",
     "Deal, fiyat ve ürün satışı odaklı içerikler tamamen kaldırılacak; yerine Samsung Galaxy vs iPhone kamera testleri ve PlayStation donanım sırları gibi yüksek etkileşimli teknik içerikler getirilecek.",
     "Güncel yerel arama trendleri ve Türkiye'nin kış/yılbaşı atmosferi (Eskişehir, Alanya hava durumu, yılbaşı hazırlıkları), oyun dünyasının popüler yapımlarıyla (GTA 6, Minecraft, Brawl Stars) harmanlanarak 'versus' ve 'didyouknow' formatlarında işlenecek."
+   ]
+  },
+  {
+   "date": "2026-12-16T16:59",
+   "summary": "Kanal performansımız didyouknow, versus ve quiz-wyr formatlarının (PlayStation sırları, GTA 6 ve nostaljik seçimler) 800-1000 bandında istikrarlı izlenme aldığını, buna karşılık 'Kar Tanesi' gibi saf animasyon denemesinin (2 izlenme) ve düşük kaliteli ürün/deal videolarının başarısız olduğunu gösteriyor. Animasyon stüdyosu kapatılmamalı; ancak veriler popüler animasyonların (Brawl Stars tarzı dev yapımlar) büyük başarı yakaladığını gösterdiğinden, stüdyo bu formatı 'Metin2 +9 İtem Yanması Nostaljisi' veya 'Yılbaşı Milli Piyango Çekilişi Hayalleri' gibi Türk oyuncuların duygularına oynayan 25 saniyelik hikayelere kaydırmalıdır. Deal/fiyat içerikleri tamamen bırakılarak yüksek etkileşimli teknik kıyaslamalar ve oyun sırlarına odaklanılmalıdır.",
+   "decisions": [
+    "Animasyon stüdyosu haftalık üretimini 'Metin2 +9 İtem Yanması' ve 'Yılbaşı Milli Piyango Çekilişi Gamer Hayalleri' gibi yüksek nostaljik/yerel temalı 25 saniyelik hikayelere yönlendirmelidir.",
+    "Deal, fiyat ve ürün satışı odaklı içerikler tamamen kaldırılacak; yerine Samsung Galaxy vs iPhone kamera testleri, bildirim animasyonu estetiği ve PlayStation donanım sırları gibi yüksek izlenme getiren teknik formatlar getirilecek.",
+    "Güncel yerel arama trendleri ve kış/yılbaşı atmosferi, Brawl Stars, Minecraft ve GTA 6 gibi popüler oyunlarla harmanlanarak didyouknow ve versus formatlarında işlenecek."
    ]
   }
  ]
