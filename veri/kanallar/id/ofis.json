@@ -1,35 +1,34 @@
 {
  "strategy": {
-  "summary_tr": "Animasyon stüdyosunun sıfır çeken kar temalı videosu, yerel iklime (muson yağmurları) tamamen yabancı olduğu için başarısız oldu; ancak stüdyo kapatılmamalı, bunun yerine tropikal yağmurda telefon dayanıklılığı veya yapay zeka araçlarının (DeepSeek) çalışma mantığı gibi 25 saniyelik kodla çizilen animasyonlara yönlendirilmelidir. Genel performansımız, akıllı telefon kamera karşılaştırmaları, dayanıklılık testleri ve yerel spor-teknoloji harmanlı 'didyouknow' ile 'versus' formatlarının en yüksek etkileşimi (1000+ izlenme) getirdiğini, saf indirim (deal) ve kar/kış klişelerinin ise izlenmediğini net bir şekilde göstermektedir.",
+  "summary_tr": "Animasyon stüdyosunun kar temalı videosu 0 izlenmede kaldı ve tropikal Endonezya gerçekliğine uymadığı için bu tarz bırakılmalı; ancak animasyon yeteneği muson yağmurlarında telefon dayanıklılığı veya yapay zeka animasyonları için kullanılabilir. Genel verilerimiz 'didyouknow' ve 'versus' formatındaki mobil teknoloji ile oyun karşılaştırmalarının (1000+ izlenme) en yüksek etkileşimi getirdiğini, saf indirim (deal) ve yabancı iklim klişelerinin ise başarısız olduğunu net bir şekilde gösteriyor.",
   "decisions_tr": [
-   "Animasyon stüdyosunu kapatmak yerine, kar temasını tamamen bırakıp Endonezya'nın mevcut muson yağmurları ve akıllı telefon su sızdırmazlığı ya da DeepSeek 4.1 Flash gibi yapay zeka animasyonlarına yönlendir (haftada 1 kez).",
-   "Saf fiyat/indirim (deal) odaklı videoları tamamen kes, çünkü izlenme getirmeyen içerik para da kazandırmıyor; odak noktası tamamen yüksek izlenme getiren mobil teknoloji testleri ve yerel trendler olmalı.",
-   "Megawati Hangestri'nin popülaritesini ve mobil oyun/teknoloji merakını birleştiren yüksek merak uyandıran 'didyouknow' ve 'versus' formatlarına ağırlık ver."
+   "Animasyon stüdyosunu tamamen kapatmak yerine, kar temasını bırakıp Endonezya'nın mevcut muson yağmurları ve yapay zeka (Google Gemini AI) temalı 25 saniyelik kod animasyonlarına yönlendir.",
+   "Saf indirim (deal) odaklı videoları tamamen kes, çünkü hiç izlenme getirmeyen içerik para da kazandırmıyor; odağı tamamen yüksek izlenme getiren mobil teknoloji ve oyun testlerine ver.",
+   "Endonezya'nın güncel arama trendlerini (Google Gemini AI, akıllı telefon kamera testleri ve yağmur dayanıklılığı) yüksek merak uyandıran didyouknow ve versus formatlarıyla harmanla."
   ],
   "today_themes": [
-   "Did you know: Why modern smartphone camera stability handles heavy tropical rain and shaky motion better than ever",
-   "3 wild facts connecting Indonesian volleyball star Megawati Hangestri's massive spike power to mobile gaming reflexes",
-   "Versus: DeepSeek 4.1 Flash running locally on mobile vs heavy cloud AI - which one drains your battery faster in the rainy season?",
-   "3 things about Nissan Skyline GTR engineering that mobile racing game developers struggle to code",
-   "Did you know why electrical outlets and smartphone chargers heat up quickly during the Indonesian rainy season storms"
+   "Did you know: Why modern smartphone camera stability handles heavy tropical rain and shaky motion better than ever, inspired by top local tech tests",
+   "Versus: Google Gemini AI vs traditional smartphone assistants—which one actually understands Indonesian slang faster?",
+   "3 wild facts about Mobile Legends and Free Fire mechanics that most Indonesian players still get wrong",
+   "Did you know: How electrical outlets and phone chargers actually handle sudden voltage drops during heavy rainy season storms",
+   "3 reasons why high-end gaming phones outperform regular flagships during intense Mobile Legends tournament matches"
   ],
   "evergreen_topics": [
-   "Smartphone",
    "Mobile Legends: Bang Bang",
-   "Nissan Skyline GT-R",
+   "Free Fire",
+   "Smartphone",
    "Artificial intelligence",
-   "Volleyball"
+   "Electric power distribution"
   ],
   "focus": [
-   "smartphone camera tests",
-   "mobile gaming facts",
-   "local trending figures (Megawati Hangestri)",
-   "AI tech updates (DeepSeek)"
+   "Mobile gaming (MLBB, Free Fire)",
+   "Smartphone camera stability and durability",
+   "Google Gemini AI and tech facts"
   ],
   "avoid": [
-   "snow or winter clichés",
-   "pure price/deal videos",
-   "low-effort duplicates"
+   "Snow and winter themes",
+   "Pure price/deal promotional videos",
+   "Low-performing generic rank lists without strong hooks"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -37,12 +36,14 @@
    "3things"
   ],
   "hook_tips": [
-   "Start immediately with a shocking visual comparison or a local trending name in the first 2 seconds."
+   "Start with a shocking local problem like heavy rain or lagging phone performance in the first 2 seconds.",
+   "Use visual contrast right away (e.g., shaky video vs hyper-stable rainy day footage)."
   ],
   "title_tips": [
-   "Use high-curiosity Indonesian phrasing with emojis like 'Gila!' or 'Gak Tau?' to maximize CTR."
+   "Keep titles punchy with Indonesian slang like 'Gila', 'Kamu Gak Tau', or 'Bikin Kaget'.",
+   "Include trending tech keywords like HP, AI, or specific game names to catch search traffic."
   ],
-  "date": "2026-12-15T08:44"
+  "date": "2026-12-16T04:55"
  },
  "videos": [
   {
@@ -613,6 +614,11 @@
    "t": "2026-12-15 08:50",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: The Witcher 4 Bakal Secantik Ini? 🤯 #TheWitcher #Gaming #shorts"
+  },
+  {
+   "t": "2026-12-16 04:55",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosunu tamamen kapatmak yerine, kar temasını bırakıp Endonezya'nın mevcut muson yağmurları ve yapay zeka (Google Gemini AI) temalı 25 saniyelik kod animasyonlarına yönlendir.; Saf indirim (deal) odaklı videoları tamamen kes, çünkü hiç izlenme getirmeyen içer"
   }
  ],
  "reviews": [
@@ -757,6 +763,15 @@
     "Animasyon stüdyosunu kapatmak yerine, kar temasını tamamen bırakıp Endonezya'nın mevcut muson yağmurları ve akıllı telefon su sızdırmazlığı ya da DeepSeek 4.1 Flash gibi yapay zeka animasyonlarına yönlendir (haftada 1 kez).",
     "Saf fiyat/indirim (deal) odaklı videoları tamamen kes, çünkü izlenme getirmeyen içerik para da kazandırmıyor; odak noktası tamamen yüksek izlenme getiren mobil teknoloji testleri ve yerel trendler olmalı.",
     "Megawati Hangestri'nin popülaritesini ve mobil oyun/teknoloji merakını birleştiren yüksek merak uyandıran 'didyouknow' ve 'versus' formatlarına ağırlık ver."
+   ]
+  },
+  {
+   "date": "2026-12-16T04:55",
+   "summary": "Animasyon stüdyosunun kar temalı videosu 0 izlenmede kaldı ve tropikal Endonezya gerçekliğine uymadığı için bu tarz bırakılmalı; ancak animasyon yeteneği muson yağmurlarında telefon dayanıklılığı veya yapay zeka animasyonları için kullanılabilir. Genel verilerimiz 'didyouknow' ve 'versus' formatındaki mobil teknoloji ile oyun karşılaştırmalarının (1000+ izlenme) en yüksek etkileşimi getirdiğini, saf indirim (deal) ve yabancı iklim klişelerinin ise başarısız olduğunu net bir şekilde gösteriyor.",
+   "decisions": [
+    "Animasyon stüdyosunu tamamen kapatmak yerine, kar temasını bırakıp Endonezya'nın mevcut muson yağmurları ve yapay zeka (Google Gemini AI) temalı 25 saniyelik kod animasyonlarına yönlendir.",
+    "Saf indirim (deal) odaklı videoları tamamen kes, çünkü hiç izlenme getirmeyen içerik para da kazandırmıyor; odağı tamamen yüksek izlenme getiren mobil teknoloji ve oyun testlerine ver.",
+    "Endonezya'nın güncel arama trendlerini (Google Gemini AI, akıllı telefon kamera testleri ve yağmur dayanıklılığı) yüksek merak uyandıran didyouknow ve versus formatlarıyla harmanla."
    ]
   }
  ]
