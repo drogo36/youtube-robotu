@@ -772,19 +772,20 @@
    "kind": "news",
    "date": "2026-12-17 01:20",
    "views": 0
+  },
+  {
+   "id": "I68aAvl650c",
+   "title": "Datos ocultos del iPhone 🎄 #apple #christmas #shorts",
+   "format": "didyouknow",
+   "topic": "IPhone",
+   "deal": false,
+   "score": 9,
+   "kind": "evergreen",
+   "date": "2026-12-17 05:37",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-09 08:55",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Factual error based on the headline: The headline mentions playing GTA 6 via Xbox Cloud Gaming without a console, but GTA 6 is not even released yet and definitely not officially playable on Xbox Cloud Gaming as stated in the script. This violates the 'never "
-  },
-  {
-   "t": "2026-12-09 08:55",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: GTA 6 en tu tele sin consola? 😱 Rumor #gta6 #xbox #latam"
-  },
   {
    "t": "2026-12-09 09:01",
    "role": "Yayın Yönetmeni",
@@ -1174,6 +1175,16 @@
    "t": "2026-12-17 01:20",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: GTA 6 ya se completó 🤯 #gta6 #speedrun #shorts"
+  },
+  {
+   "t": "2026-12-17 05:30",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: Datos ocultos del iPhone 🎄 #apple #christmas #shorts"
+  },
+  {
+   "t": "2026-12-17 05:37",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Datos ocultos del iPhone 🎄 #apple #christmas #shorts"
   }
  ],
  "reviews": [
