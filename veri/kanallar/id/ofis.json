@@ -1,36 +1,36 @@
 {
  "strategy": {
-  "summary_tr": "Animasyon stüdyosunun kar temalı videosu 0 izlenmede kaldı çünkü tropikal Endonezya gerçekliğine ve yerel arama trendlerine uymuyor; ancak stüdyo kapatılmamalı, muson yağmurlarında telefon dayanıklılığı veya yapay zeka gibi yerel konularla devam etmelidir. Mobil teknoloji karşılaştırmaları, kamera testleri ve popüler oyunlar (Roblox, MLBB, Free Fire) yüksek izlenme getirirken, saf indirim videoları ve kar/kış klişeleri tamamen başarısız olmuştur.",
+  "summary_tr": "Animasyon stüdyosunun ilk kış temalı videosu 0 izlenme alsa da stüdyo kapatılmamalı; başarısızlığın nedeni format değil, tropikal Endonezya kitlesine kar anlatılmasıdır. Stüdyo haftada bir kez muson yağmurlarında telefonların nasıl su aldığı veya CCTV/sensörlerin nasıl çalıştığı gibi yerel merak konularını görselleştirmelidir. Kanalın genelinde Roblox, Minecraft, akıllı telefon karşılaştırmaları ve yerel futbol teknolojisi en yüksek izlenmeyi getirmektedir.",
   "decisions_tr": [
-   "Animasyon stüdyosunu tamamen kapatmak yerine, kar temasını bırakıp Endonezya'nın muson yağmurları ve yapay zeka animasyonlarına yönlendir.",
-   "Saf indirim (deal) odaklı videoları tamamen kes, çünkü izlenme getirmeyen içerik para kazandırmıyor; odağı yüksek izlenme getiren mobil teknoloji ve oyun testlerine ver.",
-   "Endonezya'nın güncel arama trendlerini (akıllı telefon kamera testleri, yapay zeka ve yerel futbol/günlük teknoloji merakı) yüksek merak uyandıran didyouknow ve versus formatlarıyla harmanla."
+   "Animasyon stüdyosuna devam et ancak kış/kar temalarını tamamen yasakla; yağmur sezonunda telefon anakartının nasıl yandığını anlatan 25 saniyelik görsel hikayelere odaklan.",
+   "Doğrudan indirim (deal) ve jenerik 'fakta gila teknoloji' başlıklarını kes; güncel trend olan Arema vs Persib, GTA ve akıllı telefon donanım hatalarına odaklan.",
+   "En çok izlenen yerel Shorts trendlerini (CCTV teknolojisi, hatalı şarj alışkanlıkları, kamera stabilizasyonu) didyouknow ve versus formatlarıyla birleştir."
   ],
   "today_themes": [
-   "Did you know: Why modern smartphone camera stability handles heavy tropical rain and shaky motion better than ever, inspired by top local tech tests",
-   "Versus: iPhone vs Samsung camera stability in heavy tropical rain—which one survives the Indonesian rainy season?",
-   "3 wild facts about Mobile Legends and Free Fire mechanics that most Indonesian players still get wrong",
-   "Did you know: How CCTV traffic lights and electronic sensors actually work on busy Indonesian streets",
-   "Versus: Google Gemini AI vs traditional smartphone assistants—which one actually understands Indonesian slang faster?"
+   "didyouknow: Animasyon Stüdyosu Özel — Tropikal yağmurda telefonun içine su girince anakartta tam olarak ne olur? (25-second animated cut-paper story)",
+   "versus: Samsung vs iPhone camera stability test while running in tropical rain (tapping into top viral tech searches)",
+   "3things: 3 kesalahan sepele saat mengecas HP yang bikin baterai cepat kembung di musim hujan",
+   "didyouknow: GTA di HP kentang? Rahasia teknologi cloud gaming yang bikin game berat jalan tanpa lag",
+   "versus: Arema vs Persib — Teknologi kamera broadcast dan VAR yang menentukan laga panas Liga 1"
   ],
   "evergreen_topics": [
-   "Mobile Legends: Bang Bang",
-   "Free Fire",
-   "Smartphone camera",
-   "Artificial intelligence",
-   "Electric power plug"
+   "Waterproofing",
+   "Image stabilization",
+   "Cloud gaming",
+   "Video assistant referee",
+   "Lithium-ion battery"
   ],
   "focus": [
-   "Mobile Legends",
-   "Free Fire",
    "Roblox",
-   "Smartphone camera tests",
-   "Tech vs Daily life facts"
+   "Minecraft",
+   "Smartphone hardware myths (battery, camera, water resistance)",
+   "Indonesian football tech (Liga 1 / Timnas)",
+   "GTA mobile & cloud gaming"
   ],
   "avoid": [
-   "Snow and winter themes",
-   "Pure product price/deal videos",
-   "Generic foreign topics without local context"
+   "Snow, winter, or cold climate metaphors",
+   "Direct price/discount sales hooks",
+   "Repetitive generic titles like 'Fakta Teknologi Paling Gila'"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -38,14 +38,14 @@
    "3things"
   ],
   "hook_tips": [
-   "Start with a shocking local reality or high-stakes question within the first 2 seconds",
-   "Use familiar Indonesian contexts like rainy season or heavy traffic to grab instant attention"
+   "İlk saniyede izleyicinin cebindeki cihazı hedef al: 'HP kamu sering kena hujan atau dicas semalaman? Jangan kaget kalau...'",
+   "Merak uyandıran yerel günlük sorular sor: 'Kamera CCTV di lampu merah sebenarnya bisa deteksi apa aja?'"
   ],
   "title_tips": [
-   "Use high-curiosity Indonesian phrasing with emojis like 🤯 or 🔥",
-   "Keep titles punchy under 50 characters focusing on local tech and gaming pain points"
+   "Endonezya yerel merak dilini kullan: 'Bikin Kaget', 'Jangan Lakukan Ini', 'Mending Mana?'.",
+   "Kısa ve doğrudan marka/oyun adı geçir (Roblox, GTA, iPhone, Persib) ama jenerik 'Fakta Gila' kalıbını tek başına kullanma."
   ],
-  "date": "2026-12-17T01:37"
+  "date": "2026-12-17T13:44"
  },
  "videos": [
   {
@@ -58,7 +58,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:42",
    "views": 1231,
-   "checked": "2026-12-16 18:05"
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "vNpaQl3iOTw",
@@ -70,7 +70,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:49",
    "views": 1215,
-   "checked": "2026-12-16 18:05"
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "rs24PTSBe8Y",
@@ -82,7 +82,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:56",
    "views": 357,
-   "checked": "2026-12-16 18:05"
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "N-DfeDmtDBI",
@@ -94,7 +94,7 @@
    "kind": "news",
    "date": "2026-12-07 02:46",
    "views": 80,
-   "checked": "2026-12-16 18:05"
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "nW3VlrEUlS4",
@@ -106,7 +106,7 @@
    "kind": "evergreen",
    "date": "2026-12-07 12:01",
    "views": 1239,
-   "checked": "2026-12-16 18:05"
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "3AWdL8dfLOk",
@@ -118,7 +118,7 @@
    "kind": "quiz",
    "date": "2026-12-08 02:14",
    "views": 919,
-   "checked": "2026-12-16 18:05"
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "XO0PeTXjPRs",
@@ -130,7 +130,7 @@
    "kind": "rank",
    "date": "2026-12-08 11:46",
    "views": 644,
-   "checked": "2026-12-16 18:05"
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "Kn9cWllxRVI",
@@ -142,7 +142,7 @@
    "kind": "evergreen",
    "date": "2026-12-09 00:16",
    "views": 597,
-   "checked": "2026-12-16 18:05"
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "jLZA_liIVrE",
@@ -154,7 +154,7 @@
    "kind": "rank",
    "date": "2026-12-09 09:20",
    "views": 1081,
-   "checked": "2026-12-16 18:05"
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "fJzTVtItpUM",
@@ -166,7 +166,7 @@
    "kind": "rank",
    "date": "2026-12-10 00:40",
    "views": 1157,
-   "checked": "2026-12-16 18:05"
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "rg-7Vl3ktD8",
@@ -178,7 +178,7 @@
    "kind": "rank",
    "date": "2026-12-10 13:39",
    "views": 389,
-   "checked": "2026-12-16 18:05"
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "aAExj_BkMKw",
@@ -190,7 +190,7 @@
    "score": null,
    "date": "2026-12-10 20:48",
    "views": 0,
-   "checked": "2026-12-16 18:05"
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "UCVWZ9JjkWk",
@@ -202,7 +202,7 @@
    "kind": "quiz",
    "date": "2026-12-11 06:58",
    "views": 498,
-   "checked": "2026-12-16 18:05"
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "rUsapgnNw1o",
@@ -214,7 +214,7 @@
    "kind": "rank",
    "date": "2026-12-12 00:21",
    "views": 0,
-   "checked": "2026-12-16 18:05"
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "uKzke2BPnUw",
@@ -226,7 +226,7 @@
    "kind": "rank",
    "date": "2026-12-12 14:32",
    "views": 891,
-   "checked": "2026-12-16 18:05"
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "5hFQ6Xp7a6M",
@@ -237,8 +237,8 @@
    "score": 8,
    "kind": "news",
    "date": "2026-12-13 06:30",
-   "views": 1031,
-   "checked": "2026-12-16 18:05"
+   "views": 1034,
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "rPy5hfdtAmI",
@@ -249,8 +249,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-13 21:38",
-   "views": 268,
-   "checked": "2026-12-16 18:05"
+   "views": 267,
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "hJKbnAeGaAo",
@@ -261,8 +261,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-13 21:40",
-   "views": 449,
-   "checked": "2026-12-16 18:05"
+   "views": 448,
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "zLCbHp5puBU",
@@ -274,7 +274,7 @@
    "kind": "rank",
    "date": "2026-12-14 11:43",
    "views": 328,
-   "checked": "2026-12-16 18:05"
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "KnMmDkvCYLg",
@@ -286,7 +286,7 @@
    "kind": "quiz",
    "date": "2026-12-14 11:44",
    "views": 572,
-   "checked": "2026-12-16 18:05"
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "cXgklgDMkcE",
@@ -297,8 +297,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-15 08:44",
-   "views": 886,
-   "checked": "2026-12-16 18:05"
+   "views": 894,
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "nUdyaZKsHSA",
@@ -309,8 +309,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-15 08:50",
-   "views": 518,
-   "checked": "2026-12-16 18:05"
+   "views": 544,
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "6jo4pdLZ0os",
@@ -321,7 +321,8 @@
    "score": null,
    "kind": "evergreen",
    "date": "2026-12-16 18:41",
-   "views": 0
+   "views": 819,
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "LfbzLNPOUXY",
@@ -332,7 +333,8 @@
    "score": 8,
    "kind": "evergreen",
    "date": "2026-12-16 18:57",
-   "views": 0
+   "views": 841,
+   "checked": "2026-12-17 13:42"
   },
   {
    "id": "p4_Y2I4mZVE",
@@ -343,6 +345,18 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-17 05:46",
+   "views": 79,
+   "checked": "2026-12-17 13:42"
+  },
+  {
+   "id": "r0EgKw9NvQE",
+   "title": "Mending Mana? Pilihan Tersulit Gamer Indonesia 🤯 #shorts",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-17 13:46",
    "views": 0
   }
  ],
@@ -701,6 +715,21 @@
    "t": "2026-12-17 05:46",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Kamera HP Menyimpan Rahasia Ini 🤯 #teknologi #shorts"
+  },
+  {
+   "t": "2026-12-17 13:42",
+   "role": "Veri Analisti",
+   "text": "25 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-17 13:44",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosuna devam et ancak kış/kar temalarını tamamen yasakla; yağmur sezonunda telefon anakartının nasıl yandığını anlatan 25 saniyelik görsel hikayelere odaklan.; Doğrudan indirim (deal) ve jenerik 'fakta gila teknoloji' başlıklarını kes; güncel trend olan Arem"
+  },
+  {
+   "t": "2026-12-17 13:46",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Mending Mana? Pilihan Tersulit Gamer Indonesia 🤯 #shorts"
   }
  ],
  "reviews": [
@@ -863,6 +892,15 @@
     "Animasyon stüdyosunu tamamen kapatmak yerine, kar temasını bırakıp Endonezya'nın muson yağmurları ve yapay zeka animasyonlarına yönlendir.",
     "Saf indirim (deal) odaklı videoları tamamen kes, çünkü izlenme getirmeyen içerik para kazandırmıyor; odağı yüksek izlenme getiren mobil teknoloji ve oyun testlerine ver.",
     "Endonezya'nın güncel arama trendlerini (akıllı telefon kamera testleri, yapay zeka ve yerel futbol/günlük teknoloji merakı) yüksek merak uyandıran didyouknow ve versus formatlarıyla harmanla."
+   ]
+  },
+  {
+   "date": "2026-12-17T13:44",
+   "summary": "Animasyon stüdyosunun ilk kış temalı videosu 0 izlenme alsa da stüdyo kapatılmamalı; başarısızlığın nedeni format değil, tropikal Endonezya kitlesine kar anlatılmasıdır. Stüdyo haftada bir kez muson yağmurlarında telefonların nasıl su aldığı veya CCTV/sensörlerin nasıl çalıştığı gibi yerel merak konularını görselleştirmelidir. Kanalın genelinde Roblox, Minecraft, akıllı telefon karşılaştırmaları ve yerel futbol teknolojisi en yüksek izlenmeyi getirmektedir.",
+   "decisions": [
+    "Animasyon stüdyosuna devam et ancak kış/kar temalarını tamamen yasakla; yağmur sezonunda telefon anakartının nasıl yandığını anlatan 25 saniyelik görsel hikayelere odaklan.",
+    "Doğrudan indirim (deal) ve jenerik 'fakta gila teknoloji' başlıklarını kes; güncel trend olan Arema vs Persib, GTA ve akıllı telefon donanım hatalarına odaklan.",
+    "En çok izlenen yerel Shorts trendlerini (CCTV teknolojisi, hatalı şarj alışkanlıkları, kamera stabilizasyonu) didyouknow ve versus formatlarıyla birleştir."
    ]
   }
  ]
