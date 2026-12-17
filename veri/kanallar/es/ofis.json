@@ -1,36 +1,35 @@
 {
  "strategy": {
-  "summary_tr": "Animasyon stüdyomuzun 'kar tanesi' denemesi düşük izlense de, kitlenin Minecraft (821 izlenme) ve oyun lore verilerine gösterdiği devasa ilgi nedeniyle kapatılmamalıdır; stüdyo bu formatı oyun hikayelerine yönlendirmelidir. Doğrudan satış odaklı (deal=True) videolarımız algoritma tarafından tamamen cezalandırılıp sıfır çekmektedir, bu yüzden ticari içerikleri kesip tamamen yüksek etkileşimli oyun trendlerine ve teknoloji mitlerine odaklanıyoruz.",
+  "summary_tr": "Animasyon stüdyomuzun 'kar tanesi' denemesi sadece 2 izlenmede kalsa da, quiz ve emoji formatındaki içeriklerimiz (özellikle 831 ve 907 izlenen kış edisyonları) kitlenin interaktif ve oyun odaklı içeriklere olan açlığını açıkça gösteriyor. Ticari odaklı (deal=True) videolarımız algoritma tarafından tamamen cezalandırılıp sıfır çekmektedir, bu yüzden ticari içerikleri tamamen kesip yüksek etkileşimli oyun quizleri ve teknoloji kapışmalarına odaklanıyoruz.",
   "decisions_tr": [
-   "Animasyon stüdyosuna devam ediyoruz; formatı genel doğa olayları yerine Minecraft Creeper'ın doğuşu gibi oyun efsanelerine kaydırıyoruz.",
-   "Tüm 'deal=True' (ticari link/fırsat) içeriklerini derhal durduruyoruz çünkü izlenmeleri sıfırlıyor.",
-   "Meksika ve Latin Amerika'da büyük arama hacmine sahip iPhone/Samsung karşılaştırmaları ile 'suya düşen telefon' şehir efsanelerini didyouknow ve versus formatlarıyla bugüne uyarlıyoruz."
+   "Animasyon stüdyosuna kesinlikle devam ediyoruz; ancak doğa olayları yerine Minecraft ve oyun lore efsanelerine odaklanıyoruz (Örn: Creeper'ın doğuşu).",
+   "Tüm 'deal=True' (ürün satış ve fiyat) içeriklerini derhal durduruyoruz çünkü izlenmeleri tamamen sıfırlıyor.",
+   "Meksika ve Latin Amerika'da büyük arama hacmine sahip olan iPhone vs Samsung karşılaştırmaları ile 'suya düşen telefon' efsanelerini didyouknow ve versus formatlarıyla bugüne uyarlıyoruz."
   ],
   "today_themes": [
+   "Did You Know: Does putting your mobile phone in rice actually fix water damage based on real tech tests?",
+   "Versus: iPhone vs Samsung: Which flagship actually handles mobile cloud gaming better during winter?",
+   "Breaking News: Unconfirmed leaks regarding upcoming mobile gaming crossovers in Latin America",
    "Animated Story (25s): How the Minecraft Creeper was accidentally created from a broken pig code",
-   "Tech Mythbusters: Does putting your mobile phone in rice actually fix water damage based on real tech tests?",
-   "Did You Know: The secret holiday Easter Egg hidden inside Minecraft snowy biomes",
-   "Breaking News: Unconfirmed leaks regarding Secret Wars and Battleworld integration in future gaming crossovers",
-   "Versus: iPhone vs Samsung: Which flagship actually handles mobile cloud gaming better during winter"
+   "3 Things: Hidden holiday Easter eggs in Minecraft snowy biomes you missed"
   ],
   "evergreen_topics": [
    "Minecraft",
-   "Grand Theft Auto VI",
+   "Grand Theft Auto",
    "iPhone",
    "Samsung Galaxy",
-   "Free Fire"
+   "Roblox"
   ],
   "focus": [
    "Minecraft",
-   "GTA VI",
-   "Mobile tech myths",
-   "Interactive winter quizzes",
-   "Gaming easter eggs"
+   "GTA 6",
+   "Mobile Tech (iPhone vs Samsung)",
+   "Interactive Gaming Quizzes"
   ],
   "avoid": [
-   "Direct sales and deal links (deal=True)",
-   "Generic nature animations",
-   "Over-saturated low-effort templates that hit 0 views"
+   "Deal and price-focused videos (deal=True)",
+   "Generic nature animations without gaming context",
+   "Zero-context breaking news without player impact"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -38,14 +37,12 @@
    "breaking"
   ],
   "hook_tips": [
-   "Start with a shocking counter-intuitive tech or gaming fact in the first 2 seconds",
-   "Use direct interactive questions that force the viewer to pause"
+   "Kullanıcının ekran başında kalmasını sağlayacak doğrudan sorularla (¿Sabías que...?) ve yerel LATAM argosuyla açılış yapın."
   ],
   "title_tips": [
-   "Keep titles under 50 characters with high-impact Spanish gaming slang and emojis",
-   "Use cliffhangers like '¿Verdad o Ficción?' or 'El secreto que nadie vio'"
+   "Başlıklarda emoji kullanmaya devam edin ve 'Imposible', 'Secreto' gibi merak uyandırıcı kelimeler seçin."
   ],
-  "date": "2026-12-17T12:56"
+  "date": "2026-12-18T00:17"
  },
  "videos": [
   {
@@ -830,19 +827,20 @@
    "kind": "evergreen",
    "date": "2026-12-17 19:46",
    "views": 0
+  },
+  {
+   "id": "DmfBkdq4Cqk",
+   "title": "¿Eres pro? Adivina el videojuego navideño 🎮❄️ #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-18 00:18",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-10 12:51",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "10/10 ile onaylandı: Juega GTA 6 Sin Consola 📺❄️ #gta6 #christmas #shorts"
-  },
-  {
-   "t": "2026-12-10 12:56",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Juega GTA 6 Sin Consola 📺❄️ #gta6 #christmas #shorts"
-  },
   {
    "t": "2026-12-10 13:00",
    "role": "Yayın Kurulu Başkanı",
@@ -1232,6 +1230,16 @@
    "t": "2026-12-17 19:46",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¡Secretos del iPhone que no sabías! ❄️ #iphone #christmas #shorts"
+  },
+  {
+   "t": "2026-12-18 00:17",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosuna kesinlikle devam ediyoruz; ancak doğa olayları yerine Minecraft ve oyun lore efsanelerine odaklanıyoruz (Örn: Creeper'ın doğuşu).; Tüm 'deal=True' (ürün satış ve fiyat) içeriklerini derhal durduruyoruz çünkü izlenmeleri tamamen sıfırlıyor.; Meksika ve"
+  },
+  {
+   "t": "2026-12-18 00:18",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¿Eres pro? Adivina el videojuego navideño 🎮❄️ #shorts #christmas"
   }
  ],
  "reviews": [
@@ -1463,6 +1471,15 @@
     "Animasyon stüdyosuna devam ediyoruz; formatı genel doğa olayları yerine Minecraft Creeper'ın doğuşu gibi oyun efsanelerine kaydırıyoruz.",
     "Tüm 'deal=True' (ticari link/fırsat) içeriklerini derhal durduruyoruz çünkü izlenmeleri sıfırlıyor.",
     "Meksika ve Latin Amerika'da büyük arama hacmine sahip iPhone/Samsung karşılaştırmaları ile 'suya düşen telefon' şehir efsanelerini didyouknow ve versus formatlarıyla bugüne uyarlıyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-18T00:17",
+   "summary": "Animasyon stüdyomuzun 'kar tanesi' denemesi sadece 2 izlenmede kalsa da, quiz ve emoji formatındaki içeriklerimiz (özellikle 831 ve 907 izlenen kış edisyonları) kitlenin interaktif ve oyun odaklı içeriklere olan açlığını açıkça gösteriyor. Ticari odaklı (deal=True) videolarımız algoritma tarafından tamamen cezalandırılıp sıfır çekmektedir, bu yüzden ticari içerikleri tamamen kesip yüksek etkileşimli oyun quizleri ve teknoloji kapışmalarına odaklanıyoruz.",
+   "decisions": [
+    "Animasyon stüdyosuna kesinlikle devam ediyoruz; ancak doğa olayları yerine Minecraft ve oyun lore efsanelerine odaklanıyoruz (Örn: Creeper'ın doğuşu).",
+    "Tüm 'deal=True' (ürün satış ve fiyat) içeriklerini derhal durduruyoruz çünkü izlenmeleri tamamen sıfırlıyor.",
+    "Meksika ve Latin Amerika'da büyük arama hacmine sahip olan iPhone vs Samsung karşılaştırmaları ile 'suya düşen telefon' efsanelerini didyouknow ve versus formatlarıyla bugüne uyarlıyoruz."
    ]
   }
  ]
