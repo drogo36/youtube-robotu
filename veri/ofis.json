@@ -1507,14 +1507,20 @@
    "kind": "quiz",
    "date": "2026-12-17 20:18",
    "views": 0
+  },
+  {
+   "id": "1SZXMNiRtZA",
+   "title": "Ranking Insane Space Facts 🤯 #shorts #space",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-18 01:57",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-12 07:09",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
   {
    "t": "2026-12-12 07:09",
    "role": "Kanal Müdürü",
@@ -1909,6 +1915,11 @@
    "t": "2026-12-17 20:18",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Impossible Winter Choice! 🎄 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-18 01:57",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Ranking Insane Space Facts 🤯 #shorts #space"
   }
  ],
  "reviews": [
