@@ -1,13 +1,13 @@
 {
  "strategy": {
-  "summary_tr": "Animasyon stüdyosunun 'bर्फ का फाहा' videosu henüz 0 izlenmede kalsa da yeni bir format olduğu için devam edilmelidir; kış temalı Himalaya ve doğa olayları bu format için idealdir. En yüksek izlenmeler Quiz-Emoji (170+ izlenme) ve Versus (152 izlenme) formatlarından gelirken, saf fiyat/indirim (deal) ve düz haber içerikleri düşük performans göstermiştir. Bu nedenle yüksek etkileşimli quiz ve Versus formatlarına ağırlık verilmelidir.",
+  "summary_tr": "Animasyon stüdyosunun hazırladığı 'bर्फ का फाहा' videosu henüz 0 izlenmede kalsa da, bu stüdyonun el yapımı animasyon formatı yeni olduğu için tamamen kesilmemeli ancak daha popüler kış ve doğa olaylarına yönlendirilmelidir. En yüksek izlenmeler (150+ views) hâlâ Quiz-Emoji ve Versus formatlarından gelirken, saf indirim/fiyat (deal) videoları düşük performans göstermeye devam etmektedir. Bu nedenle yüksek etkileşimli quiz ve versus formatlarına ağırlık verilmelidir.",
   "decisions_tr": [
-   "Animasyon stüdyosu, kış ve doğa temalı animasyonlara devam etmeli; 'How An Avalanche Is Formed In The Himalayas' ve 'Why Delhi Winters Make Your Smartphone Battery Drain' konuları animasyon stüdyosuna verilmelidir.",
-   "Saf fiyat, indirim ve düz haber içerikleri tamamen bırakılarak, izleyicinin hemen yorum yapmasını sağlayan Quiz-Emoji ve Versus formatlarına odaklanılmalıdır.",
+   "Animasyon stüdyosu kış temasına devam etmeli, ancak 0 çeken basit doğa olayları yerine 'How An Avalanche Is Formed In The Himalayas' veya 'Why Delhi Winters Make Your Smartphone Battery Drain' gibi daha ilgi çekici konulara odaklanmalıdır.",
+   "Saf fiyat, indirim (deal) ve düz haber içerikleri tamamen bırakılarak, izleyicinin hemen yorum yapmasını sağlayan Quiz-Emoji ve Versus formatlarına odaklanılmalıdır.",
    "Güncel teknoloji trendleri (Samsung Galaxy S26, iPhone 18) ve popüler oyunlar (BGMI, GTA 6) içerik planının merkezinde tutulmalıdır."
   ],
   "today_themes": [
-   "Samsung Galaxy S26 Ultra vs iPhone 18 Pro Max: Ultimate Mobile Gaming Display Test 📱🔥",
+   "Samsung Galaxy S26 vs iPhone 18 Pro Max: Ultimate Mobile Gaming Display Test 📱🔥",
    "Guess The Game: Winter & Snow Edition! Only 1% Get 5/5 🎮❄️ #shorts",
    "Did You Know? Why Delhi Winters Make Your Smartphone Battery Drain 50% Faster 📱🥶",
    "How An Avalanche Is Formed In The Himalayas 🏔️❄️ (Animated Winter Story) #shorts",
@@ -18,17 +18,19 @@
    "Samsung Galaxy",
    "IPhone",
    "Battlegrounds Mobile India",
-   "Himalayas"
+   "Free Fire MAX"
   ],
   "focus": [
-   "Emoji Quizzes",
-   "Versus Comparisons",
-   "Smartphone & Gaming Tech",
-   "Winter & Himalayan Facts"
+   "GTA 6",
+   "Samsung Galaxy S26",
+   "iPhone 18",
+   "BGMI",
+   "Mobile Gaming Quizzes"
   ],
   "avoid": [
-   "Pure price and deal videos",
-   "Plain dry news without interactive elements"
+   "Deal and price-drop videos",
+   "Dry news without visual hooks",
+   "Low-engagement text-only formats"
   ],
   "prefer_formats": [
    "versus",
@@ -36,12 +38,14 @@
    "3things"
   ],
   "hook_tips": [
-   "Use challenge hooks like 'सिर्फ 1% लोग कर पाएँगे' to spike engagement in the first 2 seconds."
+   "Use high-contrast visual comparisons in the first 2 seconds like 'S26 vs iPhone 18'.",
+   "Challenge the viewer directly with phrases like 'Only 1% of pro gamers can pass this'."
   ],
   "title_tips": [
-   "Combine Hinglish curiosity with trending tech or gaming terms like S26, iPhone 18, and BGMI alongside winter emojis."
+   "Keep titles punchy with Hinglish phrasing and heavy emoji usage (🔥, 🤯, ❄️).",
+   "Highlight extreme contrasts or impossible challenges to boost CTR."
   ],
-  "date": "2026-12-16T17:41"
+  "date": "2026-12-17T05:40"
  },
  "videos": [
   {
@@ -54,7 +58,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:31",
    "views": 39,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "v-Ut2k9ReoE",
@@ -66,7 +70,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:37",
    "views": 12,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "zJMngrv6xyU",
@@ -78,7 +82,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:39",
    "views": 37,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "eVbtUyjmxn8",
@@ -90,7 +94,7 @@
    "kind": "quiz",
    "date": "2026-12-07 02:40",
    "views": 0,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "WZIoSkOVe9I",
@@ -102,7 +106,7 @@
    "kind": "quiz",
    "date": "2026-12-07 11:47",
    "views": 39,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "U5R4r2hh9O0",
@@ -114,7 +118,7 @@
    "kind": "news",
    "date": "2026-12-07 11:54",
    "views": 6,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "q4pHPeC7TZo",
@@ -126,7 +130,7 @@
    "kind": "quiz",
    "date": "2026-12-08 02:13",
    "views": 50,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "eewn8Li4av0",
@@ -138,7 +142,7 @@
    "kind": "quiz",
    "date": "2026-12-08 11:39",
    "views": 76,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "cJ1sg_yZknc",
@@ -150,7 +154,7 @@
    "kind": "evergreen",
    "date": "2026-12-08 11:44",
    "views": 5,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "_y_rpBLU33A",
@@ -162,7 +166,7 @@
    "kind": "quiz",
    "date": "2026-12-09 00:04",
    "views": 14,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "VshIE_BtVzU",
@@ -174,7 +178,7 @@
    "kind": "evergreen",
    "date": "2026-12-09 00:10",
    "views": 2,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "l5c8gc-h3r0",
@@ -186,7 +190,7 @@
    "kind": "rank",
    "date": "2026-12-09 09:19",
    "views": 8,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "88lZxElIs1o",
@@ -198,7 +202,7 @@
    "kind": "quiz",
    "date": "2026-12-10 00:38",
    "views": 41,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "sL8DsMJBBuc",
@@ -210,7 +214,7 @@
    "kind": "quiz",
    "date": "2026-12-10 13:35",
    "views": 77,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "f6ESP2XxIgY",
@@ -222,7 +226,7 @@
    "kind": "quiz",
    "date": "2026-12-10 13:38",
    "views": 145,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "CgnWIXLPupU",
@@ -234,7 +238,7 @@
    "score": null,
    "date": "2026-12-10 20:46",
    "views": 0,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "rBG4dIyBto8",
@@ -246,7 +250,7 @@
    "kind": "rank",
    "date": "2026-12-11 06:55",
    "views": 22,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "bj6bVOXj2LA",
@@ -258,7 +262,7 @@
    "kind": "quiz",
    "date": "2026-12-11 06:55",
    "views": 94,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "FEmOJdR6s68",
@@ -270,7 +274,7 @@
    "kind": "news",
    "date": "2026-12-12 00:20",
    "views": 10,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "-RVsy8WTxcA",
@@ -282,7 +286,7 @@
    "kind": "quiz",
    "date": "2026-12-12 14:30",
    "views": 170,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "2X6Lp8w-HnM",
@@ -294,7 +298,7 @@
    "kind": "quiz",
    "date": "2026-12-12 14:31",
    "views": 152,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "vs8AlFnx2uc",
@@ -306,7 +310,7 @@
    "kind": "news",
    "date": "2026-12-13 06:23",
    "views": 7,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "RODD_vZ_4Eo",
@@ -318,7 +322,7 @@
    "kind": "quiz",
    "date": "2026-12-13 06:23",
    "views": 154,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "j3PQ1xeCAgQ",
@@ -330,7 +334,7 @@
    "kind": "news",
    "date": "2026-12-13 21:35",
    "views": 0,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "3bkL9Jww6O8",
@@ -342,7 +346,7 @@
    "kind": "rank",
    "date": "2026-12-13 21:36",
    "views": 1,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "WYIRo1_KJ0I",
@@ -354,7 +358,7 @@
    "kind": "quiz",
    "date": "2026-12-14 11:41",
    "views": 18,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "G9RDDob7SPI",
@@ -366,7 +370,7 @@
    "kind": "quiz",
    "date": "2026-12-14 11:41",
    "views": 38,
-   "checked": "2026-12-16 17:36"
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "tpT3p12LVl4",
@@ -377,8 +381,8 @@
    "score": 3,
    "kind": "news",
    "date": "2026-12-15 08:43",
-   "views": 18,
-   "checked": "2026-12-16 17:37"
+   "views": 21,
+   "checked": "2026-12-17 05:39"
   },
   {
    "id": "QWVKW6ULH3o",
@@ -389,8 +393,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-15 08:43",
-   "views": 25,
-   "checked": "2026-12-16 17:37"
+   "views": 29,
+   "checked": "2026-12-17 05:40"
   },
   {
    "id": "dOhnpEXT85g",
@@ -402,7 +406,7 @@
    "kind": "evergreen",
    "date": "2026-12-16 04:54",
    "views": 0,
-   "checked": "2026-12-16 17:37"
+   "checked": "2026-12-17 05:40"
   },
   {
    "id": "sgEq9IIU6TU",
@@ -413,7 +417,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-16 17:43",
-   "views": 0
+   "views": 19,
+   "checked": "2026-12-17 05:40"
   },
   {
    "id": "72SsD-dceRk",
@@ -424,7 +429,8 @@
    "score": 5,
    "kind": "evergreen",
    "date": "2026-12-16 18:04",
-   "views": 0
+   "views": 7,
+   "checked": "2026-12-17 05:40"
   },
   {
    "id": "xCZ5a6J12Xo",
@@ -435,20 +441,11 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-17 01:36",
-   "views": 0
+   "views": 0,
+   "checked": "2026-12-17 05:40"
   }
  ],
  "log": [
-  {
-   "t": "2026-12-06 18:24",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains English characters and a hashtag (#minecraft #christmas #shorts), violating the strict rule that the title must be written entirely in Hindi (any other language in the title is an automatic score of 4 or lower).; Hook strength in the first 6 wo"
-  },
-  {
-   "t": "2026-12-06 18:31",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Minecraft के ये 3 अजीब राज़ ❄️ #minecraft #christmas #shorts"
-  },
   {
    "t": "2026-12-06 18:31",
    "role": "Yayın Kurulu Başkanı",
@@ -838,6 +835,16 @@
    "t": "2026-12-17 01:36",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: सिर्फ 1% लोग कर पाएँगे 5/5 🤯 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-17 05:40",
+   "role": "Veri Analisti",
+   "text": "33 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-17 05:40",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu kış temasına devam etmeli, ancak 0 çeken basit doğa olayları yerine 'How An Avalanche Is Formed In The Himalayas' veya 'Why Delhi Winters Make Your Smartphone Battery Drain' gibi daha ilgi çekici konulara odaklanmalıdır.; Saf fiyat, indirim (deal) ve dü"
   }
  ],
  "reviews": [
@@ -985,6 +992,15 @@
    "decisions": [
     "Animasyon stüdyosu, kış ve doğa temalı animasyonlara devam etmeli; 'How An Avalanche Is Formed In The Himalayas' ve 'Why Delhi Winters Make Your Smartphone Battery Drain' konuları animasyon stüdyosuna verilmelidir.",
     "Saf fiyat, indirim ve düz haber içerikleri tamamen bırakılarak, izleyicinin hemen yorum yapmasını sağlayan Quiz-Emoji ve Versus formatlarına odaklanılmalıdır.",
+    "Güncel teknoloji trendleri (Samsung Galaxy S26, iPhone 18) ve popüler oyunlar (BGMI, GTA 6) içerik planının merkezinde tutulmalıdır."
+   ]
+  },
+  {
+   "date": "2026-12-17T05:40",
+   "summary": "Animasyon stüdyosunun hazırladığı 'bर्फ का फाहा' videosu henüz 0 izlenmede kalsa da, bu stüdyonun el yapımı animasyon formatı yeni olduğu için tamamen kesilmemeli ancak daha popüler kış ve doğa olaylarına yönlendirilmelidir. En yüksek izlenmeler (150+ views) hâlâ Quiz-Emoji ve Versus formatlarından gelirken, saf indirim/fiyat (deal) videoları düşük performans göstermeye devam etmektedir. Bu nedenle yüksek etkileşimli quiz ve versus formatlarına ağırlık verilmelidir.",
+   "decisions": [
+    "Animasyon stüdyosu kış temasına devam etmeli, ancak 0 çeken basit doğa olayları yerine 'How An Avalanche Is Formed In The Himalayas' veya 'Why Delhi Winters Make Your Smartphone Battery Drain' gibi daha ilgi çekici konulara odaklanmalıdır.",
+    "Saf fiyat, indirim (deal) ve düz haber içerikleri tamamen bırakılarak, izleyicinin hemen yorum yapmasını sağlayan Quiz-Emoji ve Versus formatlarına odaklanılmalıdır.",
     "Güncel teknoloji trendleri (Samsung Galaxy S26, iPhone 18) ve popüler oyunlar (BGMI, GTA 6) içerik planının merkezinde tutulmalıdır."
    ]
   }
