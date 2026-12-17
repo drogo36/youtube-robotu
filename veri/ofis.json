@@ -1488,14 +1488,20 @@
    "kind": "quiz",
    "date": "2026-12-17 10:28",
    "views": 0
+  },
+  {
+   "id": "8wOMp36zhYA",
+   "title": "Ranking Insane Winter Physics And SpaceX Facts 🧊 #shorts #science",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-17 13:35",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-11 19:45",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Rain Facts That Sound Fake"
-  },
   {
    "t": "2026-12-11 23:05",
    "role": "Veri Analisti",
@@ -1890,6 +1896,11 @@
    "t": "2026-12-17 10:28",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Only 1% Can Beat This Winter Quiz! ❄️ #shorts"
+  },
+  {
+   "t": "2026-12-17 13:35",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Ranking Insane Winter Physics And SpaceX Facts 🧊 #shorts #science"
   }
  ],
  "reviews": [
