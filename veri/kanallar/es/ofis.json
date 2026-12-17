@@ -808,24 +808,31 @@
    "kind": "news",
    "date": "2026-12-17 13:19",
    "views": 0
+  },
+  {
+   "id": "xxJ1gdYJiEU",
+   "title": "¿Cuál eliges? 🎄 Reto Gamer Invierno #shorts #christmas",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-17 19:40",
+   "views": 0
+  },
+  {
+   "id": "8ois-FoIaX8",
+   "title": "¡Secretos del iPhone que no sabías! ❄️ #iphone #christmas #shorts",
+   "format": "didyouknow",
+   "topic": "iPhone",
+   "deal": true,
+   "score": 4,
+   "kind": "evergreen",
+   "date": "2026-12-17 19:46",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-10 12:44",
-   "role": "Veri Analisti",
-   "text": "34 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-10 12:44",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Saf fiyat/fırsat (deal) odaklı ve kuru indirim duyurularını tamamen durduruyoruz; çünkü izlenme getirmeyen içeriklerden kazanç da sağlayamayız.; YouTube genelinde milyondan fazla izlenen Samsung Galaxy ekran, Game IQ ve akıllı telefon karşılaştırma trendini, Latin Amerika"
-  },
-  {
-   "t": "2026-12-10 12:50",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: ¡Tecnología invernal que rompe esquemas! 🤯 #shorts #gaming"
-  },
   {
    "t": "2026-12-10 12:51",
    "role": "Yayın Kurulu Başkanı",
@@ -1210,6 +1217,21 @@
    "t": "2026-12-17 13:19",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Xbox Banea Por Jugar GTA 6 ❄️ #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-17 19:40",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¿Cuál eliges? 🎄 Reto Gamer Invierno #shorts #christmas"
+  },
+  {
+   "t": "2026-12-17 19:40",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (El título incluye hashtags y emojis ('❄️ #iphone #christmas #shorts'), lo cual viola la regla estricta de que el título debe estar escrito enteramente en español latinoamericano sin elementos extraños (el uso de hashtags y palabras en inglés como 'christmas' "
+  },
+  {
+   "t": "2026-12-17 19:46",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¡Secretos del iPhone que no sabías! ❄️ #iphone #christmas #shorts"
   }
  ],
  "reviews": [
