@@ -1,37 +1,36 @@
 {
  "strategy": {
-  "summary_tr": "Verilerimiz didyouknow, versus ve quiz-wyr formatlarının (özellikle PlayStation sırları, GTA 6 ve nostaljik seçimler) 800-1000 bandında istikrarlı izlenme yakaladığını, tekil animasyon denemesinin (2 izlenme) ise zayıf kaldığını gösteriyor. Ancak Türkiye'deki devasa Brawl Stars ve mobil animasyon trendleri göz önüne alındığında, animasyon stüdyosu kapatılmamalı; aksine 'Metin2 +9 İtem Yanması Nostaljisi' ve 'Yılbaşı Milli Piyango Çekilişi Gamer Hayalleri' gibi yerel duygulara oynayan 25 saniyelik hikayelere kaydırılmalıdır. Deal/fiyat içerikleri düşük izlenme getirdiği için tamamen bırakılmalı, bunun yerine Samsung/iPhone kamera testleri ve oyun gizemleri gibi yüksek performanslı teknik formatlara odaklanılmalıdır.",
+  "summary_tr": "Animasyon testimiz (Kar Tanesi) 2 izlenmede kalarak zayıf performans gösterdi; ancak bu format tamamen kapatılmamalı, Türkiye'de milyonlar izlenen Brawl Stars animasyon trendine uygun yerel hikayelere uyarlanmalıdır. didyouknow ve versus formatları 800-1000+ bandıyla en istikrarlı trafiği getirirken, deal/fiyat odaklı içerikler tamamen dökülmektedir. Sonraki 24 saatte kış, yılbaşı ve yüksek etkileşimli oyun/teknoloji sırlarına odaklanılacaktır.",
   "decisions_tr": [
-   "Animasyon stüdyosu, 'Metin2 +9 İtem Yanması Nostaljisi' ve 'Yılbaşı Milli Piyango Çekilişi Gamer Hayalleri' temalı 25 saniyelik cut-paper animasyonlara odaklanmalıdır.",
-   "Deal ve ürün fiyatı odaklı içerikler tamamen durdurulacak; trafik çeken didyouknow ve versus formatlarına ağırlık verilecektir.",
-   "Türkiye'nin güncel arama trendleri ve yılbaşı atmosferi (Milli Piyango, kış teması), Brawl Stars, Minecraft ve GTA 6 dinamikleriyle birleştirilerek işlenecektir."
+   "Animasyon stüdyosu, 'Metin2 +9 İtem Yanma Kabusu' ve 'Brawl Stars Kış Sürprizi' gibi yerel duygulara hitap eden 25 saniyelik cut-paper animasyonlara yönlendirilmelidir.",
+   "Deal ve ürün fiyatı içeren tüm düşük performanslı formatlar derhal durdurulacaktır.",
+   "Türkiye'nin güncel arama ve yılbaşı gündemi, Brawl Stars, Minecraft ve iPhone/Samsung kamera testleriyle harmanlanarak didyouknow ve versus formatlarında işlenecektir."
   ],
   "today_themes": [
-   "Samsung Galaxy vs iPhone Camera Stability Test for Turkish Mobile Gamers",
-   "Brawl Stars Winter Update Hidden Secrets & Notification Animation Physics",
-   "GTA 6 Map Size Compared to Real Turkish Cities (Istanbul & Kahramanmaras context)",
-   "Metin2 Nostalgia: Why +9 Item Upgrade Anxiety Still Haunts Gamers",
-   "New Year's Eve Milli Piyango Jackpot vs High-End Gaming PC Setup"
+   "Brawl Stars Winter Animation Secrets vs Notification Bell Physics",
+   "Samsung Galaxy S27 Ultra vs iPhone Camera Stability Test for Turkish Mobile Gamers",
+   "GTA 6 Map Scale Compared to Istanbul and Regional Turkish Provinces",
+   "Metin2 Nostalgia: Why +9 Sword Burning Still Hurts Turkish Gamers",
+   "New Year Milli Piyango Jackpot vs Ultimate Gaming PC Dilemma"
   ],
   "evergreen_topics": [
-   "PlayStation (console)",
-   "Grand Theft Auto VI",
-   "Minecraft",
    "Brawl Stars",
+   "Minecraft",
+   "Grand Theft Auto VI",
    "Metin2",
-   "Mobile gaming"
+   "PlayStation 5"
   ],
   "focus": [
-   "PlayStation secrets",
-   "GTA 6 physics and map details",
-   "Brawl Stars & Minecraft winter lore",
-   "Metin2 & mobile gaming nostalgia",
-   "Tech camera stability tests"
+   "Brawl Stars",
+   "Minecraft",
+   "GTA 6",
+   "Metin2 nostalgia",
+   "Smartphone camera tests"
   ],
   "avoid": [
-   "Deal and product price-tag shorts",
-   "Low-effort standalone abstract animation experiments without gaming hooks",
-   "Generic news without local or emotional connection"
+   "Deal and price-tag content",
+   "Pure technical animation without gaming/local connection",
+   "Politics and religion"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -39,14 +38,14 @@
    "3things"
   ],
   "hook_tips": [
-   "Start immediately with a shocking local gaming dilemma or phone camera comparison in the first 2 seconds.",
-   "Use familiar Turkish gaming slang and nostalgia triggers right at the beginning."
+   "Kullanıcının ilk 2 saniyede 'bunu kesin yanlış biliyorum' diyeceği ezber bozan bir detayla başla.",
+   "Türkiye'deki oyuncuların anında empati kuracağı nostaljik veya güncel bir acıyla (Metin2 item yanması vb.) kancayı at."
   ],
   "title_tips": [
-   "Keep titles under 50 characters with high-impact emojis (🎄, 📱, 🎮).",
-   "Combine trending local search curiosity with major gaming franchises."
+   "Başlıklarda emoji kullanımını (🎄, 📱, 🎮) kitleyi yakalamak için aktif tut.",
+   "Merak uyandıran, soru soran veya 'Sadece %1'i bilir' tarzı meydan okuyan Türkçe başlıklar seç."
   ],
-  "date": "2026-12-17T01:28"
+  "date": "2026-12-17T13:25"
  },
  "videos": [
   {
@@ -359,19 +358,20 @@
    "kind": "news",
    "date": "2026-12-17 01:35",
    "views": 0
+  },
+  {
+   "id": "EHsMTPEIgN0",
+   "title": "Sadece %1'i 5/5 Yapabilir! 🎄 Oyunu Emojilerden Tahmin Et #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-17 13:26",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-06 18:14",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "6/10 — geri çevrildi, yeniden yazılıyor (Hook strength is weak; 'Riot Games'ten dev sızıntı geldi!' is generic and doesn't hit the first 6 words with enough punch.; Contains too much fluff ('Ama sızıntının asıl şoke eden kısmı sona saklandı', 'Fakat burada işler garipleşiyor') which hurts pacing for"
-  },
-  {
-   "t": "2026-12-06 18:14",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Riot'tan Beklenmeyen Hamle! 🎮 #riotgames #gaming #shorts"
-  },
   {
    "t": "2026-12-06 18:22",
    "role": "Yayın Yönetmeni",
@@ -761,6 +761,16 @@
    "t": "2026-12-17 01:35",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: GPT-6.3 iPhone Şifresini Çözdü mü? #YapayZeka #Teknoloji"
+  },
+  {
+   "t": "2026-12-17 13:25",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, 'Metin2 +9 İtem Yanma Kabusu' ve 'Brawl Stars Kış Sürprizi' gibi yerel duygulara hitap eden 25 saniyelik cut-paper animasyonlara yönlendirilmelidir.; Deal ve ürün fiyatı içeren tüm düşük performanslı formatlar derhal durdurulacaktır.; Türkiye'nin günce"
+  },
+  {
+   "t": "2026-12-17 13:26",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Sadece %1'i 5/5 Yapabilir! 🎄 Oyunu Emojilerden Tahmin Et #shorts #christmas"
   }
  ],
  "reviews": [
@@ -920,6 +930,15 @@
     "Animasyon stüdyosu, 'Metin2 +9 İtem Yanması Nostaljisi' ve 'Yılbaşı Milli Piyango Çekilişi Gamer Hayalleri' temalı 25 saniyelik cut-paper animasyonlara odaklanmalıdır.",
     "Deal ve ürün fiyatı odaklı içerikler tamamen durdurulacak; trafik çeken didyouknow ve versus formatlarına ağırlık verilecektir.",
     "Türkiye'nin güncel arama trendleri ve yılbaşı atmosferi (Milli Piyango, kış teması), Brawl Stars, Minecraft ve GTA 6 dinamikleriyle birleştirilerek işlenecektir."
+   ]
+  },
+  {
+   "date": "2026-12-17T13:25",
+   "summary": "Animasyon testimiz (Kar Tanesi) 2 izlenmede kalarak zayıf performans gösterdi; ancak bu format tamamen kapatılmamalı, Türkiye'de milyonlar izlenen Brawl Stars animasyon trendine uygun yerel hikayelere uyarlanmalıdır. didyouknow ve versus formatları 800-1000+ bandıyla en istikrarlı trafiği getirirken, deal/fiyat odaklı içerikler tamamen dökülmektedir. Sonraki 24 saatte kış, yılbaşı ve yüksek etkileşimli oyun/teknoloji sırlarına odaklanılacaktır.",
+   "decisions": [
+    "Animasyon stüdyosu, 'Metin2 +9 İtem Yanma Kabusu' ve 'Brawl Stars Kış Sürprizi' gibi yerel duygulara hitap eden 25 saniyelik cut-paper animasyonlara yönlendirilmelidir.",
+    "Deal ve ürün fiyatı içeren tüm düşük performanslı formatlar derhal durdurulacaktır.",
+    "Türkiye'nin güncel arama ve yılbaşı gündemi, Brawl Stars, Minecraft ve iPhone/Samsung kamera testleriyle harmanlanarak didyouknow ve versus formatlarında işlenecektir."
    ]
   }
  ]
