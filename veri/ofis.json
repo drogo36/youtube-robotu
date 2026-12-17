@@ -1456,19 +1456,20 @@
    "kind": "quiz",
    "date": "2026-12-16 23:19",
    "views": 0
+  },
+  {
+   "id": "W47j8M6bYeY",
+   "title": "Batteries Do This?! 🔋 #winter #tech #shorts",
+   "format": "didyouknow",
+   "topic": "Battery",
+   "deal": false,
+   "score": 4,
+   "kind": "evergreen",
+   "date": "2026-12-17 04:06",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-11 13:53",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Hook strength is weak in the first 6 words: 'Supreme Court ruled games are' lacks a punchy, mind-blowing framing.; Factual safety/Coherence issue: The phrase 'Respawn verdict' is factually confusing and misrepresents the Supreme Court ruling (Brown v. Enterta"
-  },
-  {
-   "t": "2026-12-11 13:53",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Video Games Sound Fake 🎮 #gaming #winter #shorts"
-  },
   {
    "t": "2026-12-11 13:59",
    "role": "Yayın Yönetmeni",
@@ -1858,6 +1859,16 @@
    "t": "2026-12-16 23:19",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Hardest Winter Would You Rather 🎄 #shorts"
+  },
+  {
+   "t": "2026-12-17 03:59",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains the hashtag '#winter' which is irrelevant to the topic of batteries and has no connection to the content, violating the strict constraint on extraneous elements.; Hook strength in the first 6 words ('You can make a battery using') is weak and f"
+  },
+  {
+   "t": "2026-12-17 04:06",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Batteries Do This?! 🔋 #winter #tech #shorts"
   }
  ],
  "reviews": [
