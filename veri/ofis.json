@@ -1,48 +1,45 @@
 {
  "strategy": {
-  "summary_tr": "Kanal analizi, 'didyouknow' ve sıralama formatlarının istikrarlı etkileşim getirdiğini, 10 Aralık'taki 'anim' (cut-paper animasyon) videosunun iyi performans gösterdiğini doğrulamaktadır; bu nedenle animasyon stüdyosu bu formata devam etmelidir. 0 görüntülemeli yeni videolar kötü zamanlamadan kaynaklanmaktadır, konular silinmemelidir. Ticari (deal) içerikler ve düşük performanslı tekrarlar tamamen durdurulmalı, ABD'nin güncel arama trendlerindeki uzay (SpaceX) ve teknoloji (telefon pilleri, yapay zeka) başlıklarına odaklanılmalıdır.",
+  "summary_tr": "Kanal analizi, 'didyouknow' ve '3things' formatlarının güçlü etkileşim getirdiğini, 10 Aralık'taki 'anim' (cut-paper animasyon) videosunun ise organik olarak öne çıktığını doğrulamaktadır; animasyon stüdyosu bu formata devam etmelidir. 0 görüntülemeli yeni videolar tamamen kötü zamanlama ve saat dilimi uyumsuzluğundan kaynaklanmaktadır, konular kesinlikle silinmemelidir. Ticari (deal) içerikler ve fiyat odaklı paylaşımlar Shorts dinamiklerinde başarısızdır; bu yüzden yapay zeka, telefon pilleri ve SpaceX gibi yüksek talep gören teknoloji ve uzay trendlerine odaklanılmalıdır.",
   "decisions_tr": [
-   "Animasyon stüdyosu, kış şartlarında telefon pillerinin neden hızla bittiğini anlatan 25 saniyelik yeni bir cut-paper animasyon üretecektir.",
-   "ABD arama trendlerindeki SpaceX ve teknoloji gündemi, '3things' ve 'didyouknow' formatlarıyla işlenecektir.",
-   "Ticari (deal) içerikler durdurulacak; en çok izlenen uzay, bilim ve teknoloji odaklı kurgulara öncelik verilecektir."
+   "Animasyon stüdyosu, kış şartlarında lityum-iyon pillerin neden hızla bittiğini anlatan 25 saniyelik yeni bir cut-paper animasyon üretecektir.",
+   "ABD arama trendlerindeki SpaceX, yapay zeka işlemcileri ve bağlı araç teknolojileri, '3things' ve 'didyouknow' formatlarıyla işlenecektir.",
+   "Ticari (deal) ve fiyat/ürün içeriği barındıran tüm videolar tamamen durdurulacak; en çok izlenen uzay, bilim ve teknoloji odaklı kurgulara öncelik verilecektir."
   ],
   "today_themes": [
    "3 Mind-Blowing Facts About SpaceX Launches And Winter Weather Physics 🚀🧊 #spacex #space #shorts",
    "Why Extreme Winter Cold Actually Destroys Phone Batteries 🔋❄️ #tech #winter #shorts",
-   "3 Mind-Blowing Facts About ChatGPT's New Computer Processing Features 💻⚡ #tech #shorts",
-   "How Dave's Killer Bread Recall Happened And Food Science Facts 🍞🤯 #science #shorts",
+   "3 Mind-Blowing Facts About Connected Vehicle Security And AI Processing 🚗💻 #tech #shorts",
    "3 Mind-Blowing Facts About Winter Space Phenomena That Sound Fake 🌌🧊 #space #shorts"
   ],
   "evergreen_topics": [
    "SpaceX",
    "Lithium-ion battery",
-   "Artificial intelligence",
-   "Aurora",
-   "Snowflake"
+   "Connected car",
+   "Artificial intelligence"
   ],
   "focus": [
-   "Space and physics",
+   "Space",
+   "Tech hardware",
    "Winter science",
-   "Tech hardware and AI",
-   "Cut-paper animation"
+   "AI features"
   ],
   "avoid": [
-   "Commercial deals and price mentions",
-   "Low-performing generic quizzes",
-   "Direct duplicate topics without new angles"
+   "Commercial deals",
+   "Direct price comparisons",
+   "Generic winter emoji quizzes without strong data"
   ],
   "prefer_formats": [
    "3things",
-   "didyouknow",
-   "breaking"
+   "didyouknow"
   ],
   "hook_tips": [
-   "Start immediately with a shocking physical paradox or counter-intuitive fact within the first 2 seconds."
+   "Start immediately with the most counter-intuitive part of the tech or space fact within the first 2 seconds."
   ],
   "title_tips": [
-   "Keep titles under 50 characters, use high-contrast emojis, and include viral search keywords like #spacex or #tech."
+   "Keep titles under 50 characters, using high-impact emojis and phrasing that frames the fact as unbelievable."
   ],
-  "date": "2026-12-17T10:22"
+  "date": "2026-12-17T20:13"
  },
  "videos": [
   {
@@ -1499,19 +1496,20 @@
    "kind": "rank",
    "date": "2026-12-17 13:35",
    "views": 0
+  },
+  {
+   "id": "ikndU23Izt0",
+   "title": "Impossible Winter Choice! 🎄 #shorts #christmas",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-17 20:18",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-11 23:05",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-11 23:05",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon Stüdyosu haftalık üretim hızını koruyacak; sonraki animasyon konusu mikroskobik süreçler (Petrichor veya Elmas Yağmuru) arasından seçilecek.; ABD gündemindeki 'inheritance', teknoloji merakı (Morse kodu/ekran dayanıklılığı) ve viral bilim gerçekleri 'didyouknow'"
-  },
   {
    "t": "2026-12-12 07:09",
    "role": "Veri Analisti",
@@ -1901,18 +1899,19 @@
    "t": "2026-12-17 13:35",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Ranking Insane Winter Physics And SpaceX Facts 🧊 #shorts #science"
+  },
+  {
+   "t": "2026-12-17 20:13",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış şartlarında lityum-iyon pillerin neden hızla bittiğini anlatan 25 saniyelik yeni bir cut-paper animasyon üretecektir.; ABD arama trendlerindeki SpaceX, yapay zeka işlemcileri ve bağlı araç teknolojileri, '3things' ve 'didyouknow' formatlarıyla işle"
+  },
+  {
+   "t": "2026-12-17 20:18",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Impossible Winter Choice! 🎄 #shorts #christmas"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-02T00:56",
-   "summary": "Geçmiş verilere baktığımızda, 'didyouknow' ve 'breaking' formatlarındaki GTA 6, Roblox ve Nintendo Switch 2 içerikleri (örn. 203, 270 ve 295 izlenme) kanalın ortalamasının çok üzerine çıkarak en yüksek etkileşimi sağlamıştır. Saf fiyat/indirim odaklı videolarımız ise izleyici çekemediği için başarısız olmuştur; bu yüzden fırsatları mutlaka büyük haberler ve merak uyandıran sızıntılarla harmanlayarak sunmalıyız.",
-   "decisions": [
-    "Saf fiyat ve indirim odaklı videoları tamamen bırakıp, en iyi fırsatları sadece büyük oyun haberleri ve sızıntıların içine organik olarak entegre edeceğiz.",
-    "GTA 6, Nintendo Switch 2 ve Roblox gibi yüksek performans gösteren franchise'lara odaklanarak 'didyouknow' ve 'breaking' formatlarını önceliklendireceğiz.",
-    "İzleyicinin kaydırmasını durdurmak için başlık ve ilk saniye kancalarında şaşırtıcı istatistikler ve doğrulanmamış sızıntı vurgularını artıracağız."
-   ]
-  },
   {
    "date": "2026-12-02T21:36",
    "summary": "Verilerimizi incelediğimizde, Minecraft'ın gizli sırları (438 izlenme), GTA 6 sızıntıları (153-270 izlenme) ve Nintendo Switch 2 haberleri gibi büyük IP'lere odaklanan 'didyouknow' ve 'breaking' formatlarının en yüksek görüntülenmeyi aldığını görüyoruz. Saf fiyat veya düz kutu açılış/indirim videoları ise izleyicinin ilgisini çekmeyerek düşük kalıyor; bu nedenle fırsatları mutlaka büyük haberler veya sızıntılarla harmanlamalıyız.",
@@ -2172,6 +2171,15 @@
     "Animasyon stüdyosu, kış şartlarında telefon pillerinin neden hızla bittiğini anlatan 25 saniyelik yeni bir cut-paper animasyon üretecektir.",
     "ABD arama trendlerindeki SpaceX ve teknoloji gündemi, '3things' ve 'didyouknow' formatlarıyla işlenecektir.",
     "Ticari (deal) içerikler durdurulacak; en çok izlenen uzay, bilim ve teknoloji odaklı kurgulara öncelik verilecektir."
+   ]
+  },
+  {
+   "date": "2026-12-17T20:13",
+   "summary": "Kanal analizi, 'didyouknow' ve '3things' formatlarının güçlü etkileşim getirdiğini, 10 Aralık'taki 'anim' (cut-paper animasyon) videosunun ise organik olarak öne çıktığını doğrulamaktadır; animasyon stüdyosu bu formata devam etmelidir. 0 görüntülemeli yeni videolar tamamen kötü zamanlama ve saat dilimi uyumsuzluğundan kaynaklanmaktadır, konular kesinlikle silinmemelidir. Ticari (deal) içerikler ve fiyat odaklı paylaşımlar Shorts dinamiklerinde başarısızdır; bu yüzden yapay zeka, telefon pilleri ve SpaceX gibi yüksek talep gören teknoloji ve uzay trendlerine odaklanılmalıdır.",
+   "decisions": [
+    "Animasyon stüdyosu, kış şartlarında lityum-iyon pillerin neden hızla bittiğini anlatan 25 saniyelik yeni bir cut-paper animasyon üretecektir.",
+    "ABD arama trendlerindeki SpaceX, yapay zeka işlemcileri ve bağlı araç teknolojileri, '3things' ve 'didyouknow' formatlarıyla işlenecektir.",
+    "Ticari (deal) ve fiyat/ürün içeriği barındıran tüm videolar tamamen durdurulacak; en çok izlenen uzay, bilim ve teknoloji odaklı kurgulara öncelik verilecektir."
    ]
   }
  ]
