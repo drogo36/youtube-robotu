@@ -1,10 +1,10 @@
 {
  "strategy": {
-  "summary_tr": "Animasyon testimiz (Kar Tanesi) 2 izlenmede kalarak zayıf performans gösterdi; ancak bu format tamamen kapatılmamalı, Türkiye'de milyonlar izlenen Brawl Stars animasyon trendine uygun yerel hikayelere uyarlanmalıdır. didyouknow ve versus formatları 800-1000+ bandıyla en istikrarlı trafiği getirirken, deal/fiyat odaklı içerikler tamamen dökülmektedir. Sonraki 24 saatte kış, yılbaşı ve yüksek etkileşimli oyun/teknoloji sırlarına odaklanılacaktır.",
+  "summary_tr": "Animasyon formatımız (Kar Tanesi) 3 izlenmede kalarak zayıf performans gösterdi; ancak bu format tamamen kapatılmamalı, Türkiye'de milyonlar izlenen Brawl Stars ve Metin2 nostaljisi gibi yerel hikayelere uyarlanmalıdır. didyouknow ve versus formatları istikrarlı 800+ izlenme getirirken, fiyat/deal odaklı içerikler Shorts dinamiklerinde ciddi şekilde düşmektedir. Sonraki 24 saatte kış, yılbaşı ve yüksek etkileşimli oyun sırlarına odaklanılacaktır.",
   "decisions_tr": [
-   "Animasyon stüdyosu, 'Metin2 +9 İtem Yanma Kabusu' ve 'Brawl Stars Kış Sürprizi' gibi yerel duygulara hitap eden 25 saniyelik cut-paper animasyonlara yönlendirilmelidir.",
+   "Animasyon stüdyosu, Türkiye'de milyonlar izlenen Brawl Stars animasyon trendine uygun olarak 'Metin2 +9 İtem Yanma Kabusu' ve 'Brawl Stars Kış Sürprizi' konularında 25 saniyelik cut-paper animasyonlar üretmelidir.",
    "Deal ve ürün fiyatı içeren tüm düşük performanslı formatlar derhal durdurulacaktır.",
-   "Türkiye'nin güncel arama ve yılbaşı gündemi, Brawl Stars, Minecraft ve iPhone/Samsung kamera testleriyle harmanlanarak didyouknow ve versus formatlarında işlenecektir."
+   "Türkiye'nin güncel arama gündemi ve yılbaşı hazırlıkları, Brawl Stars, Minecraft ve telefon kamera testleriyle harmanlanarak didyouknow ve versus formatlarında işlenecektir."
   ],
   "today_themes": [
    "Brawl Stars Winter Animation Secrets vs Notification Bell Physics",
@@ -28,8 +28,8 @@
    "Smartphone camera tests"
   ],
   "avoid": [
-   "Deal and price-tag content",
-   "Pure technical animation without gaming/local connection",
+   "Deal and price-tag videos",
+   "Pure weather/nature animations without gaming connection",
    "Politics and religion"
   ],
   "prefer_formats": [
@@ -38,14 +38,14 @@
    "3things"
   ],
   "hook_tips": [
-   "Kullanıcının ilk 2 saniyede 'bunu kesin yanlış biliyorum' diyeceği ezber bozan bir detayla başla.",
-   "Türkiye'deki oyuncuların anında empati kuracağı nostaljik veya güncel bir acıyla (Metin2 item yanması vb.) kancayı at."
+   "Use instant visual curiosity or local gamer pain points in the first 2 seconds",
+   "Reference popular Turkish gaming habits and winter/New Year themes"
   ],
   "title_tips": [
-   "Başlıklarda emoji kullanımını (🎄, 📱, 🎮) kitleyi yakalamak için aktif tut.",
-   "Merak uyandıran, soru soran veya 'Sadece %1'i bilir' tarzı meydan okuyan Türkçe başlıklar seç."
+   "Keep titles punchy with emojis and high-search keywords like GTA 6, Brawl Stars, and Metin2",
+   "Use curiosity gaps and percentage hooks like '%1'i Bilmiyor'"
   ],
-  "date": "2026-12-17T13:25"
+  "date": "2026-12-18T00:27"
  },
  "videos": [
   {
@@ -58,7 +58,7 @@
    "kind": "news",
    "date": "2026-12-06 18:13",
    "views": 975,
-   "checked": "2026-12-17 01:28"
+   "checked": "2026-12-18 00:26"
   },
   {
    "id": "zAxaRhw00go",
@@ -70,7 +70,7 @@
    "kind": "news",
    "date": "2026-12-06 18:22",
    "views": 118,
-   "checked": "2026-12-17 01:28"
+   "checked": "2026-12-18 00:26"
   },
   {
    "id": "SuSbe7j93W8",
@@ -82,7 +82,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:24",
    "views": 1069,
-   "checked": "2026-12-17 01:28"
+   "checked": "2026-12-18 00:26"
   },
   {
    "id": "IAZjnHIBrEw",
@@ -94,7 +94,7 @@
    "kind": "quiz",
    "date": "2026-12-07 02:39",
    "views": 5,
-   "checked": "2026-12-17 01:28"
+   "checked": "2026-12-18 00:26"
   },
   {
    "id": "xp3l7F2TrPg",
@@ -106,7 +106,7 @@
    "kind": "evergreen",
    "date": "2026-12-07 11:46",
    "views": 1009,
-   "checked": "2026-12-17 01:28"
+   "checked": "2026-12-18 00:26"
   },
   {
    "id": "Cob01ODCAoM",
@@ -117,8 +117,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-08 02:11",
-   "views": 408,
-   "checked": "2026-12-17 01:28"
+   "views": 410,
+   "checked": "2026-12-18 00:26"
   },
   {
    "id": "OIF3oxbSxBs",
@@ -130,7 +130,7 @@
    "kind": "news",
    "date": "2026-12-08 11:37",
    "views": 7,
-   "checked": "2026-12-17 01:28"
+   "checked": "2026-12-18 00:26"
   },
   {
    "id": "-dmJ69IX41Y",
@@ -142,7 +142,7 @@
    "kind": "news",
    "date": "2026-12-09 09:14",
    "views": 258,
-   "checked": "2026-12-17 01:28"
+   "checked": "2026-12-18 00:26"
   },
   {
    "id": "mOklgQFZ--0",
@@ -154,7 +154,7 @@
    "kind": "quiz",
    "date": "2026-12-09 09:15",
    "views": 1077,
-   "checked": "2026-12-17 01:28"
+   "checked": "2026-12-18 00:26"
   },
   {
    "id": "9LPoDFVCbN4",
@@ -166,7 +166,7 @@
    "kind": "quiz",
    "date": "2026-12-10 00:35",
    "views": 770,
-   "checked": "2026-12-17 01:28"
+   "checked": "2026-12-18 00:26"
   },
   {
    "id": "hfxZ3LdwtoM",
@@ -178,7 +178,7 @@
    "kind": "quiz",
    "date": "2026-12-10 13:19",
    "views": 413,
-   "checked": "2026-12-17 01:28"
+   "checked": "2026-12-18 00:26"
   },
   {
    "id": "FbhpYoGLz0M",
@@ -189,8 +189,8 @@
    "deal": false,
    "score": null,
    "date": "2026-12-10 20:43",
-   "views": 2,
-   "checked": "2026-12-17 01:28"
+   "views": 3,
+   "checked": "2026-12-18 00:27"
   },
   {
    "id": "RIn4NUKboL4",
@@ -202,7 +202,7 @@
    "kind": "quiz",
    "date": "2026-12-11 06:54",
    "views": 909,
-   "checked": "2026-12-17 01:28"
+   "checked": "2026-12-18 00:27"
   },
   {
    "id": "k46XIeoTLNc",
@@ -214,7 +214,7 @@
    "kind": "quiz",
    "date": "2026-12-12 00:12",
    "views": 929,
-   "checked": "2026-12-17 01:28"
+   "checked": "2026-12-18 00:27"
   },
   {
    "id": "9dJuuCUNGk0",
@@ -226,7 +226,7 @@
    "kind": "rank",
    "date": "2026-12-12 14:28",
    "views": 587,
-   "checked": "2026-12-17 01:28"
+   "checked": "2026-12-18 00:27"
   },
   {
    "id": "UaRP4T4gYx0",
@@ -238,7 +238,7 @@
    "kind": "quiz",
    "date": "2026-12-13 06:14",
    "views": 937,
-   "checked": "2026-12-17 01:28"
+   "checked": "2026-12-18 00:27"
   },
   {
    "id": "hJlMHrYVax8",
@@ -249,8 +249,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-13 21:20",
-   "views": 42,
-   "checked": "2026-12-17 01:28"
+   "views": 41,
+   "checked": "2026-12-18 00:27"
   },
   {
    "id": "KtKJX6pdhCg",
@@ -261,8 +261,8 @@
    "score": 8,
    "kind": "evergreen",
    "date": "2026-12-13 21:27",
-   "views": 921,
-   "checked": "2026-12-17 01:28"
+   "views": 920,
+   "checked": "2026-12-18 00:27"
   },
   {
    "id": "K_iJ4VqU9M4",
@@ -273,8 +273,8 @@
    "score": 8,
    "kind": "news",
    "date": "2026-12-14 11:33",
-   "views": 665,
-   "checked": "2026-12-17 01:28"
+   "views": 666,
+   "checked": "2026-12-18 00:27"
   },
   {
    "id": "9cE14lckXwQ",
@@ -286,7 +286,7 @@
    "kind": "news",
    "date": "2026-12-14 11:39",
    "views": 140,
-   "checked": "2026-12-17 01:28"
+   "checked": "2026-12-18 00:27"
   },
   {
    "id": "MlKEnQwwYgo",
@@ -297,8 +297,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-15 08:29",
-   "views": 661,
-   "checked": "2026-12-17 01:28"
+   "views": 673,
+   "checked": "2026-12-18 00:27"
   },
   {
    "id": "O-PinR3yOvA",
@@ -309,8 +309,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-15 08:36",
-   "views": 93,
-   "checked": "2026-12-17 01:28"
+   "views": 96,
+   "checked": "2026-12-18 00:27"
   },
   {
    "id": "6cUNeJ_w83Q",
@@ -321,8 +321,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-16 04:46",
-   "views": 157,
-   "checked": "2026-12-17 01:28"
+   "views": 184,
+   "checked": "2026-12-18 00:27"
   },
   {
    "id": "d0qW53GmSHA",
@@ -333,8 +333,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-16 17:25",
-   "views": 51,
-   "checked": "2026-12-17 01:28"
+   "views": 58,
+   "checked": "2026-12-18 00:27"
   },
   {
    "id": "RR2knsaXtbI",
@@ -345,8 +345,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-16 17:36",
-   "views": 512,
-   "checked": "2026-12-17 01:28"
+   "views": 653,
+   "checked": "2026-12-18 00:27"
   },
   {
    "id": "o2nPRa3lQF0",
@@ -357,7 +357,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-17 01:35",
-   "views": 0
+   "views": 4,
+   "checked": "2026-12-18 00:27"
   },
   {
    "id": "EHsMTPEIgN0",
@@ -368,35 +369,22 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-17 13:26",
+   "views": 0,
+   "checked": "2026-12-18 00:27"
+  },
+  {
+   "id": "VXuSodD8YA8",
+   "title": "Minecraft'ın Bilinmeyen Gerçekleri ve Rekorları #minecraft #oyun #shorts",
+   "format": "didyouknow",
+   "topic": "Minecraft",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-18 00:33",
    "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-06 18:22",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Riot'tan Beklenmeyen Hamle! 🎮 #riotgames #gaming #shorts"
-  },
-  {
-   "t": "2026-12-06 18:24",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Kış Temalı Oyunları Tahmin Et! 🎄 #shorts #christmas"
-  },
-  {
-   "t": "2026-12-06 20:14",
-   "role": "Veri Analisti",
-   "text": "3 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-06 20:14",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: GTA 6 ve kış/yılbaşı temalı formatlara ağırlık verilecek.; Düşük izlenen sade 'deal/indirim' odaklı videolar tamamen durdurulacak.; Metin2 nostaljisi ve yılbaşı bileti gibi trend arama terimleri teknoloji ve oyun dünyasıyla bağlanacak."
-  },
-  {
-   "t": "2026-12-07 02:39",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Hangi Oyunu Emojilerden Bildin? 🎄 #shorts #christmas"
-  },
   {
    "t": "2026-12-07 11:40",
    "role": "Veri Analisti",
@@ -771,6 +759,31 @@
    "t": "2026-12-17 13:26",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Sadece %1'i 5/5 Yapabilir! 🎄 Oyunu Emojilerden Tahmin Et #shorts #christmas"
+  },
+  {
+   "t": "2026-12-18 00:27",
+   "role": "Veri Analisti",
+   "text": "27 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-18 00:27",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, Türkiye'de milyonlar izlenen Brawl Stars animasyon trendine uygun olarak 'Metin2 +9 İtem Yanma Kabusu' ve 'Brawl Stars Kış Sürprizi' konularında 25 saniyelik cut-paper animasyonlar üretmelidir.; Deal ve ürün fiyatı içeren tüm düşük performanslı formatl"
+  },
+  {
+   "t": "2026-12-18 00:27",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Language constraint violated: The title contains '#minecraft #christmas #shorts', which are English words/tags, violating the strict rule that the title, script and description must be written entirely in Turkish.; Hook strength is weak: The first 6 words ('D"
+  },
+  {
+   "t": "2026-12-18 00:27",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Minecraft'ın Bilinmeyen Gerçekleri ve Rekorları #minecraft #oyun #shorts"
+  },
+  {
+   "t": "2026-12-18 00:33",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Minecraft'ın Bilinmeyen Gerçekleri ve Rekorları #minecraft #oyun #shorts"
   }
  ],
  "reviews": [
@@ -939,6 +952,15 @@
     "Animasyon stüdyosu, 'Metin2 +9 İtem Yanma Kabusu' ve 'Brawl Stars Kış Sürprizi' gibi yerel duygulara hitap eden 25 saniyelik cut-paper animasyonlara yönlendirilmelidir.",
     "Deal ve ürün fiyatı içeren tüm düşük performanslı formatlar derhal durdurulacaktır.",
     "Türkiye'nin güncel arama ve yılbaşı gündemi, Brawl Stars, Minecraft ve iPhone/Samsung kamera testleriyle harmanlanarak didyouknow ve versus formatlarında işlenecektir."
+   ]
+  },
+  {
+   "date": "2026-12-18T00:27",
+   "summary": "Animasyon formatımız (Kar Tanesi) 3 izlenmede kalarak zayıf performans gösterdi; ancak bu format tamamen kapatılmamalı, Türkiye'de milyonlar izlenen Brawl Stars ve Metin2 nostaljisi gibi yerel hikayelere uyarlanmalıdır. didyouknow ve versus formatları istikrarlı 800+ izlenme getirirken, fiyat/deal odaklı içerikler Shorts dinamiklerinde ciddi şekilde düşmektedir. Sonraki 24 saatte kış, yılbaşı ve yüksek etkileşimli oyun sırlarına odaklanılacaktır.",
+   "decisions": [
+    "Animasyon stüdyosu, Türkiye'de milyonlar izlenen Brawl Stars animasyon trendine uygun olarak 'Metin2 +9 İtem Yanma Kabusu' ve 'Brawl Stars Kış Sürprizi' konularında 25 saniyelik cut-paper animasyonlar üretmelidir.",
+    "Deal ve ürün fiyatı içeren tüm düşük performanslı formatlar derhal durdurulacaktır.",
+    "Türkiye'nin güncel arama gündemi ve yılbaşı hazırlıkları, Brawl Stars, Minecraft ve telefon kamera testleriyle harmanlanarak didyouknow ve versus formatlarında işlenecektir."
    ]
   }
  ]
