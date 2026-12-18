@@ -1547,14 +1547,20 @@
    "kind": "rank",
    "date": "2026-12-18 09:48",
    "views": 0
+  },
+  {
+   "id": "ge8vL9yfe04",
+   "title": "Only 1% Get 5/5 On This Winter Emoji Quiz ❄️ #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-18 13:03",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-12 07:16",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Can You Beat This Winter Emoji Quiz? 🎄 #shorts #winter"
-  },
   {
    "t": "2026-12-12 10:41",
    "role": "Yayın Yönetmeni",
@@ -1949,6 +1955,11 @@
    "t": "2026-12-18 09:48",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Ranking Wild Winter Space Phenomena 🤯 #shorts #space"
+  },
+  {
+   "t": "2026-12-18 13:03",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Only 1% Get 5/5 On This Winter Emoji Quiz ❄️ #shorts #christmas"
   }
  ],
  "reviews": [
