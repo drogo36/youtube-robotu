@@ -395,14 +395,20 @@
    "kind": "news",
    "date": "2026-12-18 09:55",
    "views": 0
+  },
+  {
+   "id": "AO75DlbCY4g",
+   "title": "Sadece %1'i 5/5 Yapar! 🎄 #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-18 17:17",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-08 02:10",
-   "role": "Veri Analisti",
-   "text": "5 videonun güncel izlenmesi toplandı"
-  },
   {
    "t": "2026-12-08 02:10",
    "role": "Kanal Müdürü",
@@ -797,6 +803,11 @@
    "t": "2026-12-18 09:55",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: GTA 6'da İddia Edilen Hata 🎄 #gta6 #quickresume #shorts"
+  },
+  {
+   "t": "2026-12-18 17:17",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Sadece %1'i 5/5 Yapar! 🎄 #shorts #christmas"
   }
  ],
  "reviews": [
