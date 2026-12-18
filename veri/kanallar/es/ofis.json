@@ -838,24 +838,20 @@
    "kind": "quiz",
    "date": "2026-12-18 00:18",
    "views": 0
+  },
+  {
+   "id": "qv2OF6gFSjM",
+   "title": "Cinépolis llega a Minecraft con Jumanji #minecraft #shorts",
+   "format": "didyouknow",
+   "topic": "Minecraft Jumanji Crossover",
+   "deal": false,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-18 03:54",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-10 13:00",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Uso de hashtags en inglés ('#gaming', '#christmas', '#shorts') en el título, lo cual viola la regla estricta de que el título debe estar enteramente en español latinoamericano.)"
-  },
-  {
-   "t": "2026-12-10 13:00",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Xbox Tuvo Un Accesorio Récord ❄️ #videojuegos #navidad #shorts"
-  },
-  {
-   "t": "2026-12-10 13:06",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Xbox Tuvo Un Accesorio Récord ❄️ #videojuegos #navidad #shorts"
-  },
   {
    "t": "2026-12-10 20:37",
    "role": "Animasyon Stüdyosu",
@@ -1240,6 +1236,21 @@
    "t": "2026-12-18 00:18",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¿Eres pro? Adivina el videojuego navideño 🎮❄️ #shorts #christmas"
+  },
+  {
+   "t": "2026-12-18 03:49",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "5/10 — geri çevrildi, yeniden yazılıyor (The script ends abruptly mid-sentence ('Nadie imaginaba ver a'), which breaks the video format.; The title includes the snow/winter emoji (❄️) and a winter hashtag which introduces unverified thematic elements not present in the source headline.)"
+  },
+  {
+   "t": "2026-12-18 03:49",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Cinépolis llega a Minecraft con Jumanji #minecraft #shorts"
+  },
+  {
+   "t": "2026-12-18 03:54",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Cinépolis llega a Minecraft con Jumanji #minecraft #shorts"
   }
  ],
  "reviews": [
