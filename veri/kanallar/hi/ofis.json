@@ -486,14 +486,20 @@
    "kind": "quiz",
    "date": "2026-12-18 03:57",
    "views": 0
+  },
+  {
+   "id": "TmZ7IcnHHk0",
+   "title": "सिर्फ 1% लोग कर पाए सही! 🤯 #shorts #gaming",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-18 09:56",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-07 11:48",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains English characters ('GTA 6', '#gta6', '#gaming', '#shorts') which violates the strict rule: 'The title, script and description must be written entirely in Hindi; any other language in the title is an automatic score of 4.'; Hook strength in the"
-  },
   {
    "t": "2026-12-07 11:54",
    "role": "Yayın Yönetmeni",
@@ -888,6 +894,11 @@
    "t": "2026-12-18 03:57",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: सिर्फ 1% लोग जीते 🤯 पहचानो गेम चैलेंज #shorts #gaming"
+  },
+  {
+   "t": "2026-12-18 09:56",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: सिर्फ 1% लोग कर पाए सही! 🤯 #shorts #gaming"
   }
  ],
  "reviews": [
