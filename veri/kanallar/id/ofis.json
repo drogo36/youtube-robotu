@@ -1,35 +1,35 @@
 {
  "strategy": {
-  "summary_tr": "Roblox, Minecraft ve akıllı telefon donanım karşılaştırmaları en yüksek izlenmeyi getirirken, kar temalı animasyon sıfır çekmiştir çünkü tropikal Endonezya kitlesi karla bağ kuramaz; ancak animasyon stüdyosu kapatılmamalı, muson yağmurları ve telefon anakartı gibi yerel görsel konulara yönlendirilmelidir. Doğrudan ürün fiyatı içeren (deal) videolar düşük izleniyor, bu yüzden odağı yüksek etkileşimli teknik karşılaştırmalara ve 'fakta unik' formatlarına vermeliyiz.",
+  "summary_tr": "Roblox, Minecraft ve akıllı telefon karşılaştırmaları ile günlük teknoloji sırları (CCTV ve şarj hataları) en yüksek izlenmeleri getirirken, kış temalı animasyon sıfır çekmiştir çünkü tropikal Endonezya kitlesi karla bağ kuramaz; ancak animasyon stüdyosu kapatılmamalı, muson yağmurları ve telefon anakartı gibi yerel görsel konulara yönlendirilmelidir. Doğrudan ürün fiyatı içeren (deal) videolar düşük izleniyor, bu yüzden odağı yüksek etkileşimli teknik karşılaştırmalara ve 'fakta unik' formatlarına vermeliyiz.",
   "decisions_tr": [
-   "Animasyon stüdyosuna devam et ancak kış temasını tamamen yasakla; muson yağmurunda telefonun su alması gibi yerel konulara odaklan.",
-   "Doğrudan satış (deal) içeren videoları kes, bunun yerine izlenme getiren didyouknow ve versus formatlarına ağırlık ver.",
-   "Endonezya'nın güncel arama trendleri olan akıllı telefon donanımları (Galaxy Z Fold / iPhone karşılaştırmaları) ve günlük teknoloji sırlarını (CCTV, şarj hataları) 24 saat içinde işleme al."
+   "Animasyon stüdyosuna devam et ancak kış temasını tamamen yasakla; muson yağmurunda telefon anakartının yanması gibi yerel görsel konulara odaklan.",
+   "Doğrudan satış (deal) içeren videoları kes, bunun yerine en çok izlenen didyouknow ve versus formatlarına ağırlık ver.",
+   "Endonezya'nın güncel arama trendleri ve en çok izlenen YouTube videolarından ilham alarak akıllı telefon karşılaştırmaları ile günlük teknoloji sırlarını 24 saat içinde işleme al."
   ],
   "today_themes": [
    "didyouknow: Tropical Rain Phone Danger — What actually happens to your smartphone motherboard when water gets in during heavy monsoon rain",
    "versus: Samsung Galaxy Z Fold vs iPhone camera stability test while running in tropical conditions",
    "3things: 3 kesalahan sepele saat mengecas HP di musim hujan yang bikin baterai cepat kembung",
    "didyouknow: CCTV Technology Secrets — Why red lights appear on CCTV cameras at night in local neighborhoods",
-   "didyouknow: Cloud Gaming Magic — How heavy console games run smoothly on low-end mobile phones without lag"
+   "didyouknow: Cloud Gaming Magic — How heavy console games run smoothly on low-end smartphones without downloading huge files"
   ],
   "evergreen_topics": [
-   "Mobile Legends: Bang Bang",
-   "Free Fire",
-   "Smartphone battery",
-   "Cloud gaming",
-   "Closed-circuit television"
+   "Mobile operating system",
+   "Smartphone",
+   "Closed-circuit television",
+   "Electric vehicle",
+   "Lithium-ion battery"
   ],
   "focus": [
    "Roblox",
    "Minecraft",
    "Smartphone hardware comparisons",
-   "Local tech secrets and everyday myths"
+   "Daily tech secrets"
   ],
   "avoid": [
-   "Snow and winter themes",
-   "Direct product deals and pricing videos",
-   "Generic low-effort clickbait without visual proof"
+   "Winter/snow themes",
+   "Direct product price/deal videos",
+   "Low-engagement static formats"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -37,14 +37,12 @@
    "3things"
   ],
   "hook_tips": [
-   "Gunakan visual yang langsung menunjukkan masalah nyata seperti HP basah atau perbandingan layar dalam 2 detik pertama.",
-   "Mulai dengan pertanyaan provokatif 'Yakin HP kamu aman dari...' untuk memicu rasa penasaran penonton Indonesia."
+   "Start immediately with a shocking local tech fact or visual comparison within the first 2 seconds."
   ],
   "title_tips": [
-   "Gunakan kata kunci emosional seperti 'Fakta Gila', 'Bikin Kaget', atau 'Jangan Lakukan Ini' yang terbukti menarik klik.",
-   "Gabungkan nama game/gadget populer dengan misteri sehari-hari."
+   "Use high-energy Indonesian phrasing with popular trigger words like 'Fakta Gila', 'Bikin Kaget', and relevant emojis."
   ],
-  "date": "2026-12-18T00:35"
+  "date": "2026-12-18T09:57"
  },
  "videos": [
   {
@@ -57,7 +55,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:42",
    "views": 1231,
-   "checked": "2026-12-18 00:34"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "vNpaQl3iOTw",
@@ -69,7 +67,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:49",
    "views": 1215,
-   "checked": "2026-12-18 00:34"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "rs24PTSBe8Y",
@@ -81,7 +79,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:56",
    "views": 357,
-   "checked": "2026-12-18 00:34"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "N-DfeDmtDBI",
@@ -93,7 +91,7 @@
    "kind": "news",
    "date": "2026-12-07 02:46",
    "views": 80,
-   "checked": "2026-12-18 00:34"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "nW3VlrEUlS4",
@@ -105,7 +103,7 @@
    "kind": "evergreen",
    "date": "2026-12-07 12:01",
    "views": 1239,
-   "checked": "2026-12-18 00:34"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "3AWdL8dfLOk",
@@ -117,7 +115,7 @@
    "kind": "quiz",
    "date": "2026-12-08 02:14",
    "views": 919,
-   "checked": "2026-12-18 00:34"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "XO0PeTXjPRs",
@@ -129,7 +127,7 @@
    "kind": "rank",
    "date": "2026-12-08 11:46",
    "views": 644,
-   "checked": "2026-12-18 00:34"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "Kn9cWllxRVI",
@@ -141,7 +139,7 @@
    "kind": "evergreen",
    "date": "2026-12-09 00:16",
    "views": 597,
-   "checked": "2026-12-18 00:34"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "jLZA_liIVrE",
@@ -153,7 +151,7 @@
    "kind": "rank",
    "date": "2026-12-09 09:20",
    "views": 1081,
-   "checked": "2026-12-18 00:34"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "fJzTVtItpUM",
@@ -165,7 +163,7 @@
    "kind": "rank",
    "date": "2026-12-10 00:40",
    "views": 1157,
-   "checked": "2026-12-18 00:34"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "rg-7Vl3ktD8",
@@ -177,7 +175,7 @@
    "kind": "rank",
    "date": "2026-12-10 13:39",
    "views": 389,
-   "checked": "2026-12-18 00:35"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "aAExj_BkMKw",
@@ -189,7 +187,7 @@
    "score": null,
    "date": "2026-12-10 20:48",
    "views": 0,
-   "checked": "2026-12-18 00:35"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "UCVWZ9JjkWk",
@@ -201,7 +199,7 @@
    "kind": "quiz",
    "date": "2026-12-11 06:58",
    "views": 498,
-   "checked": "2026-12-18 00:35"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "rUsapgnNw1o",
@@ -213,7 +211,7 @@
    "kind": "rank",
    "date": "2026-12-12 00:21",
    "views": 0,
-   "checked": "2026-12-18 00:35"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "uKzke2BPnUw",
@@ -225,7 +223,7 @@
    "kind": "rank",
    "date": "2026-12-12 14:32",
    "views": 891,
-   "checked": "2026-12-18 00:35"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "5hFQ6Xp7a6M",
@@ -237,7 +235,7 @@
    "kind": "news",
    "date": "2026-12-13 06:30",
    "views": 1034,
-   "checked": "2026-12-18 00:35"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "rPy5hfdtAmI",
@@ -249,7 +247,7 @@
    "kind": "rank",
    "date": "2026-12-13 21:38",
    "views": 267,
-   "checked": "2026-12-18 00:35"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "hJKbnAeGaAo",
@@ -261,7 +259,7 @@
    "kind": "rank",
    "date": "2026-12-13 21:40",
    "views": 448,
-   "checked": "2026-12-18 00:35"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "zLCbHp5puBU",
@@ -273,7 +271,7 @@
    "kind": "rank",
    "date": "2026-12-14 11:43",
    "views": 328,
-   "checked": "2026-12-18 00:35"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "KnMmDkvCYLg",
@@ -285,7 +283,7 @@
    "kind": "quiz",
    "date": "2026-12-14 11:44",
    "views": 572,
-   "checked": "2026-12-18 00:35"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "cXgklgDMkcE",
@@ -297,7 +295,7 @@
    "kind": "rank",
    "date": "2026-12-15 08:44",
    "views": 894,
-   "checked": "2026-12-18 00:35"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "nUdyaZKsHSA",
@@ -309,7 +307,7 @@
    "kind": "news",
    "date": "2026-12-15 08:50",
    "views": 544,
-   "checked": "2026-12-18 00:35"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "6jo4pdLZ0os",
@@ -320,8 +318,8 @@
    "score": null,
    "kind": "evergreen",
    "date": "2026-12-16 18:41",
-   "views": 814,
-   "checked": "2026-12-18 00:35"
+   "views": 940,
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "LfbzLNPOUXY",
@@ -333,7 +331,7 @@
    "kind": "evergreen",
    "date": "2026-12-16 18:57",
    "views": 836,
-   "checked": "2026-12-18 00:35"
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "p4_Y2I4mZVE",
@@ -344,8 +342,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-17 05:46",
-   "views": 108,
-   "checked": "2026-12-18 00:35"
+   "views": 132,
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "r0EgKw9NvQE",
@@ -356,8 +354,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-17 13:46",
-   "views": 489,
-   "checked": "2026-12-18 00:35"
+   "views": 550,
+   "checked": "2026-12-18 09:57"
   },
   {
    "id": "LMRm316drC8",
@@ -368,6 +366,18 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-18 00:35",
+   "views": 300,
+   "checked": "2026-12-18 09:57"
+  },
+  {
+   "id": "JvokVT03P3Q",
+   "title": "Rahasia Teknologi Sehari-Hari Paling Gila 🤯 #shorts #tech",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-18 09:58",
    "views": 0
   }
  ],
@@ -756,6 +766,21 @@
    "t": "2026-12-18 00:35",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Rahasia Infrastruktur Sehari-Hari Yang Bikin Kaget 🤯 #shorts #fakta"
+  },
+  {
+   "t": "2026-12-18 09:57",
+   "role": "Veri Analisti",
+   "text": "27 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-18 09:57",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosuna devam et ancak kış temasını tamamen yasakla; muson yağmurunda telefon anakartının yanması gibi yerel görsel konulara odaklan.; Doğrudan satış (deal) içeren videoları kes, bunun yerine en çok izlenen didyouknow ve versus formatlarına ağırlık ver.; Endo"
+  },
+  {
+   "t": "2026-12-18 09:58",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Rahasia Teknologi Sehari-Hari Paling Gila 🤯 #shorts #tech"
   }
  ],
  "reviews": [
@@ -936,6 +961,15 @@
     "Animasyon stüdyosuna devam et ancak kış temasını tamamen yasakla; muson yağmurunda telefonun su alması gibi yerel konulara odaklan.",
     "Doğrudan satış (deal) içeren videoları kes, bunun yerine izlenme getiren didyouknow ve versus formatlarına ağırlık ver.",
     "Endonezya'nın güncel arama trendleri olan akıllı telefon donanımları (Galaxy Z Fold / iPhone karşılaştırmaları) ve günlük teknoloji sırlarını (CCTV, şarj hataları) 24 saat içinde işleme al."
+   ]
+  },
+  {
+   "date": "2026-12-18T09:57",
+   "summary": "Roblox, Minecraft ve akıllı telefon karşılaştırmaları ile günlük teknoloji sırları (CCTV ve şarj hataları) en yüksek izlenmeleri getirirken, kış temalı animasyon sıfır çekmiştir çünkü tropikal Endonezya kitlesi karla bağ kuramaz; ancak animasyon stüdyosu kapatılmamalı, muson yağmurları ve telefon anakartı gibi yerel görsel konulara yönlendirilmelidir. Doğrudan ürün fiyatı içeren (deal) videolar düşük izleniyor, bu yüzden odağı yüksek etkileşimli teknik karşılaştırmalara ve 'fakta unik' formatlarına vermeliyiz.",
+   "decisions": [
+    "Animasyon stüdyosuna devam et ancak kış temasını tamamen yasakla; muson yağmurunda telefon anakartının yanması gibi yerel görsel konulara odaklan.",
+    "Doğrudan satış (deal) içeren videoları kes, bunun yerine en çok izlenen didyouknow ve versus formatlarına ağırlık ver.",
+    "Endonezya'nın güncel arama trendleri ve en çok izlenen YouTube videolarından ilham alarak akıllı telefon karşılaştırmaları ile günlük teknoloji sırlarını 24 saat içinde işleme al."
    ]
   }
  ]
