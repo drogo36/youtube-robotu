@@ -866,19 +866,31 @@
    "kind": "quiz",
    "date": "2026-12-18 09:42",
    "views": 0
+  },
+  {
+   "id": "Aj0NiWSmobI",
+   "title": "¡Mitos de Tecnología e Invierno! ❄️ #shorts #tech",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-18 16:58",
+   "views": 0
+  },
+  {
+   "id": "Tvx-3KtAv8k",
+   "title": "Adivina el Videojuego Versión Invierno 🎄 #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-18 16:59",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-11 06:37",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Uso de hashtags en el título ('#thegameawards #gaming #shorts'), lo cual viola la norma estricta de que el título debe estar escrito enteramente en español latino sin elementos extraños o metadatos de plataforma.; El gancho en los primeros 6 palabras ('¿Sabía"
-  },
-  {
-   "t": "2026-12-11 06:37",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: GTA 6 hizo historia en The Game Awards"
-  },
   {
    "t": "2026-12-11 06:42",
    "role": "Yayın Yönetmeni",
@@ -1268,6 +1280,16 @@
    "t": "2026-12-18 09:42",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Adivina el Videojuego Edición Invierno 🎄❄️ #shorts #christmas"
+  },
+  {
+   "t": "2026-12-18 16:58",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¡Mitos de Tecnología e Invierno! ❄️ #shorts #tech"
+  },
+  {
+   "t": "2026-12-18 16:59",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Adivina el Videojuego Versión Invierno 🎄 #shorts #christmas"
   }
  ],
  "reviews": [
