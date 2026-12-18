@@ -901,14 +901,20 @@
    "kind": "quiz",
    "date": "2026-12-18 22:04",
    "views": 0
+  },
+  {
+   "id": "Da97uX9g33U",
+   "title": "Adivina el Videojuego (Edición Navidad) 🎄 #shorts",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-19 01:52",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-11 23:58",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Meksika'da patlayan telefon ekranı ve amiral gemisi (Samsung S26/S27 vs iPhone 18 Pro Max) trendini 'versus' formatıyla acilen video yapacağız.; Animasyon stüdyosuna doğa temalı içerikler yerine, Minecraft Creeper'ın doğuşu veya ilk PlayStation tasarımı gibi 25 saniyelik "
-  },
   {
    "t": "2026-12-12 00:00",
    "role": "Yayın Yönetmeni",
@@ -1303,6 +1309,11 @@
    "t": "2026-12-18 22:04",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¿Cuál eliges? 🎄 Edición Gamer Navidad #shorts #christmas"
+  },
+  {
+   "t": "2026-12-19 01:52",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Adivina el Videojuego (Edición Navidad) 🎄 #shorts"
   }
  ],
  "reviews": [
