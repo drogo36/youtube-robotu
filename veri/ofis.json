@@ -1536,14 +1536,20 @@
    "kind": "quiz",
    "date": "2026-12-18 05:49",
    "views": 0
+  },
+  {
+   "id": "FNZfqwe8kNE",
+   "title": "Ranking Wild Winter Space Phenomena 🤯 #shorts #space",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-18 09:48",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-12 07:15",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Internet Secrets That Sound Fake ❄️ #christmas #shorts"
-  },
   {
    "t": "2026-12-12 07:16",
    "role": "Yayın Yönetmeni",
@@ -1938,6 +1944,11 @@
    "t": "2026-12-18 05:49",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Only 1% Can Pick All 5! ❄️ #shorts #christmas"
+  },
+  {
+   "t": "2026-12-18 09:48",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Ranking Wild Winter Space Phenomena 🤯 #shorts #space"
   }
  ],
  "reviews": [
