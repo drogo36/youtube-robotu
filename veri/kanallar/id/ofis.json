@@ -379,24 +379,20 @@
    "kind": "rank",
    "date": "2026-12-18 09:58",
    "views": 0
+  },
+  {
+   "id": "-IbNvfgIrNI",
+   "title": "Rekor Roblox Tembus Sembilan Belas Miliar Jam Main",
+   "format": "versus",
+   "topic": "roblox tren 2026",
+   "deal": false,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-18 17:36",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-06 18:42",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Tebak Game Versi Salju, Yakin Bisa 5/5? 🎄 #shorts #christmas"
-  },
-  {
-   "t": "2026-12-06 18:42",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (English hashtag '#christmas' used in an Indonesian-only title violates the strict negative constraint ('any other language in the title is an automatic score of 4').; Hook strength is weak in the first 6 words ('Pemain Roblox pasti kaget sama...') because it "
-  },
-  {
-   "t": "2026-12-06 18:42",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Fakta Gila Roblox Yang Jarang Diketahui! ❄️ #roblox #shorts"
-  },
   {
    "t": "2026-12-06 18:49",
    "role": "Yayın Yönetmeni",
@@ -781,6 +777,21 @@
    "t": "2026-12-18 09:58",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Rahasia Teknologi Sehari-Hari Paling Gila 🤯 #shorts #tech"
+  },
+  {
+   "t": "2026-12-18 17:27",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains English words ('Minecraft', '#roblox', '#gaming', '#shorts') which violates the strict rule that the title must be written ENTIRELY in Indonesian.; Factual stretch: The headline states Roblox revealed trends for 2026, but the script mentions '9"
+  },
+  {
+   "t": "2026-12-18 17:27",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Rekor Roblox Tembus Sembilan Belas Miliar Jam Main"
+  },
+  {
+   "t": "2026-12-18 17:36",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Rekor Roblox Tembus Sembilan Belas Miliar Jam Main"
   }
  ],
  "reviews": [
