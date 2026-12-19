@@ -1596,14 +1596,20 @@
    "kind": "quiz",
    "date": "2026-12-19 05:46",
    "views": 0
+  },
+  {
+   "id": "wCb-xx55GOc",
+   "title": "Insane Winter Secrets You Won't Believe ❄️ #shorts #winter",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-19 09:23",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-13 05:50",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
   {
    "t": "2026-12-13 05:50",
    "role": "Kanal Müdürü",
@@ -1998,6 +2004,11 @@
    "t": "2026-12-19 05:46",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Only 1% Pass This Winter Emoji Quiz! 🎄 #shorts"
+  },
+  {
+   "t": "2026-12-19 09:23",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Insane Winter Secrets You Won't Believe ❄️ #shorts #winter"
   }
  ],
  "reviews": [
