@@ -1607,14 +1607,20 @@
    "kind": "rank",
    "date": "2026-12-19 09:23",
    "views": 0
+  },
+  {
+   "id": "EzjIrVtCQ9w",
+   "title": "Winter Would You Rather ❄️ #shorts #christmas",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-19 12:38",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-13 05:50",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon Stüdyosu üretim hızını koruyacak; sonraki projeler için bugünkü temalardan 'Petrichor' veya 'Diamond rain' seçilerek 25 saniyelik mikro süreç animasyonu hazırlanacak.; ABD gündemindeki teknoloji ve doğa olayları (kuraklık, yağmur bilimleri) 'didyouknow' ve '3thi"
-  },
   {
    "t": "2026-12-13 05:50",
    "role": "Yayın Kurulu Başkanı",
@@ -2009,6 +2015,11 @@
    "t": "2026-12-19 09:23",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Insane Winter Secrets You Won't Believe ❄️ #shorts #winter"
+  },
+  {
+   "t": "2026-12-19 12:38",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Winter Would You Rather ❄️ #shorts #christmas"
   }
  ],
  "reviews": [
