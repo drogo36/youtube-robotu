@@ -1,47 +1,46 @@
 {
  "strategy": {
-  "summary_tr": "Kanal analizi, 'didyouknow' ve sıralama formatlarının istikrarlı etkileşim getirdiğini, animasyon stüdyosunun ürettiği cut-paper tarzı özel içeriklerin özgün bir değer katarak fark yarattığını doğrulamaktadır; bu nedenle stüdyo kesinlikle animasyonlara devam etmelidir. Sıfır görüntüleme çeken yeni videolar tamamen zamanlama dalgalanmalarından kaynaklanmaktadır, konular asla terk edilmemelidir ve ticari içerikler tamamen bırakılıp yapay zeka, teknoloji ve uzay gerçeklerine odaklanılmalıdır.",
+  "summary_tr": "Kanal analizi, 'didyouknow' ve '3things' formatlarının istikrarlı etkileşim getirdiğini, yapay zeka, donanım ve uzay temalarının en çok izlenen kitleyi çektiğini doğrulamaktadır. Animasyon stüdyosunun cut-paper tarzı özel içerikleri henüz veri havuzunda yer almasa da özgün değer katma potansiyeli yüksektir; bu nedenle stüdyo kış ve uzay temalarında animasyonlara devam etmelidir. Sıfır görüntüleme çeken videolar zamanlama dalgalanmalarındandır, konular terk edilmeyecek ve ticari içerikler tamamen bırakılacaktır.",
   "decisions_tr": [
-   "Animasyon stüdyosu, kış şartlarında lityum-iyon pillerin neden hızla bittiğini ve yapay zeka işlemcilerinin gelişimini anlatan 25 saniyelik yeni cut-paper animasyonlar üretecektir.",
-   "ABD arama trendlerindeki Apple TV, yapay zeka ve donanım teknolojileri, '3things' ve 'didyouknow' formatlarıyla hızla kurgulanacaktır.",
-   "Ticari (deal) ve fiyat/ürün barındıran tüm içerikler tamamen durdurulacak; en çok izlenen uzay, bilim, teknoloji ve yapay zeka odaklı kurgulara öncelik verilecektir."
+   "Animasyon stüdyosu, kış şartlarında pillerin bitiş mekanizması ve uzay roket fiziği üzerine 25 saniyelik yeni cut-paper animasyonlar üretecektir.",
+   "ABD arama trendlerindeki Xbox Game Pass, yapay zeka işlemcileri (RTX 5090 vb.) ve teknoloji donanımları '3things' ve 'didyouknow' formatlarıyla kurgulanacaktır.",
+   "Ticari (deal) ve fiyat barındıran tüm içerikler tamamen durdurulacak; en çok izlenen yapay zeka, uzay, teknoloji ve kış bilimleri odaklı kurgulara öncelik verilecektir."
   ],
   "today_themes": [
-   "3 Mind-Blowing Facts About AppleTV And The Hidden Tech Behind Modern Streaming 📺💻 #appletv #tech #shorts",
-   "Why Extreme Winter Cold Destroys Phone Batteries At The Atomic Level 🔋❄️ #tech #winter #shorts",
-   "3 Mind-Blowing Facts About Advanced AI Processing And Hardware Secrets That Sound Fake 🖥️🤯 #shorts",
-   "3 Mind-Blowing Facts About Winter Space Phenomena And Rocket Physics 🚀🧊 #space #shorts"
+   "3 Mind-Blowing Facts About Xbox Game Pass And Hidden Gaming Tech 🎮🤯 #xbox #gaming #shorts",
+   "3 Mind-Blowing Facts About RTX 5090 And The Hardware Powering Modern AI 🖥️🚀 #tech #shorts",
+   "Why Winter Cold Destroys Your Phone Battery At The Atomic Level 🔋❄️ #tech #winter #shorts",
+   "3 Mind-Blowing Facts About Deep Space Phenomena And Rocket Physics 🚀🧊 #space #shorts"
   ],
   "evergreen_topics": [
    "Lithium-ion battery",
-   "Artificial intelligence",
-   "Space weather",
-   "Quantum computing"
+   "Xbox Game Pass",
+   "Graphics processing unit",
+   "SpaceX"
   ],
   "focus": [
-   "Tech and AI hardware",
-   "Space and winter physics phenomena",
-   "Cut-paper animation stories"
+   "Artificial intelligence",
+   "Tech hardware",
+   "Space science",
+   "Winter physics"
   ],
   "avoid": [
-   "Commercial deal/price videos",
-   "Low-performing generic emoji quizzes without context",
-   "Outdated gaming news"
+   "Commercial deals",
+   "Price promotions",
+   "Low-engagement repetitive quizzes"
   ],
   "prefer_formats": [
-   "3things",
    "didyouknow",
+   "3things",
    "breaking"
   ],
   "hook_tips": [
-   "Start immediately with the most counter-intuitive scientific paradox or hardware secret.",
-   "Use high-contrast visual cues in the first 2 seconds to stop the scroll."
+   "Start with an absolute impossibility or a counter-intuitive tech/space fact within the first 2 seconds."
   ],
   "title_tips": [
-   "Keep titles under 50 characters with powerful trigger words like 'Insane', 'Secret', or 'Fake'.",
-   "Blend trending local tech search terms naturally with winter and space hooks."
+   "Keep titles punchy with high-impact words and trending tech/winter keywords plus strong emojis."
   ],
-  "date": "2026-12-19T05:44"
+  "date": "2026-12-19T18:53"
  },
  "videos": [
   {
@@ -1618,19 +1617,20 @@
    "kind": "quiz",
    "date": "2026-12-19 12:38",
    "views": 0
+  },
+  {
+   "id": "2NsS-HFEXqg",
+   "title": "Only 1% Can Pick All 5 Winter Choices! ❄️ #shorts #christmas",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-19 18:55",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-13 05:50",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "9/10 ile onaylandı: The Animal That Isn't What You Think 🐂 #winter #shorts"
-  },
-  {
-   "t": "2026-12-13 05:55",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: The Animal That Isn't What You Think 🐂 #winter #shorts"
-  },
   {
    "t": "2026-12-13 05:57",
    "role": "Yayın Yönetmeni",
@@ -2020,18 +2020,19 @@
    "t": "2026-12-19 12:38",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Winter Would You Rather ❄️ #shorts #christmas"
+  },
+  {
+   "t": "2026-12-19 18:53",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış şartlarında pillerin bitiş mekanizması ve uzay roket fiziği üzerine 25 saniyelik yeni cut-paper animasyonlar üretecektir.; ABD arama trendlerindeki Xbox Game Pass, yapay zeka işlemcileri (RTX 5090 vb.) ve teknoloji donanımları '3things' ve 'didyouk"
+  },
+  {
+   "t": "2026-12-19 18:55",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Only 1% Can Pick All 5 Winter Choices! ❄️ #shorts #christmas"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-05T12:11",
-   "summary": "Verilerimiz, 'didyouknow' formatının Minecraft (447 izlenme), bilim ve doğa (Tsunami, Karga, Elmas: 180-350+ izlenme) gibi şaşırtıcı konularda en yüksek kitle erişimini sağladığını net bir şekilde kanıtlıyor. Saf ürün indirimleri ve zayıf kancalı içerikler dipte kalırken, merak uyandıran ezber bozan gerçekler Shorts algoritmasında inanılmaz patlama yapıyor.",
-   "decisions": [
-    "Minecraft, bilim, uzay, doğa ve internet sırları içeren 'didyouknow' formatına tam odaklanacağız.",
-    "0 izlenen videoların konularını tamamen çöpe atmak yerine, çok daha sarsıcı ve ters köşe kancalarla yeniden üreteceğiz.",
-    "İndirim/Affiliate videolarını tamamen bırakmak yerine, onları gizli birer bilgi veya teknoloji sırrı kancasıyla maskeleyerek sunacağız."
-   ]
-  },
   {
    "date": "2026-12-06T11:56",
    "summary": "Verilerimiz, 'didyouknow' ve emoji quiz formatlarının yüksek izlenme getirdiğini, Minecraft (447 izlenme), bilim, tarih ve doğa temalı içeriklerin (Elmas, Karga, Tsunami, Cleopatra: 180-350+ izlenme) kitleyi kilitlediğini kanıtlıyor. Saf duyuru ve zayıf kancalı videolar dipte kalırken, merak uyandıran ve ezber bozan sarsıcı gerçekler algoritmada parlıyor.",
@@ -2291,6 +2292,15 @@
     "Animasyon stüdyosu, kış şartlarında lityum-iyon pillerin neden hızla bittiğini ve yapay zeka işlemcilerinin gelişimini anlatan 25 saniyelik yeni cut-paper animasyonlar üretecektir.",
     "ABD arama trendlerindeki Apple TV, yapay zeka ve donanım teknolojileri, '3things' ve 'didyouknow' formatlarıyla hızla kurgulanacaktır.",
     "Ticari (deal) ve fiyat/ürün barındıran tüm içerikler tamamen durdurulacak; en çok izlenen uzay, bilim, teknoloji ve yapay zeka odaklı kurgulara öncelik verilecektir."
+   ]
+  },
+  {
+   "date": "2026-12-19T18:53",
+   "summary": "Kanal analizi, 'didyouknow' ve '3things' formatlarının istikrarlı etkileşim getirdiğini, yapay zeka, donanım ve uzay temalarının en çok izlenen kitleyi çektiğini doğrulamaktadır. Animasyon stüdyosunun cut-paper tarzı özel içerikleri henüz veri havuzunda yer almasa da özgün değer katma potansiyeli yüksektir; bu nedenle stüdyo kış ve uzay temalarında animasyonlara devam etmelidir. Sıfır görüntüleme çeken videolar zamanlama dalgalanmalarındandır, konular terk edilmeyecek ve ticari içerikler tamamen bırakılacaktır.",
+   "decisions": [
+    "Animasyon stüdyosu, kış şartlarında pillerin bitiş mekanizması ve uzay roket fiziği üzerine 25 saniyelik yeni cut-paper animasyonlar üretecektir.",
+    "ABD arama trendlerindeki Xbox Game Pass, yapay zeka işlemcileri (RTX 5090 vb.) ve teknoloji donanımları '3things' ve 'didyouknow' formatlarıyla kurgulanacaktır.",
+    "Ticari (deal) ve fiyat barındıran tüm içerikler tamamen durdurulacak; en çok izlenen yapay zeka, uzay, teknoloji ve kış bilimleri odaklı kurgulara öncelik verilecektir."
    ]
   }
  ]
