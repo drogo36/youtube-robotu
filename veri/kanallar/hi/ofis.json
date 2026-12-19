@@ -571,19 +571,20 @@
    "date": "2026-12-19 17:26",
    "views": 72,
    "checked": "2026-12-19 21:44"
+  },
+  {
+   "id": "XNU-5bUg_EA",
+   "title": "गूगल से चुराया नया डिज़ाइन? 🤯 #iphone #tech #shorts",
+   "format": "didyouknow",
+   "topic": "iPhone design leak slim",
+   "deal": true,
+   "score": 9,
+   "kind": "news",
+   "date": "2026-12-20 01:26",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-10 00:35",
-   "role": "Veri Analisti",
-   "text": "12 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-10 00:36",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Düşük performans gösteren saf deal ve genel quiz formatlarını tamamen bırakıyor, izleyicinin favorisi olan GTA ve amiral gemisi telefon kıyaslamalarına odaklanıyoruz.; Hindistan pazarındaki devasa akıllı telefon ve mobil oyun ilgisini yakalamak için 'versus' ve 'didyoukno"
-  },
   {
    "t": "2026-12-10 00:38",
    "role": "Yayın Yönetmeni",
@@ -973,6 +974,16 @@
    "t": "2026-12-19 21:44",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış şartlarında akıllı telefon bataryalarının donma mekanizmasını anlatan 25 saniyelik cut-paper animasyonlara odaklanmalıdır.; Doğrudan yüksek izlenme getiren 'didyouknow' ve 'versus' formatlarına öncelik verilmeli, düz fiyat ve indirim (deal=True) iç"
+  },
+  {
+   "t": "2026-12-20 01:21",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: गूगल से चुराया नया डिज़ाइन? 🤯 #iphone #tech #shorts"
+  },
+  {
+   "t": "2026-12-20 01:26",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: गूगल से चुराया नया डिज़ाइन? 🤯 #iphone #tech #shorts"
   }
  ],
  "reviews": [
