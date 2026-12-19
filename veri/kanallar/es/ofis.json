@@ -912,14 +912,20 @@
    "kind": "quiz",
    "date": "2026-12-19 01:52",
    "views": 0
+  },
+  {
+   "id": "uWyoghqMWZA",
+   "title": "¡Supervivencia Gamer e Invernal! 🥶 #shorts #gaming",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-19 05:17",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-12 00:00",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Adivina el Videojuego Edición Navideña 🎄 ¡Solo 1% Gana! #shorts #christmas"
-  },
   {
    "t": "2026-12-12 00:01",
    "role": "Yayın Yönetmeni",
@@ -1314,6 +1320,11 @@
    "t": "2026-12-19 01:52",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Adivina el Videojuego (Edición Navidad) 🎄 #shorts"
+  },
+  {
+   "t": "2026-12-19 05:17",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¡Supervivencia Gamer e Invernal! 🥶 #shorts #gaming"
   }
  ],
  "reviews": [
