@@ -561,24 +561,20 @@
    "kind": "quiz",
    "date": "2026-12-19 11:36",
    "views": 0
+  },
+  {
+   "id": "WQuqoEuZQK0",
+   "title": "आईफोन 18ई का बड़ा लीक",
+   "format": "didyouknow",
+   "topic": "iPhone 18e vs iPhone 18 Pro",
+   "deal": true,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-19 17:26",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-09 00:05",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: पबजी के अनसुने और हैरान करने वाले रहस्य"
-  },
-  {
-   "t": "2026-12-09 00:10",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: पबजी के अनसुने और हैरान करने वाले रहस्य"
-  },
-  {
-   "t": "2026-12-09 09:16",
-   "role": "Veri Analisti",
-   "text": "11 videonun güncel izlenmesi toplandı"
-  },
   {
    "t": "2026-12-09 09:16",
    "role": "Kanal Müdürü",
@@ -963,6 +959,21 @@
    "t": "2026-12-19 11:36",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Samsung S26 vs iPhone 18 Pro! 📱🔥 5 কঠিন గేమర్ पसंद 🤯 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-19 17:19",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains an English word ('#shorts') and an English hashtag, violating the strict rule that the title must be written entirely in Hindi.; Hook strength is weak; it relies on vague statements instead of citing the specific leaked details (6.3-inch displa"
+  },
+  {
+   "t": "2026-12-19 17:19",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: आईफोन 18ई का बड़ा लीक"
+  },
+  {
+   "t": "2026-12-19 17:26",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: आईफोन 18ई का बड़ा लीक"
   }
  ],
  "reviews": [
