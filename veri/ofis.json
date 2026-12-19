@@ -1628,14 +1628,20 @@
    "kind": "quiz",
    "date": "2026-12-19 18:55",
    "views": 0
+  },
+  {
+   "id": "bAVM7N7NX6I",
+   "title": "Can You Guess These 5 Winter & Gaming Emojis? 🎄 #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-20 01:25",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-13 05:57",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Only 1% Get 5/5 Winter Edition ❄️ #shorts"
-  },
   {
    "t": "2026-12-13 09:41",
    "role": "Yayın Yönetmeni",
@@ -2030,6 +2036,11 @@
    "t": "2026-12-19 18:55",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Only 1% Can Pick All 5 Winter Choices! ❄️ #shorts #christmas"
+  },
+  {
+   "t": "2026-12-20 01:25",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Can You Guess These 5 Winter & Gaming Emojis? 🎄 #shorts #christmas"
   }
  ],
  "reviews": [
