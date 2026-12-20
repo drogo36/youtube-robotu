@@ -1009,19 +1009,31 @@
    "kind": "evergreen",
    "date": "2026-12-20 09:32",
    "views": 0
+  },
+  {
+   "id": "N4ToHgLOYJo",
+   "title": "Adivina el Videojuego (Reto Navideño) 🎄 #shorts",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-20 16:25",
+   "views": 0
+  },
+  {
+   "id": "1xfbziZiUsk",
+   "title": "Secretos de tecnología y juegos 🤯 #shorts #gaming",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-20 16:26",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-14 11:00",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-14 11:02",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosunu kapatmıyoruz; bilim/doğa temalarını derhal bırakıp haftalık 25 saniyelik cut-paper animasyonunu Brawl Stars veya Minecraft'ın doğuşu gibi kült oyun hikayelerine odaklıyoruz.; Bölgesel trendlerdeki teknoloji çılgınlığını yakalamak için mobil oyunculara"
-  },
   {
    "t": "2026-12-14 11:08",
    "role": "Yayın Yönetmeni",
@@ -1411,6 +1423,16 @@
    "t": "2026-12-20 09:32",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Celulares Ocultan Secretos Locos 📱 #mobile #tech #shorts"
+  },
+  {
+   "t": "2026-12-20 16:25",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Adivina el Videojuego (Reto Navideño) 🎄 #shorts"
+  },
+  {
+   "t": "2026-12-20 16:26",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Secretos de tecnología y juegos 🤯 #shorts #gaming"
   }
  ],
  "reviews": [
