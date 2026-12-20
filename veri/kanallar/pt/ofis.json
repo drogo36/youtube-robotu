@@ -1,26 +1,25 @@
 {
  "strategy": {
-  "summary_tr": "En yüksek izlenmeler Brawl Stars (721), Roblox (693) ve Samsung/cep telefonu kıyaslamaları gibi mobil odaklı içeriklerden gelirken; deal=True (ticari/fiyat) içerikler ve bazı ticarileştirilmiş 3things formatları dipte kalmıştır (0-5 izlenme). Animasyon stüdyomuz (13 izlenme) düşük kalmış olsa da, Brezilya'nın kavurucu yaz sıcaklığına uyarlanan özel temalarla (örneğin plajda eriyen batarya) potansiyel barındırmaktadır ve ayda bir kez olmak üzere yaz temalı hikayelerle devam etmelidir. Kesinlikle Brawl Stars, Roblox ve akıllı telefon donanım savaşları terk edilmeyecek, aksine bu popüler franchise'lar Brezilya'nın yaz dinamikleriyle birleştirilecektir.",
+  "summary_tr": "En yüksek izlenmeler Brawl Stars (721), Roblox (693) ve mobil odaklı teknoloji/oyun kıyaslamalarından gelirken, doğrudan alışveriş ve fiyat odaklı (deal=True) içerikler tamamen dipte kalmıştır. Animasyon stüdyomuzun tek denemesi 13 izlenmede kalsa da, bu formatı kapatmıyoruz; Brezilya'nın kavurucu yaz sıcaklığı ve plaj ortamına uyarlanmış 25 saniyelik eğlenceli hikayelerle ayda bir kez devam ettiriyoruz. Brawl Stars, Roblox ve mobil donanım savaşları kesinlikle odak noktamız olmaya devam edecek, ticari teklifler ise tamamen çöpe atılacak.",
   "decisions_tr": [
-   "Deal=True (fiyat/indirim/alışveriş) etiketli tüm içerikler tamamen durduruluyor, çünkü sıfıra yakın izlenme getiriyorlar.",
-   "Brawl Stars ve Roblox gibi en yüksek izlenme getiren mobil oyun franchise'larına ağırlık verilmeye devam ediliyor.",
-   "Animasyon stüdyosu (format=anim) kapatılmıyor; sadece Brezilya'nın yaz sıcaklığı ve telefon ısınması gibi yerel temalara yönlendiriliyor.",
-   "Başlık ve kancalarda (hook) Brezilya yazına, plaj kültürüne ve mobil oyun performansına doğrudan vurgu yapılıyor."
+   "Deal=True (fiyat/indirim/ürün satışı) etiketli tüm içerikler sıfır çektiği için tamamen durduruluyor.",
+   "Brawl Stars, Roblox ve akıllı telefon donanım karşılaştırmalarına (Samsung vs iPhone) ağırlık veriliyor.",
+   "Animasyon stüdyosu (format=anim) kapatılmıyor; sadece Brezilya'nın yaz sıcaklığı ve plajda oyun oynama temalarına yönlendiriliyor.",
+   "Başlık ve kancalarda Brezilya'nın yaz dinamikleri, 40 derece sıcaklık ve mobil performans vurgulanıyor."
   ],
   "today_themes": [
-   "Why Free Fire players experience massive FPS drops in the 40-degree Brazilian summer heat at Praia Grande",
-   "Animated story: What happens inside your smartphone battery when playing Roblox under the blazing sun on the beach",
-   "Samsung Galaxy S27 Ultra vs iPhone 17 Pro Max: Which phone survives the Brazilian summer without thermal throttling?",
-   "Brawl Stars Brazil update: Why mobile esports events in São Paulo are dominating the local vacation scene",
-   "Is your phone too hot for EA FC Mobile? How the Brazilian summer destroys your gaming rank"
+   "Why Free Fire and Roblox players experience massive FPS drops in the 40-degree Brazilian summer heat",
+   "Animated story: What happens inside your smartphone battery when playing Roblox under the blazing sun on a Brazilian beach",
+   "Samsung Galaxy S27 Ultra Cobalt Violet vs iPhone 17 Pro Max: Ultimate Brazilian summer gaming battery test",
+   "Brawl Stars tips for playing outside on the beach without cooking your phone",
+   "How the 40-degree summer heat in Rio and Sao Paulo secretly ruins your mobile gaming ranking"
   ],
   "evergreen_topics": [
-   "Free Fire",
-   "Roblox",
-   "Brawl Stars",
-   "Smart battery life",
+   "Lithium-ion battery",
    "Thermal throttling",
-   "Samsung Galaxy"
+   "Mobile game",
+   "Smartphones",
+   "Free Fire"
   ],
   "focus": [
    "Brawl Stars",
@@ -30,24 +29,24 @@
    "Mobile gaming in extreme heat"
   ],
   "avoid": [
-   "deal=True price/shopping videos",
-   "Cold winter/snow themes irrelevant to Brazil",
-   "Low-performing generic tech rank lists without a strong hook"
+   "Deal=True product sales/prices",
+   "Cold winter or snow imagery",
+   "PC-only heavy news without mobile relevance"
   ],
   "prefer_formats": [
-   "didyouknow",
    "3things",
-   "versus"
+   "versus",
+   "didyouknow"
   ],
   "hook_tips": [
-   "Start immediately with the pain point of playing games in the extreme Brazilian summer heat.",
-   "Use shocking comparison stats between Samsung and iPhone right in the first 2 seconds."
+   "Use shocking local context immediately, like your phone melting at Praia Grande or losing rank due to heat.",
+   "Start with a direct question about mobile performance or popular games in Brazil."
   ],
   "title_tips": [
-   "Keep titles under 50 characters with high-impact Portuguese keywords like 'CALOR', 'CELULAR' and popular game names.",
-   "Always include relevant trending gaming/tech emojis (#shorts, #gaming)."
+   "Keep titles under 50 characters, use explosive emojis (🔥, ☀️, 🤯) and high-energy Brazilian slang/context.",
+   "Combine phone hardware hype with relatable summer gaming pain points."
   ],
-  "date": "2026-12-19T21:40"
+  "date": "2026-12-20T09:33"
  },
  "videos": [
   {
@@ -444,24 +443,31 @@
    "kind": "rank",
    "date": "2026-12-19 21:41",
    "views": 0
+  },
+  {
+   "id": "z8nC3ovr8ek",
+   "title": "Celular fervendo nos jogos? 🤯 #shorts #gaming",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-20 09:33",
+   "views": 0
+  },
+  {
+   "id": "xDUtdd3kIro",
+   "title": "Fenômenos Extremos Mais Quentes Que o Verão 🔥 #shorts #calor",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-20 09:34",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-10 13:07",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Sadece fiyat veya kuru indirim (deal=True) içeren videoları tamamen kaldırıyoruz; odağı tamamen donanım trendleri, akıllı telefon kamera/ekran kapışmaları ve oyunlara çeviriyoruz.; Brezilya'daki kavurucu Aralık yaz sıcaklarında (Natal no calor) mobil oyuncuların telefonla"
-  },
-  {
-   "t": "2026-12-10 13:07",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (The title contains English words ('#samsung', '#gaming', '#shorts'), violating the strict language rule: 'any other language in the title is an automatic score of 4'.)"
-  },
-  {
-   "t": "2026-12-10 13:11",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Fatos Surpreendentes do Samsung Galaxy 📱 #celular #tech #curiosidades"
-  },
   {
    "t": "2026-12-10 13:17",
    "role": "Yayın Yönetmeni",
@@ -846,6 +852,21 @@
    "t": "2026-12-19 21:41",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: O Calor do Celular e Fatos Incríveis ☀️ #shorts #calor"
+  },
+  {
+   "t": "2026-12-20 09:33",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Deal=True (fiyat/indirim/ürün satışı) etiketli tüm içerikler sıfır çektiği için tamamen durduruluyor.; Brawl Stars, Roblox ve akıllı telefon donanım karşılaştırmalarına (Samsung vs iPhone) ağırlık veriliyor.; Animasyon stüdyosu (format=anim) kapatılmıyor; sadece Brezilya'"
+  },
+  {
+   "t": "2026-12-20 09:33",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Celular fervendo nos jogos? 🤯 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-20 09:34",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Fenômenos Extremos Mais Quentes Que o Verão 🔥 #shorts #calor"
   }
  ],
  "reviews": [
@@ -1067,6 +1088,16 @@
     "Brawl Stars ve Roblox gibi en yüksek izlenme getiren mobil oyun franchise'larına ağırlık verilmeye devam ediliyor.",
     "Animasyon stüdyosu (format=anim) kapatılmıyor; sadece Brezilya'nın yaz sıcaklığı ve telefon ısınması gibi yerel temalara yönlendiriliyor.",
     "Başlık ve kancalarda (hook) Brezilya yazına, plaj kültürüne ve mobil oyun performansına doğrudan vurgu yapılıyor."
+   ]
+  },
+  {
+   "date": "2026-12-20T09:33",
+   "summary": "En yüksek izlenmeler Brawl Stars (721), Roblox (693) ve mobil odaklı teknoloji/oyun kıyaslamalarından gelirken, doğrudan alışveriş ve fiyat odaklı (deal=True) içerikler tamamen dipte kalmıştır. Animasyon stüdyomuzun tek denemesi 13 izlenmede kalsa da, bu formatı kapatmıyoruz; Brezilya'nın kavurucu yaz sıcaklığı ve plaj ortamına uyarlanmış 25 saniyelik eğlenceli hikayelerle ayda bir kez devam ettiriyoruz. Brawl Stars, Roblox ve mobil donanım savaşları kesinlikle odak noktamız olmaya devam edecek, ticari teklifler ise tamamen çöpe atılacak.",
+   "decisions": [
+    "Deal=True (fiyat/indirim/ürün satışı) etiketli tüm içerikler sıfır çektiği için tamamen durduruluyor.",
+    "Brawl Stars, Roblox ve akıllı telefon donanım karşılaştırmalarına (Samsung vs iPhone) ağırlık veriliyor.",
+    "Animasyon stüdyosu (format=anim) kapatılmıyor; sadece Brezilya'nın yaz sıcaklığı ve plajda oyun oynama temalarına yönlendiriliyor.",
+    "Başlık ve kancalarda Brezilya'nın yaz dinamikleri, 40 derece sıcaklık ve mobil performans vurgulanıyor."
    ]
   }
  ]
