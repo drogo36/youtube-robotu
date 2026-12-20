@@ -1,35 +1,36 @@
 {
  "strategy": {
-  "summary_tr": "Roblox, Minecraft ve MLBB gibi mobil oyun odaklı 'didyouknow' ve 'versus' formatları istikrarlı şekilde 800-1200+ izlenme alarak en iyi performans gösteren içeriklerimizdir; animasyon stüdyomuzun kar temalı denemesi 0 çekmiştir çünkü Endonezya'nın gerçekliğiyle (muson yağmurları) uyuşmamıştır, ancak stüdyo kapatılmamalı ve yerel yağmur/su yalıtımı temalarına yönlendirilmelidir. Doğrudan satış (deal) ve fiyat içeren videolar düşük izlenme aldığından tamamen bırakılmalı, izlenmeyi maximize eden yüksek etkileşimli oyun ve akıllı telefon karşılaştırmalarına odaklanılmalıdır.",
+  "summary_tr": "Roblox, Minecraft, MLBB ve futbol/teknoloji sentezleri 1000+ izlenmeyle en güçlü alanlarımız olmaya devam ederken, doğrudan satış/fiyat odaklı 'deal' videoları yerlerde sürünmektedir. Animasyon stüdyomuzun kar temalı ilk videosu tropikal Endonezya gerçekliğine uymadığı için sıfır çekmiştir; stüdyo kesinlikle kapatılmamalı, haftalık 25 saniyelik cut-paper animasyonunu yaklaşan muson yağmurları ve telefon donanımı gibi yerel gerçekliklere (örneğin telefonun içine su damlası girince devrede ne olur) uyarlamalıdır.",
   "decisions_tr": [
-   "Animasyon stüdyosunu kapatmıyoruz; kar teması yerine Endonezya'nın şu anki muson yağmurlarına uygun 'akıllı telefon su yalıtımı' gibi konularda 25 saniyelik cut-paper animasyonlar üretmeye devam etmeli.",
-   "Doğrudan satış (deal) ve fiyat içeren tüm videoları tamamen durduruyoruz, çünkü izlenme getirmeyen içerikler paraya da dönüşmüyor.",
-   "Endonezya kitlesinin favorisi olan Mobile Legends, Roblox ve popüler akıllı telefon karşılaştırma trendlerini (Samsung vs iPhone) bugünkü içeriklerin merkezine koy."
+   "Animasyon stüdyosunu kapatmıyoruz; sıradaki 25 saniyelik el çizimi hikayesini Endonezya muson yağmurları temalı telefon donanımı veya batarya mekaniği üzerine kurguluyoruz.",
+   "İzlenmeyi boğan doğrudan satış (deal) etiketli fiyat tanıtımlarını tamamen durdurup organik 'didyouknow' ve 'versus' formatlarına odaklanıyoruz.",
+   "Yerel trendlerde patlayan Samsung S27 Ultra vs iPhone rekabetini ve Premier League/futbol teknoloji kesişimlerini Roblox ve MLBB ile harmanlıyoruz."
   ],
   "today_themes": [
-   "didyouknow: What happens to a smartphone motherboard when water seeps in during heavy monsoon rain in Indonesia",
-   "versus: Samsung Galaxy S27 Ultra vs iPhone camera stability in daily tropical use",
-   "3things: 3 kesalahan sepele saat mengecas HP di musim hujan yang bikin baterai cepat kembung",
-   "didyouknow: Hidden smartphone camera secrets and sensor tech inspired by trending searches like Galaxy S27 Ultra",
-   "anim: How water resistance seals and rubber gaskets work inside modern smartphones during heavy rain"
+   "versus: Samsung Galaxy S27 Ultra camera and cooling vs iPhone for MLBB and heavy gaming in tropical heat",
+   "didyouknow (Anim Studio pick): Inside your phone: 24-second animated journey of a single rainwater drop short-circuiting a motherboard",
+   "3things: 3 common charging mistakes during Indonesia's monsoon season that ruin your smartphone battery",
+   "didyouknow: Why Premier League VAR tech and high-fps tracking cameras can't catch split-second offsides",
+   "versus: Roblox mobile performance vs Mobile Legends: Which app burns your battery faster on budget phones?"
   ],
   "evergreen_topics": [
+   "IP Code",
+   "Lithium-ion battery",
    "Mobile Legends: Bang Bang",
    "Roblox",
-   "Minecraft",
-   "Smartphone",
-   "Water resistance rating"
+   "Video assistant referee"
   ],
   "focus": [
-   "Mobile Legends",
-   "Roblox",
-   "Minecraft",
-   "Smartphones (Samsung vs iPhone / Tech tips)"
+   "Mobile Legends (MLBB)",
+   "Roblox mobile optimization",
+   "Smartphone hardware myths (battery, water resistance in rainy season)",
+   "Samsung vs iPhone flagship gaming tests",
+   "Football tech (VAR, ball sensors)"
   ],
   "avoid": [
-   "Deal and price-focused videos",
-   "Winter or snow-themed local content that contradicts Indonesia's rainy season",
-   "Low-performing static rank formats without strong hooks"
+   "Snow, winter, or Christmas-centric tropes (Endonezya rainy season / Tahun Baru only)",
+   "Deal/price/discount commercial callouts",
+   "Niche PC/console-exclusive news that ignores mobile users"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -37,14 +38,14 @@
    "3things"
   ],
   "hook_tips": [
-   "Use shocking local tech truths and gaming secrets in the first 2 seconds",
-   "Relate to everyday Indonesian mobile user habits and current rainy season conditions"
+   "Muson yağmurunu ve günlük HP sorunlarını ilk 2 saniyede görsel bir felaket sorusuyla başlat: 'HP kamu pernah kena rintik hujan terus layarnya gerak sendiri?'",
+   "Popüler telefon veya oyun isimlerini (iPhone, Samsung S27, MLBB) ilk cümlede net telaffuz et."
   ],
   "title_tips": [
-   "Use high-curiosity Indonesian phrases like 'Fakta Gila', 'Bikin Kaget', and 'Yang Kamu Gak Tau'",
-   "Keep titles punchy with trending game or phone keywords and relevant emojis"
+   "Endonezya kitlesi için merak uyandıran 'Kesalahan Kecil Ini...', 'Bahaya...', 'Rahasia HP' kalıplarını kullan.",
+   "Aşırı uzun kelimelerden kaçın; başlıkta doğrudan marka ve oyun etiketlerini (#mlbb, #shorts, #gadget) net tut."
   ],
-  "date": "2026-12-20T09:41"
+  "date": "2026-12-20T21:54"
  },
  "videos": [
   {
@@ -57,7 +58,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:42",
    "views": 1231,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "vNpaQl3iOTw",
@@ -69,7 +70,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:49",
    "views": 1215,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "rs24PTSBe8Y",
@@ -81,7 +82,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:56",
    "views": 357,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "N-DfeDmtDBI",
@@ -93,7 +94,7 @@
    "kind": "news",
    "date": "2026-12-07 02:46",
    "views": 80,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "nW3VlrEUlS4",
@@ -105,7 +106,7 @@
    "kind": "evergreen",
    "date": "2026-12-07 12:01",
    "views": 1239,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "3AWdL8dfLOk",
@@ -117,7 +118,7 @@
    "kind": "quiz",
    "date": "2026-12-08 02:14",
    "views": 919,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "XO0PeTXjPRs",
@@ -129,7 +130,7 @@
    "kind": "rank",
    "date": "2026-12-08 11:46",
    "views": 644,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "Kn9cWllxRVI",
@@ -141,7 +142,7 @@
    "kind": "evergreen",
    "date": "2026-12-09 00:16",
    "views": 597,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "jLZA_liIVrE",
@@ -153,7 +154,7 @@
    "kind": "rank",
    "date": "2026-12-09 09:20",
    "views": 1081,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "fJzTVtItpUM",
@@ -165,7 +166,7 @@
    "kind": "rank",
    "date": "2026-12-10 00:40",
    "views": 1157,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "rg-7Vl3ktD8",
@@ -177,7 +178,7 @@
    "kind": "rank",
    "date": "2026-12-10 13:39",
    "views": 389,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "aAExj_BkMKw",
@@ -189,7 +190,7 @@
    "score": null,
    "date": "2026-12-10 20:48",
    "views": 0,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "UCVWZ9JjkWk",
@@ -201,7 +202,7 @@
    "kind": "quiz",
    "date": "2026-12-11 06:58",
    "views": 498,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "rUsapgnNw1o",
@@ -213,7 +214,7 @@
    "kind": "rank",
    "date": "2026-12-12 00:21",
    "views": 0,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "uKzke2BPnUw",
@@ -225,7 +226,7 @@
    "kind": "rank",
    "date": "2026-12-12 14:32",
    "views": 891,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "5hFQ6Xp7a6M",
@@ -237,7 +238,7 @@
    "kind": "news",
    "date": "2026-12-13 06:30",
    "views": 1036,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "rPy5hfdtAmI",
@@ -249,7 +250,7 @@
    "kind": "rank",
    "date": "2026-12-13 21:38",
    "views": 267,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "hJKbnAeGaAo",
@@ -261,7 +262,7 @@
    "kind": "rank",
    "date": "2026-12-13 21:40",
    "views": 448,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "zLCbHp5puBU",
@@ -273,7 +274,7 @@
    "kind": "rank",
    "date": "2026-12-14 11:43",
    "views": 328,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "KnMmDkvCYLg",
@@ -285,7 +286,7 @@
    "kind": "quiz",
    "date": "2026-12-14 11:44",
    "views": 572,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "cXgklgDMkcE",
@@ -297,7 +298,7 @@
    "kind": "rank",
    "date": "2026-12-15 08:44",
    "views": 894,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "nUdyaZKsHSA",
@@ -309,7 +310,7 @@
    "kind": "news",
    "date": "2026-12-15 08:50",
    "views": 544,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "6jo4pdLZ0os",
@@ -321,7 +322,7 @@
    "kind": "evergreen",
    "date": "2026-12-16 18:41",
    "views": 951,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "LfbzLNPOUXY",
@@ -333,7 +334,7 @@
    "kind": "evergreen",
    "date": "2026-12-16 18:57",
    "views": 976,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "p4_Y2I4mZVE",
@@ -345,7 +346,7 @@
    "kind": "evergreen",
    "date": "2026-12-17 05:46",
    "views": 162,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "r0EgKw9NvQE",
@@ -357,7 +358,7 @@
    "kind": "quiz",
    "date": "2026-12-17 13:46",
    "views": 609,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "LMRm316drC8",
@@ -369,7 +370,7 @@
    "kind": "rank",
    "date": "2026-12-18 00:35",
    "views": 558,
-   "checked": "2026-12-20 09:41"
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "JvokVT03P3Q",
@@ -380,8 +381,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-18 09:58",
-   "views": 85,
-   "checked": "2026-12-20 09:41"
+   "views": 86,
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "-IbNvfgIrNI",
@@ -392,8 +393,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-18 17:36",
-   "views": 1081,
-   "checked": "2026-12-20 09:41"
+   "views": 1089,
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "8FedgEhoXxY",
@@ -404,8 +405,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-19 02:08",
-   "views": 74,
-   "checked": "2026-12-20 09:41"
+   "views": 76,
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "-xIqqgSOqU8",
@@ -416,8 +417,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-19 11:42",
-   "views": 881,
-   "checked": "2026-12-20 09:41"
+   "views": 882,
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "Tmsfcy2AeXU",
@@ -428,8 +429,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-19 21:47",
-   "views": 325,
-   "checked": "2026-12-20 09:41"
+   "views": 471,
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "p7eJNbiGCv0",
@@ -440,7 +441,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-20 09:42",
-   "views": 0
+   "views": 440,
+   "checked": "2026-12-20 21:52"
   },
   {
    "id": "b_Jvu9wB22I",
@@ -451,35 +453,22 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-20 09:48",
+   "views": 343,
+   "checked": "2026-12-20 21:52"
+  },
+  {
+   "id": "ww3PeUAq2JY",
+   "title": "Fakta Mengejutkan Dibalik Peluncuran Bersejarah PUBG",
+   "format": "didyouknow",
+   "topic": "PUBG: Battlegrounds",
+   "deal": true,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-20 21:58",
    "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-09 00:11",
-   "role": "Veri Analisti",
-   "text": "7 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-09 00:11",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Roblox ve Mobile Legends gibi kitleyi kilitleyen temalara devam et, asla vazgeçme.; Endonezya'nın arama trendlerindeki futbol (Mason Mount, Wrexham, nonton bola) ve viral telefon kamera testlerini bugünkü içeriklere entegre et.; Fiyat/indirim ('deal') odaklı videoları tam"
-  },
-  {
-   "t": "2026-12-09 00:11",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains English hashtag '#shorts' and '#smartphone', violating the strict rule that the title must be entirely in Indonesian (automatic score of 4 or lower).; Hook strength in the first 6 words ('Gak nyangka, HP lu punya fitur') is weak and generic, fa"
-  },
-  {
-   "t": "2026-12-09 00:16",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Fakta Rahasia HP Yang Lu Tau 🤯 #shorts #smartphone"
-  },
-  {
-   "t": "2026-12-09 09:19",
-   "role": "Veri Analisti",
-   "text": "8 videonun güncel izlenmesi toplandı"
-  },
   {
    "t": "2026-12-09 09:19",
    "role": "Kanal Müdürü",
@@ -854,6 +843,31 @@
    "t": "2026-12-20 09:48",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Konsol Baru Masuk Indo 🎮 #nintendo #gaming #shorts"
+  },
+  {
+   "t": "2026-12-20 21:52",
+   "role": "Veri Analisti",
+   "text": "34 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-20 21:54",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosunu kapatmıyoruz; sıradaki 25 saniyelik el çizimi hikayesini Endonezya muson yağmurları temalı telefon donanımı veya batarya mekaniği üzerine kurguluyoruz.; İzlenmeyi boğan doğrudan satış (deal) etiketli fiyat tanıtımlarını tamamen durdurup organik 'didyo"
+  },
+  {
+   "t": "2026-12-20 21:54",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains English hashtags (#pubg #gaming #shorts), which violates the strict rule that any non-Indonesian language in the title results in an automatic score of 4 or lower.; The hook ('Game ini capai empat juta') is weak within the first 6 words as it l"
+  },
+  {
+   "t": "2026-12-20 21:54",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Fakta Mengejutkan Dibalik Peluncuran Bersejarah PUBG"
+  },
+  {
+   "t": "2026-12-20 21:58",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Fakta Mengejutkan Dibalik Peluncuran Bersejarah PUBG"
   }
  ],
  "reviews": [
@@ -1079,6 +1093,15 @@
     "Animasyon stüdyosunu kapatmıyoruz; kar teması yerine Endonezya'nın şu anki muson yağmurlarına uygun 'akıllı telefon su yalıtımı' gibi konularda 25 saniyelik cut-paper animasyonlar üretmeye devam etmeli.",
     "Doğrudan satış (deal) ve fiyat içeren tüm videoları tamamen durduruyoruz, çünkü izlenme getirmeyen içerikler paraya da dönüşmüyor.",
     "Endonezya kitlesinin favorisi olan Mobile Legends, Roblox ve popüler akıllı telefon karşılaştırma trendlerini (Samsung vs iPhone) bugünkü içeriklerin merkezine koy."
+   ]
+  },
+  {
+   "date": "2026-12-20T21:54",
+   "summary": "Roblox, Minecraft, MLBB ve futbol/teknoloji sentezleri 1000+ izlenmeyle en güçlü alanlarımız olmaya devam ederken, doğrudan satış/fiyat odaklı 'deal' videoları yerlerde sürünmektedir. Animasyon stüdyomuzun kar temalı ilk videosu tropikal Endonezya gerçekliğine uymadığı için sıfır çekmiştir; stüdyo kesinlikle kapatılmamalı, haftalık 25 saniyelik cut-paper animasyonunu yaklaşan muson yağmurları ve telefon donanımı gibi yerel gerçekliklere (örneğin telefonun içine su damlası girince devrede ne olur) uyarlamalıdır.",
+   "decisions": [
+    "Animasyon stüdyosunu kapatmıyoruz; sıradaki 25 saniyelik el çizimi hikayesini Endonezya muson yağmurları temalı telefon donanımı veya batarya mekaniği üzerine kurguluyoruz.",
+    "İzlenmeyi boğan doğrudan satış (deal) etiketli fiyat tanıtımlarını tamamen durdurup organik 'didyouknow' ve 'versus' formatlarına odaklanıyoruz.",
+    "Yerel trendlerde patlayan Samsung S27 Ultra vs iPhone rekabetini ve Premier League/futbol teknoloji kesişimlerini Roblox ve MLBB ile harmanlıyoruz."
    ]
   }
  ]
