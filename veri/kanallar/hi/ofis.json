@@ -1,10 +1,10 @@
 {
  "strategy": {
-  "summary_tr": "Animasyon stüdyosunun cut-paper tarzındaki 'bर्फ का फाहा' videosu henüz 0 izlenmede kalsa da, kış temalı ve merak uyandıran animasyonlara devam etmeliyiz; çünkü 'didyouknow' (Minecraft 273 izlenme) ve 'versus' (Samsung S26 vs iPhone 18) formatlarımız harika performans gösterirken düz deal/fiyat videoları dip yapmıştır. Stüdyo, kış soğuklarının bataryaya etkisini anlatan animasyonlar üretmelidir.",
+  "summary_tr": "Animasyon stüdyosunun 'bर्फ का फाहा' videosu henüz 0 izlenmede olsa da, animasyonlar nadir ve özel içerikler olduğu için devam edilmelidir (örneğin kış aylarında telefon bataryasının donma süreci veya kar tanesi oluşumu). En yüksek izlenmeleri 'didyouknow' (Minecraft 273 izlenme) ve 'versus' (Samsung vs iPhone) formatlarımız getirirken, düşük performanslı düz deal videoları tamamen bırakılmalıdır.",
   "decisions_tr": [
-   "Animasyon stüdyosu, kış soğuğunda telefon bataryalarının donma mekanizmasını anlatan 25 saniyelik cut-paper animasyonlara odaklanmalıdır.",
-   "En yüksek izlenmeyi getiren 'didyouknow' ve 'versus' formatlarına ağırlık verilmeli, düz fiyat ve 'deal=True' içeren düşük performanslı içerikler tamamen bırakılmalıdır.",
-   "Güncel trendler olan Samsung S26 vs iPhone 18 Pro karşılaştırmaları ve Minecraft/BGMI sırları içerik planının merkezine alınmalıdır."
+   "Animasyon stüdyosu, kış soğuğunda telefon bataryalarının donma mekanizmasını veya kar tanesi oluşumunu anlatan 25 saniyelik cut-paper animasyonlara odaklanmalıdır.",
+   "En yüksek izlenmeyi getiren 'didyouknown' ve 'versus' formatlarına ağırlık verilmeli, düz fiyat ve 'deal=True' içeren düşük performanslı içerikler tamamen bırakılmalıdır.",
+   "Güncel trendler olan Samsung S26 vs iPhone 18 Pro karşılaştırmaları ve Minecraft sırları içerik planının merkezine alınmalıdır."
   ],
   "today_themes": [
    "Samsung Galaxy S26 vs iPhone 18 Pro: Which Is Faster in 2026? 📱🔥 #shorts",
@@ -27,21 +27,22 @@
    "Smartphone Tech Secrets"
   ],
   "avoid": [
-   "deal=True price videos",
-   "Plain 3things format without high curiosity hooks"
+   "Plain deal/price videos",
+   "Duplicate topics with 0 views",
+   "Generic tech news without high-stakes hook"
   ],
   "prefer_formats": [
    "didyouknow",
    "versus",
-   "hottake"
+   "3things"
   ],
   "hook_tips": [
-   "Start with a shocking question or impossible contrast like 'Only 1% know' or 'Road roller crushes'."
+   "Start with high-impact numbers like 'सिर्फ 1% लोग जानते हैं' or direct comparison."
   ],
   "title_tips": [
-   "Use Hinglish phrasing with high-emotion emojis like 🤯 and 🔥 to trigger mobile clicks."
+   "Use Hinglish with trending keywords like S26 vs iPhone 18 or Minecraft raaz to drive curiosity."
   ],
-  "date": "2026-12-20T09:39"
+  "date": "2026-12-20T21:46"
  },
  "videos": [
   {
@@ -605,24 +606,20 @@
    "kind": "quiz",
    "date": "2026-12-20 16:28",
    "views": 0
+  },
+  {
+   "id": "OtAza3g2eCM",
+   "title": "GTA San Andreas Ke Ye Raaz 🤯 #gta #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "Grand Theft Auto: San Andreas",
+   "deal": true,
+   "score": 9,
+   "kind": "evergreen",
+   "date": "2026-12-20 21:52",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-10 13:38",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: GTA 6 vs Mobile Gaming: कौन सा गेम पहचाना? #shorts"
-  },
-  {
-   "t": "2026-12-10 20:46",
-   "role": "Animasyon Stüdyosu",
-   "text": "Yeni animasyonlu Short yayında: बर्फ का फाहा कैसे बनता है? ❄️ (24 सेकंड में) #shorts (https://youtu.be/CgnWIXLPupU)"
-  },
-  {
-   "t": "2026-12-11 06:54",
-   "role": "Veri Analisti",
-   "text": "16 videonun güncel izlenmesi toplandı"
-  },
   {
    "t": "2026-12-11 06:54",
    "role": "Kanal Müdürü",
@@ -1007,6 +1004,21 @@
    "t": "2026-12-20 16:28",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: सिर्फ 1% गेमर्स कर पाएगे 5/5 🤯 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-20 21:46",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış soğuğunda telefon bataryalarının donma mekanizmasını veya kar tanesi oluşumunu anlatan 25 saniyelik cut-paper animasyonlara odaklanmalıdır.; En yüksek izlenmeyi getiren 'didyouknown' ve 'versus' formatlarına ağırlık verilmeli, düz fiyat ve 'deal=Tr"
+  },
+  {
+   "t": "2026-12-20 21:46",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: GTA San Andreas Ke Ye Raaz 🤯 #gta #gaming #shorts"
+  },
+  {
+   "t": "2026-12-20 21:52",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: GTA San Andreas Ke Ye Raaz 🤯 #gta #gaming #shorts"
   }
  ],
  "reviews": [
@@ -1227,6 +1239,15 @@
     "Animasyon stüdyosu, kış soğuğunda telefon bataryalarının donma mekanizmasını anlatan 25 saniyelik cut-paper animasyonlara odaklanmalıdır.",
     "En yüksek izlenmeyi getiren 'didyouknow' ve 'versus' formatlarına ağırlık verilmeli, düz fiyat ve 'deal=True' içeren düşük performanslı içerikler tamamen bırakılmalıdır.",
     "Güncel trendler olan Samsung S26 vs iPhone 18 Pro karşılaştırmaları ve Minecraft/BGMI sırları içerik planının merkezine alınmalıdır."
+   ]
+  },
+  {
+   "date": "2026-12-20T21:46",
+   "summary": "Animasyon stüdyosunun 'bर्फ का फाहा' videosu henüz 0 izlenmede olsa da, animasyonlar nadir ve özel içerikler olduğu için devam edilmelidir (örneğin kış aylarında telefon bataryasının donma süreci veya kar tanesi oluşumu). En yüksek izlenmeleri 'didyouknow' (Minecraft 273 izlenme) ve 'versus' (Samsung vs iPhone) formatlarımız getirirken, düşük performanslı düz deal videoları tamamen bırakılmalıdır.",
+   "decisions": [
+    "Animasyon stüdyosu, kış soğuğunda telefon bataryalarının donma mekanizmasını veya kar tanesi oluşumunu anlatan 25 saniyelik cut-paper animasyonlara odaklanmalıdır.",
+    "En yüksek izlenmeyi getiren 'didyouknown' ve 'versus' formatlarına ağırlık verilmeli, düz fiyat ve 'deal=True' içeren düşük performanslı içerikler tamamen bırakılmalıdır.",
+    "Güncel trendler olan Samsung S26 vs iPhone 18 Pro karşılaştırmaları ve Minecraft sırları içerik planının merkezine alınmalıdır."
    ]
   }
  ]
