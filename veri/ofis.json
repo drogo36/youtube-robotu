@@ -1670,24 +1670,20 @@
    "kind": "quiz",
    "date": "2026-12-20 09:30",
    "views": 0
+  },
+  {
+   "id": "CDF9XNXW55Q",
+   "title": "Mind-Blowing Dream Facts #science #psychology #mindblown #shorts",
+   "format": "didyouknow",
+   "topic": "Dream",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-20 12:54",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-13 17:31",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon Stüdyosu 'Petrichor' veya 'Elmas Yağmuru' gibi görsel ve bilimsel süreçler üzerine 25 saniyelik yeni bir animasyon üretecek.; ABD gündemindeki teknoloji, Morse kodu ve uzay merakı 'didyouknow' ve '3things' formatlarıyla orijinal bağlam eklenerek işlenecek.; Düşü"
-  },
-  {
-   "t": "2026-12-13 17:35",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Can You Pass This Winter Emoji Quiz? ❄️ #shorts #christmas"
-  },
-  {
-   "t": "2026-12-14 05:28",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
   {
    "t": "2026-12-14 05:28",
    "role": "Kanal Müdürü",
@@ -2072,6 +2068,21 @@
    "t": "2026-12-20 09:30",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Only 1% Pass This Winter Test! ❄️ #shorts #winter"
+  },
+  {
+   "t": "2026-12-20 12:43",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains a winter/snow emoji (❄️) and hashtag (#winter) which are completely irrelevant to a script about dreams, violating the absolute topic consistency and non-clickbait rules.; Title has a snowflake emoji that introduces visual noise and seasonal mi"
+  },
+  {
+   "t": "2026-12-20 12:43",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Mind-Blowing Dream Facts #science #psychology #mindblown #shorts"
+  },
+  {
+   "t": "2026-12-20 12:54",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Mind-Blowing Dream Facts #science #psychology #mindblown #shorts"
   }
  ],
  "reviews": [
