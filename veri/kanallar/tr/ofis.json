@@ -1,13 +1,13 @@
 {
  "strategy": {
-  "summary_tr": "Animasyon formatımız (örn. kar tanesi 3 izlenme), milyonlar izlenen telefon ve 3D animasyon akımlarının gerisinde kalsa da tamamen kapatılmamalı; yerel kitlenin seveceği Metin2 veya Brawl Stars nostaljisine odaklanmalıdır. Didyouknow ve versus formatları istikrarlı şekilde 500-1000+ izlenme alırken, ticari deal ve fiyat odaklı içerikler Shorts algoritmasında dip yapmaktadır.",
+  "summary_tr": "Animasyon stüdyomuzun 'Kar Tanesi' videosu 3 izlenmeyle düşük kalsa da; Türkiye'de milyon izlenen telefon tasarım ve animasyon trendlerinden ilham alarak Metin2 kılıç yanması veya Brawl Stars kış sürprizi gibi konulara yönelirse yüksek izlenme potansiyeline sahiptir. Didyouknow ve versus formatları 500-1000+ izlenme ile istikrarlı performans gösterirken, ticari deal/fiyat odaklı videolar (ör. taksitli telefonlar) algoritmada sıfırlanmaktadır; bu nedenle odak tamamen eğlence ve yüksek etkileşimli kıyaslamalara kaydırılmalıdır.",
   "decisions_tr": [
-   "Animasyon stüdyosu, doğa olayları yerine Türkiye'de milyona koşan akımlara ayak uydurarak 'Metin2 +9 Taş Basma Anı' veya 'Brawl Stars Karakterlerinin Yılbaşı Sürprizi' gibi 25 saniyelik cut-paper hikayelere yönlendirilmelidir.",
-   "Fiyat, taksit, Milli Piyango ve ticari 'deal' içeren düşük izlenmeli tüm içerikler derhal durdurulacaktır; odak tamamen eğlence, bilgi ve kıyaslama olmalıdır.",
-   "Türkiye'nin güncel arama gündemindeki telefon trendleri (Samsung Galaxy/iPhone kıyaslamaları) ve oyun alışkanlıkları; didyouknow ve versus formatlarıyla hızlıca kurgulanacaktır."
+   "Animasyon stüdyosu, doğa olayları yerine Türkiye kitlesinin ezbere bildiği 'Metin2 +9 Taş Basma' veya 'Brawl Stars Kar Kasma Kabusu' temalı 25 saniyelik cut-paper animasyonlara odaklanmalıdır.",
+   "Tüm ticari deal, fiyat, vergi ve Milli Piyango/ikramiye odaklı içerikler derhal durdurulacak; trafik çeken didyouknow ve versus formatlarına ağırlık verilecektir.",
+   "Türkiye'nin güncel arama gündemindeki telefon trendleri (Samsung Galaxy/iPhone kamera savaşları) ve oyun gizemleri hızlıca kurgulanacaktır."
   ],
   "today_themes": [
-   "Samsung Galaxy S27 Ultra vs iPhone: Which Camera Wins the Turkish Winter?",
+   "Samsung Galaxy S27 Ultra Cobalt Violet vs iPhone: Turkish Winter Camera Test",
    "Why Metin2 +9 Sword Burning Still Hurts Every Turkish Gamer's Soul",
    "Brawl Stars Winter Update Secrets vs PUBG Mobile Snow Map Physics",
    "GTA 6 Map Size Compared to Istanbul and Turkish Provinces",
@@ -25,12 +25,12 @@
    "Minecraft",
    "Metin2",
    "GTA 6",
-   "Samsung Galaxy vs iPhone"
+   "Samsung vs iPhone"
   ],
   "avoid": [
-   "Deal and price-tag contents",
-   "Generic nature animation without gaming/tech connection",
-   "Slow intros and text-heavy hooks"
+   "Commercial deal and price/tax content",
+   "Generic nature animations without gaming hook",
+   "Low-energy quiz formats with zero views"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -38,14 +38,14 @@
    "breaking"
   ],
   "hook_tips": [
-   "Use high-performing visual trends like Samsung Cobalt Violet or iPhone vs Android debates in the first 2 seconds.",
-   "Ask a provocative local gaming question immediately (e.g. 'Metin2'de +9'da yanan kılıcın acısı?')."
+   "Türkiye'deki oyuncuların doğrudan bağ kuracağı nostaljik veya güncel teknoloji travmalarıyla (Metin2 yanması, telefon kapanması) açılış yapın.",
+   "Samsung Galaxy S27 Ultra ve iPhone gibi milyon izlenen trendleri doğrudan görsellerle ilk saniyede ekrana getirin."
   ],
   "title_tips": [
-   "Keep titles punchy with trending emojis (#shorts, #gaming, #keşfet).",
-   "Incorporate familiar Turkish gamer slang and popular phone models to capture search traffic."
+   "Başlıklarda Türkçe oyun kültürüne ait terimler (+9, ban, kış, sır) ve popüler telefon modellerini kullanın.",
+   "Tık tuzağı yerine oyuncuların merakını tetikleyen net kıyaslama soruları sorun."
   ],
-  "date": "2026-12-19T21:42"
+  "date": "2026-12-20T09:35"
  },
  "videos": [
   {
@@ -442,19 +442,20 @@
    "kind": "quiz",
    "date": "2026-12-19 21:43",
    "views": 0
+  },
+  {
+   "id": "CYWKWCl3eNI",
+   "title": "Metin2'de +9 Yakmak mı Yoksa Kar Haritası mı? ❄️ #shorts #oyun",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-20 09:36",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-09 09:05",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Gece paylaşımları tamamen durdurulacak, tüm içerikler sadece akşam prime-time kuşağında yayınlanacak.; Globalde milyonlar izlenen telefon kamera stabilizasyonu ve dayanıklılık trendleri, PUBG Mobile ve mobil oyuncular için uyarlanacak.; Yılbaşı yaklaşırken Milli Piyango b"
-  },
-  {
-   "t": "2026-12-09 09:06",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Factually incorrect/Misleading based on the headline: GTA 6 is unreleased, yet the script implies the game is already out ('Oyun çıkmadan...'), but the headline states a pigeon was discovered in GTA 6 (likely referring to leaked footage or build analysis, tho"
-  },
   {
    "t": "2026-12-09 09:07",
    "role": "Baş Senarist",
@@ -844,6 +845,16 @@
    "t": "2026-12-19 21:43",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Kış Sezonu Oyunu Bil! 🎄 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-20 09:35",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, doğa olayları yerine Türkiye kitlesinin ezbere bildiği 'Metin2 +9 Taş Basma' veya 'Brawl Stars Kar Kasma Kabusu' temalı 25 saniyelik cut-paper animasyonlara odaklanmalıdır.; Tüm ticari deal, fiyat, vergi ve Milli Piyango/ikramiye odaklı içerikler derha"
+  },
+  {
+   "t": "2026-12-20 09:36",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Metin2'de +9 Yakmak mı Yoksa Kar Haritası mı? ❄️ #shorts #oyun"
   }
  ],
  "reviews": [
@@ -1057,6 +1068,15 @@
     "Animasyon stüdyosu, doğa olayları yerine Türkiye'de milyona koşan akımlara ayak uydurarak 'Metin2 +9 Taş Basma Anı' veya 'Brawl Stars Karakterlerinin Yılbaşı Sürprizi' gibi 25 saniyelik cut-paper hikayelere yönlendirilmelidir.",
     "Fiyat, taksit, Milli Piyango ve ticari 'deal' içeren düşük izlenmeli tüm içerikler derhal durdurulacaktır; odak tamamen eğlence, bilgi ve kıyaslama olmalıdır.",
     "Türkiye'nin güncel arama gündemindeki telefon trendleri (Samsung Galaxy/iPhone kıyaslamaları) ve oyun alışkanlıkları; didyouknow ve versus formatlarıyla hızlıca kurgulanacaktır."
+   ]
+  },
+  {
+   "date": "2026-12-20T09:35",
+   "summary": "Animasyon stüdyomuzun 'Kar Tanesi' videosu 3 izlenmeyle düşük kalsa da; Türkiye'de milyon izlenen telefon tasarım ve animasyon trendlerinden ilham alarak Metin2 kılıç yanması veya Brawl Stars kış sürprizi gibi konulara yönelirse yüksek izlenme potansiyeline sahiptir. Didyouknow ve versus formatları 500-1000+ izlenme ile istikrarlı performans gösterirken, ticari deal/fiyat odaklı videolar (ör. taksitli telefonlar) algoritmada sıfırlanmaktadır; bu nedenle odak tamamen eğlence ve yüksek etkileşimli kıyaslamalara kaydırılmalıdır.",
+   "decisions": [
+    "Animasyon stüdyosu, doğa olayları yerine Türkiye kitlesinin ezbere bildiği 'Metin2 +9 Taş Basma' veya 'Brawl Stars Kar Kasma Kabusu' temalı 25 saniyelik cut-paper animasyonlara odaklanmalıdır.",
+    "Tüm ticari deal, fiyat, vergi ve Milli Piyango/ikramiye odaklı içerikler derhal durdurulacak; trafik çeken didyouknow ve versus formatlarına ağırlık verilecektir.",
+    "Türkiye'nin güncel arama gündemindeki telefon trendleri (Samsung Galaxy/iPhone kamera savaşları) ve oyun gizemleri hızlıca kurgulanacaktır."
    ]
   }
  ]
