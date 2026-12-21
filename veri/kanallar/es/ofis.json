@@ -1,51 +1,53 @@
 {
  "strategy": {
-  "summary_tr": "Verilerimiz, emoji quizleri ve şaşırtıcı teknik bilgilerin (didyouknow) izleyicilerimiz tarafından en çok beğenildiğini gösteriyor; ticari odaklı (deal=True) içerikler ise tamamen sıfır çekerek başarısız oluyor. Yeni katılan Animasyon Stüdyomuz henüz yeterli veri üretmedi ancak görsel potansiyeli yüksek olduğu için konsol tarihi ve Roblox mekanikleri gibi konularda 25 saniyelik cut-paper animasyonlarla desteklenmelidir.",
+  "summary_tr": "Analizimiz, emoji quizleri ve şaşırtıcı teknik bilgilerin (didyouknow) en yüksek etkileşimi aldığını, ticari (deal=True) içeriklerin ise tamamen sıfır çektiğini gösteriyor. Animasyon Stüdyomuzun henüz yeterli verisi olmasa da görsel potansiyeli yüksek olduğu için Noel ve kış temalı animasyon hikayeleriyle desteklenmelidir.",
   "decisions_tr": [
-   "Ticari ve fiyat odaklı (deal=True) içerikleri tamamen kaldırıyoruz çünkü izlenmelerimizi sıfırlıyor.",
-   "Yüksek etkileşim getiren emoji quizleri ve teknik mitler (didyouknow) formatlarına ağırlık veriyoruz.",
-   "Animasyon stüdyomuz için ikonik konsol reset butonlarının gizli tarihi ve mobil oyun replay mekanikleri üzerine 25 saniyelik cut-paper animasyonlar üreteceğiz.",
-   "Yerel arama trendlerinden akıllı telefon karşılaştırmalarını (iPhone vs Samsung) ve Roblox içeriklerini güncel videolara entegre ediyoruz."
+   "Ticari ve fiyat odaklı (deal=True) içerikleri tamamen durduruyoruz çünkü izlenmeleri sıfırlıyor.",
+   "Yüksek etkileşim getiren emoji quizleri ve teknik mitler (didyouknow) formatlarına tam gaz devam ediyoruz.",
+   "Animasyon stüdyomuz için kış solsticesi ve mobil oyun tarihi temalarında 25 saniyelik cut-paper animasyonlar üreteceğiz.",
+   "Yerel arama trendlerinden akıllı telefon karşılaştırmalarını ve güncel tech trendlerini videolara entegre ediyoruz."
   ],
   "today_themes": [
    "Did You Know: The hidden history behind legendary console reset buttons and hardware easter eggs",
    "Versus: iPhone vs Samsung: Which flagship dominates mobile gaming performance and battery life?",
    "Did You Know: How the Roblox replay feature changed mobile gaming content creation forever",
    "Quiz: Can you guess these 5 massive gaming and tech hits in under 10 seconds?",
-   "Did You Know: The truth about tech myths like putting a wet phone in raw rice"
+   "Did You Know: The truth about tech myths like putting a wet phone in raw rice",
+   "Animation: The magical science behind the Winter Solstice and how snowflakes form"
   ],
   "evergreen_topics": [
    "Smartphone",
    "Mobile game",
    "Roblox",
-   "PlayStation",
-   "Minecraft"
+   "Winter solstice",
+   "PlayStation"
   ],
   "focus": [
    "Roblox",
-   "Smartphones (iPhone vs Samsung)",
-   "Gaming easter eggs",
-   "Emoji quizzes"
+   "Minecraft",
+   "iPhone",
+   "Samsung",
+   "Gaming history"
   ],
   "avoid": [
-   "Commercial deal/price videos (deal=True)",
-   "Low-engagement breaking news without interactive elements",
-   "Generic winter recap titles with zero views"
+   "Commercial deals",
+   "Price comparisons",
+   "Low-performing duplicate topics"
   ],
   "prefer_formats": [
    "didyouknow",
-   "versus",
-   "3things"
+   "quiz-emoji",
+   "versus"
   ],
   "hook_tips": [
-   "Use strong visual curiosity hooks within the first 2 seconds referencing mobile tech or popular games.",
-   "Keep text concise on screen to match fast-paced Latin American viewing habits."
+   "Start with an impossible question or a shocking visual myth in the first 2 seconds.",
+   "Use urgent winter and holiday phrasing to hook scrolling users instantly."
   ],
   "title_tips": [
-   "Combine popular gaming or phone franchises with high-impact emojis (😱, 📱, 🎄).",
-   "Use curiosity-driven phrasing like 'El secreto que no sabías' or '¿Adivinas?' to boost CTR."
+   "Keep titles under 50 characters with high-impact emojis.",
+   "Use mystery words like 'secreto', 'imposible', or 'pro' to drive curiosity."
   ],
-  "date": "2026-12-20T21:27"
+  "date": "2026-12-21T12:00"
  },
  "videos": [
   {
@@ -1071,34 +1073,31 @@
    "kind": "quiz",
    "date": "2026-12-21 05:12",
    "views": 0
+  },
+  {
+   "id": "PxCy20oiF1M",
+   "title": "Ya salió tu resumen de Roblox #roblox #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "roblox replay",
+   "deal": false,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-21 12:06",
+   "views": 0
+  },
+  {
+   "id": "oieGKlX7-k0",
+   "title": "¡Adivina el Juego Navideño ❄️ #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-21 12:07",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-14 11:15",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: iPhone 18: ¿La gran trampa de Apple? 📱❄️ #tecnologia #apple"
-  },
-  {
-   "t": "2026-12-14 11:20",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: iPhone 18: ¿La gran trampa de Apple? 📱❄️ #tecnologia #apple"
-  },
-  {
-   "t": "2026-12-15 08:15",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-15 08:15",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosunu kapatmıyoruz; doğa temalarını bırakıp Brawl Stars ve Minecraft gibi dev popüler kültür lore'larına odaklanan 25 saniyelik cut-paper animasyonlara geçiyoruz.; Doğrudan ürün satışı veya indirim içeren (deal=True) tüm içerikleri tamamen kesiyor, izlenmey"
-  },
-  {
-   "t": "2026-12-15 08:17",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: ¿Adivinas el juego navideño? 🎄 5/5 Imposible #shorts"
-  },
   {
    "t": "2026-12-15 08:18",
    "role": "Yayın Kurulu Başkanı",
@@ -1473,18 +1472,34 @@
    "t": "2026-12-21 05:12",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¿Adivinas el juego navideño? 🎮🎄 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-21 12:00",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Ticari ve fiyat odaklı (deal=True) içerikleri tamamen durduruyoruz çünkü izlenmeleri sıfırlıyor.; Yüksek etkileşim getiren emoji quizleri ve teknik mitler (didyouknow) formatlarına tam gaz devam ediyoruz.; Animasyon stüdyomuz için kış solsticesi ve mobil oyun tarihi temal"
+  },
+  {
+   "t": "2026-12-21 12:01",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (El gancho en los primeros 6 palabras ('¿Sabías que tu año en...') es débil y genérico para un Short.; El script inventa información que no está en la fuente (menciona 'partidas móviles', 'este invierno', y un misterio falso de que 'se pone extraño' y no todos"
+  },
+  {
+   "t": "2026-12-21 12:01",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Ya salió tu resumen de Roblox #roblox #gaming #shorts"
+  },
+  {
+   "t": "2026-12-21 12:06",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Ya salió tu resumen de Roblox #roblox #gaming #shorts"
+  },
+  {
+   "t": "2026-12-21 12:07",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¡Adivina el Juego Navideño ❄️ #shorts #christmas"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-02T20:50",
-   "summary": "Quiz-emoji ve breaking formatındaki büyük franchise haberleri (GTA 6, Silksong) bin barajını aşarak en yüksek etkileşimi sağladı. Buna karşılık, geç saatlerde yayınlanan teknik güvenlik uyarıları ve 3things formatları düşük izlenmede kaldı; bu nedenle kitleyi yakalayan breaking ve quiz formatlarına ağırlık veriyoruz.",
-   "decisions": [
-    "Quiz-emoji ve breaking formatlarını ana içerik sütunumuz yapıyoruz.",
-    "GTA 6, Silksong ve popüler oyun serileri etrafındaki acil gelişmelere odaklanıyoruz.",
-    "Gece saatlerindeki düşük performanslı slotlardan kaçınıp en verimli saatlerde yayın yapacağız."
-   ]
-  },
   {
    "date": "2026-12-04T09:59",
    "summary": "Quiz-emoji ve breaking formatındaki büyük franchise içerikleri (GTA 6, Iron Man, Silksong) 1000 izlenme barajını rahatça aşarak en yüksek etkileşimi sağladı. Buna karşılık, saf deal odaklı veya düşük bütçeli görnen başlıklar (BioShock deal videosu gibi) sıfıra yakın kaldı; bu yüzden kitleyi yakalayan breaking ve quiz formatlarına tam gaz devam ediyoruz.",
@@ -1751,6 +1766,16 @@
     "Yüksek etkileşim getiren emoji quizleri ve teknik mitler (didyouknow) formatlarına ağırlık veriyoruz.",
     "Animasyon stüdyomuz için ikonik konsol reset butonlarının gizli tarihi ve mobil oyun replay mekanikleri üzerine 25 saniyelik cut-paper animasyonlar üreteceğiz.",
     "Yerel arama trendlerinden akıllı telefon karşılaştırmalarını (iPhone vs Samsung) ve Roblox içeriklerini güncel videolara entegre ediyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-21T12:00",
+   "summary": "Analizimiz, emoji quizleri ve şaşırtıcı teknik bilgilerin (didyouknow) en yüksek etkileşimi aldığını, ticari (deal=True) içeriklerin ise tamamen sıfır çektiğini gösteriyor. Animasyon Stüdyomuzun henüz yeterli verisi olmasa da görsel potansiyeli yüksek olduğu için Noel ve kış temalı animasyon hikayeleriyle desteklenmelidir.",
+   "decisions": [
+    "Ticari ve fiyat odaklı (deal=True) içerikleri tamamen durduruyoruz çünkü izlenmeleri sıfırlıyor.",
+    "Yüksek etkileşim getiren emoji quizleri ve teknik mitler (didyouknow) formatlarına tam gaz devam ediyoruz.",
+    "Animasyon stüdyomuz için kış solsticesi ve mobil oyun tarihi temalarında 25 saniyelik cut-paper animasyonlar üreteceğiz.",
+    "Yerel arama trendlerinden akıllı telefon karşılaştırmalarını ve güncel tech trendlerini videolara entegre ediyoruz."
    ]
   }
  ]
