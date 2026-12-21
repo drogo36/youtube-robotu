@@ -1716,24 +1716,20 @@
    "kind": "rank",
    "date": "2026-12-21 05:46",
    "views": 0
+  },
+  {
+   "id": "5AtDRkCNSGM",
+   "title": "Coca-Cola Was Patented on Christmas 🎁 #christmas #shorts",
+   "format": "didyouknow",
+   "topic": "Coca-Cola",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-21 10:26",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-14 18:49",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains an irrelevant hashtag (#winter) and fails the strict language rule by including a non-English emoji/symbol or stray elements if interpreted strictly, but more importantly, it violates the factual safety constraint: 'Espresso has over five times"
-  },
-  {
-   "t": "2026-12-14 18:49",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Coffee Facts That Sound Fake"
-  },
-  {
-   "t": "2026-12-14 18:56",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Coffee Facts That Sound Fake"
-  },
   {
    "t": "2026-12-14 23:00",
    "role": "Veri Analisti",
@@ -2118,6 +2114,21 @@
    "t": "2026-12-21 05:46",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Ranking Mind-Bending Winter Physics Facts 🧊 #shorts #physics"
+  },
+  {
+   "t": "2026-12-21 10:20",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "6/10 — geri çevrildi, yeniden yazılıyor (Hook strength in the first 6 words ('This famous soda bottle was') is weak; it lacks immediate punch and relies on a vague pronoun.; Factual safety issue: The script conflates the Coca-Cola *beverage* (patented/created in May 1886) with the *bottle* design (t"
+  },
+  {
+   "t": "2026-12-21 10:20",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Coca-Cola Was Patented on Christmas 🎁 #christmas #shorts"
+  },
+  {
+   "t": "2026-12-21 10:26",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Coca-Cola Was Patented on Christmas 🎁 #christmas #shorts"
   }
  ],
  "reviews": [
