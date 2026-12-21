@@ -1,17 +1,18 @@
 {
  "strategy": {
-  "summary_tr": "Animasyon stüdyomuzun 'Kar Tanesi' gibi içerikleri düşük izlenme alsa da cut-paper animasyon formatı korunmalı; kitlemizin seveceği Metin2 veya Minecraft nostaljisiyle harmanlanmalıdır. Didyouknow ve versus formatları 1000 izlenme sınırını aşarak en iyi performansı gösterirken, ticari/deal içerikleri ve 0 çeken yinelenen emoji testleri tamamen terk edilmelidir. Türkiye gündemindeki Samsung S27 Ultra kamera testleri ve oyun gizemleri derhal kurguya alınmalıdır.",
+  "summary_tr": "Animasyon stüdyomuzun 'Kar Tanesi' cut-paper formatı 3 izlenmeyle düşük kalmıştır ancak konu seçiminde Metin2 veya Minecraft nostaljisine yönelirse izleyici ilgisi artacaktır; bu nedenle ayda bir olan animasyon üretim hızı korunmalıdır. Didyouknow ve versus formatları (özellikle 1000 izlenmeyi geçen GTA 6 ve PlayStation sırları) en yüksek performansı gösterirken, tekrar eden ve 0 çeken emoji testleri ile ticari deal/fiyat içerikleri tamamen terk edilmiştir. Türkiye'de şu an zirvede olan Samsung S27 Ultra trendi ve futbol ile kış temalı oyun sırları hızla kurguya alınmalıdır.",
   "decisions_tr": [
-   "Animasyon stüdyosu ayda bir olan hızını koruyarak 'Metin2 +9 kılıç basma' ve 'Minecraft kış biyomu' temalı 25 saniyelik cut-paper animasyonlar üretmelidir.",
-   "Tüm ticari deal, fiyat, vergi ve ödül odaklı içerikler tamamen kesilmeli; yüksek trafik getiren didyouknow ve versus formatlarına odaklanılmalıdır.",
-   "Türkiye'nin güncel arama trendleri olan Samsung S27 Ultra kamera testleri, telefon dayanıklılığı ve oyun sırları hızla videolaştırılacaktır."
+   "Animasyon stüdyosu ayda bir olan hızını koruyarak 'Metin2 +9 kılıç basma' veya 'Minecraft kış biyomu' temalı 25 saniyelik cut-paper animasyonlar üretmelidir.",
+   "Tüm ticari deal, fiyat, vergi ve emoji testleri tamamen kesilmeli; yüksek trafik getiren didyouknow ve versus formatlarına odaklanılmalıdır.",
+   "Türkiye'nin güncel arama trendleri ve en çok izlenen YouTube videoları olan Samsung S27 Ultra Cobalt Violet kamera/dayanıklılık testleri ve Süper Lig temalı oyun kıyaslamaları hızla videolaştırılacaktır."
   ],
   "today_themes": [
-   "Samsung Galaxy S27 Ultra Cobalt Violet vs iPhone Camera Test & Durability in Winter",
+   "Samsung Galaxy S27 Ultra Cobalt Violet vs iPhone Camera Test & Winter Durability",
    "Why Metin2 +9 Sword Burning Still Hurts Every Turkish Gamer's Soul",
    "GTA 6 Map Size Compared to Istanbul and Real Turkish Provinces",
    "Minecraft Hidden Winter Secrets and Records Every Player Misses",
-   "Roblox Hidden Secrets and Glitches Explained in Turkish"
+   "Roblox Hidden Secrets and Glitches Explained in Turkish",
+   "Super Lig Giants and Their Equivalent Gaming Factions in Roblox and Minecraft"
   ],
   "evergreen_topics": [
    "Metin2",
@@ -23,31 +24,28 @@
   "focus": [
    "didyouknow",
    "versus",
-   "Samsung vs iPhone",
+   "Samsung Galaxy S27 Ultra",
    "Metin2",
-   "Minecraft",
-   "GTA 6"
+   "Minecraft"
   ],
   "avoid": [
-   "deal and price videos",
-   "tax and phone closure news",
-   "repetitive low-effort emoji quizzes",
-   "animation shorts on non-gaming/non-nostalgia abstract topics"
+   "quiz-emoji",
+   "deal",
+   "price",
+   "tax"
   ],
   "prefer_formats": [
    "didyouknow",
    "versus",
-   "3things"
+   "hottake"
   ],
   "hook_tips": [
-   "Start with a shocking local comparison or camera test result within the first 2 seconds",
-   "Use familiar terms like '+9', 'Kış', or 'Sır' to hook the Turkish gaming audience instantly"
+   "Girişte doğrudan Türkiye'deki oyuncuların bildiği acı bir gerçeği veya popüler bir trendi (Samsung S27 Ultra, Metin2 +9) ilk 2 saniyede ekrana verin."
   ],
   "title_tips": [
-   "Keep titles punchy with trending keywords like Samsung S27 Ultra, GTA 6, and Metin2",
-   "Use curiosity gaps and emojis to drive high CTR in the Shorts feed"
+   "Başlıklarda merak uyandıran yerel referanslar (Metin2, GTA 6, Samsung S27 Ultra) ve emoji kullanımını dengeli tutun."
   ],
-  "date": "2026-12-21T12:09"
+  "date": "2026-12-21T22:30"
  },
  "videos": [
   {
@@ -60,7 +58,7 @@
    "kind": "news",
    "date": "2026-12-06 18:13",
    "views": 977,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:25"
   },
   {
    "id": "zAxaRhw00go",
@@ -72,7 +70,7 @@
    "kind": "news",
    "date": "2026-12-06 18:22",
    "views": 118,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:25"
   },
   {
    "id": "SuSbe7j93W8",
@@ -84,7 +82,7 @@
    "kind": "quiz",
    "date": "2026-12-06 18:24",
    "views": 1069,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:25"
   },
   {
    "id": "IAZjnHIBrEw",
@@ -96,7 +94,7 @@
    "kind": "quiz",
    "date": "2026-12-07 02:39",
    "views": 5,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:25"
   },
   {
    "id": "xp3l7F2TrPg",
@@ -108,7 +106,7 @@
    "kind": "evergreen",
    "date": "2026-12-07 11:46",
    "views": 1011,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:25"
   },
   {
    "id": "Cob01ODCAoM",
@@ -120,7 +118,7 @@
    "kind": "quiz",
    "date": "2026-12-08 02:11",
    "views": 410,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:25"
   },
   {
    "id": "OIF3oxbSxBs",
@@ -132,7 +130,7 @@
    "kind": "news",
    "date": "2026-12-08 11:37",
    "views": 7,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:25"
   },
   {
    "id": "-dmJ69IX41Y",
@@ -144,7 +142,7 @@
    "kind": "news",
    "date": "2026-12-09 09:14",
    "views": 258,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:25"
   },
   {
    "id": "mOklgQFZ--0",
@@ -156,7 +154,7 @@
    "kind": "quiz",
    "date": "2026-12-09 09:15",
    "views": 1077,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:25"
   },
   {
    "id": "9LPoDFVCbN4",
@@ -168,7 +166,7 @@
    "kind": "quiz",
    "date": "2026-12-10 00:35",
    "views": 770,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:25"
   },
   {
    "id": "hfxZ3LdwtoM",
@@ -180,7 +178,7 @@
    "kind": "quiz",
    "date": "2026-12-10 13:19",
    "views": 413,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:25"
   },
   {
    "id": "FbhpYoGLz0M",
@@ -192,7 +190,7 @@
    "score": null,
    "date": "2026-12-10 20:43",
    "views": 3,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:25"
   },
   {
    "id": "RIn4NUKboL4",
@@ -204,7 +202,7 @@
    "kind": "quiz",
    "date": "2026-12-11 06:54",
    "views": 909,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "k46XIeoTLNc",
@@ -216,7 +214,7 @@
    "kind": "quiz",
    "date": "2026-12-12 00:12",
    "views": 929,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "9dJuuCUNGk0",
@@ -228,7 +226,7 @@
    "kind": "rank",
    "date": "2026-12-12 14:28",
    "views": 587,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "UaRP4T4gYx0",
@@ -240,7 +238,7 @@
    "kind": "quiz",
    "date": "2026-12-13 06:14",
    "views": 937,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "hJlMHrYVax8",
@@ -252,7 +250,7 @@
    "kind": "evergreen",
    "date": "2026-12-13 21:20",
    "views": 41,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "KtKJX6pdhCg",
@@ -264,7 +262,7 @@
    "kind": "evergreen",
    "date": "2026-12-13 21:27",
    "views": 920,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "K_iJ4VqU9M4",
@@ -276,7 +274,7 @@
    "kind": "news",
    "date": "2026-12-14 11:33",
    "views": 670,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "9cE14lckXwQ",
@@ -288,7 +286,7 @@
    "kind": "news",
    "date": "2026-12-14 11:39",
    "views": 140,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "MlKEnQwwYgo",
@@ -300,7 +298,7 @@
    "kind": "quiz",
    "date": "2026-12-15 08:29",
    "views": 673,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "O-PinR3yOvA",
@@ -312,7 +310,7 @@
    "kind": "evergreen",
    "date": "2026-12-15 08:36",
    "views": 96,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "6cUNeJ_w83Q",
@@ -324,7 +322,7 @@
    "kind": "rank",
    "date": "2026-12-16 04:46",
    "views": 186,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "d0qW53GmSHA",
@@ -336,7 +334,7 @@
    "kind": "news",
    "date": "2026-12-16 17:25",
    "views": 68,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "RR2knsaXtbI",
@@ -348,7 +346,7 @@
    "kind": "quiz",
    "date": "2026-12-16 17:36",
    "views": 694,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "o2nPRa3lQF0",
@@ -360,7 +358,7 @@
    "kind": "news",
    "date": "2026-12-17 01:35",
    "views": 4,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "EHsMTPEIgN0",
@@ -372,7 +370,7 @@
    "kind": "quiz",
    "date": "2026-12-17 13:26",
    "views": 0,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "VXuSodD8YA8",
@@ -384,7 +382,7 @@
    "kind": "evergreen",
    "date": "2026-12-18 00:33",
    "views": 86,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "8qBGaxjyUz4",
@@ -396,7 +394,7 @@
    "kind": "news",
    "date": "2026-12-18 09:55",
    "views": 763,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "AO75DlbCY4g",
@@ -408,7 +406,7 @@
    "kind": "quiz",
    "date": "2026-12-18 17:17",
    "views": 1,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "4ieWAjGGhk0",
@@ -420,7 +418,7 @@
    "kind": "rank",
    "date": "2026-12-19 02:00",
    "views": 107,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "Hgfxuu2kH9s",
@@ -432,7 +430,7 @@
    "kind": "quiz",
    "date": "2026-12-19 11:30",
    "views": 0,
-   "checked": "2026-12-21 12:08"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "w1bRHNVcPDc",
@@ -444,7 +442,7 @@
    "kind": "quiz",
    "date": "2026-12-19 21:43",
    "views": 0,
-   "checked": "2026-12-21 12:09"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "CYWKWCl3eNI",
@@ -456,7 +454,7 @@
    "kind": "quiz",
    "date": "2026-12-20 09:36",
    "views": 3,
-   "checked": "2026-12-21 12:09"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "tqM2g8chML8",
@@ -468,7 +466,7 @@
    "kind": "evergreen",
    "date": "2026-12-20 21:43",
    "views": 1,
-   "checked": "2026-12-21 12:09"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "y7NQIAPksqk",
@@ -480,7 +478,7 @@
    "kind": "quiz",
    "date": "2026-12-20 21:44",
    "views": 0,
-   "checked": "2026-12-21 12:09"
+   "checked": "2026-12-21 22:26"
   },
   {
    "id": "Ew8LzqZ3lWM",
@@ -491,41 +489,33 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-21 05:21",
-   "views": 176,
-   "checked": "2026-12-21 12:09"
+   "views": 209,
+   "checked": "2026-12-21 22:26"
+  },
+  {
+   "id": "AYv-G-YLi5c",
+   "title": "Sadece %1'lik Kesim 5/5 Yapar! 🎄 #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-21 22:31",
+   "views": 0
+  },
+  {
+   "id": "fJg_cpfCxNg",
+   "title": "GTA 6 ve PS5 Pro İddiası ❄️ #gta6 #ps5pro #oyun",
+   "format": "versus",
+   "topic": "GTA 6 PS5 Pro 120 FPS",
+   "deal": true,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-21 22:42",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-10 13:19",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Milyonluk İkramiye mi Oyuncu PC'si mi? 🎄 #shorts"
-  },
-  {
-   "t": "2026-12-10 20:43",
-   "role": "Animasyon Stüdyosu",
-   "text": "Yeni animasyonlu Short yayında: Kar Tanesi Nasıl Doğar? ❄️ (24 saniyede) #shorts (https://youtu.be/FbhpYoGLz0M)"
-  },
-  {
-   "t": "2026-12-11 06:52",
-   "role": "Veri Analisti",
-   "text": "12 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-11 06:52",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu çalışmalarını geçici olarak askıya alacak, günlük yüksek performanslı formatlara tam odaklanılacak.; Milli Piyango ve yılbaşı temalı karşılaştırma (versus) videoları prime-time saatlerinde yayına alınacak.; GTA 6 yasasız oynanış trendi ve mobil teknoloj"
-  },
-  {
-   "t": "2026-12-11 06:54",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Hangi Oyunu Emojilerden Tanıdın? 🎄 #shorts"
-  },
-  {
-   "t": "2026-12-12 00:10",
-   "role": "Veri Analisti",
-   "text": "13 videonun güncel izlenmesi toplandı"
-  },
   {
    "t": "2026-12-12 00:11",
    "role": "Kanal Müdürü",
@@ -895,6 +885,36 @@
    "t": "2026-12-21 12:09",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Animasyon stüdyosu ayda bir olan hızını koruyarak 'Metin2 +9 kılıç basma' ve 'Minecraft kış biyomu' temalı 25 saniyelik cut-paper animasyonlar üretmelidir.; Tüm ticari deal, fiyat, vergi ve ödül odaklı içerikler tamamen kesilmeli; yüksek trafik getiren didyouknow ve versu"
+  },
+  {
+   "t": "2026-12-21 22:26",
+   "role": "Veri Analisti",
+   "text": "37 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-21 22:30",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu ayda bir olan hızını koruyarak 'Metin2 +9 kılıç basma' veya 'Minecraft kış biyomu' temalı 25 saniyelik cut-paper animasyonlar üretmelidir.; Tüm ticari deal, fiyat, vergi ve emoji testleri tamamen kesilmeli; yüksek trafik getiren didyouknow ve versus for"
+  },
+  {
+   "t": "2026-12-21 22:31",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Sadece %1'lik Kesim 5/5 Yapar! 🎄 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-21 22:37",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Factual safety violation: Technopat's headline discusses a claim/rumor about GTA 6 reaching 120 FPS on PS5 Pro, but the script states it as an absolute fact ('ulaştı') without labeling it as a rumor or leak.; Title contains English hashtag terms (#gta6, #gami"
+  },
+  {
+   "t": "2026-12-21 22:38",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: GTA 6 ve PS5 Pro İddiası ❄️ #gta6 #ps5pro #oyun"
+  },
+  {
+   "t": "2026-12-21 22:42",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: GTA 6 ve PS5 Pro İddiası ❄️ #gta6 #ps5pro #oyun"
   }
  ],
  "reviews": [
@@ -1135,6 +1155,15 @@
     "Animasyon stüdyosu ayda bir olan hızını koruyarak 'Metin2 +9 kılıç basma' ve 'Minecraft kış biyomu' temalı 25 saniyelik cut-paper animasyonlar üretmelidir.",
     "Tüm ticari deal, fiyat, vergi ve ödül odaklı içerikler tamamen kesilmeli; yüksek trafik getiren didyouknow ve versus formatlarına odaklanılmalıdır.",
     "Türkiye'nin güncel arama trendleri olan Samsung S27 Ultra kamera testleri, telefon dayanıklılığı ve oyun sırları hızla videolaştırılacaktır."
+   ]
+  },
+  {
+   "date": "2026-12-21T22:30",
+   "summary": "Animasyon stüdyomuzun 'Kar Tanesi' cut-paper formatı 3 izlenmeyle düşük kalmıştır ancak konu seçiminde Metin2 veya Minecraft nostaljisine yönelirse izleyici ilgisi artacaktır; bu nedenle ayda bir olan animasyon üretim hızı korunmalıdır. Didyouknow ve versus formatları (özellikle 1000 izlenmeyi geçen GTA 6 ve PlayStation sırları) en yüksek performansı gösterirken, tekrar eden ve 0 çeken emoji testleri ile ticari deal/fiyat içerikleri tamamen terk edilmiştir. Türkiye'de şu an zirvede olan Samsung S27 Ultra trendi ve futbol ile kış temalı oyun sırları hızla kurguya alınmalıdır.",
+   "decisions": [
+    "Animasyon stüdyosu ayda bir olan hızını koruyarak 'Metin2 +9 kılıç basma' veya 'Minecraft kış biyomu' temalı 25 saniyelik cut-paper animasyonlar üretmelidir.",
+    "Tüm ticari deal, fiyat, vergi ve emoji testleri tamamen kesilmeli; yüksek trafik getiren didyouknow ve versus formatlarına odaklanılmalıdır.",
+    "Türkiye'nin güncel arama trendleri ve en çok izlenen YouTube videoları olan Samsung S27 Ultra Cobalt Violet kamera/dayanıklılık testleri ve Süper Lig temalı oyun kıyaslamaları hızla videolaştırılacaktır."
    ]
   }
  ]
