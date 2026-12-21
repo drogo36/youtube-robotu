@@ -1705,14 +1705,20 @@
    "date": "2026-12-21 01:44",
    "views": 0,
    "checked": "2026-12-21 03:22"
+  },
+  {
+   "id": "DKt27gUZt0Q",
+   "title": "Ranking Mind-Bending Winter Physics Facts 🧊 #shorts #physics",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-21 05:46",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-14 14:03",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, ABD gündemindeki NOAA hava durumu anomalileri ve uzay fiziği temalarında 25 saniyelik yeni cut-paper animasyonlar üretecek.; ABD gündemindeki teknoloji ve forecast/noaa arama trendlerini 'didyouknow' ve '3things' formatlarıyla bilimsel bağlam ekleyerek"
-  },
   {
    "t": "2026-12-14 18:49",
    "role": "Yayın Kurulu Başkanı",
@@ -2107,6 +2113,11 @@
    "t": "2026-12-21 03:22",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış fiziksel süreçleri ve derin uzay anomalileri üzerine 25 saniyelik cut-paper animasyon hikayeleri üretmeye devam edecektir.; ABD arama trendlerindeki güncel teknoloji donanımları (RTX 5090 gücü) ve yapay zeka sistemleri '3things' ve 'didyouknow' for"
+  },
+  {
+   "t": "2026-12-21 05:46",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Ranking Mind-Bending Winter Physics Facts 🧊 #shorts #physics"
   }
  ],
  "reviews": [
