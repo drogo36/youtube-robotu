@@ -478,19 +478,20 @@
    "kind": "news",
    "date": "2026-12-20 21:35",
    "views": 0
+  },
+  {
+   "id": "4hkF8DUjcR0",
+   "title": "Cyberpunk vira série da Netflix 🔥 #cyberpunk #netflix #shorts",
+   "format": "versus",
+   "topic": "Cyberpunk Night City Stories Netflix",
+   "deal": false,
+   "score": 9,
+   "kind": "news",
+   "date": "2026-12-21 05:19",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-11 06:46",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: The Duskbloods Vai Surpreender ☠️ #gaming #nintendo #shorts"
-  },
-  {
-   "t": "2026-12-11 06:51",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: The Duskbloods Vai Surpreender ☠️ #gaming #nintendo #shorts"
-  },
   {
    "t": "2026-12-12 00:04",
    "role": "Veri Analisti",
@@ -880,6 +881,16 @@
    "t": "2026-12-20 21:35",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Promoções no Xbox Enquanto Esperamos o GTA 6 🎮 #xbox #gta6 #shorts"
+  },
+  {
+   "t": "2026-12-21 05:14",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: Cyberpunk vira série da Netflix 🔥 #cyberpunk #netflix #shorts"
+  },
+  {
+   "t": "2026-12-21 05:19",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Cyberpunk vira série da Netflix 🔥 #cyberpunk #netflix #shorts"
   }
  ],
  "reviews": [
