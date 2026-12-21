@@ -474,14 +474,20 @@
    "kind": "quiz",
    "date": "2026-12-20 21:44",
    "views": 0
+  },
+  {
+   "id": "Ew8LzqZ3lWM",
+   "title": "Sadece Yüzde 1 5/5 Yapar 🤯 #shorts #winter",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-21 05:21",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-10 00:35",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Hangisini Seçerdin? Yılbaşı Gamer Edition 🎄 #shorts"
-  },
   {
    "t": "2026-12-10 13:17",
    "role": "Veri Analisti",
@@ -876,6 +882,11 @@
    "t": "2026-12-20 21:44",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Sadece Gerçek Oyuncuların Çözebileceği Kış Testi! ❄️ #shorts #gaming"
+  },
+  {
+   "t": "2026-12-21 05:21",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Sadece Yüzde 1 5/5 Yapar 🤯 #shorts #winter"
   }
  ],
  "reviews": [
