@@ -466,14 +466,20 @@
    "kind": "evergreen",
    "date": "2026-12-20 21:58",
    "views": 0
+  },
+  {
+   "id": "u34O39-MKto",
+   "title": "Tebak Game Berdasarkan Emoji: Jagoan Mabar Sini Kumpul! #shorts #gaming",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-21 05:24",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-09 09:19",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Roblox ve Mobile Legends gibi kitleyi kilitleyen mobil oyun temalarına 'didyouknow' formatıyla tam gaz devam et.; Endonezya'nın sıcak gündemi olan akıllı telefon kamera stabilizasyonu ve dayanıklılık testlerini (viral video trendleri) teknoloji içeriklerine entegre et.; F"
-  },
   {
    "t": "2026-12-09 09:20",
    "role": "Yayın Yönetmeni",
@@ -868,6 +874,11 @@
    "t": "2026-12-20 21:58",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Fakta Mengejutkan Dibalik Peluncuran Bersejarah PUBG"
+  },
+  {
+   "t": "2026-12-21 05:24",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Tebak Game Berdasarkan Emoji: Jagoan Mabar Sini Kumpul! #shorts #gaming"
   }
  ],
  "reviews": [
