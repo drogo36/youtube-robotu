@@ -1813,24 +1813,20 @@
    "kind": "quiz",
    "date": "2026-12-22 21:28",
    "views": 0
+  },
+  {
+   "id": "tl-FQ-gqgz0",
+   "title": "The Craziest Snowman Facts ☃️ #winter #christmas #shorts",
+   "format": "didyouknow",
+   "topic": "Snowman",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-23 00:50",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-16 08:01",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-16 08:01",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, aşırı kış soğuklarının teknoloji donanımları ve konsollar üzerindeki etkisini anlatan 25 saniyelik yeni bir cut-paper animasyon üretecek.; ABD arama trendlerindeki PS5 Pro, Black Panther ve Thunderbolts gibi güncel popüler kültür ve donanım başlıkları "
-  },
-  {
-   "t": "2026-12-16 08:03",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Ranking Mind-Blowing Tech Hardware Facts 🤯 #shorts #gaming"
-  },
   {
    "t": "2026-12-16 11:58",
    "role": "Yayın Kurulu Başkanı",
@@ -2215,6 +2211,21 @@
    "t": "2026-12-22 21:28",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Impossible Winter Choices ❄️ #shorts #christmas"
+  },
+  {
+   "t": "2026-12-23 00:44",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "5/10 — geri çevrildi, yeniden yazılıyor (Fails the original value/analysis requirement: lacks the 'Respawn verdict' (context, analysis, what it means for players/people).; Pacing feels slightly disjointed with the 'But wait for the twist' and 'But here is where it gets weird' transition crutches.)"
+  },
+  {
+   "t": "2026-12-23 00:44",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: The Craziest Snowman Facts ☃️ #winter #christmas #shorts"
+  },
+  {
+   "t": "2026-12-23 00:50",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: The Craziest Snowman Facts ☃️ #winter #christmas #shorts"
   }
  ],
  "reviews": [
