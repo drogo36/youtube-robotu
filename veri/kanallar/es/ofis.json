@@ -1168,34 +1168,31 @@
    "kind": "quiz",
    "date": "2026-12-22 12:09",
    "views": 0
+  },
+  {
+   "id": "s4FLgC2RCQE",
+   "title": "¡Windows 11 nativo en tu PlayStation 5! ❄️ #videojuegos",
+   "format": "breaking",
+   "topic": "Windows 11 en PS5",
+   "deal": true,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-22 20:03",
+   "views": 0
+  },
+  {
+   "id": "nHiZQkkEF-8",
+   "title": "Xbox Live Colapsa Navidad ❄️ #xbox #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "se cayó xbox hoy",
+   "deal": true,
+   "score": 10,
+   "kind": "news",
+   "date": "2026-12-22 20:14",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-17 01:14",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-17 01:14",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosunu kapatmıyoruz; haftalık animasyon slotunu genel doğa olayları yerine 'Minecraft Creeper'ın doğuşu' veya 'ilk iPhone su testi' gibi oyun ve teknoloji hikayelerine kaydırıyoruz.; Tüm 'deal=True' (satış/fırsat) etiketli içerikleri derhal durduruyoruz çünk"
-  },
-  {
-   "t": "2026-12-17 01:15",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "3/10 — geri çevrildi, yeniden yazılıyor (Factual safety violation: The headline states GTA 6 was beaten in under 24 hours (a physical impossibility given the game is unreleased), indicating a satirical, fake, or clickbait premise not properly contextualized as fiction, humor, or a specific meta-joke"
-  },
-  {
-   "t": "2026-12-17 01:15",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: GTA 6 ya se completó 🤯 #gta6 #speedrun #shorts"
-  },
-  {
-   "t": "2026-12-17 01:20",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: GTA 6 ya se completó 🤯 #gta6 #speedrun #shorts"
-  },
   {
    "t": "2026-12-17 05:30",
    "role": "Yayın Kurulu Başkanı",
@@ -1570,6 +1567,31 @@
    "t": "2026-12-22 12:09",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Adivina el Videojuego Navideño 🎄 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-22 19:57",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "5/10 — geri çevrildi, yeniden yazılıyor (El título incluye etiquetas en inglés ('#gaming', '#shorts') lo cual viola la regla de que todo el contenido (incluyendo el título) debe estar enteramente en español latinoamericano.)"
+  },
+  {
+   "t": "2026-12-22 19:57",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: ¡Windows 11 nativo en tu PlayStation 5! ❄️ #videojuegos"
+  },
+  {
+   "t": "2026-12-22 20:03",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¡Windows 11 nativo en tu PlayStation 5! ❄️ #videojuegos"
+  },
+  {
+   "t": "2026-12-22 20:09",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "10/10 ile onaylandı: Xbox Live Colapsa Navidad ❄️ #xbox #gaming #shorts"
+  },
+  {
+   "t": "2026-12-22 20:14",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Xbox Live Colapsa Navidad ❄️ #xbox #gaming #shorts"
   }
  ],
  "reviews": [
