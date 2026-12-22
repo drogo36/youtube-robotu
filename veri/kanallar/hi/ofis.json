@@ -666,14 +666,20 @@
    "kind": "evergreen",
    "date": "2026-12-21 22:49",
    "views": 0
+  },
+  {
+   "id": "8R4EKJFwSOo",
+   "title": "सिर्फ 1% लोग दे पाए 5/5 सही जवाब! 🤯 #shorts #gaming",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-22 04:43",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-12 14:30",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: सिर्फ 1% लोग दे पाए सही जवाब! 🤯 गेम पहचानो #shorts #gaming"
-  },
   {
    "t": "2026-12-12 14:31",
    "role": "Yayın Yönetmeni",
@@ -1068,6 +1074,11 @@
    "t": "2026-12-21 22:49",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: आईफोन के ये छुपे हुए राज जानते हो?"
+  },
+  {
+   "t": "2026-12-22 04:43",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: सिर्फ 1% लोग दे पाए 5/5 सही जवाब! 🤯 #shorts #gaming"
   }
  ],
  "reviews": [
