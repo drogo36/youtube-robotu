@@ -1,38 +1,37 @@
 {
  "strategy": {
-  "summary_tr": "Kanal analizimiz, Brawl Stars (721 izlenme), Roblox (693 izlenme) ve özel breaking/versus formatlarının (örneğin CS Mundial zaferi ve Roblox TGA) doğrudan öne çıktığını, buna karşılık 0 veya düşük izlenen videoların kötü zamanlama veya tekrar eden konulara ait olduğunu gösteriyor. Animasyon stüdyomuz tek denemesinde 13 izlenme alsa da, Brezilya'nın kavurucu yaz sıcaklığında eriyen telefonlar temasıyla devam etmelidir. Ticari ve fiyat odaklı içerikler izlenmediği için tamamen bırakılmıştır.",
+  "summary_tr": "Kanal analizimiz, Brawl Stars (721 izlenme), Roblox (693 izlenme) ve popüler kültür/mobil oyun kombinasyonlarının en yüksek performans gösterdiğini, ticari/deal içeriklerin ise izlenme getirmediği için tamamen terk edilmesi gerektiğini kanıtlıyor. Animasyon stüdyomuz (13 izlenme) tek denemesinde düşük kalsa da, Brezilya'nın kavurucu yaz sıcaklığı temasıyla doğru işlenirse potansiyel taşıyor ve devam etmelidir. 24 Aralık yaz şartlarına ve mobil oyuncu kitlesine tam odaklanıyoruz.",
   "decisions_tr": [
-   "Brawl Stars, Roblox ve Free Fire gibi devasa Brezilya kitlelerine odaklanmaya devam edilecek.",
-   "Ticari (deal=True) ve fiyat/satış odaklı içerikler tamamen terk edildi; izlenme ve etkileşim her şeyin önündedir.",
-   "Animasyon stüdyosu (format=anim), Brezilya yazında plajda aşırı ısınan telefonlar temalı cut-paper tarzı içeriklerle desteklenecek.",
-   "Küresel trend olan Samsung Galaxy S27 Ultra ve iPhone kıyaslamaları Brezilya'nın yaz şartlarıyla birleştirilecek."
+   "Brawl Stars, Roblox, Free Fire ve GTA odaklı mobil oyun içeriklerine ağırlık vermeye devam edilecek.",
+   "Ticari (deal=True) ve fiyat/satış odakli videolar tamamen durdurulacak.",
+   "Animasyon stüdyosu (format=anim), Brezilya yazında plajda aşırı ısınan telefonlar temasıyla cut-paper tarzında 1 yeni video hazırlayacak.",
+   "Küresel trend olan Samsung S27 Ultra ve iPhone karşılaştırmaları, Brezilya'nın 40 derecelik yaz sıcaklığı ve oyun performansı bağlamıyla birleştirilecek."
   ],
   "today_themes": [
-   "Why Free Fire and Roblox players suffer massive FPS drops in the 40-degree Brazilian summer heat",
-   "Samsung Galaxy S27 Ultra vs iPhone: Ultimate Brazilian summer gaming heat and battery test",
+   "Why Free Fire players suffer massive FPS drops in the 40-degree Brazilian summer heat",
+   "Samsung Galaxy S27 Ultra vs iPhone: Ultimate Brazilian summer beach gaming and thermal test",
    "Brawl Stars survival guide: How to play outside on the beach without cooking your phone",
    "Animated story: What happens inside your smartphone battery when playing Roblox under the blazing sun on a Brazilian beach",
-   "Animated story: The epic journey of a single drop of sweat destroying your phone's charging port on a hot Brazilian beach day"
+   "Animated story: The epic journey of a single drop of sweat destroying your phone screen during a ranked match"
   ],
   "evergreen_topics": [
-   "Free Fire",
-   "Roblox",
-   "Brawl Stars",
-   "Samsung Galaxy",
-   "IPhone",
-   "Mobile game"
+   "Lithium-ion battery",
+   "Thermal throttling",
+   "Smartphone",
+   "Mobile game",
+   "Summer"
   ],
   "focus": [
    "Brawl Stars",
    "Roblox",
    "Free Fire",
-   "Samsung Galaxy S27 Ultra",
-   "Brazilian summer heat gaming"
+   "Mobile gaming thermal issues",
+   "Samsung vs iPhone summer heat tests"
   ],
   "avoid": [
-   "deal=True price/shopping videos",
-   "cold winter snow themes",
-   "low-performing duplicate quiz formats"
+   "Deal and price-focused videos",
+   "Cold weather or snow imagery (it is summer in Brazil)",
+   "Low-performing generic tech history facts"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -40,14 +39,12 @@
    "3things"
   ],
   "hook_tips": [
-   "Start with dramatic Brazilian context like 40°C heat or broken phones right in the first second.",
-   "Use strong visual comparisons between high-end phones and mobile gaming heat."
+   "Start with extreme Brazilian summer scenarios (40°C beach heat) combined with mobile gaming pain points."
   ],
   "title_tips": [
-   "Keep titles punchy with relevant emojis and local Brazilian context like heat or beach gaming.",
-   "Incorporate trending terms naturally to catch mobile-first viewers searching on YouTube Shorts."
+   "Use high-energy Portuguese phrasing with local emojis like ☀️, 🥵, 🎮 to drive CTR."
   ],
-  "date": "2026-12-23T13:36"
+  "date": "2026-12-24T02:03"
  },
  "videos": [
   {
@@ -108,7 +105,7 @@
    "kind": "news",
    "date": "2026-12-07 11:39",
    "views": 381,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "jwkGebOrtys",
@@ -120,7 +117,7 @@
    "kind": "news",
    "date": "2026-12-08 02:10",
    "views": 152,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "cT-oKwBc9Y8",
@@ -132,7 +129,7 @@
    "kind": "evergreen",
    "date": "2026-12-08 11:29",
    "views": 29,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "qWoAcCkqvz8",
@@ -144,7 +141,7 @@
    "kind": "rank",
    "date": "2026-12-09 09:04",
    "views": 32,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "WNJ2gz798_I",
@@ -156,7 +153,7 @@
    "kind": "rank",
    "date": "2026-12-09 09:05",
    "views": 99,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "8yoa1STx7ow",
@@ -168,7 +165,7 @@
    "kind": "news",
    "date": "2026-12-10 00:32",
    "views": 693,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "tV82yUntFDA",
@@ -180,7 +177,7 @@
    "kind": "evergreen",
    "date": "2026-12-10 13:17",
    "views": 34,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "iETVmsQCN4M",
@@ -192,7 +189,7 @@
    "score": null,
    "date": "2026-12-10 20:40",
    "views": 13,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "t83KaNcdZsA",
@@ -204,7 +201,7 @@
    "kind": "news",
    "date": "2026-12-11 06:51",
    "views": 76,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "sHJXgJufYTw",
@@ -216,7 +213,7 @@
    "kind": "news",
    "date": "2026-12-12 00:10",
    "views": 24,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "oJSaoNCIm1E",
@@ -228,7 +225,7 @@
    "kind": "news",
    "date": "2026-12-12 14:26",
    "views": 121,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "oKkNcJGAW_A",
@@ -240,7 +237,7 @@
    "kind": "news",
    "date": "2026-12-13 06:12",
    "views": 35,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "30o4VIsMyDI",
@@ -252,7 +249,7 @@
    "kind": "news",
    "date": "2026-12-13 21:12",
    "views": 156,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "sfcgiMoVyxw",
@@ -264,7 +261,7 @@
    "kind": "rank",
    "date": "2026-12-13 21:13",
    "views": 93,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "LSQETd9zhRo",
@@ -276,7 +273,7 @@
    "kind": "quiz",
    "date": "2026-12-14 11:21",
    "views": 153,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "BcWkeG0vyes",
@@ -288,7 +285,7 @@
    "kind": "news",
    "date": "2026-12-14 11:26",
    "views": 721,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "_atHhhMo8sE",
@@ -300,7 +297,7 @@
    "kind": "rank",
    "date": "2026-12-15 08:26",
    "views": 29,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "iod-NjKqwJI",
@@ -312,7 +309,7 @@
    "kind": "quiz",
    "date": "2026-12-15 08:27",
    "views": 0,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "6-bhunrQBp8",
@@ -323,8 +320,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-16 04:33",
-   "views": 41,
-   "checked": "2026-12-23 13:32"
+   "views": 42,
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "ckxNv0M_I34",
@@ -336,7 +333,7 @@
    "kind": "quiz",
    "date": "2026-12-16 16:51",
    "views": 2,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "0ATYcr1q85w",
@@ -348,7 +345,7 @@
    "kind": "news",
    "date": "2026-12-16 16:58",
    "views": 93,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "OoPt0oLVHH8",
@@ -359,8 +356,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-17 01:27",
-   "views": 3,
-   "checked": "2026-12-23 13:32"
+   "views": 7,
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "5CJXMl-kY84",
@@ -372,7 +369,7 @@
    "kind": "rank",
    "date": "2026-12-17 13:24",
    "views": 37,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "19Byo1Hqx1I",
@@ -384,7 +381,7 @@
    "kind": "news",
    "date": "2026-12-18 00:26",
    "views": 97,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "P_AQ7ler1ts",
@@ -396,7 +393,7 @@
    "kind": "news",
    "date": "2026-12-18 09:48",
    "views": 46,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "7Tj8z-_eGu4",
@@ -408,7 +405,7 @@
    "kind": "news",
    "date": "2026-12-18 17:15",
    "views": 23,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "EOJ0aYbS1gU",
@@ -420,7 +417,7 @@
    "kind": "evergreen",
    "date": "2026-12-19 01:58",
    "views": 212,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "8XbZSsTWa-A",
@@ -432,7 +429,7 @@
    "kind": "news",
    "date": "2026-12-19 11:28",
    "views": 108,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "egkGPkXogIE",
@@ -444,7 +441,7 @@
    "kind": "rank",
    "date": "2026-12-19 21:41",
    "views": 29,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "z8nC3ovr8ek",
@@ -456,7 +453,7 @@
    "kind": "rank",
    "date": "2026-12-20 09:33",
    "views": 49,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "xDUtdd3kIro",
@@ -468,7 +465,7 @@
    "kind": "rank",
    "date": "2026-12-20 09:34",
    "views": 25,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "dB3aW2_vQrg",
@@ -479,8 +476,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-20 21:35",
-   "views": 219,
-   "checked": "2026-12-23 13:32"
+   "views": 218,
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "4hkF8DUjcR0",
@@ -492,7 +489,7 @@
    "kind": "news",
    "date": "2026-12-21 05:19",
    "views": 57,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "y9qV1PHuq9k",
@@ -504,7 +501,7 @@
    "kind": "quiz",
    "date": "2026-12-21 22:20",
    "views": 51,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "AbzRxiQz8vI",
@@ -516,7 +513,7 @@
    "kind": "evergreen",
    "date": "2026-12-21 22:25",
    "views": 54,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "jNmZDuzd8VY",
@@ -528,7 +525,7 @@
    "kind": "quiz",
    "date": "2026-12-22 12:16",
    "views": 0,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "kYxgQVg41Uo",
@@ -540,7 +537,7 @@
    "kind": "rank",
    "date": "2026-12-22 12:17",
    "views": 0,
-   "checked": "2026-12-23 13:32"
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "3zQFEM_-2Ns",
@@ -551,8 +548,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-22 20:31",
-   "views": 11,
-   "checked": "2026-12-23 13:32"
+   "views": 12,
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "emrYFNhaAbM",
@@ -563,7 +560,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-23 13:42",
-   "views": 0
+   "views": 80,
+   "checked": "2026-12-24 02:03"
   },
   {
    "id": "mlmR-PP8zm0",
@@ -574,25 +572,22 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-23 13:42",
+   "views": 140,
+   "checked": "2026-12-24 02:03"
+  },
+  {
+   "id": "UtAi46MnZcc",
+   "title": "Só 1% Consegue Escolher 5/5 🤯 #shorts #freefire",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-24 02:04",
    "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-15 08:26",
-   "role": "Veri Analisti",
-   "text": "20 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-15 08:26",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animation Studio kapatılmıyor; Brezilya'nın yaz sıcağında telefonların aşırı ısınması ve mobil oyunlarda FPS düşüşü gibi yerel hikayelerle haftada 1 cut-paper animasyon üretmeye devam edecek.; Deal=True (fiyat/indirim) etiketli içerikler tamamen kaldırılıyor; kitle donanı"
-  },
-  {
-   "t": "2026-12-15 08:26",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Sobrevivência do Celular no Calor Extremo 🥵 #shorts #tecnologia"
-  },
   {
    "t": "2026-12-15 08:27",
    "role": "Yayın Yönetmeni",
@@ -977,18 +972,24 @@
    "t": "2026-12-23 13:42",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Só 1% Acerta 5/5 no Calor de 40 Graus 🤯 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-24 02:03",
+   "role": "Veri Analisti",
+   "text": "40 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-24 02:03",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Brawl Stars, Roblox, Free Fire ve GTA odaklı mobil oyun içeriklerine ağırlık vermeye devam edilecek.; Ticari (deal=True) ve fiyat/satış odakli videolar tamamen durdurulacak.; Animasyon stüdyosu (format=anim), Brezilya yazında plajda aşırı ısınan telefonlar temasıyla cut-p"
+  },
+  {
+   "t": "2026-12-24 02:04",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Só 1% Consegue Escolher 5/5 🤯 #shorts #freefire"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-08T02:04",
-   "summary": "Son verilerimiz, donanım sağlığı (özellikle PS5 ve yeni nesil telefonlar) ve popüler mobil oyun ipuçlarının saf indirim videolarına kıyasla çok daha yüksek etkileşim aldığını gösteriyor. Brezilya'daki yaz sıcakları ve YouTube'da patlama yapan Samsung S27 Ultra trendini birleştirerek izlenme rekorları hedefliyoruz.",
-   "decisions": [
-    "Fiyat ve indirim odaklı (deal) içerikleri tamamen bırakıyoruz, kitlemiz donanım sağlığı ve mobil ipuçları istiyor.",
-    "Brezilya'nın kavurucu yaz sıcaklarını (verão) PS5 ve telefon ısınma sorunlarıyla bağdaştıran acil ipucu videolarına ağırlık veriyoruz.",
-    "Globalde milyarlarca izlenen Samsung Galaxy S27 Ultra ve kamera stabilizasyon testlerini yerel pazara uyarlıyoruz."
-   ]
-  },
   {
    "date": "2026-12-08T11:24",
    "summary": "En son performans verilerimiz, Drake ve Fortnite temalı Versus formatının (376 izlenme) ve PS5 donanım güvenliği videolarının (8116k küresel popülarite ve kendi kanalımızdaki testler) kitlemizden en yüksek ilgiyi gördüğünü kanıtlıyor. Sıfır veya düşük çeken videoların aksine, popüler kültür ve donanım uyarılarını birleştiren dinamik formatlar izlenme süresini ve etkileşimi doruğa çıkarıyor.",
@@ -1260,6 +1261,16 @@
     "Ticari (deal=True) ve fiyat/satış odaklı içerikler tamamen terk edildi; izlenme ve etkileşim her şeyin önündedir.",
     "Animasyon stüdyosu (format=anim), Brezilya yazında plajda aşırı ısınan telefonlar temalı cut-paper tarzı içeriklerle desteklenecek.",
     "Küresel trend olan Samsung Galaxy S27 Ultra ve iPhone kıyaslamaları Brezilya'nın yaz şartlarıyla birleştirilecek."
+   ]
+  },
+  {
+   "date": "2026-12-24T02:03",
+   "summary": "Kanal analizimiz, Brawl Stars (721 izlenme), Roblox (693 izlenme) ve popüler kültür/mobil oyun kombinasyonlarının en yüksek performans gösterdiğini, ticari/deal içeriklerin ise izlenme getirmediği için tamamen terk edilmesi gerektiğini kanıtlıyor. Animasyon stüdyomuz (13 izlenme) tek denemesinde düşük kalsa da, Brezilya'nın kavurucu yaz sıcaklığı temasıyla doğru işlenirse potansiyel taşıyor ve devam etmelidir. 24 Aralık yaz şartlarına ve mobil oyuncu kitlesine tam odaklanıyoruz.",
+   "decisions": [
+    "Brawl Stars, Roblox, Free Fire ve GTA odaklı mobil oyun içeriklerine ağırlık vermeye devam edilecek.",
+    "Ticari (deal=True) ve fiyat/satış odakli videolar tamamen durdurulacak.",
+    "Animasyon stüdyosu (format=anim), Brezilya yazında plajda aşırı ısınan telefonlar temasıyla cut-paper tarzında 1 yeni video hazırlayacak.",
+    "Küresel trend olan Samsung S27 Ultra ve iPhone karşılaştırmaları, Brezilya'nın 40 derecelik yaz sıcaklığı ve oyun performansı bağlamıyla birleştirilecek."
    ]
   }
  ]
