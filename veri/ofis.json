@@ -1834,14 +1834,20 @@
    "date": "2026-12-23 04:21",
    "views": 0,
    "checked": "2026-12-23 06:41"
+  },
+  {
+   "id": "5PNeGd7vh5I",
+   "title": "Only 1% Get 5/5 Winter Edition 🎄 #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-23 10:21",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-16 15:34",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Diamond Facts That Sound Fake 💎 #shorts"
-  },
   {
    "t": "2026-12-16 15:39",
    "role": "Yayın Yönetmeni",
@@ -2236,6 +2242,11 @@
    "t": "2026-12-23 06:41",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kışın veri merkezlerinin soğutulması ve yapay zeka enerji tüketimi temalarında 25 saniyelik cut-paper tarzı 1 adet animasyon hikaye üretmelidir.; ABD arama trendlerinde yükselen veri merkezi ısıtma/enerji projeleri ve yapay zeka altyapı gerçekleri 'did"
+  },
+  {
+   "t": "2026-12-23 10:21",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Only 1% Get 5/5 Winter Edition 🎄 #shorts #christmas"
   }
  ],
  "reviews": [
