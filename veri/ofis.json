@@ -1875,14 +1875,20 @@
    "kind": "quiz",
    "date": "2026-12-23 21:00",
    "views": 0
+  },
+  {
+   "id": "CEhXp_eH2Oc",
+   "title": "Ranking Wild Winter Tech And Data Facts ❄️ #shorts #tech",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-24 00:36",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-16 23:16",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış şartlarında telefon pillerinin neden hızla bittiğini anlatan 25 saniyelik yeni bir cut-paper animasyon üretecektir.; ABD arama trendlerindeki popüler sinema ve teknoloji gündemi (Batman ve yapay zeka/Skydive), '3things' ve 'didyouknow' formatlarıyl"
-  },
   {
    "t": "2026-12-16 23:19",
    "role": "Yayın Yönetmeni",
@@ -2277,6 +2283,11 @@
    "t": "2026-12-23 21:00",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Can You Guess All 5 Winter Emojis? ❄️ #shorts #christmas"
+  },
+  {
+   "t": "2026-12-24 00:36",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Ranking Wild Winter Tech And Data Facts ❄️ #shorts #tech"
   }
  ],
  "reviews": [
