@@ -1,35 +1,37 @@
 {
  "strategy": {
-  "summary_tr": "Kanal analizine göre, Minecraft (277 izlenme) ve quiz-emoji formatları (479 izlenme) gibi yüksek etkileşimli içerikler açık ara en iyi performansı gösterirken, deal=True etiketli ve düz fiyat odaklı videolar sıfır çekmektedir. Animasyon stüdyosunun kış temalı denemeleri henüz veri üretmemiş olsa da, Kuzey Hindistan kış koşulları ve batarya performansı gibi niş konularla haftada bir kez cut-paper animasyon formatına devam etmesi uygundur. Önümüzdeki 24 saatte sıfır çeken fiyat içerikleri tamamen bırakılmalı, izleyiciyi ekran başında tutacak didyouknow ve versus formatlarına ağırlık verilmelidir.",
+  "summary_tr": "Kanal analizine göre, Minecraft (277 izlenme) ve quiz-emoji formatları (479 izlenme) gibi yüksek etkileşimli içerikler en iyi performansı gösterirken, düz fiyat ve 'deal' odaklı videolar tamamen sıfır çekmektedir. Henüz veri üretmeyen animasyon stüdyosu için, Kuzey Hindistan kış şartlarında akıllı telefon batarya sorunları gibi niş konularda cut-paper animasyonlara devam edilmesi uygundur. Önümüzdeki 24 saatte sıfır çeken fiyat içerikleri tamamen bırakılmalı, izleyiciyi ekran başında tutacak didyouknow ve versus formatlarına ağırlık verilmelidir.",
   "decisions_tr": [
-   "Animasyon stüdyosu, Kuzey Hindistan'ın soğuk kış şartlarında telefon bataryalarının tükenmesi ve Yeni Yıl 2027 teknolojileri üzerine 25 saniyelik cut-paper animasyonlar üretmeye devam etmelidir.",
-   "Minecraft, iPhone 18 ve Samsung S26/S27 serisi gibi en yüksek izlenme getiren kanıtlanmış popüler teknoloji ve oyun başlıkları kesinlikle bırakılmamalıdır.",
-   "Deal=True etiketli ve düz fiyat odaklı düşük performans gösteren içerikler tamamen terk edilmeli; doğrudan izleyiciyi kilitleyen didyouknow, versus ve quiz formatlarına odaklanılmalıdır."
+   "Animasyon stüdyosu, Kuzey Hindistan kış soğuklarında telefon bataryalarının tükenmesi ve Yeni Yıl 2027 teknolojileri üzerine 25 saniyelik cut-paper animasyonlar üretmeye devam etmelidir.",
+   "Minecraft, iPhone 18 ve Samsung S27 serisi gibi en yüksek izlenme getiren kanıtlanmış popüler teknoloji ve oyun başlıkları kesinlikle bırakılmamalıdır.",
+   "Deal=True etiketli ve düz fiyat odaklı düşük performans gösteren içerikler tamamen terk edilmeli; doğrudan izleyiciyi kilitleyen didyouknow ve versus formatlarına odaklanılmalıdır."
   ],
   "today_themes": [
    "Why Your Phone Battery Dies Faster in North Indian Winter Chill 📱🥶 #shorts",
    "Samsung Galaxy S27 Ultra vs iPhone 18 Pro Max: Ultimate 2027 Speed Test 📱🔥 #shorts",
    "Top 3 Hidden Minecraft Secrets Only 1% of Indian Gamers Know 🧱🔥 #shorts",
-   "New Year 2027 Tech Sneak Peek: What Apple and Samsung Are Launching Next 🚀 #shorts",
-   "OPPO A7 Ultra Battery Capacity & Charging Secrets Explained 🔋⚡ #shorts"
+   "New Year 2027 Tech Sneak Peek: What Apple and Samsung Are Launching Next! 🚀 #shorts",
+   "Mohammed Shami's Epic Comeback: Cricket and Tech Gear He Uses 🏏🔥 #shorts"
   ],
   "evergreen_topics": [
-   "Lithium-ion battery",
    "Minecraft",
-   "Smartwatch",
+   "IPhone",
+   "Samsung Galaxy",
    "Smartphone",
-   "New Year"
+   "Mobile game",
+   "Battery"
   ],
   "focus": [
    "Minecraft",
-   "iPhone 18 / Samsung S27",
-   "Winter tech tips & battery life",
-   "Interactive quiz and didyouknow formats"
+   "iPhone 18",
+   "Samsung Galaxy S27 Ultra",
+   "BGMI",
+   "Winter tech tips"
   ],
   "avoid": [
-   "deal=True / price-focused videos",
-   "Generic natural science lists with 0 views",
-   "Complex political or irrelevant global news"
+   "Deal=True and price-focused videos",
+   "Generic 0-view duplicate topics",
+   "Slow-paced history facts"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -37,12 +39,14 @@
    "3things"
   ],
   "hook_tips": [
-   "Start immediately with a shocking tech fact or local winter problem ('सिर्फ 1% लोग जानते हैं...')."
+   "Use direct engagement hooks like 'सिर्फ 1% लोग जानते हैं' or 'ये सीक्रेट कोई नहीं जानता'.",
+   "Highlight immediate visual shock or high-stakes comparisons in the first 2 seconds."
   ],
   "title_tips": [
-   "Use Hinglish, explosive emojis (🤯🔥), and challenge the viewer's intelligence or gaming skills."
+   "Keep titles punchy under 50 characters with Hinglish and strong emojis (🤯, 🔥, 📱).",
+   "Reference popular devices and games explicitly in the title to capture search intent."
   ],
-  "date": "2026-12-23T05:38"
+  "date": "2026-12-23T13:52"
  },
  "videos": [
   {
@@ -271,7 +275,7 @@
    "kind": "news",
    "date": "2026-12-12 00:20",
    "views": 10,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "-RVsy8WTxcA",
@@ -283,7 +287,7 @@
    "kind": "quiz",
    "date": "2026-12-12 14:30",
    "views": 171,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "2X6Lp8w-HnM",
@@ -295,7 +299,7 @@
    "kind": "quiz",
    "date": "2026-12-12 14:31",
    "views": 152,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "vs8AlFnx2uc",
@@ -307,7 +311,7 @@
    "kind": "news",
    "date": "2026-12-13 06:23",
    "views": 7,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "RODD_vZ_4Eo",
@@ -319,7 +323,7 @@
    "kind": "quiz",
    "date": "2026-12-13 06:23",
    "views": 154,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "j3PQ1xeCAgQ",
@@ -331,7 +335,7 @@
    "kind": "news",
    "date": "2026-12-13 21:35",
    "views": 0,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "3bkL9Jww6O8",
@@ -343,7 +347,7 @@
    "kind": "rank",
    "date": "2026-12-13 21:36",
    "views": 1,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "WYIRo1_KJ0I",
@@ -355,7 +359,7 @@
    "kind": "quiz",
    "date": "2026-12-14 11:41",
    "views": 19,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "G9RDDob7SPI",
@@ -367,7 +371,7 @@
    "kind": "quiz",
    "date": "2026-12-14 11:41",
    "views": 38,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "tpT3p12LVl4",
@@ -379,7 +383,7 @@
    "kind": "news",
    "date": "2026-12-15 08:43",
    "views": 21,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "QWVKW6ULH3o",
@@ -391,7 +395,7 @@
    "kind": "quiz",
    "date": "2026-12-15 08:43",
    "views": 30,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "dOhnpEXT85g",
@@ -403,7 +407,7 @@
    "kind": "evergreen",
    "date": "2026-12-16 04:54",
    "views": 0,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "sgEq9IIU6TU",
@@ -415,7 +419,7 @@
    "kind": "quiz",
    "date": "2026-12-16 17:43",
    "views": 19,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "72SsD-dceRk",
@@ -427,7 +431,7 @@
    "kind": "evergreen",
    "date": "2026-12-16 18:04",
    "views": 23,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "xCZ5a6J12Xo",
@@ -439,7 +443,7 @@
    "kind": "quiz",
    "date": "2026-12-17 01:36",
    "views": 0,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "5pgw1cIaj3k",
@@ -451,7 +455,7 @@
    "kind": "quiz",
    "date": "2026-12-17 13:28",
    "views": 23,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "Y5hnDhjydOg",
@@ -463,7 +467,7 @@
    "kind": "news",
    "date": "2026-12-17 13:42",
    "views": 6,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "EBYxyourTFc",
@@ -475,7 +479,7 @@
    "kind": "quiz",
    "date": "2026-12-17 19:49",
    "views": 60,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "sNVUQTlppw8",
@@ -487,7 +491,7 @@
    "kind": "quiz",
    "date": "2026-12-18 03:57",
    "views": 12,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "TmZ7IcnHHk0",
@@ -499,7 +503,7 @@
    "kind": "quiz",
    "date": "2026-12-18 09:56",
    "views": 4,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:51"
   },
   {
    "id": "H2ltRqvbwFM",
@@ -511,7 +515,7 @@
    "kind": "evergreen",
    "date": "2026-12-18 17:24",
    "views": 0,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:52"
   },
   {
    "id": "eAqUhiE4-2A",
@@ -523,7 +527,7 @@
    "kind": "quiz",
    "date": "2026-12-18 17:25",
    "views": 0,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:52"
   },
   {
    "id": "O6m75pVlQAg",
@@ -535,7 +539,7 @@
    "kind": "quiz",
    "date": "2026-12-19 02:02",
    "views": 0,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:52"
   },
   {
    "id": "ruuRzL0qXHI",
@@ -547,7 +551,7 @@
    "kind": "evergreen",
    "date": "2026-12-19 11:36",
    "views": 277,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:52"
   },
   {
    "id": "K7CnN_yYLfA",
@@ -559,7 +563,7 @@
    "kind": "quiz",
    "date": "2026-12-19 11:36",
    "views": 290,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:52"
   },
   {
    "id": "WQuqoEuZQK0",
@@ -571,7 +575,7 @@
    "kind": "news",
    "date": "2026-12-19 17:26",
    "views": 83,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:52"
   },
   {
    "id": "XNU-5bUg_EA",
@@ -583,7 +587,7 @@
    "kind": "news",
    "date": "2026-12-20 01:26",
    "views": 0,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:52"
   },
   {
    "id": "Jn75eovxVKI",
@@ -595,7 +599,7 @@
    "kind": "quiz",
    "date": "2026-12-20 09:40",
    "views": 479,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:52"
   },
   {
    "id": "uq8SmA-FZzg",
@@ -607,7 +611,7 @@
    "kind": "quiz",
    "date": "2026-12-20 16:28",
    "views": 43,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:52"
   },
   {
    "id": "OtAza3g2eCM",
@@ -618,8 +622,8 @@
    "score": 9,
    "kind": "evergreen",
    "date": "2026-12-20 21:52",
-   "views": 26,
-   "checked": "2026-12-23 05:37"
+   "views": 29,
+   "checked": "2026-12-23 13:52"
   },
   {
    "id": "hRhHGmOIuOA",
@@ -631,7 +635,7 @@
    "kind": "quiz",
    "date": "2026-12-21 05:22",
    "views": 6,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:52"
   },
   {
    "id": "T-FggEeLktY",
@@ -643,7 +647,7 @@
    "kind": "rank",
    "date": "2026-12-21 05:23",
    "views": 0,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:52"
   },
   {
    "id": "K1eq17mFjwY",
@@ -655,7 +659,7 @@
    "kind": "quiz",
    "date": "2026-12-21 12:10",
    "views": 1,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:52"
   },
   {
    "id": "gvUms81cFUo",
@@ -667,7 +671,7 @@
    "kind": "evergreen",
    "date": "2026-12-21 22:49",
    "views": 1,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:52"
   },
   {
    "id": "8R4EKJFwSOo",
@@ -679,7 +683,7 @@
    "kind": "quiz",
    "date": "2026-12-22 04:43",
    "views": 20,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:52"
   },
   {
    "id": "e9tX7jVRGy0",
@@ -691,7 +695,7 @@
    "kind": "rank",
    "date": "2026-12-22 12:35",
    "views": 15,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:52"
   },
   {
    "id": "D4p2c9unSGk",
@@ -703,7 +707,7 @@
    "kind": "rank",
    "date": "2026-12-22 12:36",
    "views": 8,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:52"
   },
   {
    "id": "FskkzzDuz1s",
@@ -715,7 +719,7 @@
    "kind": "quiz",
    "date": "2026-12-22 20:38",
    "views": 0,
-   "checked": "2026-12-23 05:37"
+   "checked": "2026-12-23 13:52"
   },
   {
    "id": "nR7ZCw3O5yY",
@@ -726,7 +730,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-23 05:38",
-   "views": 0
+   "views": 8,
+   "checked": "2026-12-23 13:52"
   },
   {
    "id": "HjK5q1nFs64",
@@ -737,30 +742,22 @@
    "score": 4,
    "kind": "evergreen",
    "date": "2026-12-23 05:43",
+   "views": 4,
+   "checked": "2026-12-23 13:52"
+  },
+  {
+   "id": "a-Jm5LU6fYA",
+   "title": "Samsung Galaxy के ये 3 सीक्रेट्स! 📱🔥 #samsung #shorts",
+   "format": "didyouknow",
+   "topic": "Samsung Galaxy",
+   "deal": true,
+   "score": 9,
+   "kind": "evergreen",
+   "date": "2026-12-23 13:57",
    "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-14 11:40",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış temalı 1 yeni animasyon videosu (örneğin Himalaya kar yağışı veya sıcaklık değişimleri) ile test edilmeye devam edilmelidir.; Saf fiyat ve 'deal' odaklı içerikler tamamen çıkarılmış olup, yerel trendler ve yüksek performanslı Versus/Didyouknow form"
-  },
-  {
-   "t": "2026-12-14 11:41",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: सच्चे गेमर हो तो 5/5 करके दिखाओ 🤯 #shorts #gaming"
-  },
-  {
-   "t": "2026-12-14 11:41",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: सिर्फ 1% लोग 5/5 स्कोर कर पाएँगे 🤯 #shorts #gaming"
-  },
-  {
-   "t": "2026-12-15 08:37",
-   "role": "Veri Analisti",
-   "text": "27 videonun güncel izlenmesi toplandı"
-  },
   {
    "t": "2026-12-15 08:37",
    "role": "Kanal Müdürü",
@@ -1140,18 +1137,29 @@
    "t": "2026-12-23 05:43",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ये फोन सीक्रेट्स कोई नहीं जानता 🤯 #tech #shorts"
+  },
+  {
+   "t": "2026-12-23 13:52",
+   "role": "Veri Analisti",
+   "text": "40 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-23 13:52",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, Kuzey Hindistan kış soğuklarında telefon bataryalarının tükenmesi ve Yeni Yıl 2027 teknolojileri üzerine 25 saniyelik cut-paper animasyonlar üretmeye devam etmelidir.; Minecraft, iPhone 18 ve Samsung S27 serisi gibi en yüksek izlenme getiren kanıtlanmı"
+  },
+  {
+   "t": "2026-12-23 13:52",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: Samsung Galaxy के ये 3 सीक्रेट्स! 📱🔥 #samsung #shorts"
+  },
+  {
+   "t": "2026-12-23 13:57",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Samsung Galaxy के ये 3 सीक्रेट्स! 📱🔥 #samsung #shorts"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-06T20:15",
-   "summary": "Bugün yayınlanan Minecraft, GTA San Andreas ve Winter Edition Quiz videolarımız henüz çok yeni ve düşük izlenmelerde kaldı. Ancak veri odaklı analizimize göre mobil öncelikli devasa kitlemiz (GTA, Minecraft) en büyük potansiyele sahip. Aralık ayının kış ve şenlik havasını popüler oyun serileriyle birleştirerek ivme yakalamalıyız.",
-   "decisions": [
-    "Sıfır maliyetli veya ucuz anlaşma (deal) odaklı içerikleri tamamen bırakıyoruz, çünkü izlenme getirmiyorlar.",
-    "GTA ve Minecraft odaklı 'didyouknow' ve '3things' formatlarına ağırlık vereceğiz.",
-    "Kış sezonu (winter/christmas) ve mobil trendleri başlık ve kapaklarda daha agresif kullanacağız."
-   ]
-  },
   {
    "date": "2026-12-07T11:46",
    "summary": "Dün yayınlanan Minecraft ve GTA içeriklerimiz henüz taze ve ilk saatlerinde düşük izlenmelerde. Ancak global/yerel trendlerde GTA 6 ve bütçe dostu mobil donanım/telefon içerikleri (örneğin ucuz akıllı telefonla oyun oynama ve proje cihazları) milyonlarca izlenme potansiyeline sahip. Mobil öncelikli kitlemizin Aralık ayı kış atmosferi ve cihaz merakını birleştirerek ivme yakalayacağız.",
@@ -1414,6 +1422,15 @@
     "Animasyon stüdyosu, Kuzey Hindistan'ın soğuk kış şartlarında telefon bataryalarının tükenmesi ve Yeni Yıl 2027 teknolojileri üzerine 25 saniyelik cut-paper animasyonlar üretmeye devam etmelidir.",
     "Minecraft, iPhone 18 ve Samsung S26/S27 serisi gibi en yüksek izlenme getiren kanıtlanmış popüler teknoloji ve oyun başlıkları kesinlikle bırakılmamalıdır.",
     "Deal=True etiketli ve düz fiyat odaklı düşük performans gösteren içerikler tamamen terk edilmeli; doğrudan izleyiciyi kilitleyen didyouknow, versus ve quiz formatlarına odaklanılmalıdır."
+   ]
+  },
+  {
+   "date": "2026-12-23T13:52",
+   "summary": "Kanal analizine göre, Minecraft (277 izlenme) ve quiz-emoji formatları (479 izlenme) gibi yüksek etkileşimli içerikler en iyi performansı gösterirken, düz fiyat ve 'deal' odaklı videolar tamamen sıfır çekmektedir. Henüz veri üretmeyen animasyon stüdyosu için, Kuzey Hindistan kış şartlarında akıllı telefon batarya sorunları gibi niş konularda cut-paper animasyonlara devam edilmesi uygundur. Önümüzdeki 24 saatte sıfır çeken fiyat içerikleri tamamen bırakılmalı, izleyiciyi ekran başında tutacak didyouknow ve versus formatlarına ağırlık verilmelidir.",
+   "decisions": [
+    "Animasyon stüdyosu, Kuzey Hindistan kış soğuklarında telefon bataryalarının tükenmesi ve Yeni Yıl 2027 teknolojileri üzerine 25 saniyelik cut-paper animasyonlar üretmeye devam etmelidir.",
+    "Minecraft, iPhone 18 ve Samsung S27 serisi gibi en yüksek izlenme getiren kanıtlanmış popüler teknoloji ve oyun başlıkları kesinlikle bırakılmamalıdır.",
+    "Deal=True etiketli ve düz fiyat odaklı düşük performans gösteren içerikler tamamen terk edilmeli; doğrudan izleyiciyi kilitleyen didyouknow ve versus formatlarına odaklanılmalıdır."
    ]
   }
  ]
