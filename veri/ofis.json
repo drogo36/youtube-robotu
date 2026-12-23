@@ -1824,19 +1824,20 @@
    "kind": "evergreen",
    "date": "2026-12-23 00:50",
    "views": 0
+  },
+  {
+   "id": "kiNX3dfJnuI",
+   "title": "The Coldest Town Ever 🥶 #christmas #shorts",
+   "format": "didyouknow",
+   "topic": "Oymyakon",
+   "deal": false,
+   "score": 8,
+   "kind": "evergreen",
+   "date": "2026-12-23 04:21",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-16 11:58",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Hook strength fails in the first 6 words: 'Earth's only natural satellite is wild' is weak, generic, and unengaging for teens.; Pacing and retention break down completely in the final sentence, which cuts off mid-thought: 'Which bizarre space item shocks you "
-  },
-  {
-   "t": "2026-12-16 11:58",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: The Moon Is Way Weirder Than You Think 🌕 #space #winter #shorts"
-  },
   {
    "t": "2026-12-16 12:03",
    "role": "Yayın Yönetmeni",
@@ -2226,6 +2227,16 @@
    "t": "2026-12-23 00:50",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: The Craziest Snowman Facts ☃️ #winter #christmas #shorts"
+  },
+  {
+   "t": "2026-12-23 04:16",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "8/10 ile onaylandı: The Coldest Town Ever 🥶 #christmas #shorts"
+  },
+  {
+   "t": "2026-12-23 04:21",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: The Coldest Town Ever 🥶 #christmas #shorts"
   }
  ],
  "reviews": [
