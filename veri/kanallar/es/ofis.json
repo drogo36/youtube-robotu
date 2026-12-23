@@ -1206,14 +1206,20 @@
    "kind": "quiz",
    "date": "2026-12-23 01:03",
    "views": 0
+  },
+  {
+   "id": "o106Da1N01w",
+   "title": "¡Los Extremos De Hielo Más Locos! 🧊 #shorts #frio",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-23 05:27",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-17 12:56",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosuna devam ediyoruz; formatı genel doğa olayları yerine Minecraft Creeper'ın doğuşu gibi oyun efsanelerine kaydırıyoruz.; Tüm 'deal=True' (ticari link/fırsat) içeriklerini derhal durduruyoruz çünkü izlenmeleri sıfırlıyor.; Meksika ve Latin Amerika'da büyük"
-  },
   {
    "t": "2026-12-17 12:58",
    "role": "Yayın Yönetmeni",
@@ -1608,6 +1614,11 @@
    "t": "2026-12-23 01:03",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¿Sobrevives este reto gamer? 🎄 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-23 05:27",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¡Los Extremos De Hielo Más Locos! 🧊 #shorts #frio"
   }
  ],
  "reviews": [
