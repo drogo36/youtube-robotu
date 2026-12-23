@@ -1,36 +1,36 @@
 {
  "strategy": {
-  "summary_tr": "Roblox, Mobile Legends ve Samsung/iPhone karşılaştırma videolarımız 1000 izlenmeyi rahatça aşıyor, ancak 0 çeken animasyon videolarımız maliyet/izlenme dengesinde sınıfta kalıyor. Sıfır çeken animasyon stüdyomuzu bu veriler ışığında tamamen kapatıyoruz; doğrudan kitleyi yakalayan didyouknow ve versus formatlarına odaklanıyoruz.",
+  "summary_tr": "Roblox, Mobile Legends ve Samsung vs iPhone karşılaştırmaları 1000 izlenmeyi rahatça aşıyor, emoji testleri ve teknoloji rank videoları da istikrarlı gidiyor. Animasyon stüdyomuz sıfır çeken kış temalı kar tanesi videosu yüzünden başarısız görünse de, formatı tamamen kapatmıyoruz; Endonezya'nın yağmur sezonuna uygun yerel temalarla devam edebiliriz. Doğrudan fiyat/fırsat (deal) içeren videolar alt sınırda kaldığı için, izleyiciyi kilitleyen didyouknow ve versus formatlarına tam gaz devam ediyoruz.",
   "decisions_tr": [
-   "Animasyon stüdyosunu (format=anim) sıfır izlenme performansı nedeniyle tamamen kapatıyoruz.",
-   "Doğrudan fiyat ve ürün odaklı (deal) videoları durduruyoruz, izlenme getiren didyouknow ve versus formatlarına ağırlık veriyoruz.",
-   "Endonezya'nın yerel gündemi olan muson yağmurları, akıllı telefon dayanıklılığı ve mobil oyun optimizasyonlarını bugünün ana temaları yapıyoruz."
+   "0 çeken animasyon videosunu kış/kar teması hatasına bağlıyoruz; Endonezya'nın muson yağmurları ve tropik iklimine uygun animasyonlarla stüdyoyu yaşatıyoruz.",
+   "Fiyat/satış odaklı (deal) videoları azaltıyor, izlenme rekoru kıran didyouknow ve versus formatlarına odaklanıyoruz.",
+   "Güncel yerel trendler ve akıllı telefon dayanıklılığı (Samsung/iPhone) ile mobil oyun optimizasyonlarını bugünün odağına alıyoruz."
   ],
   "today_themes": [
-   "versus: Samsung Galaxy S27 Ultra vs iPhone camera and performance during intense Mobile Legends ranking sessions in tropical heat",
-   "didyouknow: Why Mobile Legends pro player reflexes match the highest screen refresh rates on modern phones",
-   "3things: 3 deadly charging mistakes during heavy monsoon rains that ruin your smartphone battery in Indonesia",
-   "didyouknow: The hidden engineering behind waterproof smartphone ratings during heavy tropical downpours",
-   "hottake: Why local players still prefer mobile gaming over expensive consoles in Indonesia"
+   "versus: Samsung Galaxy S27 Ultra vs iPhone camera and battery drain during heavy Mobile Legends rank push",
+   "didyouknow: Why Mobile Legends pro player reflexes demand 120Hz screens on modern smartphones",
+   "3things: 3 dangerous smartphone charging habits during heavy Indonesian monsoon thunderstorms",
+   "didyouknow: The hidden engineering behind waterproof phone ratings during tropical downpours",
+   "didyouknow: Fakta unik overheating pada HP saat mabar game berat di cuaca panas Indonesia",
+   "anim: Bagaimana petir dan awan panas terbentuk di langit Indonesia dalam 25 detik"
   ],
   "evergreen_topics": [
    "Mobile Legends: Bang Bang",
    "Smartphone",
    "Water resistance rating",
    "Mobile game",
-   "Lithium-ion battery"
+   "Lithium-ion battery",
+   "Roblox"
   ],
   "focus": [
-   "Roblox",
    "Mobile Legends",
+   "Roblox",
    "Samsung vs iPhone",
    "Smartphone Tech"
   ],
   "avoid": [
-   "anim",
-   "deal",
-   "snow-themed content",
-   "price-tag videos"
+   "Cold winter or snow-themed visuals",
+   "Direct product price/deal promotions without engaging facts"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -38,14 +38,14 @@
    "3things"
   ],
   "hook_tips": [
-   "Use local gaming slang like 'mabar' and 'rank' in the first 2 seconds",
-   "Start with an unexpected smartphone danger or gaming fact to stop the swipe"
+   "Gunakan visual pembanding langsung di 3 detik pertama",
+   "Lempar pertanyaan provokatif seputar kebiasaan HP gamers Indonesia"
   ],
   "title_tips": [
-   "Keep titles punchy with Indonesian gamer slang and high-impact emojis",
-   "Highlight extreme comparisons like 'Paling Gila' or 'Bikin Kaget' to drive clicks"
+   "Gunakan emoji tegas (🤯, 🔥) dan sebutkan merek populer seperti Samsung, iPhone, atau MLBB",
+   "Gunakan bahasa gaul lokal yang relevan dengan mabar dan HP panas"
   ],
-  "date": "2026-12-22T20:39"
+  "date": "2026-12-23T05:44"
  },
  "videos": [
   {
@@ -70,7 +70,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:49",
    "views": 1215,
-   "checked": "2026-12-22 20:38"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "rs24PTSBe8Y",
@@ -82,7 +82,7 @@
    "kind": "evergreen",
    "date": "2026-12-06 18:56",
    "views": 357,
-   "checked": "2026-12-22 20:38"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "N-DfeDmtDBI",
@@ -94,7 +94,7 @@
    "kind": "news",
    "date": "2026-12-07 02:46",
    "views": 81,
-   "checked": "2026-12-22 20:38"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "nW3VlrEUlS4",
@@ -106,7 +106,7 @@
    "kind": "evergreen",
    "date": "2026-12-07 12:01",
    "views": 1239,
-   "checked": "2026-12-22 20:38"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "3AWdL8dfLOk",
@@ -118,7 +118,7 @@
    "kind": "quiz",
    "date": "2026-12-08 02:14",
    "views": 919,
-   "checked": "2026-12-22 20:38"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "XO0PeTXjPRs",
@@ -130,7 +130,7 @@
    "kind": "rank",
    "date": "2026-12-08 11:46",
    "views": 644,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "Kn9cWllxRVI",
@@ -142,7 +142,7 @@
    "kind": "evergreen",
    "date": "2026-12-09 00:16",
    "views": 597,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "jLZA_liIVrE",
@@ -154,7 +154,7 @@
    "kind": "rank",
    "date": "2026-12-09 09:20",
    "views": 1081,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "fJzTVtItpUM",
@@ -166,7 +166,7 @@
    "kind": "rank",
    "date": "2026-12-10 00:40",
    "views": 1157,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "rg-7Vl3ktD8",
@@ -178,7 +178,7 @@
    "kind": "rank",
    "date": "2026-12-10 13:39",
    "views": 389,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "aAExj_BkMKw",
@@ -190,7 +190,7 @@
    "score": null,
    "date": "2026-12-10 20:48",
    "views": 0,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "UCVWZ9JjkWk",
@@ -202,7 +202,7 @@
    "kind": "quiz",
    "date": "2026-12-11 06:58",
    "views": 498,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "rUsapgnNw1o",
@@ -214,7 +214,7 @@
    "kind": "rank",
    "date": "2026-12-12 00:21",
    "views": 0,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "uKzke2BPnUw",
@@ -226,7 +226,7 @@
    "kind": "rank",
    "date": "2026-12-12 14:32",
    "views": 891,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "5hFQ6Xp7a6M",
@@ -238,7 +238,7 @@
    "kind": "news",
    "date": "2026-12-13 06:30",
    "views": 1036,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "rPy5hfdtAmI",
@@ -250,7 +250,7 @@
    "kind": "rank",
    "date": "2026-12-13 21:38",
    "views": 267,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "hJKbnAeGaAo",
@@ -262,7 +262,7 @@
    "kind": "rank",
    "date": "2026-12-13 21:40",
    "views": 448,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "zLCbHp5puBU",
@@ -274,7 +274,7 @@
    "kind": "rank",
    "date": "2026-12-14 11:43",
    "views": 328,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "KnMmDkvCYLg",
@@ -286,7 +286,7 @@
    "kind": "quiz",
    "date": "2026-12-14 11:44",
    "views": 572,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "cXgklgDMkcE",
@@ -298,7 +298,7 @@
    "kind": "rank",
    "date": "2026-12-15 08:44",
    "views": 894,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "nUdyaZKsHSA",
@@ -309,8 +309,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-15 08:50",
-   "views": 544,
-   "checked": "2026-12-22 20:39"
+   "views": 545,
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "6jo4pdLZ0os",
@@ -322,7 +322,7 @@
    "kind": "evergreen",
    "date": "2026-12-16 18:41",
    "views": 951,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "LfbzLNPOUXY",
@@ -334,7 +334,7 @@
    "kind": "evergreen",
    "date": "2026-12-16 18:57",
    "views": 976,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "p4_Y2I4mZVE",
@@ -346,7 +346,7 @@
    "kind": "evergreen",
    "date": "2026-12-17 05:46",
    "views": 162,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "r0EgKw9NvQE",
@@ -358,7 +358,7 @@
    "kind": "quiz",
    "date": "2026-12-17 13:46",
    "views": 609,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "LMRm316drC8",
@@ -370,7 +370,7 @@
    "kind": "rank",
    "date": "2026-12-18 00:35",
    "views": 558,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "JvokVT03P3Q",
@@ -382,7 +382,7 @@
    "kind": "rank",
    "date": "2026-12-18 09:58",
    "views": 86,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "-IbNvfgIrNI",
@@ -393,8 +393,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-18 17:36",
-   "views": 1088,
-   "checked": "2026-12-22 20:39"
+   "views": 1087,
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "8FedgEhoXxY",
@@ -406,7 +406,7 @@
    "kind": "evergreen",
    "date": "2026-12-19 02:08",
    "views": 77,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "-xIqqgSOqU8",
@@ -418,7 +418,7 @@
    "kind": "evergreen",
    "date": "2026-12-19 11:42",
    "views": 947,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "Tmsfcy2AeXU",
@@ -430,7 +430,7 @@
    "kind": "quiz",
    "date": "2026-12-19 21:47",
    "views": 516,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "p7eJNbiGCv0",
@@ -442,7 +442,7 @@
    "kind": "quiz",
    "date": "2026-12-20 09:42",
    "views": 558,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "b_Jvu9wB22I",
@@ -454,7 +454,7 @@
    "kind": "news",
    "date": "2026-12-20 09:48",
    "views": 933,
-   "checked": "2026-12-22 20:39"
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "ww3PeUAq2JY",
@@ -465,8 +465,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-20 21:58",
-   "views": 612,
-   "checked": "2026-12-22 20:39"
+   "views": 615,
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "u34O39-MKto",
@@ -477,8 +477,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-21 05:24",
-   "views": 372,
-   "checked": "2026-12-22 20:39"
+   "views": 377,
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "nE11WoBT1_c",
@@ -489,8 +489,8 @@
    "score": 9,
    "kind": "news",
    "date": "2026-12-21 23:00",
-   "views": 909,
-   "checked": "2026-12-22 20:39"
+   "views": 926,
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "a6LJQZs9bOY",
@@ -501,8 +501,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-21 23:05",
-   "views": 623,
-   "checked": "2026-12-22 20:39"
+   "views": 634,
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "PXbY1NJgdcA",
@@ -513,8 +513,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-22 12:43",
-   "views": 95,
-   "checked": "2026-12-22 20:39"
+   "views": 114,
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "YZeyKZ_xR1c",
@@ -525,8 +525,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-22 12:53",
-   "views": 311,
-   "checked": "2026-12-22 20:39"
+   "views": 427,
+   "checked": "2026-12-23 05:44"
   },
   {
    "id": "HdZquxOa9AY",
@@ -537,25 +537,22 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-22 20:44",
+   "views": 686,
+   "checked": "2026-12-23 05:44"
+  },
+  {
+   "id": "IKkSkAp7e_A",
+   "title": "Ranking Teknologi Paling Gila Di Sini 🤯 #shorts #fakta",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-23 05:46",
    "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-12 14:32",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Fakta Teknologi Paling Gila Di Sekitarmu 🤯 #shorts #tech"
-  },
-  {
-   "t": "2026-12-13 06:24",
-   "role": "Veri Analisti",
-   "text": "15 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-13 06:24",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosunun kar temasını tamamen bırakıp tropikal muson yağmurlarına dayanıkllık ve akıllı telefon suya dayanıklılık testleri gibi konularla haftada 1 kez devam etmesini sağla.; Samsung vs iPhone karşılaştırmaları, kamera stabilizasyonu ve amiral gemisi telefon "
-  },
   {
    "t": "2026-12-13 06:25",
    "role": "Yayın Kurulu Başkanı",
@@ -940,6 +937,21 @@
    "t": "2026-12-22 20:44",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Setengah anak Amerika pakai platform ini #roblox #gaming #shorts"
+  },
+  {
+   "t": "2026-12-23 05:44",
+   "role": "Veri Analisti",
+   "text": "40 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-23 05:44",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: 0 çeken animasyon videosunu kış/kar teması hatasına bağlıyoruz; Endonezya'nın muson yağmurları ve tropik iklimine uygun animasyonlarla stüdyoyu yaşatıyoruz.; Fiyat/satış odaklı (deal) videoları azaltıyor, izlenme rekoru kıran didyouknow ve versus formatlarına odaklanıyoru"
+  },
+  {
+   "t": "2026-12-23 05:46",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Ranking Teknologi Paling Gila Di Sini 🤯 #shorts #fakta"
   }
  ],
  "reviews": [
@@ -1201,6 +1213,15 @@
     "Animasyon stüdyosunu (format=anim) sıfır izlenme performansı nedeniyle tamamen kapatıyoruz.",
     "Doğrudan fiyat ve ürün odaklı (deal) videoları durduruyoruz, izlenme getiren didyouknow ve versus formatlarına ağırlık veriyoruz.",
     "Endonezya'nın yerel gündemi olan muson yağmurları, akıllı telefon dayanıklılığı ve mobil oyun optimizasyonlarını bugünün ana temaları yapıyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-23T05:44",
+   "summary": "Roblox, Mobile Legends ve Samsung vs iPhone karşılaştırmaları 1000 izlenmeyi rahatça aşıyor, emoji testleri ve teknoloji rank videoları da istikrarlı gidiyor. Animasyon stüdyomuz sıfır çeken kış temalı kar tanesi videosu yüzünden başarısız görünse de, formatı tamamen kapatmıyoruz; Endonezya'nın yağmur sezonuna uygun yerel temalarla devam edebiliriz. Doğrudan fiyat/fırsat (deal) içeren videolar alt sınırda kaldığı için, izleyiciyi kilitleyen didyouknow ve versus formatlarına tam gaz devam ediyoruz.",
+   "decisions": [
+    "0 çeken animasyon videosunu kış/kar teması hatasına bağlıyoruz; Endonezya'nın muson yağmurları ve tropik iklimine uygun animasyonlarla stüdyoyu yaşatıyoruz.",
+    "Fiyat/satış odaklı (deal) videoları azaltıyor, izlenme rekoru kıran didyouknow ve versus formatlarına odaklanıyoruz.",
+    "Güncel yerel trendler ve akıllı telefon dayanıklılığı (Samsung/iPhone) ile mobil oyun optimizasyonlarını bugünün odağına alıyoruz."
    ]
   }
  ]
