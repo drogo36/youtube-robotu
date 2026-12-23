@@ -1240,29 +1240,31 @@
    "kind": "news",
    "date": "2026-12-23 13:31",
    "views": 0
+  },
+  {
+   "id": "T1fNOjPTbHk",
+   "title": "¡Supervivencia y frío extremo clasificados! ❄️ #shorts #invierno",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-23 20:24",
+   "views": 0
+  },
+  {
+   "id": "dVOZiMztxsk",
+   "title": "¡Actualiza tu iPhone ya! 📱 #iphone #apple #shorts",
+   "format": "didyouknow",
+   "topic": "Apple seguridad iPhone",
+   "deal": true,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-23 20:31",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-18 00:18",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: ¿Eres pro? Adivina el videojuego navideño 🎮❄️ #shorts #christmas"
-  },
-  {
-   "t": "2026-12-18 03:49",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "5/10 — geri çevrildi, yeniden yazılıyor (The script ends abruptly mid-sentence ('Nadie imaginaba ver a'), which breaks the video format.; The title includes the snow/winter emoji (❄️) and a winter hashtag which introduces unverified thematic elements not present in the source headline.)"
-  },
-  {
-   "t": "2026-12-18 03:49",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Cinépolis llega a Minecraft con Jumanji #minecraft #shorts"
-  },
-  {
-   "t": "2026-12-18 03:54",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Cinépolis llega a Minecraft con Jumanji #minecraft #shorts"
-  },
   {
    "t": "2026-12-18 09:41",
    "role": "Veri Analisti",
@@ -1642,6 +1644,26 @@
    "t": "2026-12-23 13:31",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Nadie terminó este juego 🤯 #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-23 20:24",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¡Supervivencia y frío extremo clasificados! ❄️ #shorts #invierno"
+  },
+  {
+   "t": "2026-12-23 20:25",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (El gancho inicial ('Nadie esperaba este hack brutal') exagera y dramatiza más allá de los hechos reportados, rozando el sensacionalismo.; Se afirma 'Nadie sabe quién cayó', lo cual no está respaldado por la fuente (la fuente menciona un ataque extremadamente "
+  },
+  {
+   "t": "2026-12-23 20:25",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: ¡Actualiza tu iPhone ya! 📱 #iphone #apple #shorts"
+  },
+  {
+   "t": "2026-12-23 20:31",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¡Actualiza tu iPhone ya! 📱 #iphone #apple #shorts"
   }
  ],
  "reviews": [
