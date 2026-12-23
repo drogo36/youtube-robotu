@@ -755,19 +755,20 @@
    "kind": "evergreen",
    "date": "2026-12-23 13:57",
    "views": 0
+  },
+  {
+   "id": "82zEjwa4YF4",
+   "title": "SpaceX ने हवा में कैच किया रॉकेट! 🤯 #spacex #shorts #tech",
+   "format": "didyouknow",
+   "topic": "SpaceX Starship catch",
+   "deal": false,
+   "score": 5,
+   "kind": "news",
+   "date": "2026-12-23 20:40",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-15 08:37",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış temalı 1 yeni animasyon videosu (örneğin Himalaya kar fırtınası veya çığ oluşumu) ile test edilmeye devam edilmelidir.; Saf fiyat ve 'deal' odaklı içerikler tamamen çıkarılmış olup, yerel trendler ve yüksek performanslı Versus/Didyouknow formatları"
-  },
-  {
-   "t": "2026-12-15 08:38",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "3/10 — geri çevrildi, yeniden yazılıyor (Factual error / Invention: The provided headline discusses advance bookings and a potential 200 crore opening, but the script states '44 लाख से ज्यादा टिकट बेचकर' (selling over 4.4 million tickets), which is not mentioned in the source headline and violates t"
-  },
   {
    "t": "2026-12-15 08:43",
    "role": "Yayın Yönetmeni",
@@ -1157,6 +1158,16 @@
    "t": "2026-12-23 13:57",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Samsung Galaxy के ये 3 सीक्रेट्स! 📱🔥 #samsung #shorts"
+  },
+  {
+   "t": "2026-12-23 20:34",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "5/10 — geri çevrildi, yeniden yazılıyor (Title contains English hashtags ('#spacex #shorts'), violating the strict rule that the title must be written entirely in Hindi.; Factual inaccuracy in the script compared to the source headline: The headline states they caught the rocket/booster 'in the air'"
+  },
+  {
+   "t": "2026-12-23 20:40",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: SpaceX ने हवा में कैच किया रॉकेट! 🤯 #spacex #shorts #tech"
   }
  ],
  "reviews": [
