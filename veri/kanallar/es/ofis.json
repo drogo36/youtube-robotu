@@ -1,38 +1,35 @@
 {
  "strategy": {
-  "summary_tr": "Analizimiz, 'didyouknow' ve 'breaking' formatlarındaki mobil teknoloji ve popüler oyun (Roblox, Minecraft) içeriklerinin binlerce izlenmeye ulaşarak en yüksek performansı gösterdiğini, sıfır izlenen bazı videoların ise zamanlama veya tekrar kaynaklı olduğunu ortaya koyuyor. Animasyon stüdyomuz için henüz özel bir veri üretilmemiş olsa da, bu formatı donanım mekanizmaları veya oyun tarihi üzerine kurarak sürdürmeliyiz.",
+  "summary_tr": "Analizimiz, 'didyouknow' ve 'breaking' formatlarındaki mobil teknoloji ve popüler oyun (Roblox, Minecraft) içeriklerinin 1,100'ün üzerinde izlenmeyle en yüksek performansı gösterdiğini, sıfır izlenen videoların ise tekrar eden veya zayıf kanca içeren içeriklerden kaynaklandığını ortaya koyuyor. Animasyon stüdyomuz henüz veri üretmemiş olsa da, donanım mekanizmaları veya oyun tarihi üzerine yüksek kaliteli cut-paper animasyonlarla desteklenmelidir; bu yüzden Samsung Galaxy S27 Ultra kamera modülü veya PS5 kontrolcüsünün gizli tuşu gibi popüler arama trendlerine dayalı animasyonlar yapılmalıdır.",
   "decisions_tr": [
-   "Ticari ve fiyat/indirim odaklı (deal=True) içerikleri tamamen durduruyoruz çünkü izlenme getirmiyorlar.",
-   "Yüksek etkileşim alan 'didyouknow' ve 'breaking' formatlarına, özellikle akıllı telefon trendleri ve oyun sırlarına odaklanıyoruz.",
-   "Animasyon stüdyomuz için Samsung Galaxy S27 Ultra kamera modülü veya PlayStation kontrolcüsünün gizli donanım mekanizmaları gibi konularında 25 saniyelik cut-paper animasyonlar planlıyoruz.",
-   "Meksika ve Latin Amerika bölgesindeki güncel arama trendlerinden akıllı telefonlar (Samsung Galaxy S27 Ultra / iPhone) ile Roblox/Minecraft içeriklerini birleştirerek yerel nabzı yakalıyoruz."
+   "İzlenme getirmeyen ticari ve fiyat/indirim odaklı (deal=True) içerikleri tamamen durduruyoruz.",
+   "Meksika ve Latin Amerika'da arama trendlerinde zirvede yer alan Samsung Galaxy S27 Ultra ve iPhone karşılaştırmaları ile PS5 gizli donanım özelliklerine odaklanıyoruz.",
+   "Animasyon stüdyosu için, bölgesel arama trendlerinden ilham alarak 'How the PS5 Controller Reset Button Works' veya 'The Evolution of Smartphone Cameras (Samsung S27 Ultra)' konularında 25 saniyelik cut-paper animasyonlar planlıyoruz.",
+   "Yüksek etkileşim sağlayan 'didyouknow' ve 'breaking' formatlarına ağırlık veriyor, başlık ve kancaları yerel kitleyi (Meksika/LATAM) cezbedecek şekilde optimize ediyoruz."
   ],
   "today_themes": [
-   "Did You Know: Hidden camera features of the Samsung Galaxy S27 Ultra dominating searches in Mexico and LATAM",
-   "Breaking: The secret PS5 controller reset button mechanism everyone is searching for today",
-   "Did You Know: Hidden holiday survival mechanics in Roblox and Minecraft for Christmas week",
+   "Breaking: Why everyone is searching for the secret PS5 controller reset button today in Mexico and LATAM",
+   "Did You Know: Hidden camera features of the viral Samsung Galaxy S27 Ultra dominating searches",
    "Did You Know: The truth behind the viral iPhone vs Samsung durability tests right now",
-   "Breaking: Special holiday updates in Free Fire and Fortnite for Christmas 2026"
+   "Breaking: Holiday survival tips and update secrets for Roblox and Minecraft players this Christmas",
+   "Did You Know: How mobile gaming trends are changing across Mexico and Latin America for the holidays"
   ],
   "evergreen_topics": [
-   "Samsung Galaxy S",
    "PlayStation 5",
+   "Samsung Galaxy",
    "Roblox",
    "Minecraft",
-   "Free Fire",
-   "iPhone"
+   "IPhone"
   ],
   "focus": [
-   "Samsung Galaxy S27 Ultra",
-   "PlayStation 5 controller",
-   "Roblox",
-   "Minecraft",
-   "Free Fire",
-   "iPhone"
+   "Mobile technology (Samsung Galaxy S27 Ultra, iPhone)",
+   "Gaming hardware secrets (PS5 controller)",
+   "Massive hits (Roblox, Minecraft)"
   ],
   "avoid": [
-   "Deal and price-focused videos",
-   "Generic winter landscape videos with zero gaming or tech context"
+   "Deal=True price and discount videos",
+   "Duplicate or repetitive gaming trivia",
+   "Overly complex tech jargon without a strong visual hook"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -40,12 +37,14 @@
    "versus"
   ],
   "hook_tips": [
-   "Start with an immediate visual or hardware secret within the first 2 seconds to capture attention."
+   "Start immediately with a burning question or a local trending search term like Samsung or PS5.",
+   "Use high-contrast visual cues in the first 2 seconds to stop the scroll in Latin America."
   ],
   "title_tips": [
-   "Use local search terms like Samsung Galaxy S27 Ultra, Roblox, and Minecraft combined with holiday emojis."
+   "Keep titles under 50 characters, using local excitement words and emojis.",
+   "Include high-search keywords like Samsung, PS5, Roblox, or Minecraft right at the start."
   ],
-  "date": "2026-12-23T13:15"
+  "date": "2026-12-24T02:01"
  },
  "videos": [
   {
@@ -1262,19 +1261,20 @@
    "kind": "news",
    "date": "2026-12-23 20:31",
    "views": 0
+  },
+  {
+   "id": "uFSxeXLDGoI",
+   "title": "Adivina el Videojuego Navideño 🎄 #shorts #gaming",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-24 02:02",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-18 09:41",
-   "role": "Veri Analisti",
-   "text": "28 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-18 09:41",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosuna kesinlikle devam ediyoruz; 'Minecraft Creeper'ın kazara doğuşu' ve 'Hata kodundan doğan oyun efsaneleri' gibi konularla 25 saniyelik animasyonlar hazırlıyoruz.; Doğrudan ticari/fiyat odaklı (deal=True) içerikleri tamamen kesiyoruz çünkü izlenmeleri sı"
-  },
   {
    "t": "2026-12-18 09:42",
    "role": "Yayın Yönetmeni",
@@ -1664,18 +1664,19 @@
    "t": "2026-12-23 20:31",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¡Actualiza tu iPhone ya! 📱 #iphone #apple #shorts"
+  },
+  {
+   "t": "2026-12-24 02:01",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: İzlenme getirmeyen ticari ve fiyat/indirim odaklı (deal=True) içerikleri tamamen durduruyoruz.; Meksika ve Latin Amerika'da arama trendlerinde zirvede yer alan Samsung Galaxy S27 Ultra ve iPhone karşılaştırmaları ile PS5 gizli donanım özelliklerine odaklanıyoruz.; Animasy"
+  },
+  {
+   "t": "2026-12-24 02:02",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Adivina el Videojuego Navideño 🎄 #shorts #gaming"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-07T11:21",
-   "summary": "Quiz-emoji, breaking ve didyouknow formatındaki GTA 6 ile teknoloji/telefon karşılaştırma videolarımız (1,000+ ve 7M+ potansiyelli küresel trendlerle) en yüksek etkileşimi alırken, saf ürün teklifleri ve geç saatlerde atılan kopyalar sıfır çekti. Gündemdeki yerel nabzı (Chivas biletleri/maçları, telefon kamera trendleri ve GTA 6 çılgınlığı) breaking ve didyouknow formatlarıyla harmanlayarak izlenme ve watch-time'ı patlatacağız.",
-   "decisions": [
-    "Saf ve tek başına sunulan ürün/fiyat videolarını tamamen bırakıp, fırsatları didyouknow ve breaking formatlarının içine gizleyeceğiz.",
-    "GTA 6, akıllı telefon kamera teknolojileri (Samsung S27 Ultra trendi) ve futbol-oyun kavşağındaki konulara ağırlık vereceğiz.",
-    "Aralık ayı posada ve tatil dönemine girerken, kitleyi ekranda tutacak hızlı tempoda didyouknow ve breaking içerikler üreteceğiz."
-   ]
-  },
   {
    "date": "2026-12-08T01:56",
    "summary": "Geçmiş verilere baktığımızda, GTA 6 odaklı 'didyouknow' ve 'breaking' videolarımız ile emoji/quiz formatları 1,000'e yakın izlenmelerle zirvedeyken, düz ve teklif odaklı ürün videoları neredeyse hiç izlenme almadı. Küresel çapta milyonlar izlenen Samsung Galaxy S27 Ultra kamera stabilizasyonu ve GTA 6 trendlerini, yerel kitlemizin sevdiği hızlı 'didyouknow' ve 'breaking' formatlarıyla birleştirerek izlenme süresini patlatacağız.",
@@ -1947,6 +1948,16 @@
     "Yüksek etkileşim alan 'didyouknow' ve 'breaking' formatlarına, özellikle akıllı telefon trendleri ve oyun sırlarına odaklanıyoruz.",
     "Animasyon stüdyomuz için Samsung Galaxy S27 Ultra kamera modülü veya PlayStation kontrolcüsünün gizli donanım mekanizmaları gibi konularında 25 saniyelik cut-paper animasyonlar planlıyoruz.",
     "Meksika ve Latin Amerika bölgesindeki güncel arama trendlerinden akıllı telefonlar (Samsung Galaxy S27 Ultra / iPhone) ile Roblox/Minecraft içeriklerini birleştirerek yerel nabzı yakalıyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-24T02:01",
+   "summary": "Analizimiz, 'didyouknow' ve 'breaking' formatlarındaki mobil teknoloji ve popüler oyun (Roblox, Minecraft) içeriklerinin 1,100'ün üzerinde izlenmeyle en yüksek performansı gösterdiğini, sıfır izlenen videoların ise tekrar eden veya zayıf kanca içeren içeriklerden kaynaklandığını ortaya koyuyor. Animasyon stüdyomuz henüz veri üretmemiş olsa da, donanım mekanizmaları veya oyun tarihi üzerine yüksek kaliteli cut-paper animasyonlarla desteklenmelidir; bu yüzden Samsung Galaxy S27 Ultra kamera modülü veya PS5 kontrolcüsünün gizli tuşu gibi popüler arama trendlerine dayalı animasyonlar yapılmalıdır.",
+   "decisions": [
+    "İzlenme getirmeyen ticari ve fiyat/indirim odaklı (deal=True) içerikleri tamamen durduruyoruz.",
+    "Meksika ve Latin Amerika'da arama trendlerinde zirvede yer alan Samsung Galaxy S27 Ultra ve iPhone karşılaştırmaları ile PS5 gizli donanım özelliklerine odaklanıyoruz.",
+    "Animasyon stüdyosu için, bölgesel arama trendlerinden ilham alarak 'How the PS5 Controller Reset Button Works' veya 'The Evolution of Smartphone Cameras (Samsung S27 Ultra)' konularında 25 saniyelik cut-paper animasyonlar planlıyoruz.",
+    "Yüksek etkileşim sağlayan 'didyouknow' ve 'breaking' formatlarına ağırlık veriyor, başlık ve kancaları yerel kitleyi (Meksika/LATAM) cezbedecek şekilde optimize ediyoruz."
    ]
   }
  ]
