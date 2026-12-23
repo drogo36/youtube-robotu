@@ -1845,14 +1845,20 @@
    "kind": "quiz",
    "date": "2026-12-23 10:21",
    "views": 0
+  },
+  {
+   "id": "VpmuhYBcD-U",
+   "title": "Only 1% Can Beat This Winter Tech Quiz! ❄️ #shorts",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-23 14:09",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-16 15:39",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Diamond Facts That Sound Fake 💎 #shorts"
-  },
   {
    "t": "2026-12-16 17:50",
    "role": "Veri Analisti",
@@ -2247,6 +2253,11 @@
    "t": "2026-12-23 10:21",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Only 1% Get 5/5 Winter Edition 🎄 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-23 14:09",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Only 1% Can Beat This Winter Tech Quiz! ❄️ #shorts"
   }
  ],
  "reviews": [
