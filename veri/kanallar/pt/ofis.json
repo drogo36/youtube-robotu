@@ -1,50 +1,49 @@
 {
  "strategy": {
-  "summary_tr": "Kanal analizimiz, Brawl Stars (721 izlenme), Roblox (693 izlenme) ve popüler kültür/mobil oyun kombinasyonlarının en yüksek performans gösterdiğini, ticari/deal içeriklerin ise izlenme getirmediği için tamamen terk edilmesi gerektiğini kanıtlıyor. Animasyon stüdyomuz (13 izlenme) tek denemesinde düşük kalsa da, Brezilya'nın kavurucu yaz sıcaklığı temasıyla doğru işlenirse potansiyel taşıyor ve devam etmelidir. 24 Aralık yaz şartlarına ve mobil oyuncu kitlesine tam odaklanıyoruz.",
+  "summary_tr": "Kanal analizimiz, Brawl Stars (721 izlenme), Roblox (693 izlenme) ve mobil oyun/sıcaklık kombinasyonlarının en yüksek performansı gösterdiğini, ticari/deal içeriklerin ise izlenme getirmediği için tamamen terk edilmesi gerektiğini kanıtlıyor. Animasyon stüdyomuz (13 izlenme) tek denemesinde düşük kalsa da, Brezilya'nın 40 derecelik yaz sıcaklığı ve plaj temasıyla işlenirse harika bir potansiyel taşıyor ve kesinlikle devam etmelidir. 24 Aralık Noel arifesi ve yaz şartlarına tam odaklanarak mobil kitleyi yakalayacağız.",
   "decisions_tr": [
-   "Brawl Stars, Roblox, Free Fire ve GTA odaklı mobil oyun içeriklerine ağırlık vermeye devam edilecek.",
-   "Ticari (deal=True) ve fiyat/satış odakli videolar tamamen durdurulacak.",
+   "Brawl Stars, Roblox, Free Fire ve GTA odaklı mobil oyun içeriklerine ağırlık verilmeye devam edilecek.",
+   "Ticari (deal=True) ve fiyat/satış odaklı videolar tamamen durdurulacak.",
    "Animasyon stüdyosu (format=anim), Brezilya yazında plajda aşırı ısınan telefonlar temasıyla cut-paper tarzında 1 yeni video hazırlayacak.",
-   "Küresel trend olan Samsung S27 Ultra ve iPhone karşılaştırmaları, Brezilya'nın 40 derecelik yaz sıcaklığı ve oyun performansı bağlamıyla birleştirilecek."
+   "Samsung S27 Ultra ve iPhone karşılaştırmaları, Brezilya'nın yaz sıcaklığı ve mobil oyun performansı bağlamıyla birleştirilecek."
   ],
   "today_themes": [
    "Why Free Fire players suffer massive FPS drops in the 40-degree Brazilian summer heat",
    "Samsung Galaxy S27 Ultra vs iPhone: Ultimate Brazilian summer beach gaming and thermal test",
    "Brawl Stars survival guide: How to play outside on the beach without cooking your phone",
    "Animated story: What happens inside your smartphone battery when playing Roblox under the blazing sun on a Brazilian beach",
-   "Animated story: The epic journey of a single drop of sweat destroying your phone screen during a ranked match"
+   "Animated story: The epic journey of a single drop of sweat destroying your phone screen while playing Free Fire"
   ],
   "evergreen_topics": [
-   "Lithium-ion battery",
-   "Thermal throttling",
-   "Smartphone",
-   "Mobile game",
-   "Summer"
+   "Free Fire",
+   "Brawl Stars",
+   "Roblox",
+   "Grand Theft Auto",
+   "Smartphones"
   ],
   "focus": [
    "Brawl Stars",
    "Roblox",
    "Free Fire",
-   "Mobile gaming thermal issues",
-   "Samsung vs iPhone summer heat tests"
+   "Mobile Gaming in Summer Heat"
   ],
   "avoid": [
-   "Deal and price-focused videos",
-   "Cold weather or snow imagery (it is summer in Brazil)",
-   "Low-performing generic tech history facts"
+   "Commercial deals (deal=True)",
+   "Price comparison videos",
+   "Snow or winter themes"
   ],
   "prefer_formats": [
+   "3things",
    "didyouknow",
-   "versus",
-   "3things"
+   "breaking"
   ],
   "hook_tips": [
-   "Start with extreme Brazilian summer scenarios (40°C beach heat) combined with mobile gaming pain points."
+   "Use local Brazilian summer pain points like 40-degree heat and beach gaming in the first 3 seconds"
   ],
   "title_tips": [
-   "Use high-energy Portuguese phrasing with local emojis like ☀️, 🥵, 🎮 to drive CTR."
+   "Keep titles punchy with high-impact emojis and popular mobile game keywords to drive CTR"
   ],
-  "date": "2026-12-24T02:03"
+  "date": "2026-12-24T14:42"
  },
  "videos": [
   {
@@ -585,24 +584,20 @@
    "kind": "quiz",
    "date": "2026-12-24 02:04",
    "views": 0
+  },
+  {
+   "id": "41kC_d5H4G0",
+   "title": "Roblox Levou Esse Processo Gigante 💀 #roblox #gaming #shorts",
+   "format": "versus",
+   "topic": "roblox processo texas",
+   "deal": false,
+   "score": 8,
+   "kind": "news",
+   "date": "2026-12-24 14:47",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-15 08:27",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Só 1% Conecta Todos os Jogos! 🎮🔥 #shorts #gaming"
-  },
-  {
-   "t": "2026-12-16 04:27",
-   "role": "Veri Analisti",
-   "text": "22 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-16 04:28",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu kapatılmıyor; kitleye uyum sağlamak için sadece Brezilya yazında telefon bataryasının şişmesi gibi yerel ve sıcak temalı cut-paper animasyonlar üretmeye devam edecek.; Deal=True (fiyat/indirim) etiketli tüm içerikler tamamen kaldırılıyor; izleyiciler do"
-  },
   {
    "t": "2026-12-16 04:29",
    "role": "Yayın Kurulu Başkanı",
@@ -987,18 +982,24 @@
    "t": "2026-12-24 02:04",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Só 1% Consegue Escolher 5/5 🤯 #shorts #freefire"
+  },
+  {
+   "t": "2026-12-24 14:42",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Brawl Stars, Roblox, Free Fire ve GTA odaklı mobil oyun içeriklerine ağırlık verilmeye devam edilecek.; Ticari (deal=True) ve fiyat/satış odaklı videolar tamamen durdurulacak.; Animasyon stüdyosu (format=anim), Brezilya yazında plajda aşırı ısınan telefonlar temasıyla cut"
+  },
+  {
+   "t": "2026-12-24 14:43",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "8/10 ile onaylandı: Roblox Levou Esse Processo Gigante 💀 #roblox #gaming #shorts"
+  },
+  {
+   "t": "2026-12-24 14:47",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Roblox Levou Esse Processo Gigante 💀 #roblox #gaming #shorts"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-08T11:24",
-   "summary": "En son performans verilerimiz, Drake ve Fortnite temalı Versus formatının (376 izlenme) ve PS5 donanım güvenliği videolarının (8116k küresel popülarite ve kendi kanalımızdaki testler) kitlemizden en yüksek ilgiyi gördüğünü kanıtlıyor. Sıfır veya düşük çeken videoların aksine, popüler kültür ve donanım uyarılarını birleştiren dinamik formatlar izlenme süresini ve etkileşimi doruğa çıkarıyor.",
-   "decisions": [
-    "Drake ve Fortnite gibi popüler kültür ile oyun dünyasını birleştiren Versus formatlarına ağırlık veriyoruz.",
-    "Brezilya'nın yaz sıcaklarında PS5 ve mobil cihazların (Minecraft/Roblox) aşırı ısınma riskine karşı acil donanım uyarıları üretiyoruz.",
-    "Düşük performans gösteren saf indirim (deal=True) içeriklerini tamamen listeden çıkarıp tamamen izlenme odaklı ipuçları ve trendlere odaklanıyoruz."
-   ]
-  },
   {
    "date": "2026-12-08T23:56",
    "summary": "En son verilerimiz, Fortnite gibi popüler kültür odaklı içeriklerin (376 izlenme) ve PS5 donanım uyarılarının (konserto lotado videosu) kitlemiz tarafından en çok ilgi gören formatlar olduğunu kanıtlıyor. Saf indirim videoları düşük performans gösterirken, Brezilya'nın yaz sıcaklarına uygun donanım ve akıllı telefon ipuçları izlenme süresini ve etkileşimi doruğa çıkarıyor.",
@@ -1271,6 +1272,16 @@
     "Ticari (deal=True) ve fiyat/satış odakli videolar tamamen durdurulacak.",
     "Animasyon stüdyosu (format=anim), Brezilya yazında plajda aşırı ısınan telefonlar temasıyla cut-paper tarzında 1 yeni video hazırlayacak.",
     "Küresel trend olan Samsung S27 Ultra ve iPhone karşılaştırmaları, Brezilya'nın 40 derecelik yaz sıcaklığı ve oyun performansı bağlamıyla birleştirilecek."
+   ]
+  },
+  {
+   "date": "2026-12-24T14:42",
+   "summary": "Kanal analizimiz, Brawl Stars (721 izlenme), Roblox (693 izlenme) ve mobil oyun/sıcaklık kombinasyonlarının en yüksek performansı gösterdiğini, ticari/deal içeriklerin ise izlenme getirmediği için tamamen terk edilmesi gerektiğini kanıtlıyor. Animasyon stüdyomuz (13 izlenme) tek denemesinde düşük kalsa da, Brezilya'nın 40 derecelik yaz sıcaklığı ve plaj temasıyla işlenirse harika bir potansiyel taşıyor ve kesinlikle devam etmelidir. 24 Aralık Noel arifesi ve yaz şartlarına tam odaklanarak mobil kitleyi yakalayacağız.",
+   "decisions": [
+    "Brawl Stars, Roblox, Free Fire ve GTA odaklı mobil oyun içeriklerine ağırlık verilmeye devam edilecek.",
+    "Ticari (deal=True) ve fiyat/satış odaklı videolar tamamen durdurulacak.",
+    "Animasyon stüdyosu (format=anim), Brezilya yazında plajda aşırı ısınan telefonlar temasıyla cut-paper tarzında 1 yeni video hazırlayacak.",
+    "Samsung S27 Ultra ve iPhone karşılaştırmaları, Brezilya'nın yaz sıcaklığı ve mobil oyun performansı bağlamıyla birleştirilecek."
    ]
   }
  ]
