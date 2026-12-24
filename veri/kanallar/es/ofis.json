@@ -1313,29 +1313,31 @@
    "kind": "quiz",
    "date": "2026-12-24 14:41",
    "views": 0
+  },
+  {
+   "id": "tePmI9m0ma8",
+   "title": "Secretos Ocultos De Hollow Knight #hollowknight #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "Hollow Knight",
+   "deal": true,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-24 21:53",
+   "views": 0
+  },
+  {
+   "id": "5Plwmlf2VAQ",
+   "title": "¿Adivinas el juego navideño? 🎮❄️ #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-24 21:54",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-19 05:17",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: ¡Supervivencia Gamer e Invernal! 🥶 #shorts #gaming"
-  },
-  {
-   "t": "2026-12-19 11:05",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-19 11:05",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyomuzun verimliliğini artırmak için teknik hataların veya oyun içi ikonik eşyaların kökenini anlatan 25 saniyelik cut-paper animasyonlara devam edeceğiz.; Doğrudan ticari ürün ve fiyat (deal=True) içeren videoları tamamen kaldırıyoruz çünkü algoritmayı olums"
-  },
-  {
-   "t": "2026-12-19 11:06",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Factual error based on the strict rule 'You never invent facts' and the source headline/reality: Minecraft Dungeons was NOT released on iPhone/mobile by Mojang. This is factually incorrect according to the provided source context and general knowledge (the he"
-  },
   {
    "t": "2026-12-19 11:06",
    "role": "Baş Senarist",
@@ -1715,6 +1717,26 @@
    "t": "2026-12-24 14:41",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Adivina el Videojuego Navideño ❄️🎮 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-24 21:48",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (The title contains English hashtags ('#gaming', '#christmas', '#shorts'), which violates the strict rule that the title, script, and description must be written ENTIRELY in Latin American Spanish.; The script is cut off abruptly at the end ('Nadie sabe que es"
+  },
+  {
+   "t": "2026-12-24 21:48",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Secretos Ocultos De Hollow Knight #hollowknight #gaming #shorts"
+  },
+  {
+   "t": "2026-12-24 21:53",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Secretos Ocultos De Hollow Knight #hollowknight #gaming #shorts"
+  },
+  {
+   "t": "2026-12-24 21:54",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¿Adivinas el juego navideño? 🎮❄️ #shorts #christmas"
   }
  ],
  "reviews": [
