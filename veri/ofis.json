@@ -1886,14 +1886,20 @@
    "kind": "rank",
    "date": "2026-12-24 00:36",
    "views": 0
+  },
+  {
+   "id": "iEGzejqkvTU",
+   "title": "Can You Guess These 5 Winter Emojis? 🎄 #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-24 04:24",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-16 23:19",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Hardest Winter Would You Rather 🎄 #shorts"
-  },
   {
    "t": "2026-12-17 03:59",
    "role": "Yayın Kurulu Başkanı",
@@ -2288,6 +2294,11 @@
    "t": "2026-12-24 00:36",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Ranking Wild Winter Tech And Data Facts ❄️ #shorts #tech"
+  },
+  {
+   "t": "2026-12-24 04:24",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Can You Guess These 5 Winter Emojis? 🎄 #shorts #christmas"
   }
  ],
  "reviews": [
