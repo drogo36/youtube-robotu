@@ -595,19 +595,20 @@
    "kind": "news",
    "date": "2026-12-24 14:47",
    "views": 0
+  },
+  {
+   "id": "si1oVTylsdk",
+   "title": "Minecraft Quase Foi Um Jogo de Lego! 🧱 #minecraft #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "Minecraft",
+   "deal": false,
+   "score": 8,
+   "kind": "evergreen",
+   "date": "2026-12-24 22:00",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-16 04:29",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "9/10 ile onaylandı: Doutor Destino Invade O Fortnite Reload 🔥 #fortnite #gaming #shorts"
-  },
-  {
-   "t": "2026-12-16 04:33",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Doutor Destino Invade O Fortnite Reload 🔥 #fortnite #gaming #shorts"
-  },
   {
    "t": "2026-12-16 16:51",
    "role": "Kanal Müdürü",
@@ -997,6 +998,16 @@
    "t": "2026-12-24 14:47",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Roblox Levou Esse Processo Gigante 💀 #roblox #gaming #shorts"
+  },
+  {
+   "t": "2026-12-24 21:55",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "8/10 ile onaylandı: Minecraft Quase Foi Um Jogo de Lego! 🧱 #minecraft #gaming #shorts"
+  },
+  {
+   "t": "2026-12-24 22:00",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Minecraft Quase Foi Um Jogo de Lego! 🧱 #minecraft #gaming #shorts"
   }
  ],
  "reviews": [
