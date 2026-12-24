@@ -1,52 +1,52 @@
 {
  "strategy": {
-  "summary_tr": "Analizimiz, Roblox, Minecraft ve viral akıllı telefon özellikleri (iPhone/Samsung) hakkındaki 'didyouknow' ve 'breaking' formatlarındaki içeriklerin 1,100'e varan izlenmeyle en iyi performansı gösterdiğini, ticari (deal=True) ve fiyat odaklı videoların ise neredeyse hiç izlenme almadığını ortaya koyuyor. Henüz veri üretmeyen animasyon stüdyomuz için henüz erken olsa da, popüler arama trendlerinden ilham alarak cut-paper tarzında üretime devam etmeliyiz; çünkü bu görsel yaklaşım yüksek izlenme potansiyeli taşıyor. Sıfır çeken videoların sebebi konu değil, tekrara düşen zayıf kancalardır.",
+  "summary_tr": "Analizimiz, Roblox, Minecraft ve viral akıllı telefon/teknoloji trendleri hakkındaki 'didyouknow' ve 'breaking' formatlarının en yüksek izlenmeyi (1,100+'e kadar) getirdiğini, ticari (deal=True) ve fiyat/indirim odaklı içeriklerin ise kitlemiz tarafından tamamen görmezden gelindiğini gösteriyor. Henüz veri üretmeyen animasyon stüdyomuz için henüz erken olsa da, popüler arama trendlerinden ilham alarak cut-paper tarzında üretime devam etmeliyiz; çünkü bu görsel yaklaşım yüksek izlenme potansiyeli taşıyor. Sıfır çeken videoların sebebi konu değil, tekrara düşen zayıf kancalardır.",
   "decisions_tr": [
    "Ticari (deal=True) ve indirim/fiyat odaklı içerikleri tamamen durduruyoruz, çünkü Shorts kitlemiz buna ilgi göstermiyor.",
-   "Meksika ve LATAM'da şu an en çok aratılan Samsung Galaxy S27 Ultra ve iPhone trendleri ile PS5 kontrolcü donanım sırlarına odaklanıyoruz.",
-   "Animasyon stüdyosu için 'How the PS5 Controller Reset Button Works' veya 'The History of Mobile Phone Cameras' konularında 25 saniyelik cut-paper animasyonlar planlıyoruz.",
+   "Meksika ve LATAM'da şu an en çok aratılan Samsung Galaxy S27 Ultra ve iPhone trendleri ile Nintendo/konsol donanım sırlarına odaklanıyoruz.",
+   "Animasyon stüdyosu için mobil kameraların evrimi veya konsol kontrolcülerinin gizli tarihini konu alan 25 saniyelik cut-paper animasyonlar planlıyoruz.",
    "Yüksek etkileşim getiren 'didyouknow' ve 'breaking' formatlarına ağırlık verip, yerel kitleyi (Meksika/LATAM) yakalayacak güçlü kancalar kullanıyoruz."
   ],
   "today_themes": [
-   "Breaking: Why everyone in Mexico is searching for the secret PS5 controller reset button today",
+   "Breaking: Why everyone in Mexico is searching for the new Samsung Galaxy S27 Ultra today",
    "Did You Know: Hidden camera secrets of the viral Samsung Galaxy S27 Ultra in Latin America",
-   "Did You Know: Why your iPhone battery drains faster during Mexican winter nights",
-   "Breaking: Massive Roblox updates dropping right in the middle of Posadas holidays",
-   "Did You Know: The engineering secret behind JBL mini speakers bass throw pipe"
+   "Did You Know: Why Nintendo hardware secrets are trending across Latin America right now",
+   "3 Things: Hidden tech features inside viral smartphones everyone is searching for in Mexico",
+   "Hottake: Why standard mobile phone upgrades are changing faster than ever in 2026"
   ],
   "evergreen_topics": [
-   "PlayStation_5",
-   "Samsung_Galaxy",
-   "Roblox",
-   "Minecraft",
-   "IPhone_16"
+   "Samsung Galaxy",
+   "Nintendo",
+   "Mobile phone",
+   "Smartphone",
+   "Video game console"
   ],
   "focus": [
    "Samsung Galaxy S27 Ultra",
-   "PS5 hardware secrets",
-   "Roblox",
+   "Nintendo",
    "Minecraft",
-   "iPhone tech news"
+   "Roblox",
+   "iPhone"
   ],
   "avoid": [
-   "Deal=True and price/discount focused videos",
-   "Repetitive quiz formats with zero views",
-   "Generic holiday filler without a gaming or tech hook"
+   "deal=True",
+   "price comparisons",
+   "discount news",
+   "repetitive low-effort holiday emoji spam"
   ],
   "prefer_formats": [
    "didyouknow",
    "breaking",
-   "versus"
+   "3things"
   ],
   "hook_tips": [
-   "Use urgent local tech questions in the first 2 seconds (e.g., '¿Por qué todos buscan esto en México?').",
-   "Show the physical device or game glitch immediately to stop the scroll."
+   "Start with a local search trend or a shocking device/game fact in the first 2 seconds.",
+   "Ask an intriguing question directly to the Latin American mobile gamer audience."
   ],
   "title_tips": [
-   "Keep titles under 50 characters, combining viral tech trends with local LATAM intrigue.",
-   "Use emojis sparingly (📱, 🎮, ❄️) to emphasize the holiday and tech crossover."
+   "Keep titles under 50 characters, use high-impact emojis, and leverage trending hardware or game names like Samsung or Minecraft."
   ],
-  "date": "2026-12-24T14:33"
+  "date": "2026-12-25T02:29"
  },
  "videos": [
   {
@@ -870,7 +870,7 @@
    "kind": "quiz",
    "date": "2026-12-18 09:42",
    "views": 0,
-   "checked": "2026-12-24 14:32"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "Aj0NiWSmobI",
@@ -882,7 +882,7 @@
    "kind": "rank",
    "date": "2026-12-18 16:58",
    "views": 772,
-   "checked": "2026-12-24 14:32"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "Tvx-3KtAv8k",
@@ -894,7 +894,7 @@
    "kind": "quiz",
    "date": "2026-12-18 16:59",
    "views": 2,
-   "checked": "2026-12-24 14:32"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "fVr48aj3qVY",
@@ -906,7 +906,7 @@
    "kind": "quiz",
    "date": "2026-12-18 22:04",
    "views": 1,
-   "checked": "2026-12-24 14:32"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "Da97uX9g33U",
@@ -918,7 +918,7 @@
    "kind": "quiz",
    "date": "2026-12-19 01:52",
    "views": 2,
-   "checked": "2026-12-24 14:32"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "uWyoghqMWZA",
@@ -930,7 +930,7 @@
    "kind": "rank",
    "date": "2026-12-19 05:17",
    "views": 25,
-   "checked": "2026-12-24 14:32"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "Q8A8Cmv4JrU",
@@ -942,7 +942,7 @@
    "kind": "news",
    "date": "2026-12-19 11:12",
    "views": 32,
-   "checked": "2026-12-24 14:32"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "qVYvlVLi-7A",
@@ -954,7 +954,7 @@
    "kind": "news",
    "date": "2026-12-19 11:21",
    "views": 25,
-   "checked": "2026-12-24 14:32"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "1P0lJrnBT6M",
@@ -966,7 +966,7 @@
    "kind": "rank",
    "date": "2026-12-19 17:16",
    "views": 1,
-   "checked": "2026-12-24 14:32"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "DCKeWf9iuVs",
@@ -978,7 +978,7 @@
    "kind": "evergreen",
    "date": "2026-12-19 21:39",
    "views": 3,
-   "checked": "2026-12-24 14:32"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "IeIDiVadDOk",
@@ -990,7 +990,7 @@
    "kind": "evergreen",
    "date": "2026-12-20 01:18",
    "views": 1,
-   "checked": "2026-12-24 14:32"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "VfFxmtoVThY",
@@ -1002,7 +1002,7 @@
    "kind": "quiz",
    "date": "2026-12-20 09:27",
    "views": 0,
-   "checked": "2026-12-24 14:32"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "zXZ2TE6yMPo",
@@ -1014,7 +1014,7 @@
    "kind": "evergreen",
    "date": "2026-12-20 09:32",
    "views": 39,
-   "checked": "2026-12-24 14:32"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "N4ToHgLOYJo",
@@ -1026,7 +1026,7 @@
    "kind": "quiz",
    "date": "2026-12-20 16:25",
    "views": 1,
-   "checked": "2026-12-24 14:32"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "1xfbziZiUsk",
@@ -1038,7 +1038,7 @@
    "kind": "rank",
    "date": "2026-12-20 16:26",
    "views": 1,
-   "checked": "2026-12-24 14:32"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "VO5uBslN0Ws",
@@ -1050,7 +1050,7 @@
    "kind": "quiz",
    "date": "2026-12-20 21:28",
    "views": 0,
-   "checked": "2026-12-24 14:32"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "6RqO87MuDy8",
@@ -1062,7 +1062,7 @@
    "kind": "rank",
    "date": "2026-12-21 01:28",
    "views": 0,
-   "checked": "2026-12-24 14:33"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "hvSPkrK_3ZY",
@@ -1073,8 +1073,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-21 05:12",
-   "views": 263,
-   "checked": "2026-12-24 14:33"
+   "views": 264,
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "PxCy20oiF1M",
@@ -1085,8 +1085,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-21 12:06",
-   "views": 661,
-   "checked": "2026-12-24 14:33"
+   "views": 664,
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "oieGKlX7-k0",
@@ -1098,7 +1098,7 @@
    "kind": "quiz",
    "date": "2026-12-21 12:07",
    "views": 2,
-   "checked": "2026-12-24 14:33"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "KTWdu-U3GSE",
@@ -1110,7 +1110,7 @@
    "kind": "evergreen",
    "date": "2026-12-21 22:13",
    "views": 2,
-   "checked": "2026-12-24 14:33"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "0p3RcqoYbzQ",
@@ -1122,7 +1122,7 @@
    "kind": "rank",
    "date": "2026-12-21 22:15",
    "views": 0,
-   "checked": "2026-12-24 14:33"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "Bvobnf68jI4",
@@ -1133,8 +1133,8 @@
    "score": 8,
    "kind": "evergreen",
    "date": "2026-12-22 04:34",
-   "views": 1135,
-   "checked": "2026-12-24 14:33"
+   "views": 1134,
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "AR4ItzPbxik",
@@ -1146,7 +1146,7 @@
    "kind": "news",
    "date": "2026-12-22 04:40",
    "views": 33,
-   "checked": "2026-12-24 14:33"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "9TMKygwD8-0",
@@ -1158,7 +1158,7 @@
    "kind": "evergreen",
    "date": "2026-12-22 12:08",
    "views": 15,
-   "checked": "2026-12-24 14:33"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "hKAehm9eHNU",
@@ -1170,7 +1170,7 @@
    "kind": "quiz",
    "date": "2026-12-22 12:09",
    "views": 5,
-   "checked": "2026-12-24 14:33"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "s4FLgC2RCQE",
@@ -1181,8 +1181,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-22 20:03",
-   "views": 68,
-   "checked": "2026-12-24 14:33"
+   "views": 70,
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "nHiZQkkEF-8",
@@ -1194,7 +1194,7 @@
    "kind": "news",
    "date": "2026-12-22 20:14",
    "views": 12,
-   "checked": "2026-12-24 14:33"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "qZj-azACMUY",
@@ -1206,7 +1206,7 @@
    "kind": "quiz",
    "date": "2026-12-23 01:03",
    "views": 0,
-   "checked": "2026-12-24 14:33"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "o106Da1N01w",
@@ -1217,8 +1217,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-23 05:27",
-   "views": 23,
-   "checked": "2026-12-24 14:33"
+   "views": 34,
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "BHZVDB6BT6Q",
@@ -1229,8 +1229,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-23 13:23",
-   "views": 64,
-   "checked": "2026-12-24 14:33"
+   "views": 70,
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "50sLZ_bXtTY",
@@ -1241,8 +1241,8 @@
    "score": 4,
    "kind": "news",
    "date": "2026-12-23 13:31",
-   "views": 765,
-   "checked": "2026-12-24 14:33"
+   "views": 762,
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "T1fNOjPTbHk",
@@ -1254,7 +1254,7 @@
    "kind": "rank",
    "date": "2026-12-23 20:24",
    "views": 0,
-   "checked": "2026-12-24 14:33"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "dVOZiMztxsk",
@@ -1265,8 +1265,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-23 20:31",
-   "views": 9,
-   "checked": "2026-12-24 14:33"
+   "views": 13,
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "uFSxeXLDGoI",
@@ -1278,7 +1278,7 @@
    "kind": "quiz",
    "date": "2026-12-24 02:02",
    "views": 1,
-   "checked": "2026-12-24 14:33"
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "9bv8pqZlgKY",
@@ -1289,8 +1289,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-24 06:21",
-   "views": 61,
-   "checked": "2026-12-24 14:33"
+   "views": 139,
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "3sL96Pb71E0",
@@ -1301,7 +1301,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-24 14:39",
-   "views": 0
+   "views": 12,
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "84sMsw8OgV8",
@@ -1312,7 +1313,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-24 14:41",
-   "views": 0
+   "views": 0,
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "tePmI9m0ma8",
@@ -1323,7 +1325,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-24 21:53",
-   "views": 0
+   "views": 21,
+   "checked": "2026-12-25 02:29"
   },
   {
    "id": "5Plwmlf2VAQ",
@@ -1334,30 +1337,22 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-24 21:54",
+   "views": 0,
+   "checked": "2026-12-25 02:29"
+  },
+  {
+   "id": "4SQTlmNEVDU",
+   "title": "Datos ocultos del Samsung Galaxy 📱 #tech #shorts",
+   "format": "didyouknow",
+   "topic": "Samsung Galaxy",
+   "deal": true,
+   "score": 10,
+   "kind": "evergreen",
+   "date": "2026-12-25 02:34",
    "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-19 11:06",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: ¡Sorpresa en tu celular! 📱 #minecraft #celular #shorts"
-  },
-  {
-   "t": "2026-12-19 11:12",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: ¡Sorpresa en tu celular! 📱 #minecraft #celular #shorts"
-  },
-  {
-   "t": "2026-12-19 11:15",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (The title contains English hashtags (#roblox #winter #shorts), violating the strict rule that the title must be written entirely in Latin American Spanish.; The first 6 words ('Roblox arruinará tus vacaciones de invierno.') rely on subjective hyperbole rather"
-  },
-  {
-   "t": "2026-12-19 11:15",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Roblox cambia celulares para siempre 🎄 #roblox #navidad #cortos"
-  },
   {
    "t": "2026-12-19 11:21",
    "role": "Yayın Yönetmeni",
@@ -1737,18 +1732,29 @@
    "t": "2026-12-24 21:54",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¿Adivinas el juego navideño? 🎮❄️ #shorts #christmas"
+  },
+  {
+   "t": "2026-12-25 02:29",
+   "role": "Veri Analisti",
+   "text": "40 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-25 02:29",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Ticari (deal=True) ve indirim/fiyat odaklı içerikleri tamamen durduruyoruz, çünkü Shorts kitlemiz buna ilgi göstermiyor.; Meksika ve LATAM'da şu an en çok aratılan Samsung Galaxy S27 Ultra ve iPhone trendleri ile Nintendo/konsol donanım sırlarına odaklanıyoruz.; Animasyon"
+  },
+  {
+   "t": "2026-12-25 02:30",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "10/10 ile onaylandı: Datos ocultos del Samsung Galaxy 📱 #tech #shorts"
+  },
+  {
+   "t": "2026-12-25 02:34",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Datos ocultos del Samsung Galaxy 📱 #tech #shorts"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-08T11:20",
-   "summary": "Verilerimiz, emoji/quiz formatlarının ve Minecraft, GTA 6 ve Samsung gibi devasa trendleri işleyen 'didyouknow' videolarının 1,000 izlenmeye rahatça ulaştığını gösteriyor. Buna karşılık, saf fiyat/fırsat (deal) odaklı veya arka arkaya atılan kopya içerikler sıfır çekiyor; izleyiciler net bir şekilde hızlı bilgi ve eğlence arıyor. Küresel çapta milyonlar izlenen telefon kamera stabilizasyonu ve yerel gündemdeki tatil/oyun hazırlıklarını, en iyi tutan formatlarımızla birleştireceğiz.",
-   "decisions": [
-    "Saf ürün teklifi (deal) içeren ve izlenmeyen videoları tamamen kesiyor; fırsat unsurlarını 'didyouknow' formatının içine gizlice entegre ediyoruz.",
-    "YouTube'da milyonlar izlenen Samsung Galaxy S series kamera stabilizasyonu trendini, mobil oyun ve performans odaklı 'didyouknow' ile harmanlayacağız.",
-    "Aralık ayı posadas ve kış tatili dönemine özel, izleyicinin ekran başında vakit geçireceği hızlı tempolu GTA 6 ve mobil teknoloji içeriklerine odaklanacağız."
-   ]
-  },
   {
    "date": "2026-12-08T23:35",
    "summary": "Mevcut verilerimiz, 'quiz-emoji' ve 'didyouknow' formatlarının (özellikle Minecraft ve GTA 6 gibi dev kitleli konularda) 1,000 izlenmeyi rahatça aştığını, düz ürün/fırsat odaklı videoların ise dipte kaldığını gösteriyor. Aralık ayı posadas ve kış tatili dönemiyle birlikte izleyiciler hızlı, eğlenceli ve merak uyandırıcı teknoloji-oyun içeriklerine yöneliyor. Milyonlar izlenen Samsung kamera/stabilizasyon trendini ve yerel teknoloji merakını oyun odaklı süzgeçten geçirerek ana akışımıza entegre edeceğiz.",
@@ -2021,6 +2027,16 @@
     "Ticari (deal=True) ve indirim/fiyat odaklı içerikleri tamamen durduruyoruz, çünkü Shorts kitlemiz buna ilgi göstermiyor.",
     "Meksika ve LATAM'da şu an en çok aratılan Samsung Galaxy S27 Ultra ve iPhone trendleri ile PS5 kontrolcü donanım sırlarına odaklanıyoruz.",
     "Animasyon stüdyosu için 'How the PS5 Controller Reset Button Works' veya 'The History of Mobile Phone Cameras' konularında 25 saniyelik cut-paper animasyonlar planlıyoruz.",
+    "Yüksek etkileşim getiren 'didyouknow' ve 'breaking' formatlarına ağırlık verip, yerel kitleyi (Meksika/LATAM) yakalayacak güçlü kancalar kullanıyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-25T02:29",
+   "summary": "Analizimiz, Roblox, Minecraft ve viral akıllı telefon/teknoloji trendleri hakkındaki 'didyouknow' ve 'breaking' formatlarının en yüksek izlenmeyi (1,100+'e kadar) getirdiğini, ticari (deal=True) ve fiyat/indirim odaklı içeriklerin ise kitlemiz tarafından tamamen görmezden gelindiğini gösteriyor. Henüz veri üretmeyen animasyon stüdyomuz için henüz erken olsa da, popüler arama trendlerinden ilham alarak cut-paper tarzında üretime devam etmeliyiz; çünkü bu görsel yaklaşım yüksek izlenme potansiyeli taşıyor. Sıfır çeken videoların sebebi konu değil, tekrara düşen zayıf kancalardır.",
+   "decisions": [
+    "Ticari (deal=True) ve indirim/fiyat odaklı içerikleri tamamen durduruyoruz, çünkü Shorts kitlemiz buna ilgi göstermiyor.",
+    "Meksika ve LATAM'da şu an en çok aratılan Samsung Galaxy S27 Ultra ve iPhone trendleri ile Nintendo/konsol donanım sırlarına odaklanıyoruz.",
+    "Animasyon stüdyosu için mobil kameraların evrimi veya konsol kontrolcülerinin gizli tarihini konu alan 25 saniyelik cut-paper animasyonlar planlıyoruz.",
     "Yüksek etkileşim getiren 'didyouknow' ve 'breaking' formatlarına ağırlık verip, yerel kitleyi (Meksika/LATAM) yakalayacak güçlü kancalar kullanıyoruz."
    ]
   }
