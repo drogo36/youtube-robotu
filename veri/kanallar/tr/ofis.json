@@ -594,19 +594,20 @@
    "kind": "news",
    "date": "2026-12-24 14:55",
    "views": 0
+  },
+  {
+   "id": "V7w4d6AzVzQ",
+   "title": "Bunu Bilmiyordun: Minecraft Sırları 🎄 #minecraft #christmas",
+   "format": "didyouknow",
+   "topic": "Minecraft",
+   "deal": false,
+   "score": 8,
+   "kind": "evergreen",
+   "date": "2026-12-24 22:05",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-15 08:28",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu ayda 1 videoya düşürülecek ve 'Metin2 +9 İtem Yanması' ya da 'Yılbaşı Milli Piyango Hayalleri' gibi yüksek nostaljik/yerel hikayelere odaklanacak.; Deal, fiyat ve ürün satışı odaklı içerikler tamamen kaldırılacak; yerine Samsung Galaxy vs iPhone kamera "
-  },
-  {
-   "t": "2026-12-15 08:29",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Metin2'den GTA 6'ya En Zor Gamer Seçimleri 🎄 #shorts #winter"
-  },
   {
    "t": "2026-12-15 08:30",
    "role": "Yayın Kurulu Başkanı",
@@ -996,6 +997,16 @@
    "t": "2026-12-24 14:55",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: GTA 6 Hamilelik Testinde Oynandı! 🎄 #gta6 #winter #shorts"
+  },
+  {
+   "t": "2026-12-24 22:01",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "8/10 ile onaylandı: Bunu Bilmiyordun: Minecraft Sırları 🎄 #minecraft #christmas"
+  },
+  {
+   "t": "2026-12-24 22:05",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Bunu Bilmiyordun: Minecraft Sırları 🎄 #minecraft #christmas"
   }
  ],
  "reviews": [
