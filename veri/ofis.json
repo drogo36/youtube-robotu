@@ -1909,14 +1909,20 @@
    "kind": "evergreen",
    "date": "2026-12-24 10:34",
    "views": 0
+  },
+  {
+   "id": "fFu8zCqq4Uw",
+   "title": "Can You Pass This Winter Emoji Quiz? 🎄 #shorts",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-24 13:55",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-17 10:27",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Coke's Secret Vault Is Real 🥤 #cocacola #secrets #shorts"
-  },
   {
    "t": "2026-12-17 10:28",
    "role": "Yayın Yönetmeni",
@@ -2311,6 +2317,11 @@
    "t": "2026-12-24 10:34",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: The Gold Fact That Sounds Fake"
+  },
+  {
+   "t": "2026-12-24 13:55",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Can You Pass This Winter Emoji Quiz? 🎄 #shorts"
   }
  ],
  "reviews": [
