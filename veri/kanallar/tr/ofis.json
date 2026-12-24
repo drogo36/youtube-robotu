@@ -1,14 +1,14 @@
 {
  "strategy": {
-  "summary_tr": "Animasyon stüdyomuzun 'Kar Tanesi' videosu düşük izlenmede kalmış olsa da, nostaljik ve kış temalı denemeler potansiyel taşıdığından ayda bir üretime 'Metin2 +9 Kılıç Basma' gibi yerel hikayelerle devam edilmelidir. En yüksek izlenmeleri getiren breaking ve didyouknow formatlarına ağırlık verilmeli, fiyat/deal içeren doğrudan satış içerikleri ise tamamen durdurulmalıdır.",
+  "summary_tr": "Animasyon stüdyomuzun 'Kar Tanesi' videosu 3 izlenmede kalsa da, kış ve yılbaşı ruhuna uygun özgün hikayeler potansiyel barındırıyor; stüdyo bu hafta 'Metin2 +9 kılıç basma' nostaljisi veya 'Minecraft yılbaşı sürprizi' temalı 25 saniyelik cut-paper animasyonlar üretmeye devam etmelidir. Yılbaşı yaklaşırken 'Milyonluk İkramiye mi Oyuncu PC'si mi?' tarzı WYR ve didyouknow formatları en yüksek etkileşimi getirirken, fiyat/deal odaklı doğrudan satış videoları tamamen terk edilmelidir.",
   "decisions_tr": [
-   "Animasyon stüdyosu ayda bir üretim hızını koruyarak 'Metin2 +9 Kılıç Basma Anı' veya 'Minecraft Kış Sırları' konulu 25 saniyelik cut-paper animasyonlar üretmelidir.",
-   "Fiyat ve deal içeren doğrudan satış odaklı içerikler izlenme getirmediği için tamamen bırakılmalı, breaking ve didyouknow formatlarına odaklanılmalıdır.",
-   "Türkiye'nin güncel arama trendleri ve yılbaşı heyecanı (Milli Piyango ve Samsung/teknoloji trendleri) hızlıca video kurgularına entegre edilmelidir."
+   "Animasyon stüdyosu ayda bir üretim hızını koruyarak 'Metin2 +9 Kılıç Basma Anı' veya 'Minecraft Kış Sırları' konulu cut-paper animasyonlara odaklanmalıdır.",
+   "Fiyat ve deal içeren doğrudan satış odaklı içerikler izlenme getirmediği için tamamen bırakılmalı, didyouknow ve breaking formatlarına ağırlık verilmelidir.",
+   "Türkiye'nin güncel arama trendleri ve yılbaşı/Milli Piyango heyecanı, Samsung Galaxy S27 Ultra kamera ve pil teknolojisi trendiyle birleştirilerek kurgulanmalıdır."
   ],
   "today_themes": [
-   "Samsung Galaxy S27 Ultra Cold Weather Battery and Camera Performance",
-   "New Year Milli Piyango Jackpot vs Ultimate High-End Gaming PC Setup",
+   "Samsung Galaxy S27 Ultra Extreme Cold Weather Battery Performance and Camera Test",
+   "New Year Milli Piyango Jackpot vs Ultimate High-End Gaming PC Setup Dilemma",
    "Metin2 +9 Sword Upgrade Nostalgia That Every Turkish Gamer Remembers",
    "Minecraft Hidden Winter Seeds and Secrets Every Player Misses"
   ],
@@ -36,12 +36,14 @@
    "3things"
   ],
   "hook_tips": [
-   "İlk 2 saniyede Türk oyuncuların bileceği nostaljik bir detay (Metin2 +9 gibi) veya büyük bir teknoloji iddiası kullan."
+   "İlk 3 saniyede Türk oyuncuların nostaljik damarına basacak veya yılbaşı heyecanını tetikleyecek görseller kullanın.",
+   "Samsung S27 Ultra ve Milli Piyango gibi güncel yerel arama trendlerini doğrudan başlığa ve kancaya taşıyın."
   ],
   "title_tips": [
-   "Başlıklarda kış ve yılbaşı emojileri (❄️, 🎄) ile yerel oyuncuların ilgisini çekecek merak uyandırıcı sorulara yer ver."
+   "Başlıklarda 'Metin2', 'Yılbaşı' ve 'Sır' gibi kitleyi harekete geçirecek anahtar kelimelere yer verin.",
+   "Soru formatındaki merak uyandırıcı başlıklar (Milyonluk İkramiye mi?) izlenme süresini doğrudan artırıyor."
   ],
-  "date": "2026-12-24T14:49"
+  "date": "2026-12-25T02:36"
  },
  "videos": [
   {
@@ -138,7 +140,7 @@
    "kind": "news",
    "date": "2026-12-09 09:14",
    "views": 258,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "mOklgQFZ--0",
@@ -150,7 +152,7 @@
    "kind": "quiz",
    "date": "2026-12-09 09:15",
    "views": 1077,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "9LPoDFVCbN4",
@@ -162,7 +164,7 @@
    "kind": "quiz",
    "date": "2026-12-10 00:35",
    "views": 770,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "hfxZ3LdwtoM",
@@ -174,7 +176,7 @@
    "kind": "quiz",
    "date": "2026-12-10 13:19",
    "views": 413,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "FbhpYoGLz0M",
@@ -186,7 +188,7 @@
    "score": null,
    "date": "2026-12-10 20:43",
    "views": 3,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "RIn4NUKboL4",
@@ -198,7 +200,7 @@
    "kind": "quiz",
    "date": "2026-12-11 06:54",
    "views": 909,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "k46XIeoTLNc",
@@ -210,7 +212,7 @@
    "kind": "quiz",
    "date": "2026-12-12 00:12",
    "views": 929,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "9dJuuCUNGk0",
@@ -222,7 +224,7 @@
    "kind": "rank",
    "date": "2026-12-12 14:28",
    "views": 587,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "UaRP4T4gYx0",
@@ -234,7 +236,7 @@
    "kind": "quiz",
    "date": "2026-12-13 06:14",
    "views": 937,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "hJlMHrYVax8",
@@ -246,7 +248,7 @@
    "kind": "evergreen",
    "date": "2026-12-13 21:20",
    "views": 41,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "KtKJX6pdhCg",
@@ -258,7 +260,7 @@
    "kind": "evergreen",
    "date": "2026-12-13 21:27",
    "views": 920,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "K_iJ4VqU9M4",
@@ -269,8 +271,8 @@
    "score": 8,
    "kind": "news",
    "date": "2026-12-14 11:33",
-   "views": 671,
-   "checked": "2026-12-24 14:48"
+   "views": 672,
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "9cE14lckXwQ",
@@ -282,7 +284,7 @@
    "kind": "news",
    "date": "2026-12-14 11:39",
    "views": 140,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "MlKEnQwwYgo",
@@ -294,7 +296,7 @@
    "kind": "quiz",
    "date": "2026-12-15 08:29",
    "views": 675,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "O-PinR3yOvA",
@@ -306,7 +308,7 @@
    "kind": "evergreen",
    "date": "2026-12-15 08:36",
    "views": 96,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "6cUNeJ_w83Q",
@@ -318,7 +320,7 @@
    "kind": "rank",
    "date": "2026-12-16 04:46",
    "views": 186,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "d0qW53GmSHA",
@@ -330,7 +332,7 @@
    "kind": "news",
    "date": "2026-12-16 17:25",
    "views": 71,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "RR2knsaXtbI",
@@ -342,7 +344,7 @@
    "kind": "quiz",
    "date": "2026-12-16 17:36",
    "views": 694,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "o2nPRa3lQF0",
@@ -353,8 +355,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-17 01:35",
-   "views": 6,
-   "checked": "2026-12-24 14:48"
+   "views": 7,
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "EHsMTPEIgN0",
@@ -366,7 +368,7 @@
    "kind": "quiz",
    "date": "2026-12-17 13:26",
    "views": 0,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "VXuSodD8YA8",
@@ -378,7 +380,7 @@
    "kind": "evergreen",
    "date": "2026-12-18 00:33",
    "views": 87,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "8qBGaxjyUz4",
@@ -390,7 +392,7 @@
    "kind": "news",
    "date": "2026-12-18 09:55",
    "views": 763,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "AO75DlbCY4g",
@@ -402,7 +404,7 @@
    "kind": "quiz",
    "date": "2026-12-18 17:17",
    "views": 1,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "4ieWAjGGhk0",
@@ -414,7 +416,7 @@
    "kind": "rank",
    "date": "2026-12-19 02:00",
    "views": 107,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "Hgfxuu2kH9s",
@@ -426,7 +428,7 @@
    "kind": "quiz",
    "date": "2026-12-19 11:30",
    "views": 0,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "w1bRHNVcPDc",
@@ -438,7 +440,7 @@
    "kind": "quiz",
    "date": "2026-12-19 21:43",
    "views": 0,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "CYWKWCl3eNI",
@@ -450,7 +452,7 @@
    "kind": "quiz",
    "date": "2026-12-20 09:36",
    "views": 4,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "tqM2g8chML8",
@@ -462,7 +464,7 @@
    "kind": "evergreen",
    "date": "2026-12-20 21:43",
    "views": 1,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "y7NQIAPksqk",
@@ -474,7 +476,7 @@
    "kind": "quiz",
    "date": "2026-12-20 21:44",
    "views": 0,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "Ew8LzqZ3lWM",
@@ -486,7 +488,7 @@
    "kind": "quiz",
    "date": "2026-12-21 05:21",
    "views": 230,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "AYv-G-YLi5c",
@@ -498,7 +500,7 @@
    "kind": "quiz",
    "date": "2026-12-21 22:31",
    "views": 62,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "fJg_cpfCxNg",
@@ -510,7 +512,7 @@
    "kind": "news",
    "date": "2026-12-21 22:42",
    "views": 34,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "gp_p1nucIGQ",
@@ -522,7 +524,7 @@
    "kind": "rank",
    "date": "2026-12-22 12:20",
    "views": 155,
-   "checked": "2026-12-24 14:48"
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "lJJsSI_jZ7g",
@@ -533,8 +535,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-22 12:22",
-   "views": 307,
-   "checked": "2026-12-24 14:48"
+   "views": 306,
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "4T0R4xIcmIc",
@@ -545,8 +547,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-22 20:34",
-   "views": 853,
-   "checked": "2026-12-24 14:48"
+   "views": 890,
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "Hs6-PEzw_wY",
@@ -557,8 +559,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-23 05:36",
-   "views": 84,
-   "checked": "2026-12-24 14:49"
+   "views": 91,
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "vRHADnhVnF4",
@@ -569,8 +571,8 @@
    "score": 8,
    "kind": "evergreen",
    "date": "2026-12-23 13:51",
-   "views": 83,
-   "checked": "2026-12-24 14:49"
+   "views": 105,
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "4jac4pdyP2M",
@@ -581,8 +583,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-24 02:07",
-   "views": 115,
-   "checked": "2026-12-24 14:49"
+   "views": 175,
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "ZqXoqCjDm-o",
@@ -593,7 +595,8 @@
    "score": 10,
    "kind": "news",
    "date": "2026-12-24 14:55",
-   "views": 0
+   "views": 40,
+   "checked": "2026-12-25 02:36"
   },
   {
    "id": "V7w4d6AzVzQ",
@@ -604,20 +607,11 @@
    "score": 8,
    "kind": "evergreen",
    "date": "2026-12-24 22:05",
-   "views": 0
+   "views": 185,
+   "checked": "2026-12-25 02:36"
   }
  ],
  "log": [
-  {
-   "t": "2026-12-15 08:30",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains English hashtags (#brawlstars, #gaming, #shorts) which violates the rule: 'any other language in the title is an automatic score of 4.'; Hook strength in the first 6 words ('Yüzden fazla karakter nasıl değişti') is weak and generic, failing to "
-  },
-  {
-   "t": "2026-12-15 08:30",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Brawl Stars Hakkında Az Bilinenler #brawlstarstürkçe #oyunhaberleri"
-  },
   {
    "t": "2026-12-15 08:36",
    "role": "Yayın Yönetmeni",
@@ -1007,19 +1001,19 @@
    "t": "2026-12-24 22:05",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Bunu Bilmiyordun: Minecraft Sırları 🎄 #minecraft #christmas"
+  },
+  {
+   "t": "2026-12-25 02:36",
+   "role": "Veri Analisti",
+   "text": "40 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-25 02:36",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu ayda bir üretim hızını koruyarak 'Metin2 +9 Kılıç Basma Anı' veya 'Minecraft Kış Sırları' konulu cut-paper animasyonlara odaklanmalıdır.; Fiyat ve deal içeren doğrudan satış odaklı içerikler izlenme getirmediği için tamamen bırakılmalı, didyouknow ve br"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-08T11:30",
-   "summary": "PlayStation sırları ve GTA 6 içeriklerimiz 1000 izlenmeyi aşarak en yüksek etkileşimi sağlarken, gece saatlerinde atılan test videoları düşük izlenmede kaldı. Bu durum, Türk oyuncuların prime-time saatlerinde interaktif didyouknow ve versus formatlarına yoğun ilgi gösterdiğini, kuru fiyat veya gece paylaşımlarının ise başarısız olduğunu net bir şekilde kanıtlıyor.",
-   "decisions": [
-    "Gece paylaşımları tamamen durdurulacak, sadece akşam prime-time saatlerinde yayın yapılacak.",
-    "Yılbaşı yaklaşırken Milli Piyango büyük ikramiyesi ile alınabilecek efsanevi oyun sistemleri kurgulanacak.",
-    "Globalde trend olan telefon kamera stabilizasyonu ve dayanıklılık testleri, PUBG Mobile ve mobil oyuncular için uyarlanacak.",
-    "GTA 6 fizik detayları ve gerçek hayat karşılaştırmaları didyouknow formatıyla işlenecek."
-   ]
-  },
   {
    "date": "2026-12-08T23:57",
    "summary": "PlayStation sırları ve GTA 6 içeriklerimiz 1000 izlenmeyi aşarak en yüksek etkileşimi sağlarken, gece saatlerinde atılan test videoları düşük izlenmede kaldı. Bu durum, Türk oyuncuların prime-time saatlerinde interaktif didyouknow ve versus formatlarına yoğun ilgi gösterdiğini, kuru fiyat veya gece paylaşımlarının ise başarısız olduğunu net bir şekilde kanıtlıyor.",
@@ -1281,6 +1275,15 @@
     "Animasyon stüdyosu ayda bir üretim hızını koruyarak 'Metin2 +9 Kılıç Basma Anı' veya 'Minecraft Kış Sırları' konulu 25 saniyelik cut-paper animasyonlar üretmelidir.",
     "Fiyat ve deal içeren doğrudan satış odaklı içerikler izlenme getirmediği için tamamen bırakılmalı, breaking ve didyouknow formatlarına odaklanılmalıdır.",
     "Türkiye'nin güncel arama trendleri ve yılbaşı heyecanı (Milli Piyango ve Samsung/teknoloji trendleri) hızlıca video kurgularına entegre edilmelidir."
+   ]
+  },
+  {
+   "date": "2026-12-25T02:36",
+   "summary": "Animasyon stüdyomuzun 'Kar Tanesi' videosu 3 izlenmede kalsa da, kış ve yılbaşı ruhuna uygun özgün hikayeler potansiyel barındırıyor; stüdyo bu hafta 'Metin2 +9 kılıç basma' nostaljisi veya 'Minecraft yılbaşı sürprizi' temalı 25 saniyelik cut-paper animasyonlar üretmeye devam etmelidir. Yılbaşı yaklaşırken 'Milyonluk İkramiye mi Oyuncu PC'si mi?' tarzı WYR ve didyouknow formatları en yüksek etkileşimi getirirken, fiyat/deal odaklı doğrudan satış videoları tamamen terk edilmelidir.",
+   "decisions": [
+    "Animasyon stüdyosu ayda bir üretim hızını koruyarak 'Metin2 +9 Kılıç Basma Anı' veya 'Minecraft Kış Sırları' konulu cut-paper animasyonlara odaklanmalıdır.",
+    "Fiyat ve deal içeren doğrudan satış odaklı içerikler izlenme getirmediği için tamamen bırakılmalı, didyouknow ve breaking formatlarına ağırlık verilmelidir.",
+    "Türkiye'nin güncel arama trendleri ve yılbaşı/Milli Piyango heyecanı, Samsung Galaxy S27 Ultra kamera ve pil teknolojisi trendiyle birleştirilerek kurgulanmalıdır."
    ]
   }
  ]
