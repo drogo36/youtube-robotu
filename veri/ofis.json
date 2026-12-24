@@ -1898,24 +1898,20 @@
    "date": "2026-12-24 04:24",
    "views": 6,
    "checked": "2026-12-24 06:44"
+  },
+  {
+   "id": "D9TPCaY3rPk",
+   "title": "The Gold Fact That Sounds Fake",
+   "format": "didyouknow",
+   "topic": "Gold",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-24 10:34",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-17 10:22",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-17 10:22",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış şartlarında telefon pillerinin neden hızla bittiğini anlatan 25 saniyelik yeni bir cut-paper animasyon üretecektir.; ABD arama trendlerindeki SpaceX ve teknoloji gündemi, '3things' ve 'didyouknow' formatlarıyla işlenecektir.; Ticari (deal) içerikle"
-  },
-  {
-   "t": "2026-12-17 10:22",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "5/10 — geri çevrildi, yeniden yazılıyor (Hook strength in the first 6 words is weak ('Only two executives know the'). It fails to immediately grab attention with a mind-blowing or bizarre claim.; Repetition issue: The exact phrase 'Only two executives know the secret formula' is used as both the ver"
-  },
   {
    "t": "2026-12-17 10:27",
    "role": "Yayın Yönetmeni",
@@ -2300,6 +2296,21 @@
    "t": "2026-12-24 06:45",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kışın veri merkezlerinin binaları ısıtması ve yapay zeka altyapı gerçekleri temalarında 25 saniyelik cut-paper tarzı 1 adet animasyon hikaye üretmelidir.; ABD arama trendlerindeki veri merkezi ısıtma projeleri, yapay zeka altyapı gerçekleri ve teknoloj"
+  },
+  {
+   "t": "2026-12-24 10:29",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "3/10 — geri çevrildi, yeniden yazılıyor (Factual error/safety violation: The script claims 'Giant magnetar flares create more heavy elements than Mars.' Mars is a terrestrial planet, not a site of nucleosynthesis, making this comparison nonsensical and factually misleading.; Factual inaccuracy regar"
+  },
+  {
+   "t": "2026-12-24 10:29",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: The Gold Fact That Sounds Fake"
+  },
+  {
+   "t": "2026-12-24 10:34",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: The Gold Fact That Sounds Fake"
   }
  ],
  "reviews": [
