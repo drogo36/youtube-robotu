@@ -1955,24 +1955,20 @@
    "kind": "news",
    "date": "2026-12-25 01:11",
    "views": 0
+  },
+  {
+   "id": "F9dH9okbXzI",
+   "title": "Your diamond is secretly turning into pencil lead.",
+   "format": "didyouknow",
+   "topic": "Diamond",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-25 04:20",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-18 13:03",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Only 1% Get 5/5 On This Winter Emoji Quiz ❄️ #shorts #christmas"
-  },
-  {
-   "t": "2026-12-18 19:46",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-18 19:46",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış şartlarında lityum-iyon pillerin neden hızla bittiğini anlatan 25 saniyelik yeni bir cut-paper animasyon üretecektir.; ABD arama trendlerindeki NVIDIA çip teknolojileri ve yapay zeka/işlemci donanımları, '3things' ve 'didyouknow' formatlarıyla hızl"
-  },
   {
    "t": "2026-12-18 19:52",
    "role": "Yayın Yönetmeni",
@@ -2357,6 +2353,21 @@
    "t": "2026-12-25 01:11",
    "role": "Yayın Yönetmeni",
    "text": "Patronun görevi tamamlandı: Apple Just Dropped Urgent iPhone Update! 📱 #shorts"
+  },
+  {
+   "t": "2026-12-25 04:15",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "5/10 — geri çevrildi, yeniden yazılıyor (Title contains irrelevant and misleading tags ('#winter') that violate the clickbait/curiosity guidelines.; Hook in the first 6 words ('Most natural diamonds are billions') is generic and fails to immediately shock the viewer.)"
+  },
+  {
+   "t": "2026-12-25 04:15",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Your diamond is secretly turning into pencil lead."
+  },
+  {
+   "t": "2026-12-25 04:20",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Your diamond is secretly turning into pencil lead."
   }
  ],
  "reviews": [
