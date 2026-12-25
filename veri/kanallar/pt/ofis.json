@@ -612,24 +612,31 @@
    "date": "2026-12-24 22:00",
    "views": 66,
    "checked": "2026-12-25 02:35"
+  },
+  {
+   "id": "o5XdrMVlMO4",
+   "title": "Lugares Mais Quentes Que O Sol 🤯 #shorts #calor",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-25 09:21",
+   "views": 0
+  },
+  {
+   "id": "AF_Uq7VZOpo",
+   "title": "O Nome Secreto Que O Roblox Quase Teve 🤫 #roblox #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "Roblox",
+   "deal": false,
+   "score": 8,
+   "kind": "evergreen",
+   "date": "2026-12-25 09:26",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-16 16:53",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "9/10 ile onaylandı: Brawl Stars Desafio Contraluz Chegou! 🔥 #brawlstars #shorts"
-  },
-  {
-   "t": "2026-12-16 16:58",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Brawl Stars Desafio Contraluz Chegou! 🔥 #brawlstars #shorts"
-  },
-  {
-   "t": "2026-12-17 01:21",
-   "role": "Veri Analisti",
-   "text": "25 videonun güncel izlenmesi toplandı"
-  },
   {
    "t": "2026-12-17 01:21",
    "role": "Kanal Müdürü",
@@ -1014,6 +1021,21 @@
    "t": "2026-12-25 02:35",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Brawl Stars, Roblox, Free Fire ve GTA odaklı mobil oyun içeriklerine tam hız devam edilecek.; Ticari (deal=True) ve fiyat/satış odaklı videolar tamamen durdurulacak.; Animasyon stüdyosu (format=anim), Brezilya yazında plajda aşırı ısınan telefonlar temasıyla cut-paper tar"
+  },
+  {
+   "t": "2026-12-25 09:21",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Lugares Mais Quentes Que O Sol 🤯 #shorts #calor"
+  },
+  {
+   "t": "2026-12-25 09:21",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "8/10 ile onaylandı: O Nome Secreto Que O Roblox Quase Teve 🤫 #roblox #gaming #shorts"
+  },
+  {
+   "t": "2026-12-25 09:26",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: O Nome Secreto Que O Roblox Quase Teve 🤫 #roblox #gaming #shorts"
   }
  ],
  "reviews": [
