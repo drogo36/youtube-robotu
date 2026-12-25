@@ -1,34 +1,35 @@
 {
  "strategy": {
-  "summary_tr": "Animasyon stüdyomuzun 'Kar Tanesi' videosu 3 izlenmede kalsa da, kış ve yılbaşı ruhuna uygun özgün hikayeler potansiyel barındırıyor; stüdyo bu hafta 'Metin2 +9 kılıç basma' nostaljisi veya 'Minecraft yılbaşı sürprizi' temalı 25 saniyelik cut-paper animasyonlar üretmeye devam etmelidir. Yılbaşı yaklaşırken 'Milyonluk İkramiye mi Oyuncu PC'si mi?' tarzı WYR ve didyouknow formatları en yüksek etkileşimi getirirken, fiyat/deal odaklı doğrudan satış videoları tamamen terk edilmelidir.",
+  "summary_tr": "Animasyon stüdyomuzun 'Kar Tanesi' gibi içerikleri düşük izlense de, kış ve yılbaşı temalı özgün cut-paper animasyonlar potansiyel taşıyor; stüdyo bu hafta 'Metin2 +9 kılıç basma' nostaljisi veya 'Brawl Stars Brawlidays' temalı 25 saniyelik animasyonlar üretmelidir. Yılbaşı ikramiye heyecanı ve Samsung S27 Ultra kamera trendi ile WYR ve didyouknow formatları en yüksek etkileşimi getirirken, fiyat/deal odaklı doğrudan satış videoları izlenme getirmediği için tamamen terk edilmelidir.",
   "decisions_tr": [
-   "Animasyon stüdyosu ayda bir üretim hızını koruyarak 'Metin2 +9 Kılıç Basma Anı' veya 'Minecraft Kış Sırları' konulu cut-paper animasyonlara odaklanmalıdır.",
-   "Fiyat ve deal içeren doğrudan satış odaklı içerikler izlenme getirmediği için tamamen bırakılmalı, didyouknow ve breaking formatlarına ağırlık verilmelidir.",
-   "Türkiye'nin güncel arama trendleri ve yılbaşı/Milli Piyango heyecanı, Samsung Galaxy S27 Ultra kamera ve pil teknolojisi trendiyle birleştirilerek kurgulanmalıdır."
+   "Animasyon stüdyosu ayda bir üretim hızını koruyarak 'Metin2 +9 Kılıç Basma Anı' veya 'Brawl Stars Yılbaşı Sürprizi' konulu cut-paper animasyonlara odaklanmalıdır.",
+   "Fiyat ve deal içeren doğrudan satış odaklı içerikler izlenme getirmediği için tamamen bırakılmalı, didyouknow, breaking ve hottake formatlarına ağırlık verilmelidir.",
+   "Türkiye'nin yılbaşı Milli Piyango ikramiye heyecanı ve Samsung Galaxy S27 Ultra trendi, oyun ve teknoloji dilemmasıyla birleştirilerek kurgulanmalıdır."
   ],
   "today_themes": [
    "Samsung Galaxy S27 Ultra Extreme Cold Weather Battery Performance and Camera Test",
    "New Year Milli Piyango Jackpot vs Ultimate High-End Gaming PC Setup Dilemma",
    "Metin2 +9 Sword Upgrade Nostalgia That Every Turkish Gamer Remembers",
-   "Minecraft Hidden Winter Seeds and Secrets Every Player Misses"
+   "Minecraft Hidden Winter Seeds and Secrets Every Player Misses",
+   "Brawl Stars Brawlidays Hidden Animations and Secrets"
   ],
   "evergreen_topics": [
    "Metin2",
    "Minecraft",
    "Grand Theft Auto VI",
    "Samsung Galaxy",
-   "PUBG Mobile"
+   "Brawl Stars"
   ],
   "focus": [
    "Metin2",
    "Minecraft",
    "GTA 6",
    "Samsung Galaxy",
-   "Yılbaşı/Kış Temalı Oyunlar"
+   "Yılbaşı ve Kış Temaları"
   ],
   "avoid": [
-   "Fiyat/deal odaklı doğrudan satış videoları",
-   "Sıfır etkileşim getiren yinelenen quiz formatları"
+   "Fiyat ve deal içeren doğrudan satış videoları",
+   "Politika ve din içerikli konular"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -36,14 +37,12 @@
    "3things"
   ],
   "hook_tips": [
-   "İlk 3 saniyede Türk oyuncuların nostaljik damarına basacak veya yılbaşı heyecanını tetikleyecek görseller kullanın.",
-   "Samsung S27 Ultra ve Milli Piyango gibi güncel yerel arama trendlerini doğrudan başlığa ve kancaya taşıyın."
+   "İlk 2 saniyede milyonluk ikramiye veya nostaljik bir oyun anısı ile vurucu bir soru sorun."
   ],
   "title_tips": [
-   "Başlıklarda 'Metin2', 'Yılbaşı' ve 'Sır' gibi kitleyi harekete geçirecek anahtar kelimelere yer verin.",
-   "Soru formatındaki merak uyandırıcı başlıklar (Milyonluk İkramiye mi?) izlenme süresini doğrudan artırıyor."
+   "Başlıklarda yılbaşı, kış emojileri ve Türk oyuncuların bildiği efsane terimleri (Metin2 +9, S27 Ultra) kullanın."
   ],
-  "date": "2026-12-25T02:36"
+  "date": "2026-12-25T17:14"
  },
  "videos": [
   {
@@ -631,29 +630,20 @@
    "kind": "news",
    "date": "2026-12-25 09:35",
    "views": 0
+  },
+  {
+   "id": "VEIA21w6nGM",
+   "title": "GTA 6 2026'da Zirveyi Aldı",
+   "format": "versus",
+   "topic": "2026 en çok satan oyunlar gta 6",
+   "deal": false,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-25 17:20",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-16 16:59",
-   "role": "Veri Analisti",
-   "text": "23 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-16 16:59",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu haftalık üretimini 'Metin2 +9 İtem Yanması' ve 'Yılbaşı Milli Piyango Çekilişi Gamer Hayalleri' gibi yüksek nostaljik/yerel temalı 25 saniyelik hikayelere yönlendirmelidir.; Deal, fiyat ve ürün satışı odaklı içerikler tamamen kaldırılacak; yerine Samsun"
-  },
-  {
-   "t": "2026-12-16 17:14",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "6/10 — geri çevrildi, yeniden yazılıyor (The hook relies on hype (\"Inanılmaz ama gerçek\") rather than starting directly with the core news fact within the first 6 words.; The phrase \"Epic Games yöneticisi\" is slightly imprecise since the headline specifically notes the COO (Genel Operasyon Sorumlusu"
-  },
-  {
-   "t": "2026-12-16 17:19",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: GTA 6 Seviyesi Yapay Zeka ile mi? 🎄 #gta6 #gaming #shorts"
-  },
   {
    "t": "2026-12-16 17:25",
    "role": "Yayın Yönetmeni",
@@ -1033,19 +1023,29 @@
    "t": "2026-12-25 09:35",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Nothing Phone İçin Şok 2027 Sızıntısı! 📱 #shorts"
+  },
+  {
+   "t": "2026-12-25 17:14",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu ayda bir üretim hızını koruyarak 'Metin2 +9 Kılıç Basma Anı' veya 'Brawl Stars Yılbaşı Sürprizi' konulu cut-paper animasyonlara odaklanmalıdır.; Fiyat ve deal içeren doğrudan satış odaklı içerikler izlenme getirmediği için tamamen bırakılmalı, didyoukno"
+  },
+  {
+   "t": "2026-12-25 17:14",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "5/10 — geri çevrildi, yeniden yazılıyor (Title contains English characters and mixed languages ('🎄 #gta6 #christmas #shorts'), violating the strict Turkish-only title rule.; First 6 words ('Yılbaşı gecesi milyonluk piyango bileti') do not immediately focus on the core gaming headline.)"
+  },
+  {
+   "t": "2026-12-25 17:15",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: GTA 6 2026'da Zirveyi Aldı"
+  },
+  {
+   "t": "2026-12-25 17:20",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: GTA 6 2026'da Zirveyi Aldı"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-08T23:57",
-   "summary": "PlayStation sırları ve GTA 6 içeriklerimiz 1000 izlenmeyi aşarak en yüksek etkileşimi sağlarken, gece saatlerinde atılan test videoları düşük izlenmede kaldı. Bu durum, Türk oyuncuların prime-time saatlerinde interaktif didyouknow ve versus formatlarına yoğun ilgi gösterdiğini, kuru fiyat veya gece paylaşımlarının ise başarısız olduğunu net bir şekilde kanıtlıyor.",
-   "decisions": [
-    "Gece paylaşımları tamamen durdurulacak, sadece akşam prime-time saatlerinde yayın yapılacak.",
-    "Yılbaşı yaklaşırken Milli Piyango büyük ikramiyesi ile alınabilecek efsanevi oyun sistemleri kurgulanacak.",
-    "Globalde trend olan telefon kamera stabilizasyonu ve dayanıklılık testleri, PUBG Mobile ve mobil oyuncular için uyarlanacak.",
-    "GTA 6 fizik detayları ve gerçek hayat karşılaştırmaları didyouknow formatıyla işlenecek."
-   ]
-  },
   {
    "date": "2026-12-09T09:05",
    "summary": "PlayStation sırları ve GTA 6 içeriklerimiz 1000 izlenmeye yaklaşarak en yüksek etkileşimi sağlarken, gece ve sabaha karşı atılan test videoları (3 izlenme) yanlış zamanlama nedeniyle başarısız oldu. Türk oyuncuların prime-time saatlerinde interaktif didyouknow ve versus formatlarına yoğun ilgi gösterdiği, kuru haber veya gece paylaşımlarının ise izlenmediği net bir şekilde kanıtlandı.",
@@ -1306,6 +1306,15 @@
     "Animasyon stüdyosu ayda bir üretim hızını koruyarak 'Metin2 +9 Kılıç Basma Anı' veya 'Minecraft Kış Sırları' konulu cut-paper animasyonlara odaklanmalıdır.",
     "Fiyat ve deal içeren doğrudan satış odaklı içerikler izlenme getirmediği için tamamen bırakılmalı, didyouknow ve breaking formatlarına ağırlık verilmelidir.",
     "Türkiye'nin güncel arama trendleri ve yılbaşı/Milli Piyango heyecanı, Samsung Galaxy S27 Ultra kamera ve pil teknolojisi trendiyle birleştirilerek kurgulanmalıdır."
+   ]
+  },
+  {
+   "date": "2026-12-25T17:14",
+   "summary": "Animasyon stüdyomuzun 'Kar Tanesi' gibi içerikleri düşük izlense de, kış ve yılbaşı temalı özgün cut-paper animasyonlar potansiyel taşıyor; stüdyo bu hafta 'Metin2 +9 kılıç basma' nostaljisi veya 'Brawl Stars Brawlidays' temalı 25 saniyelik animasyonlar üretmelidir. Yılbaşı ikramiye heyecanı ve Samsung S27 Ultra kamera trendi ile WYR ve didyouknow formatları en yüksek etkileşimi getirirken, fiyat/deal odaklı doğrudan satış videoları izlenme getirmediği için tamamen terk edilmelidir.",
+   "decisions": [
+    "Animasyon stüdyosu ayda bir üretim hızını koruyarak 'Metin2 +9 Kılıç Basma Anı' veya 'Brawl Stars Yılbaşı Sürprizi' konulu cut-paper animasyonlara odaklanmalıdır.",
+    "Fiyat ve deal içeren doğrudan satış odaklı içerikler izlenme getirmediği için tamamen bırakılmalı, didyouknow, breaking ve hottake formatlarına ağırlık verilmelidir.",
+    "Türkiye'nin yılbaşı Milli Piyango ikramiye heyecanı ve Samsung Galaxy S27 Ultra trendi, oyun ve teknoloji dilemmasıyla birleştirilerek kurgulanmalıdır."
    ]
   }
  ]
