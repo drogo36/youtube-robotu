@@ -1,47 +1,50 @@
 {
  "strategy": {
-  "summary_tr": "Veri havuzumuzda şu an 'anim' formatına ait doğrudan veri bulunmasa da, bilgi ağırlıklı 'didyouknow' ve '3things' formatlarının (örneğin kış, teknoloji ve uzay temaları) istikrarlı bir şekilde daha yüksek etkileşim aldığını görüyoruz; sıfır çeken videolar tamamen zamanlama veya tekrar kaynaklıdır, konular kesinlikle ölü değildir. Animasyon stüdyosu haftalık üretim kapasitesiyle kış ve teknoloji temalı hikayelere yönlendirilmeli, özellikle 'Samsung vs iPhone' ve 'Galaxy S27 Pro' gibi ABD gündemindeki sıcak teknoloji trendleri yüksek izlenme potansiyeli nedeniyle önceliklendirilmelidir.",
+  "summary_tr": "Veri havuzumuzda 'anim' formatına ait doğrudan veri bulunmamakla birlikte, 'didyouknow' formatı (örneğin elmasın kurşun kaleme dönüşmesi ve kış/bilim temaları) 75 gibi yüksek izlenmelerle en iyi performansı göstermektedir; sıfır çeken videolar konuların öldüğünü değil, zamanlama veya tekrar sorunlarını gösterir. ABD gündemindeki devasa Samsung vs iPhone ve teknoloji/sızıntı trendleri, izleyiciyi yakalamak için 'didyouknow' ve '3things' formatlarıyla derhal işlenmelidir.",
   "decisions_tr": [
-   "Animasyon stüdyosu, 'How a snowflake is born' veya 'How tech data centers heat entire towns' konularında 25 saniyelik cut-paper tarzı 1 adet animasyon hikaye üretmelidir.",
-   "ABD trendlerindeki Galaxy S27 sızıntıları, Samsung vs iPhone karşılaştırmaları ve yapay zeka/veri merkezi gerçekleri 'didyouknow' ve '3things' formatlarıyla derhal videolaştırılacaktır.",
-   "Düşük etkileşimli saf ticaret/fırsat ve düz ürün fiyat videoları tamamen terk edilerek, kış temalı bilim, teknoloji sızıntıları ve yüksek performanslı bilgi formatlarına ağırlık verilecektir."
+   "Animasyon stüdyosu, kış ve teknoloji temalı haftalık kapasitesiyle 'How a snowflake is born' veya 'How smartphone batteries freeze and die' konularında 25 saniyelik cut-paper tarzı animasyon hikayeler üretmelidir.",
+   "ABD gündemindeki Samsung vs iPhone trendi ile Galaxy S27 sızıntıları, yüksek etkileşim potansiyeli nedeniyle 'didyouknow' ve '3things' formatlarıyla videolaştırılacaktır.",
+   "Düşük izlenen saf ticaret, düz ürün fiyatı ve tekrara düşen emoji testleri tamamen terk edilerek bilgi ağırlıklı ve kış/teknoloji odaklı bilim gerçeklerine odaklanılacaktır."
   ],
   "today_themes": [
-   "Galaxy S27 Pro Specs Leak: What We Know So Far 📱 #shorts #tech",
+   "Why Samsung vs iPhone Durability Tests Break Every Record 🤯 #shorts #tech",
+   "Galaxy S27 Ultra Specs Leak: What We Actually Know 📱 #shorts #tech",
    "3 Mind-Blowing Facts About Why Batteries Die in Winter 🔋 #shorts #science",
-   "Why Samsung vs iPhone Durability Tests Break Every Record 🤯 #shorts",
-   "How AI Data Centers Are Powering Whole Cities This Winter 🔥 #shorts",
-   "3 Things You Didn't Know About Winter Space Physics 🚀 #shorts"
+   "How AI Data Centers Are Using More Power Than Small Countries ⚡ #shorts #ai",
+   "The Real Science Behind Chicago's Wild Winter Weather ❄️ #shorts #science"
   ],
   "evergreen_topics": [
-   "Samsung Galaxy",
-   "Data center",
+   "Lithium-ion battery",
+   "Diamond",
    "Snowflake",
-   "Artificial intelligence",
-   "Smartphone battery"
+   "Smartphonest",
+   "Data center"
   ],
   "focus": [
-   "Tech specs leaks",
-   "Winter science and physics",
-   "Smartphone durability and comparisons",
-   "AI data center facts"
+   "Samsung vs iPhone tech trends",
+   "Winter science and physics facts",
+   "AI and tech data center secrets",
+   "Smartphone specs and durability leaks"
   ],
   "avoid": [
-   "Plain price/deal videos",
-   "Generic repetitive holiday quizzes without mind-blowing hooks"
+   "Plain deal/price and product sales videos",
+   "Repetitive emoji quiz loops with zero views",
+   "Outdated or unconfirmed gaming rumors"
   ],
   "prefer_formats": [
-   "3things",
    "didyouknow",
-   "hottake"
+   "3things",
+   "versus"
   ],
   "hook_tips": [
-   "Start with a shocking contrast or an immediate tech leak confirmation within the first 2 seconds."
+   "Start with a counter-intuitive scientific paradox in the first 2 seconds (e.g., 'Your diamond is secretly...').",
+   "Tie the hook directly to current trending tech topics like Samsung vs iPhone or winter battery failures."
   ],
   "title_tips": [
-   "Use high-curiosity triggers like current device names (Galaxy S27, iPhone) combined with extreme winter or data facts."
+   "Keep titles under 50 characters with high-curiosity gaps and relevant emojis.",
+   "Use authoritative phrasing combined with trending keywords like #tech or #science to capture search traffic."
   ],
-  "date": "2026-12-25T06:27"
+  "date": "2026-12-25T20:42"
  },
  "videos": [
   {
@@ -1524,7 +1527,7 @@
    "kind": "rank",
    "date": "2026-12-18 01:57",
    "views": 22,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "FoWT_XM4nQQ",
@@ -1536,7 +1539,7 @@
    "kind": "quiz",
    "date": "2026-12-18 05:49",
    "views": 0,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "FNZfqwe8kNE",
@@ -1548,7 +1551,7 @@
    "kind": "rank",
    "date": "2026-12-18 09:48",
    "views": 16,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "ge8vL9yfe04",
@@ -1560,7 +1563,7 @@
    "kind": "quiz",
    "date": "2026-12-18 13:03",
    "views": 59,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "kAFi6XW3EvM",
@@ -1572,7 +1575,7 @@
    "kind": "rank",
    "date": "2026-12-18 19:52",
    "views": 40,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "LrecOcDwvWM",
@@ -1584,7 +1587,7 @@
    "kind": "rank",
    "date": "2026-12-19 01:58",
    "views": 11,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "AnTFIN0Laz8",
@@ -1596,7 +1599,7 @@
    "kind": "quiz",
    "date": "2026-12-19 05:46",
    "views": 0,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "wCb-xx55GOc",
@@ -1607,8 +1610,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-19 09:23",
-   "views": 64,
-   "checked": "2026-12-25 06:27"
+   "views": 65,
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "EzjIrVtCQ9w",
@@ -1620,7 +1623,7 @@
    "kind": "quiz",
    "date": "2026-12-19 12:38",
    "views": 75,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "2NsS-HFEXqg",
@@ -1632,7 +1635,7 @@
    "kind": "quiz",
    "date": "2026-12-19 18:55",
    "views": 106,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "bAVM7N7NX6I",
@@ -1644,7 +1647,7 @@
    "kind": "quiz",
    "date": "2026-12-20 01:25",
    "views": 88,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "t9rq8kBZnlw",
@@ -1656,7 +1659,7 @@
    "kind": "quiz",
    "date": "2026-12-20 05:28",
    "views": 1,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "RPz2jlPWoCQ",
@@ -1668,7 +1671,7 @@
    "kind": "quiz",
    "date": "2026-12-20 09:30",
    "views": 0,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "CDF9XNXW55Q",
@@ -1680,7 +1683,7 @@
    "kind": "evergreen",
    "date": "2026-12-20 12:54",
    "views": 0,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "URSd3S9gyGc",
@@ -1692,7 +1695,7 @@
    "kind": "rank",
    "date": "2026-12-20 19:10",
    "views": 8,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "BmNk0WhHF_w",
@@ -1704,7 +1707,7 @@
    "kind": "evergreen",
    "date": "2026-12-21 01:44",
    "views": 2,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "DKt27gUZt0Q",
@@ -1716,7 +1719,7 @@
    "kind": "rank",
    "date": "2026-12-21 05:46",
    "views": 37,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "5AtDRkCNSGM",
@@ -1728,7 +1731,7 @@
    "kind": "evergreen",
    "date": "2026-12-21 10:26",
    "views": 2,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "h6RupZvz9FE",
@@ -1740,7 +1743,7 @@
    "kind": "evergreen",
    "date": "2026-12-21 14:22",
    "views": 4,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "IbX3_0kAhhc",
@@ -1752,7 +1755,7 @@
    "kind": "rank",
    "date": "2026-12-21 23:16",
    "views": 32,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "UTlDiAUrQlQ",
@@ -1764,7 +1767,7 @@
    "kind": "evergreen",
    "date": "2026-12-22 04:49",
    "views": 1,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "wZ5CHnn11gw",
@@ -1776,7 +1779,7 @@
    "kind": "evergreen",
    "date": "2026-12-22 04:54",
    "views": 22,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "MNrOzUkownI",
@@ -1788,7 +1791,7 @@
    "kind": "evergreen",
    "date": "2026-12-22 10:45",
    "views": 2,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "RQspb3yzYoA",
@@ -1800,7 +1803,7 @@
    "kind": "quiz",
    "date": "2026-12-22 21:20",
    "views": 0,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "rQXa8WRVyaE",
@@ -1812,7 +1815,7 @@
    "kind": "quiz",
    "date": "2026-12-22 21:28",
    "views": 7,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "tl-FQ-gqgz0",
@@ -1824,7 +1827,7 @@
    "kind": "evergreen",
    "date": "2026-12-23 00:50",
    "views": 0,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "kiNX3dfJnuI",
@@ -1836,7 +1839,7 @@
    "kind": "evergreen",
    "date": "2026-12-23 04:21",
    "views": 21,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "5PNeGd7vh5I",
@@ -1848,7 +1851,7 @@
    "kind": "quiz",
    "date": "2026-12-23 10:21",
    "views": 0,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "VpmuhYBcD-U",
@@ -1860,7 +1863,7 @@
    "kind": "quiz",
    "date": "2026-12-23 14:09",
    "views": 24,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "rrrRPKav_Nc",
@@ -1871,8 +1874,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-23 21:00",
-   "views": 12,
-   "checked": "2026-12-25 06:27"
+   "views": 16,
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "CEhXp_eH2Oc",
@@ -1884,7 +1887,7 @@
    "kind": "rank",
    "date": "2026-12-24 00:36",
    "views": 3,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "iEGzejqkvTU",
@@ -1895,8 +1898,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-24 04:24",
-   "views": 9,
-   "checked": "2026-12-25 06:27"
+   "views": 12,
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "D9TPCaY3rPk",
@@ -1908,7 +1911,7 @@
    "kind": "evergreen",
    "date": "2026-12-24 10:34",
    "views": 0,
-   "checked": "2026-12-25 06:27"
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "fFu8zCqq4Uw",
@@ -1919,8 +1922,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-24 13:55",
-   "views": 32,
-   "checked": "2026-12-25 06:27"
+   "views": 33,
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "oCkCXp1IVNo",
@@ -1931,8 +1934,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-24 20:45",
-   "views": 2,
-   "checked": "2026-12-25 06:27"
+   "views": 10,
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "-kOBq-8PvzM",
@@ -1943,8 +1946,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-25 00:34",
-   "views": 2,
-   "checked": "2026-12-25 06:27"
+   "views": 3,
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "uVTnBpbyuto",
@@ -1955,8 +1958,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-25 01:11",
-   "views": 0,
-   "checked": "2026-12-25 06:27"
+   "views": 3,
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "F9dH9okbXzI",
@@ -1967,8 +1970,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-25 04:20",
-   "views": 23,
-   "checked": "2026-12-25 06:27"
+   "views": 75,
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "Hje0pj1HCss",
@@ -1979,7 +1982,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-25 10:45",
-   "views": 0
+   "views": 3,
+   "checked": "2026-12-25 20:42"
   },
   {
    "id": "GNoRPVa5BaM",
@@ -1990,20 +1994,11 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-25 14:06",
-   "views": 0
+   "views": 0,
+   "checked": "2026-12-25 20:42"
   }
  ],
  "log": [
-  {
-   "t": "2026-12-19 05:46",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Only 1% Pass This Winter Emoji Quiz! 🎄 #shorts"
-  },
-  {
-   "t": "2026-12-19 09:23",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Insane Winter Secrets You Won't Believe ❄️ #shorts #winter"
-  },
   {
    "t": "2026-12-19 12:38",
    "role": "Yayın Yönetmeni",
@@ -2393,18 +2388,19 @@
    "t": "2026-12-25 14:06",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Can You Pass This Winter Emoji Quiz? 🎄 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-25 20:42",
+   "role": "Veri Analisti",
+   "text": "40 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-25 20:42",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış ve teknoloji temalı haftalık kapasitesiyle 'How a snowflake is born' veya 'How smartphone batteries freeze and die' konularında 25 saniyelik cut-paper tarzı animasyon hikayeler üretmelidir.; ABD gündemindeki Samsung vs iPhone trendi ile Galaxy S27 "
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-11T23:05",
-   "summary": "Animasyon Stüdyomuzun 'Kar Tanesi Nasıl Oluşur' videosu 185 izlenme alarak günlük robot videolarımızla yarışır bir performans sergiledi; bu nedenle stüdyo haftada 1-2 kez animasyona kesinlikle devam etmeli ve sonraki projelerde 'Petrichor (yağmur kokusu)' veya 'Elmas Yağmuru' gibi görsel mikro süreçlere odaklanmalıdır. Robot tarafında ise elmas yağmuru (412 izlenme) ve bilim/doğa sırları içeren 'didyouknow' ile '3things' formatları en yüksek etkileşimi getirirken, ard arda tekrarlanan benzer emoji quiz başlıkları izleyici yorgunluğuna yol açmaktadır.",
-   "decisions": [
-    "Animasyon Stüdyosu haftalık üretim hızını koruyacak; sonraki animasyon konusu mikroskobik süreçler (Petrichor veya Elmas Yağmuru) arasından seçilecek.",
-    "ABD gündemindeki 'inheritance', teknoloji merakı (Morse kodu/ekran dayanıklılığı) ve viral bilim gerçekleri 'didyouknow' ve '3things' formatlarıyla işlenecek.",
-    "Birbirinin kopyası ve düşük performans gösteren aynı gün içi emoji quizleri azaltılarak, yüksek tutma oranına sahip bilim ve uzay sırlarına öncelik verilecek."
-   ]
-  },
   {
    "date": "2026-12-12T07:09",
    "summary": "Animasyon stüdyomuzun 'Kar Tanesi Nasıl Oluşur' videosu 185 izlenme alarak istikrarlı bir başarı yakaladı ve bu format kesinlikle haftada 1-2 kez sürdürülmelidir; sonraki animasyonlar için 'Petrichor' ve 'Elmas Yağmuru' harika mikro süreç adaylarıdır. Robot tarafında ise elmas yağmuru (412 izlenme) gibi uzay/fizik sırları içeren 'didyouknow' formatları en yüksek etkileşimi getirirken, tekrar eden ve düşük izlenen emoji quizleri izleyici yorgunluğuna yol açmaktadır.",
@@ -2664,6 +2660,15 @@
     "Animasyon stüdyosu, 'How a snowflake is born' veya 'How tech data centers heat entire towns' konularında 25 saniyelik cut-paper tarzı 1 adet animasyon hikaye üretmelidir.",
     "ABD trendlerindeki Galaxy S27 sızıntıları, Samsung vs iPhone karşılaştırmaları ve yapay zeka/veri merkezi gerçekleri 'didyouknow' ve '3things' formatlarıyla derhal videolaştırılacaktır.",
     "Düşük etkileşimli saf ticaret/fırsat ve düz ürün fiyat videoları tamamen terk edilerek, kış temalı bilim, teknoloji sızıntıları ve yüksek performanslı bilgi formatlarına ağırlık verilecektir."
+   ]
+  },
+  {
+   "date": "2026-12-25T20:42",
+   "summary": "Veri havuzumuzda 'anim' formatına ait doğrudan veri bulunmamakla birlikte, 'didyouknow' formatı (örneğin elmasın kurşun kaleme dönüşmesi ve kış/bilim temaları) 75 gibi yüksek izlenmelerle en iyi performansı göstermektedir; sıfır çeken videolar konuların öldüğünü değil, zamanlama veya tekrar sorunlarını gösterir. ABD gündemindeki devasa Samsung vs iPhone ve teknoloji/sızıntı trendleri, izleyiciyi yakalamak için 'didyouknow' ve '3things' formatlarıyla derhal işlenmelidir.",
+   "decisions": [
+    "Animasyon stüdyosu, kış ve teknoloji temalı haftalık kapasitesiyle 'How a snowflake is born' veya 'How smartphone batteries freeze and die' konularında 25 saniyelik cut-paper tarzı animasyon hikayeler üretmelidir.",
+    "ABD gündemindeki Samsung vs iPhone trendi ile Galaxy S27 sızıntıları, yüksek etkileşim potansiyeli nedeniyle 'didyouknow' ve '3things' formatlarıyla videolaştırılacaktır.",
+    "Düşük izlenen saf ticaret, düz ürün fiyatı ve tekrara düşen emoji testleri tamamen terk edilerek bilgi ağırlıklı ve kış/teknoloji odaklı bilim gerçeklerine odaklanılacaktır."
    ]
   }
  ]
