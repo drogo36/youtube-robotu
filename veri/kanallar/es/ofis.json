@@ -1350,29 +1350,31 @@
    "kind": "evergreen",
    "date": "2026-12-25 02:34",
    "views": 0
+  },
+  {
+   "id": "t44kST72YHA",
+   "title": "Comiendo bloques de tierra en Japón 🍣 #minecraft #gaming #shorts",
+   "format": "3things",
+   "topic": "minecraft restaurante Japon",
+   "deal": false,
+   "score": 9,
+   "kind": "news",
+   "date": "2026-12-25 09:14",
+   "views": 0
+  },
+  {
+   "id": "1zdFBPE14-A",
+   "title": "Roblox Pagará Millones 🚨 #roblox #gaming #shorts",
+   "format": "3things",
+   "topic": "Roblox demanda Texas",
+   "deal": false,
+   "score": 8,
+   "kind": "news",
+   "date": "2026-12-25 09:20",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-19 11:21",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Roblox cambia celulares para siempre 🎄 #roblox #navidad #cortos"
-  },
-  {
-   "t": "2026-12-19 17:16",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: ¡Misterios tecnológicos y de videojuegos muy raros! 🎮 #shorts #gaming"
-  },
-  {
-   "t": "2026-12-19 21:33",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-19 21:33",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Ticari ve fiyat odaklı (deal=True) videoları tamamen kaldırıyoruz çünkü izlenmeleri sıfırlıyor.; Emoji quizleri ve teknik mitler (didyouknow/rank) yüksek etkileşim getirdiği için bu formatlara ağırlık veriyoruz.; Animasyon stüdyomuz için teknik hataların veya oyun içi iko"
-  },
   {
    "t": "2026-12-19 21:33",
    "role": "Yayın Kurulu Başkanı",
@@ -1752,6 +1754,26 @@
    "t": "2026-12-25 02:34",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Datos ocultos del Samsung Galaxy 📱 #tech #shorts"
+  },
+  {
+   "t": "2026-12-25 09:09",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: Comiendo bloques de tierra en Japón 🍣 #minecraft #gaming #shorts"
+  },
+  {
+   "t": "2026-12-25 09:14",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Comiendo bloques de tierra en Japón 🍣 #minecraft #gaming #shorts"
+  },
+  {
+   "t": "2026-12-25 09:15",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "8/10 ile onaylandı: Roblox Pagará Millones 🚨 #roblox #gaming #shorts"
+  },
+  {
+   "t": "2026-12-25 09:20",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Roblox Pagará Millones 🚨 #roblox #gaming #shorts"
   }
  ],
  "reviews": [
