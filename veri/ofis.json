@@ -1980,14 +1980,20 @@
    "kind": "rank",
    "date": "2026-12-25 10:45",
    "views": 0
+  },
+  {
+   "id": "GNoRPVa5BaM",
+   "title": "Can You Pass This Winter Emoji Quiz? 🎄 #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-25 14:06",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-19 05:44",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış şartlarında lityum-iyon pillerin neden hızla bittiğini ve yapay zeka işlemcilerinin gelişimini anlatan 25 saniyelik yeni cut-paper animasyonlar üretecektir.; ABD arama trendlerindeki Apple TV, yapay zeka ve donanım teknolojileri, '3things' ve 'didy"
-  },
   {
    "t": "2026-12-19 05:46",
    "role": "Yayın Yönetmeni",
@@ -2382,6 +2388,11 @@
    "t": "2026-12-25 10:45",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Ranking Wild Winter Tech Leaks 🥶 #shorts #tech"
+  },
+  {
+   "t": "2026-12-25 14:06",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Can You Pass This Winter Emoji Quiz? 🎄 #shorts #christmas"
   }
  ],
  "reviews": [
