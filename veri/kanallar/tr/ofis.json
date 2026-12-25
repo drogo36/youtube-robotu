@@ -609,29 +609,31 @@
    "date": "2026-12-24 22:05",
    "views": 185,
    "checked": "2026-12-25 02:36"
+  },
+  {
+   "id": "Px9umlKHtHk",
+   "title": "Milyonluk İkramiye mi Yoksa Bu 5 Efsane Oyun mu? 🤯 #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-25 09:28",
+   "views": 0
+  },
+  {
+   "id": "8YpTQcBKk8w",
+   "title": "Nothing Phone İçin Şok 2027 Sızıntısı! 📱 #shorts",
+   "format": "didyouknow",
+   "topic": "Nothing Phone Pokémon sızıntısı",
+   "deal": true,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-25 09:35",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-15 08:36",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Brawl Stars Hakkında Az Bilinenler #brawlstarstürkçe #oyunhaberleri"
-  },
-  {
-   "t": "2026-12-16 04:34",
-   "role": "Veri Analisti",
-   "text": "22 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-16 04:43",
-   "role": "Kanal Müdürü",
-   "text": "Günlük toplantı yapılamadı: Gemini API'ye ulaşılamadı: gemini-2.0-flash modeli bulunamadı"
-  },
-  {
-   "t": "2026-12-16 04:46",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Efsane Nostaljik Teknolojiler 🕹️ #shorts #oyun"
-  },
   {
    "t": "2026-12-16 16:59",
    "role": "Veri Analisti",
@@ -1011,6 +1013,26 @@
    "t": "2026-12-25 02:36",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Animasyon stüdyosu ayda bir üretim hızını koruyarak 'Metin2 +9 Kılıç Basma Anı' veya 'Minecraft Kış Sırları' konulu cut-paper animasyonlara odaklanmalıdır.; Fiyat ve deal içeren doğrudan satış odaklı içerikler izlenme getirmediği için tamamen bırakılmalı, didyouknow ve br"
+  },
+  {
+   "t": "2026-12-25 09:28",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Milyonluk İkramiye mi Yoksa Bu 5 Efsane Oyun mu? 🤯 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-25 09:29",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "5/10 — geri çevrildi, yeniden yazılıyor (Title contains English hashtag '#NothingPhone', violating the strict rule that the title must be written entirely in Turkish.; First 6 words of the script ('İnanılmaz bir sızıntı ortaya çıktı') lack a strong, specific hook tied directly to the core subject.)"
+  },
+  {
+   "t": "2026-12-25 09:29",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Nothing Phone İçin Şok 2027 Sızıntısı! 📱 #shorts"
+  },
+  {
+   "t": "2026-12-25 09:35",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Nothing Phone İçin Şok 2027 Sızıntısı! 📱 #shorts"
   }
  ],
  "reviews": [
