@@ -598,24 +598,31 @@
    "date": "2026-12-24 22:20",
    "views": 31,
    "checked": "2026-12-25 02:38"
+  },
+  {
+   "id": "bi9a9A8FARc",
+   "title": "Roblox Kena Denda Gila! #roblox #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "Roblox denda 1.2 triliun",
+   "deal": false,
+   "score": 9,
+   "kind": "news",
+   "date": "2026-12-25 09:47",
+   "views": 0
+  },
+  {
+   "id": "ZhRdzUClxl8",
+   "title": "Pilih Mana? Gamer Indo Wajib Jawab! #shorts #mlbb",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-25 09:48",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-16 18:41",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Fakta Gila Roblox Bikin Kaget #roblox #gaming #shorts"
-  },
-  {
-   "t": "2026-12-16 18:42",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "8/10 ile onaylandı: Fakta Minecraft Yang Bikin Kaget! 🤯 #minecraft #gaming #shorts"
-  },
-  {
-   "t": "2026-12-16 18:57",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Fakta Minecraft Yang Bikin Kaget! 🤯 #minecraft #gaming #shorts"
-  },
   {
    "t": "2026-12-17 01:37",
    "role": "Kanal Müdürü",
@@ -1000,6 +1007,21 @@
    "t": "2026-12-25 02:38",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Animasyon stüdyosunu kapatmıyoruz; tropik yağmur sezonuna uygun şimşek oluşumu ve telefon su geçirmezliği temalı 25 saniyelik animasyonlarla devam ediyoruz.; Doğrudan satış ve fiyat odaklı (deal) videoları tamamen azaltıyor, izlenme rekoru kıran didyouknow ve versus forma"
+  },
+  {
+   "t": "2026-12-25 09:43",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: Roblox Kena Denda Gila! #roblox #gaming #shorts"
+  },
+  {
+   "t": "2026-12-25 09:47",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Roblox Kena Denda Gila! #roblox #gaming #shorts"
+  },
+  {
+   "t": "2026-12-25 09:48",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Pilih Mana? Gamer Indo Wajib Jawab! #shorts #mlbb"
   }
  ],
  "reviews": [
