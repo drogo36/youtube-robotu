@@ -1969,14 +1969,20 @@
    "date": "2026-12-25 04:20",
    "views": 23,
    "checked": "2026-12-25 06:27"
+  },
+  {
+   "id": "Hje0pj1HCss",
+   "title": "Ranking Wild Winter Tech Leaks 🥶 #shorts #tech",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-25 10:45",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-19 05:44",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
   {
    "t": "2026-12-19 05:44",
    "role": "Kanal Müdürü",
@@ -2371,6 +2377,11 @@
    "t": "2026-12-25 06:27",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Animasyon stüdyosu, 'How a snowflake is born' veya 'How tech data centers heat entire towns' konularında 25 saniyelik cut-paper tarzı 1 adet animasyon hikaye üretmelidir.; ABD trendlerindeki Galaxy S27 sızıntıları, Samsung vs iPhone karşılaştırmaları ve yapay zeka/veri me"
+  },
+  {
+   "t": "2026-12-25 10:45",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Ranking Wild Winter Tech Leaks 🥶 #shorts #tech"
   }
  ],
  "reviews": [
