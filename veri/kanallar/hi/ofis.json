@@ -885,14 +885,20 @@
    "kind": "evergreen",
    "date": "2026-12-26 09:16",
    "views": 0
+  },
+  {
+   "id": "bGkbWC7RwSI",
+   "title": "सिर्फ 1% प्रो गेमर्स लाएंगे 5/5 🤯🔥 #shorts #gaming",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-26 16:52",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-18 17:19",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains English words ('smartphone', '#smartphone', '#tech', '#shorts'), violating the strict rule that the title must be written entirely in Hindi.; Hook strength in the first 6 words ('क्या आप जानते हैं कि') is weak and generic, failing to immediatel"
-  },
   {
    "t": "2026-12-18 17:24",
    "role": "Yayın Yönetmeni",
@@ -1287,6 +1293,11 @@
    "t": "2026-12-26 09:16",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Doom Ke Yeh 3 Raaz 🤯🔥 #doom #gaming #shorts"
+  },
+  {
+   "t": "2026-12-26 16:52",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: सिर्फ 1% प्रो गेमर्स लाएंगे 5/5 🤯🔥 #shorts #gaming"
   }
  ],
  "reviews": [
