@@ -1,17 +1,18 @@
 {
  "strategy": {
-  "summary_tr": "Animasyon stüdyomuzun 'Kar Tanesi' denemesi sadece 3 izlenme alarak diğer formatların çok gerisinde kaldı; bu nedenle animasyon ekibi durdurulmalı ve tüm kaynaklar yüksek etkileşim getiren WYR ve emoji test formatlarına yönlendirilmelidir. Türkiye'nin yılbaşı ikramiye çılgınlığı ile Samsung Galaxy S27 Ultra ve popüler oyun trendlerini birleştiren içerikler en yüksek izlenmeyi yakalamaktadır.",
+  "summary_tr": "Animasyon stüdyomuzun 'Kar Tanesi' denemesi sadece 3 izlenme alsa da, el yapımı kesat-kağıt tarzı özel içerikler (örneğin kış temalı hikayeler) yüksek sanatsal değere sahiptir ve devam etmelidir; ancak bot içeriklerinde WYR ve emoji testleri yerine allowed listesindeki breaking, didyouknow ve versus formatlarına ağırlık verilmelidir. Türkiye'nin yılbaşı ikramiye çılgınlığı ve Samsung Galaxy S27 Ultra trendleri, oyun gündemiyle birleştirilerek en yüksek izlenmeyi getirmektedir.",
   "decisions_tr": [
-   "Animasyon stüdyosu üretimi düşük izlenmeler nedeniyle tamamen durdurulmalı ve kaynaklar didyouknow ile WYR formatlarına kaydırılmalıdır.",
-   "Doğrudan satış (deal) içeren içerikler izlenmeyi öldürdüğü için kesinlikle yapılmamalıdır.",
-   "Türkiye gündemindeki yılbaşı Milli Piyango ikramiyesi ve Samsung Galaxy S27 Ultra trendi, oyun temalarıyla harmanlanarak kurgulanmalıdır."
+   "Animasyon stüdyosu kapatılmamalı, kış ve yılbaşı temalı 2 yeni el yapımı hikaye ile test edilmeye devam edilmelidir.",
+   "Doğrudan satış (deal) ve fiyat odaklı içerikler izlenmeyi düşürdüğü için tamamen kaldırılmalıdır.",
+   "Türkiye'nin arama trendleri (Milli Piyango yılbaşı ikramiyesi, Samsung Galaxy S27 Ultra) popüler oyunlarla harmanlanarak breaking ve didyouknow formatlarında işlenmelidir."
   ],
   "today_themes": [
    "Samsung Galaxy S27 Ultra Extreme Cold Weather Battery Performance and Camera Test",
    "New Year Milli Piyango Jackpot vs Ultimate High-End Gaming PC Setup Dilemma",
    "Metin2 +9 Sword Upgrade Nostalgia That Every Turkish Gamer Remembers",
    "Minecraft Hidden Winter Seeds and Secrets Every Player Misses",
-   "Brawl Stars Brawlidays Hidden Animations and Secrets"
+   "Brawl Stars Brawlidays Hidden Animations and Secrets",
+   "Erol Büyükburç ve Nostaljik Türk Pop Müziğinin Oyun Dünyasındaki Yansımaları"
   ],
   "evergreen_topics": [
    "Metin2",
@@ -28,10 +29,9 @@
    "New Year Gaming dilemmas"
   ],
   "avoid": [
-   "Animation format (anim)",
    "Direct deal or price focus videos",
    "Politics and religion",
-   "Generic low-effort emoji quizzes without local context"
+   "Low-performing duplicate quiz formats"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -39,14 +39,14 @@
    "versus"
   ],
   "hook_tips": [
-   "Start with high-stakes Turkish cultural dilemmas like Milli Piyango vs Gaming PC.",
-   "Use instant visual contrasts showing Samsung S27 Ultra vs iPhone trends."
+   "İlk 3 saniyede izleyicinin merak duygusunu tetikleyen 'Bunu kimse bilmiyor' veya 'Milyonlarca insan yanılıyor' gibi çarpıcı ifadeler kullanın.",
+   "Türkiye gündemindeki sıcak kelimeleri (yılbaşı, ikramiye, S27 Ultra) doğrudan kancaya dahil edin."
   ],
   "title_tips": [
-   "Keep titles under 50 characters with strong winter or New Year emojis.",
-   "Include high-search keywords like Samsung S27 Ultra, Metin2, and yılbaşı."
+   "Başlıklarda emoji kullanımını dengeli tutun ve soru sularak tıklama oranını artırın.",
+   "Yerel trend kelimeleri ve oyun adlarını başlığın en başına yerleştirin."
   ],
-  "date": "2026-12-26T03:28"
+  "date": "2026-12-26T16:48"
  },
  "videos": [
   {
@@ -656,24 +656,31 @@
    "kind": "evergreen",
    "date": "2026-12-26 03:35",
    "views": 0
+  },
+  {
+   "id": "p93_-9BCqD0",
+   "title": "Metin2 Nostaljisi ve S27 Ultra Testi 🎄 #shorts #winter",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-26 16:49",
+   "views": 0
+  },
+  {
+   "id": "k7sZp8HVVxo",
+   "title": "Kış ve Yılbaşının En Şaşırtıcı Gerçekleri ❄️ #shorts #yılbaşı",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-26 16:50",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-17 01:29",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains English hashtag terms ('#tech #shorts') which violates the strict rule: 'any other language in the title is an automatic score of 4'.; Hook strength in the first 6 words ('Yapay zeka kameraları el becerisinde') is weak and disjointed from the c"
-  },
-  {
-   "t": "2026-12-17 01:29",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: GPT-6.3 iPhone Şifresini Çözdü mü? #YapayZeka #Teknoloji"
-  },
-  {
-   "t": "2026-12-17 01:35",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: GPT-6.3 iPhone Şifresini Çözdü mü? #YapayZeka #Teknoloji"
-  },
   {
    "t": "2026-12-17 13:25",
    "role": "Kanal Müdürü",
@@ -1058,18 +1065,24 @@
    "t": "2026-12-26 03:35",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Brawl Stars Hakkında Bilmediğin Gerçekler 🎮 #brawlstars #shorts"
+  },
+  {
+   "t": "2026-12-26 16:48",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu kapatılmamalı, kış ve yılbaşı temalı 2 yeni el yapımı hikaye ile test edilmeye devam edilmelidir.; Doğrudan satış (deal) ve fiyat odaklı içerikler izlenmeyi düşürdüğü için tamamen kaldırılmalıdır.; Türkiye'nin arama trendleri (Milli Piyango yılbaşı ikra"
+  },
+  {
+   "t": "2026-12-26 16:49",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Metin2 Nostaljisi ve S27 Ultra Testi 🎄 #shorts #winter"
+  },
+  {
+   "t": "2026-12-26 16:50",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Kış ve Yılbaşının En Şaşırtıcı Gerçekleri ❄️ #shorts #yılbaşı"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-10T00:33",
-   "summary": "PlayStation sırları, GTA 6 içerikleri ve emoji testleri 1000 izlenmeyi aşarak en yüksek etkileşimi getirirken, gece saatlerinde paylaşılan videolar sıfır çekti. Türk oyuncuların prime-time saatlerinde interaktif didyouknow ve emoji-quiz formatlarına yoğun ilgi gösterdiği, kuru haber veya gece paylaşımlarının ise başarısız olduğu netleşti.",
-   "decisions": [
-    "Gece paylaşımları tamamen durdurulacak, tüm içerikler sadece akşam prime-time kuşağında yayınlanacak.",
-    "Küresel trendlerdeki telefon donanım ve kamera testleri, PUBG Mobile ve mobil oyuncular için uyarlanacak.",
-    "Yılbaşı yaklaşırken Milli Piyango ikramiyesi ile alınabilecek efsanevi oyun sistemleri ve Xiaomi 18 gibi yeni teknoloji trendleri karşılaştırma formatıyla kurgulanacak."
-   ]
-  },
   {
    "date": "2026-12-10T13:17",
    "summary": "PlayStation sırları ve emoji testleri 1000'in üzerinde izlenme alarak kitle etkileşiminde zirveye ulaştı; buna karşın gece saatlerinde yapılan paylaşımlar sıfır çekti. Yılbaşı yaklaşırken Türk izleyicinin mobil teknoloji, telefon karşılaştırmaları ve oyun nostaljisine (Metin2/GTA 6) prime-time saatlerinde yoğun ilgi gösterdiği netleşti.",
@@ -1329,6 +1342,15 @@
     "Animasyon stüdyosu üretimi düşük izlenmeler nedeniyle tamamen durdurulmalı ve kaynaklar didyouknow ile WYR formatlarına kaydırılmalıdır.",
     "Doğrudan satış (deal) içeren içerikler izlenmeyi öldürdüğü için kesinlikle yapılmamalıdır.",
     "Türkiye gündemindeki yılbaşı Milli Piyango ikramiyesi ve Samsung Galaxy S27 Ultra trendi, oyun temalarıyla harmanlanarak kurgulanmalıdır."
+   ]
+  },
+  {
+   "date": "2026-12-26T16:48",
+   "summary": "Animasyon stüdyomuzun 'Kar Tanesi' denemesi sadece 3 izlenme alsa da, el yapımı kesat-kağıt tarzı özel içerikler (örneğin kış temalı hikayeler) yüksek sanatsal değere sahiptir ve devam etmelidir; ancak bot içeriklerinde WYR ve emoji testleri yerine allowed listesindeki breaking, didyouknow ve versus formatlarına ağırlık verilmelidir. Türkiye'nin yılbaşı ikramiye çılgınlığı ve Samsung Galaxy S27 Ultra trendleri, oyun gündemiyle birleştirilerek en yüksek izlenmeyi getirmektedir.",
+   "decisions": [
+    "Animasyon stüdyosu kapatılmamalı, kış ve yılbaşı temalı 2 yeni el yapımı hikaye ile test edilmeye devam edilmelidir.",
+    "Doğrudan satış (deal) ve fiyat odaklı içerikler izlenmeyi düşürdüğü için tamamen kaldırılmalıdır.",
+    "Türkiye'nin arama trendleri (Milli Piyango yılbaşı ikramiyesi, Samsung Galaxy S27 Ultra) popüler oyunlarla harmanlanarak breaking ve didyouknow formatlarında işlenmelidir."
    ]
   }
  ]
