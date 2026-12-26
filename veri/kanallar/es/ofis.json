@@ -1433,24 +1433,20 @@
    "kind": "evergreen",
    "date": "2026-12-26 03:15",
    "views": 0
+  },
+  {
+   "id": "OKZfrsZ-srA",
+   "title": "#fortnite #latam #gamer #juegos #mexico #shorts",
+   "format": "didyouknow",
+   "topic": "Fortnite",
+   "deal": true,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-26 09:08",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-20 21:28",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: ¿Cuál tomas? 📱❄️ El reto gamer definitivo #shorts #christmas"
-  },
-  {
-   "t": "2026-12-21 01:28",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: ¡Tradiciones y Leyendas del Fútbol 🤯 #shorts #futbol"
-  },
-  {
-   "t": "2026-12-21 05:12",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: ¿Adivinas el juego navideño? 🎮🎄 #shorts #christmas"
-  },
   {
    "t": "2026-12-21 12:00",
    "role": "Kanal Müdürü",
@@ -1835,6 +1831,21 @@
    "t": "2026-12-26 03:15",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Secretos Ocultos que Apple Nunca Reveló"
+  },
+  {
+   "t": "2026-12-26 09:03",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Uso de hashtags en inglés ('#christmas', '#gaming', '#shorts') en un título que debe estar 100% en español latinoamericano.; El gancho en los primeros 6 palabras ('Nadie sabe que Fortnite empezó') es débil y cliché.)"
+  },
+  {
+   "t": "2026-12-26 09:04",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: #fortnite #latam #gamer #juegos #mexico #shorts"
+  },
+  {
+   "t": "2026-12-26 09:08",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: #fortnite #latam #gamer #juegos #mexico #shorts"
   }
  ],
  "reviews": [
