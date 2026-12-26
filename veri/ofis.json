@@ -2018,24 +2018,20 @@
    "kind": "evergreen",
    "date": "2026-12-26 04:10",
    "views": 0
+  },
+  {
+   "id": "yzSW40r189k",
+   "title": "Samsung Galaxy Facts That Sound Fake! 📱 #tech #android",
+   "format": "didyouknow",
+   "topic": "Samsung Galaxy",
+   "deal": true,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-26 10:28",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-20 05:27",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-20 05:27",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, 'Deep space phenomena' ve 'Lithium-ion battery' konularında 25 saniyelik cut-paper animasyon hikayeleri üretmeye devam edecektir.; ABD arama trendlerindeki yapay zeka işlemcileri (RTX 5090), teknoloji donanımları ve güncel popüler kültür başlıkları '3t"
-  },
-  {
-   "t": "2026-12-20 05:28",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Can You Beat This Winter Emoji Quiz? 🎄 #shorts"
-  },
   {
    "t": "2026-12-20 09:30",
    "role": "Yayın Yönetmeni",
@@ -2420,6 +2416,21 @@
    "t": "2026-12-26 06:26",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış ve teknoloji temalı haftalık kapasitesiyle 'How smartphone batteries freeze and die' ve 'How AI data centers consume massive water' konularında 25 saniyelik cut-paper tarzı animasyon hikayeler üretmelidir.; ABD gündemindeki Samsung vs iPhone trendi"
+  },
+  {
+   "t": "2026-12-26 10:21",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Topic mismatch: The headline strictly specifies 'Samsung Galaxy: facts that sound fake but are true', but the script is entirely about budget Samsung phones installing bloatware and bootloader locks, completely missing the 'facts that sound fake' angle.; Titl"
+  },
+  {
+   "t": "2026-12-26 10:21",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Samsung Galaxy Facts That Sound Fake! 📱 #tech #android"
+  },
+  {
+   "t": "2026-12-26 10:28",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Samsung Galaxy Facts That Sound Fake! 📱 #tech #android"
   }
  ],
  "reviews": [
