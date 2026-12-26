@@ -1469,14 +1469,20 @@
    "kind": "news",
    "date": "2026-12-26 16:32",
    "views": 0
+  },
+  {
+   "id": "dB7ahstcBR8",
+   "title": "¿Adivinas el juego invernal? 🎮❄️ #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-26 21:10",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-21 22:13",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Datos ocultos de Minecraft que no sabías 🧊 #minecraft #gaming #shorts"
-  },
   {
    "t": "2026-12-21 22:15",
    "role": "Yayın Yönetmeni",
@@ -1871,6 +1877,11 @@
    "t": "2026-12-26 16:32",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: GTA 6 Esconde El Ajuste Más Esperado ❄️ #gaming #gta6 #shorts"
+  },
+  {
+   "t": "2026-12-26 21:10",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¿Adivinas el juego invernal? 🎮❄️ #shorts #christmas"
   }
  ],
  "reviews": [
