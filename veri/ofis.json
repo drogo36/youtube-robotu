@@ -2029,24 +2029,20 @@
    "kind": "evergreen",
    "date": "2026-12-26 10:28",
    "views": 0
+  },
+  {
+   "id": "n4nXIqvNFUw",
+   "title": "Winter Olympics Surprises ❄️ #winter #shorts",
+   "format": "didyouknow",
+   "topic": "Winter Olympic Games",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-26 13:41",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-20 09:30",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Only 1% Pass This Winter Test! ❄️ #shorts #winter"
-  },
-  {
-   "t": "2026-12-20 12:43",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains a winter/snow emoji (❄️) and hashtag (#winter) which are completely irrelevant to a script about dreams, violating the absolute topic consistency and non-clickbait rules.; Title has a snowflake emoji that introduces visual noise and seasonal mi"
-  },
-  {
-   "t": "2026-12-20 12:43",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Mind-Blowing Dream Facts #science #psychology #mindblown #shorts"
-  },
   {
    "t": "2026-12-20 12:54",
    "role": "Yayın Yönetmeni",
@@ -2431,6 +2427,21 @@
    "t": "2026-12-26 10:28",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Samsung Galaxy Facts That Sound Fake! 📱 #tech #android"
+  },
+  {
+   "t": "2026-12-26 13:35",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Hook strength is weak (first 6 words: 'Hosting these snowy games cost')—fails to immediately grab attention or state a mind-blowing fact.; Factual framing: 'Twelve billion dollars' lacks context or reference point, making it sound generic rather than mind-blo"
+  },
+  {
+   "t": "2026-12-26 13:35",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Winter Olympics Surprises ❄️ #winter #shorts"
+  },
+  {
+   "t": "2026-12-26 13:41",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Winter Olympics Surprises ❄️ #winter #shorts"
   }
  ],
  "reviews": [
