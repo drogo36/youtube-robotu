@@ -1,36 +1,36 @@
 {
  "strategy": {
-  "summary_tr": "Kanal analizinde Minecraft (277 izlenme) ve Samsung vs iPhone versus/didyouknow videoları öne çıkarken, fiyat odaklı (deal) ve sıradan metinli içerikler düşük performans göstermiştir. Animasyon stüdyomuz için henüz yeterli veri bulunmamaktadır ancak kış temalı teknoloji ve batarya sorunları gibi konularla test edilmelidir; en çok izlenen popüler oyun ve telefon konuları asla bırakılmamalıdır.",
+  "summary_tr": "Kanal analizinde Minecraft (277-479 izlenme) ve Samsung vs iPhone/versus formatları en yüksek etkileşimi getirirken, 'deal' odaklı veya zayıf kancalı içerikler 0 izlenmede kalmıştır. Yeni katılan Animasyon Stüdyosu için henüz veri bulunmamaktadır, ancak kış teması ve teknoloji tarihini anlatan 25 saniyelik cut-paper animasyonlarla test edilmelidir; kanıtlanmış oyun ve amiral gemisi telefon franchise'ları kesinlikle sürdürülmelidir.",
   "decisions_tr": [
-   "Minecraft, Samsung S27 Ultra ve iPhone 18 gibi en yüksek izlenme getiren kanıtlanmış oyun ve teknoloji franchise'larına kesinlikle devam edilmelidir.",
-   "Fiyat/deal odaklı ve düşük izlenen içerikler tamamen bırakılarak didyouknow, versus ve hottake formatlarına ağırlık verilmelidir.",
-   "Animasyon stüdyosu için Kuzey Hindistan kış soğuklarında telefon bataryalarının tükenmesi ve akıllı telefon ekranlarının dayanıklılığı üzerine 25'er saniyelik cut-paper animasyonlar hazırlanmalıdır."
+   "Minecraft, GTA ve Samsung S27 Ultra / iPhone 18 gibi yüksek izlenme getiren ana franchise'lara kesinlikle devam edilmelidir.",
+   "Fiyat/deal odaklı ve düşük performans gösteren içerikler tamamen bırakılarak didyouknow, versus ve hottake formatlarına odaklanılmalıdır.",
+   "Animasyon stüdyosu için 'North Indian Winter Chill' ve 'Smartphone Battery Physics' konularında 25'er saniyelik cut-paper animasyon hikayeleri hazırlanmalıdır."
   ],
   "today_themes": [
    "Why Smartphone Batteries Drain Faster in North Indian Winter Chill 📱🥶 #shorts",
    "Samsung Galaxy S27 Ultra vs iPhone 18 Pro Max: Ultimate Gaming Battle 📱🔥 #shorts",
    "Top 3 Hidden Minecraft Secrets Only 1% of Indian Gamers Know 🧱🔥 #shorts",
-   "Boxing Day Tech Sales & What Indian Buyers Should Know 🛒🔥 #shorts",
-   "GTA 6 Leaks vs Reality: What Indian Gamers Can Expect 🎮🇮🇳 #shorts"
+   "GTA 6 Leaks vs Reality: What Indian Gamers Can Expect 🎮🇮🇳 #shorts",
+   "How Smartphone Screens Survive Extreme Cold: Cut-Paper Animation ❄️📱 #shorts"
   ],
   "evergreen_topics": [
    "Minecraft",
    "Lithium-ion battery",
-   "Smartphone",
    "Grand Theft Auto",
-   "Boxing Day"
+   "Smartphone",
+   "Aishwarya Rai Bachchan"
   ],
   "focus": [
    "Minecraft",
    "Samsung Galaxy S27 Ultra",
    "iPhone 18",
-   "Tech secrets",
-   "Gaming culture in India"
+   "GTA",
+   "Winter tech facts"
   ],
   "avoid": [
-   "Price/deal-focused tech videos",
-   "Low-engagement simple quiz spam without gaming context",
-   "Generic science facts without local hook"
+   "Deal and price-focused tech videos",
+   "Generic low-effort text titles without emojis",
+   "Random science topics outside mobile/gaming"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -38,14 +38,14 @@
    "3things"
   ],
   "hook_tips": [
-   "Start immediately with a shocking number or 'सिर्फ 1% लोग जानते हैं' to capture attention in the first 2 seconds.",
-   "Use high-contrast visual cues like side-by-side phone comparisons in the opening frame."
+   "Start immediately with a shocking claim or 'Sirf 1% log' challenge in the first 2 seconds.",
+   "Use high-contrast visual comparisons right at the beginning for versus videos."
   ],
   "title_tips": [
-   "Keep titles under 50 characters with strong Hinglish phrases and high-impact emojis (🤯🔥).",
-   "Always include high-search keywords like iPhone, Samsung, Minecraft, or BGMI in the title."
+   "Keep titles punchy with Hinglish and strong emojis like 🤯🔥.",
+   "Use curiosity gaps targeting Indian mobile gamers and tech enthusiasts."
   ],
-  "date": "2026-12-25T23:00"
+  "date": "2026-12-26T09:11"
  },
  "videos": [
   {
@@ -874,29 +874,20 @@
    "kind": "evergreen",
    "date": "2026-12-26 03:40",
    "views": 0
+  },
+  {
+   "id": "75a63v_iTt0",
+   "title": "Doom Ke Yeh 3 Raaz 🤯🔥 #doom #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "Doom",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-26 09:16",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-18 03:57",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: सिर्फ 1% लोग जीते 🤯 पहचानो गेम चैलेंज #shorts #gaming"
-  },
-  {
-   "t": "2026-12-18 09:56",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: सिर्फ 1% लोग कर पाए सही! 🤯 #shorts #gaming"
-  },
-  {
-   "t": "2026-12-18 17:18",
-   "role": "Veri Analisti",
-   "text": "38 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-18 17:18",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış şartlarının batarya tüketimine etkisini veya yapay zeka temalı 25 saniyelik görsel hikayeleri ele alan 'anim' formatına odaklanmalıdır.; Düz fiyat ve indirim (deal=True) odaklı içerikler tamamen bırakılarak, doğrudan yüksek izlenme getiren 'versus'"
-  },
   {
    "t": "2026-12-18 17:19",
    "role": "Yayın Kurulu Başkanı",
@@ -1276,18 +1267,29 @@
    "t": "2026-12-26 03:40",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Roblox के 🤯 चौंकाने वाले Secrets! #shorts #gaming"
+  },
+  {
+   "t": "2026-12-26 09:11",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Minecraft, GTA ve Samsung S27 Ultra / iPhone 18 gibi yüksek izlenme getiren ana franchise'lara kesinlikle devam edilmelidir.; Fiyat/deal odaklı ve düşük performans gösteren içerikler tamamen bırakılarak didyouknow, versus ve hottake formatlarına odaklanılmalıdır.; Animasy"
+  },
+  {
+   "t": "2026-12-26 09:11",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "6/10 — geri çevrildi, yeniden yazılıyor (Hook strength is weak in the first 6 words ('Sirf ek percent log is khatarnak' - 'khatarnak' is misleading clickbait since game design trivia isn't 'dangerous').; Pacing and flow feel a bit disjointed towards the end with the generic 'Respawn verdict' wrappin"
+  },
+  {
+   "t": "2026-12-26 09:11",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Doom Ke Yeh 3 Raaz 🤯🔥 #doom #gaming #shorts"
+  },
+  {
+   "t": "2026-12-26 09:16",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Doom Ke Yeh 3 Raaz 🤯🔥 #doom #gaming #shorts"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-09T09:16",
-   "summary": "En yüksek etkileşimi GTA (GTA 6 vs iPhone ve GTA 6 zorlukları) ve akıllı telefon kıyaslama/özellik videolarımız aldı; genel quiz formatları ve saf deal içerikleri düşük performans gösterdi. Küresel trendlerde akıllı telefon kamera stabilizasyonu, pil ömürleri ve sonraki nesil amiral gemisi cihazlar milyonlar izlenirken, kitlemiz doğrudan oyun-teknoloji entegrasyonuna en iyi tepkiyi veriyor. Bu doğrultuda zayıf kalan genel quiz formatlarını bırakarak, kanıtlanmış kazananlar olan GTA ve akıllı telefon kıyaslama/teknoloji dinamiklerine odaklanacağız.",
-   "decisions": [
-    "Düşük performans gösteren genel emoji quiz formatlarını tamamen bırakıyor, izleyicinin favorisi olan GTA ve amiral gemisi telefon kıyaslamalarına odaklanıyoruz.",
-    "Hindistan pazarındaki devasa akıllı telefon ve mobil oyun ilgisini yakalamak için 'Versus' ve 'Did You Know' formatlarını önceliklendiriyoruz.",
-    "Başlıklarda yüksek merak uyandıran 'Only 1%' ve görsel karşılaştırma unsurlarını (pil, kamera, performans) kullanarak izlenme süresini maksimuma çıkarıyoruz."
-   ]
-  },
   {
    "date": "2026-12-10T00:36",
    "summary": "En yüksek etkileşimi 76 izlenme ile GTA 6 ve akıllı telefon kıyaslamalarını içeren 'versus' formatındaki videolarımız aldı; saf deal/fiyat videoları ve genel quizler ise neredeyse hiç izlenmedi. Küresel trendlerde akıllı telefon kamera stabilizasyonu ve amiral gemisi telefonlar milyonlar izlenirken, kitlemiz doğrudan telefon ve oyun karşılaştırmalarına en iyi tepkiyi veriyor. Bu doğrultuda düşük performans gösteren saf deal ve genel quiz formatlarını bırakarak, kanıtlanmış kazananlar olan GTA ve amiral gemisi telefon kıyaslamalarına odaklanacağız.",
@@ -1550,6 +1552,15 @@
     "Minecraft, Samsung S27 Ultra ve iPhone 18 gibi en yüksek izlenme getiren kanıtlanmış oyun ve teknoloji franchise'larına kesinlikle devam edilmelidir.",
     "Fiyat/deal odaklı ve düşük izlenen içerikler tamamen bırakılarak didyouknow, versus ve hottake formatlarına ağırlık verilmelidir.",
     "Animasyon stüdyosu için Kuzey Hindistan kış soğuklarında telefon bataryalarının tükenmesi ve akıllı telefon ekranlarının dayanıklılığı üzerine 25'er saniyelik cut-paper animasyonlar hazırlanmalıdır."
+   ]
+  },
+  {
+   "date": "2026-12-26T09:11",
+   "summary": "Kanal analizinde Minecraft (277-479 izlenme) ve Samsung vs iPhone/versus formatları en yüksek etkileşimi getirirken, 'deal' odaklı veya zayıf kancalı içerikler 0 izlenmede kalmıştır. Yeni katılan Animasyon Stüdyosu için henüz veri bulunmamaktadır, ancak kış teması ve teknoloji tarihini anlatan 25 saniyelik cut-paper animasyonlarla test edilmelidir; kanıtlanmış oyun ve amiral gemisi telefon franchise'ları kesinlikle sürdürülmelidir.",
+   "decisions": [
+    "Minecraft, GTA ve Samsung S27 Ultra / iPhone 18 gibi yüksek izlenme getiren ana franchise'lara kesinlikle devam edilmelidir.",
+    "Fiyat/deal odaklı ve düşük performans gösteren içerikler tamamen bırakılarak didyouknow, versus ve hottake formatlarına odaklanılmalıdır.",
+    "Animasyon stüdyosu için 'North Indian Winter Chill' ve 'Smartphone Battery Physics' konularında 25'er saniyelik cut-paper animasyon hikayeleri hazırlanmalıdır."
    ]
   }
  ]
