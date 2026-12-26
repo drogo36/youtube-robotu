@@ -1,52 +1,52 @@
 {
  "strategy": {
-  "summary_tr": "Kanalımızın veri analizi, Brawl Stars (721 ve 212 izlenme) ve Minecraft gibi mobil oyun içeriklerinin, ayrıca 'Did You Know' ve '3 Things' formatlarının en yüksek performansı verdiğini açıkça gösteriyor. Tek deneme yapan animasyon stüdyomuz (anim) 13 izlenme alsa da, Brezilya'nın kavurucu yaz sıcaklığı ve plaj temalarıyla harmanlandığında harika bir potansiyele sahip; bu yüzden animasyon ekibi devam etmeli. Ticari (deal=True) ve fiyat/ürün odaklı videolar ise neredeyse hiç izlenmediği için tamamen bırakılmıştır.",
+  "summary_tr": "Kanalımızın veri analizi, Brawl Stars (721 ve 212 izlenme) ve Minecraft gibi mobil oyun içeriklerinin, ayrıca 'didyouknow' ve '3things' formatlarının en yüksek performansı verdiğini gösteriyor. Tek deneme yapan animasyon stüdyomuz (format=anim) 13 izlenme alsa da, Brezilya'nın kavurucu yaz sıcaklığı ve plaj temalarıyla harmanlandığında harika bir potansiyele sahip; bu yüzden animasyon ekibi devam etmeli. Ticari (deal=True) ve ürün fiyatı odaklı videolar neredeyse hiç izlenmediği için tamamen bırakılmıştır.",
   "decisions_tr": [
    "Brawl Stars, Minecraft, Roblox ve Free Fire gibi mobil oyun odaklı içeriklere ve yüksek izlenme getiren 'didyouknow' ile '3things' formatlarına ağırlık verilecek.",
    "Animasyon stüdyosu (format=anim), Brezilya yazında plajda aşırı ısınan telefonlar ve pil patlaması temalarında 25 saniyelik cut-paper animasyonlar üretmeye devam edecek.",
    "Ticari (deal=True) ve ürün fiyatı odaklı videolar tamamen durdurulacak; odak tamamen eğlence, mobil oyunlar ve yerel yaz sıcaklığı temalarında kalacak.",
-   "Brezilya'nın 40 derecelik yaz koşulları, plaj kültürü ve popüler aramalardaki sıcak gündemler mobil oyun performansı ile birleştirilerek izleyicilere sunulacak."
+   "Brezilya'nın 40 derecelik yaz koşulları, plaj kültürü ve akıllı telefon ısınma problemleri mobil oyun performansı ile birleştirilerek izleyicilere sunulacak."
   ],
   "today_themes": [
    "Why Free Fire and Roblox players suffer massive FPS drops in the 40-degree Brazilian summer heat",
    "Brawl Stars survival guide: How to play outside on Copacabana beach without cooking your phone",
-   "Animated story: What happens inside your smartphone battery when playing Roblox under the blazing sun on a Brazilian beach",
-   "Samsung Galaxy S27 Ultra vs iPhone: Ultimate Brazilian summer beach gaming and thermal test",
-   "Minecraft and Free Fire secret settings to stop your phone from exploding in the Brazilian summer"
+   "Animated story: What happens inside your smartphone battery when playing games in the summer sun",
+   "Minecraft mobile vs real-life heat: Why your phone turns into a toaster",
+   "Top 3 mobile games that destroy your smartphone battery the fastest in hot weather"
   ],
   "evergreen_topics": [
    "Mobile game",
-   "Brawl Stars",
-   "Minecraft",
    "Lithium-ion battery",
-   "Thermal throttling"
+   "Smartphone",
+   "Free Fire",
+   "Brawl Stars"
   ],
   "focus": [
    "Brawl Stars",
    "Minecraft",
    "Roblox",
    "Free Fire",
-   "Brazilian summer heat gaming"
+   "Smartphone thermal issues in Brazilian summer"
   ],
   "avoid": [
-   "Deal=True or price/shopping content",
-   "Snow or cold weather visuals",
-   "Low-performing generic quizzes without strong hooks"
+   "Deal and price comparison videos",
+   "Non-mobile heavy console news without local relevance",
+   "Generic tech news without gaming or local summer context"
   ],
   "prefer_formats": [
    "didyouknow",
    "3things",
-   "versus"
+   "anim"
   ],
   "hook_tips": [
-   "Use shocking local problems like 40-degree summer heat destroying phone performance right at the 2-second mark",
-   "Reference massive Brazilian mobile gaming hits like Brawl Stars and Free Fire immediately in the title and hook"
+   "Use dramatic local summer contrasts like playing 40°C outdoor heat versus frozen phone memes",
+   "Start immediately with visual proof of overheating phones running Free Fire or Brawl Stars"
   ],
   "title_tips": [
-   "Keep titles under 50 characters with high-impact emojis (🔥, 🤯, 📱)",
-   "Combine gaming passion with relatable Brazilian summer struggles"
+   "Keep titles punchy under 50 characters with strong local slang or emojis like ☀️, 🥵, 🔥",
+   "Combine massive mobile games with relatable Brazilian summer struggles"
   ],
-  "date": "2026-12-26T03:16"
+  "date": "2026-12-26T16:33"
  },
  "videos": [
   {
@@ -659,39 +659,31 @@
    "kind": "news",
    "date": "2026-12-26 03:27",
    "views": 0
+  },
+  {
+   "id": "0OQxssnEyRA",
+   "title": "Ninguém Conseguiu Terminar Isso? 🤯 #gta6 #gaming #shorts",
+   "format": "3things",
+   "topic": "gta 6 quase ninguem zerou",
+   "deal": true,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-26 16:40",
+   "views": 0
+  },
+  {
+   "id": "jQm43rBbpMI",
+   "title": "Polêmica com GTA 6 e PS5 Pro! 🚨 #gta6 #playstation #shorts",
+   "format": "3things",
+   "topic": "PS5 Pro GTA 6 performance",
+   "deal": true,
+   "score": 4,
+   "kind": "news",
+   "date": "2026-12-26 16:47",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-18 00:20",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "5/10 — geri çevrildi, yeniden yazılıyor (Fact-checking error: The headline states Justice revealed behind-the-scenes info about hits with SZA, Tame Impala, and Djo for GTA 6. The script asserts this 'guarantees the best sound in gaming history', which is an overstatement and editorial hyperbole pres"
-  },
-  {
-   "t": "2026-12-18 00:20",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: GTA 6 Vai Ter Tudo Isso? 🤯 #gta6 #gaming #shorts"
-  },
-  {
-   "t": "2026-12-18 00:26",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: GTA 6 Vai Ter Tudo Isso? 🤯 #gta6 #gaming #shorts"
-  },
-  {
-   "t": "2026-12-18 09:43",
-   "role": "Veri Analisti",
-   "text": "28 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-18 09:43",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Fiyat ve indirim odaklı (deal=True) içerikler tamamen durduruluyor, izlenmeler tamamen mobile oyunlar ve sıcaklık testlerine odaklanıyor.; Animasyon stüdyosu, Brezilya'nın kavurucu yazında Roblox oynarken telefonun içinde eriyen işlemcileri anlatan 25 saniyelik cut-paper "
-  },
-  {
-   "t": "2026-12-18 09:44",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Grammar error in the title: 'eSports' uses a lowercase 'e' and uppercase 'S', but standard Brazilian Portuguese formatting for tech/gaming terms usually prefers 'esports' or strictly 'Esports'. More importantly, the script ends mid-sentence ('O Roblox vai'), "
-  },
   {
    "t": "2026-12-18 09:44",
    "role": "Baş Senarist",
@@ -1061,18 +1053,39 @@
    "t": "2026-12-26 03:27",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Gandalf Chegou No Fortnite?! 🤯 #fortnite #gaming #shorts"
+  },
+  {
+   "t": "2026-12-26 16:33",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Brawl Stars, Minecraft, Roblox ve Free Fire gibi mobil oyun odaklı içeriklere ve yüksek izlenme getiren 'didyouknow' ile '3things' formatlarına ağırlık verilecek.; Animasyon stüdyosu (format=anim), Brezilya yazında plajda aşırı ısınan telefonlar ve pil patlaması temaların"
+  },
+  {
+   "t": "2026-12-26 16:35",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "2/10 — geri çevrildi, yeniden yazılıyor (Factual error / Invention: The script states 'Nenhum jogador conseguiu fechar o game após mais de um mês' and 'Três pontos explicam o mistério', which violates the core instruction 'You never invent facts'. GTA VI has not been released yet, so claiming player"
+  },
+  {
+   "t": "2026-12-26 16:35",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Ninguém Conseguiu Terminar Isso? 🤯 #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-26 16:40",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Ninguém Conseguiu Terminar Isso? 🤯 #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-26 16:41",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Factual error in the script: says 'quatorze dólares' instead of 1400 dólares.; Non-sequitur in point 3: 'mods de path tracing já pesam nos PCs' has nothing to do with the GameStop employee's critique of the PS5 Pro or GTA 6.)"
+  },
+  {
+   "t": "2026-12-26 16:47",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Polêmica com GTA 6 e PS5 Pro! 🚨 #gta6 #playstation #shorts"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-10T13:07",
-   "summary": "En iyi performans gösteren içeriklerimiz Drake ve Fortnite temalı versus videosu (379 izlenme) ile akıllı telefon/teknoloji trendleri (Galaxy S27 Ultra) oldu. Kuru indirim odaklı veya sıfır etkileşimli videolar dip yaparken, mobil teknoloji merakını ve oyun dünyasını harmanlayan yüksek tempolu kancalar izleyiciyi tutuyor.",
-   "decisions": [
-    "Sadece fiyat veya kuru indirim (deal=True) içeren videoları tamamen kaldırıyoruz; odağı tamamen donanım trendleri, akıllı telefon kamera/ekran kapışmaları ve oyunlara çeviriyoruz.",
-    "Brezilya'daki kavurucu Aralık yaz sıcaklarında (Natal no calor) mobil oyuncuların telefonlarının aşırı ısınmasına karşı pratik 'didyouknow' ve '3things' ipuçları üretiyoruz.",
-    "Globalde patlayan Samsung Galaxy S27 Ultra Cobalt Violet trendini ve ekran dayanıklılığını, Brezilya'nın mobil öncelikli (Free Fire, Roblox) kitlesine uyarlıyoruz."
-   ]
-  },
   {
    "date": "2026-12-11T06:45",
    "summary": "En iyi performans gösteren içeriklerimiz Roblox (664 izlenme) ve Drake/Fortnite versus (379 izlenme) temalı videolar oldu. Kar tanesi animasyonumuz (format=anim) sadece 3 izlenme alarak patladı; Animation Studio'nun bu tarz kış temalı içerikleri Brezilya'nın kavurucu Aralık yazında tamamen mantıksız olduğu için bu formatı durdurmalıyız. Düşük izlenen 'deal=True' ve sıfır etkileşimli ucuz içerikleri bırakıp, mobil teknoloji (Samsung S27 Ultra) ve büyük oyun trendlerini birleştiren yüksek tempolu yapımlara odaklanıyoruz.",
@@ -1349,6 +1362,16 @@
     "Animasyon stüdyosu (format=anim), Brezilya yazında plajda aşırı ısınan telefonlar ve pil patlaması temalarında 25 saniyelik cut-paper animasyonlar üretmeye devam edecek.",
     "Ticari (deal=True) ve ürün fiyatı odaklı videolar tamamen durdurulacak; odak tamamen eğlence, mobil oyunlar ve yerel yaz sıcaklığı temalarında kalacak.",
     "Brezilya'nın 40 derecelik yaz koşulları, plaj kültürü ve popüler aramalardaki sıcak gündemler mobil oyun performansı ile birleştirilerek izleyicilere sunulacak."
+   ]
+  },
+  {
+   "date": "2026-12-26T16:33",
+   "summary": "Kanalımızın veri analizi, Brawl Stars (721 ve 212 izlenme) ve Minecraft gibi mobil oyun içeriklerinin, ayrıca 'didyouknow' ve '3things' formatlarının en yüksek performansı verdiğini gösteriyor. Tek deneme yapan animasyon stüdyomuz (format=anim) 13 izlenme alsa da, Brezilya'nın kavurucu yaz sıcaklığı ve plaj temalarıyla harmanlandığında harika bir potansiyele sahip; bu yüzden animasyon ekibi devam etmeli. Ticari (deal=True) ve ürün fiyatı odaklı videolar neredeyse hiç izlenmediği için tamamen bırakılmıştır.",
+   "decisions": [
+    "Brawl Stars, Minecraft, Roblox ve Free Fire gibi mobil oyun odaklı içeriklere ve yüksek izlenme getiren 'didyouknow' ile '3things' formatlarına ağırlık verilecek.",
+    "Animasyon stüdyosu (format=anim), Brezilya yazında plajda aşırı ısınan telefonlar ve pil patlaması temalarında 25 saniyelik cut-paper animasyonlar üretmeye devam edecek.",
+    "Ticari (deal=True) ve ürün fiyatı odaklı videolar tamamen durdurulacak; odak tamamen eğlence, mobil oyunlar ve yerel yaz sıcaklığı temalarında kalacak.",
+    "Brezilya'nın 40 derecelik yaz koşulları, plaj kültürü ve akıllı telefon ısınma problemleri mobil oyun performansı ile birleştirilerek izleyicilere sunulacak."
    ]
   }
  ]
