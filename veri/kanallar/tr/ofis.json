@@ -1,10 +1,10 @@
 {
  "strategy": {
-  "summary_tr": "Animasyon stüdyomuzun 'Kar Tanesi' gibi içerikleri düşük izlense de, kış ve yılbaşı temalı özgün cut-paper animasyonlar potansiyel taşıyor; stüdyo bu hafta 'Metin2 +9 kılıç basma' nostaljisi veya 'Brawl Stars Brawlidays' temalı 25 saniyelik animasyonlar üretmelidir. Yılbaşı ikramiye heyecanı ve Samsung S27 Ultra kamera trendi ile WYR ve didyouknow formatları en yüksek etkileşimi getirirken, fiyat/deal odaklı doğrudan satış videoları izlenme getirmediği için tamamen terk edilmelidir.",
+  "summary_tr": "Animasyon stüdyomuzun 'Kar Tanesi' denemesi sadece 3 izlenme alarak diğer formatların çok gerisinde kaldı; bu nedenle animasyon ekibi durdurulmalı ve tüm kaynaklar yüksek etkileşim getiren WYR ve emoji test formatlarına yönlendirilmelidir. Türkiye'nin yılbaşı ikramiye çılgınlığı ile Samsung Galaxy S27 Ultra ve popüler oyun trendlerini birleştiren içerikler en yüksek izlenmeyi yakalamaktadır.",
   "decisions_tr": [
-   "Animasyon stüdyosu ayda bir üretim hızını koruyarak 'Metin2 +9 Kılıç Basma Anı' veya 'Brawl Stars Yılbaşı Sürprizi' konulu cut-paper animasyonlara odaklanmalıdır.",
-   "Fiyat ve deal içeren doğrudan satış odaklı içerikler izlenme getirmediği için tamamen bırakılmalı, didyouknow, breaking ve hottake formatlarına ağırlık verilmelidir.",
-   "Türkiye'nin yılbaşı Milli Piyango ikramiye heyecanı ve Samsung Galaxy S27 Ultra trendi, oyun ve teknoloji dilemmasıyla birleştirilerek kurgulanmalıdır."
+   "Animasyon stüdyosu üretimi düşük izlenmeler nedeniyle tamamen durdurulmalı ve kaynaklar didyouknow ile WYR formatlarına kaydırılmalıdır.",
+   "Doğrudan satış (deal) içeren içerikler izlenmeyi öldürdüğü için kesinlikle yapılmamalıdır.",
+   "Türkiye gündemindeki yılbaşı Milli Piyango ikramiyesi ve Samsung Galaxy S27 Ultra trendi, oyun temalarıyla harmanlanarak kurgulanmalıdır."
   ],
   "today_themes": [
    "Samsung Galaxy S27 Ultra Extreme Cold Weather Battery Performance and Camera Test",
@@ -21,28 +21,32 @@
    "Brawl Stars"
   ],
   "focus": [
-   "Metin2",
-   "Minecraft",
-   "GTA 6",
-   "Samsung Galaxy",
-   "Yılbaşı ve Kış Temaları"
+   "Metin2 nostalgia",
+   "Samsung Galaxy S27 Ultra",
+   "Minecraft secrets",
+   "Brawl Stars",
+   "New Year Gaming dilemmas"
   ],
   "avoid": [
-   "Fiyat ve deal içeren doğrudan satış videoları",
-   "Politika ve din içerikli konular"
+   "Animation format (anim)",
+   "Direct deal or price focus videos",
+   "Politics and religion",
+   "Generic low-effort emoji quizzes without local context"
   ],
   "prefer_formats": [
    "didyouknow",
    "breaking",
-   "3things"
+   "versus"
   ],
   "hook_tips": [
-   "İlk 2 saniyede milyonluk ikramiye veya nostaljik bir oyun anısı ile vurucu bir soru sorun."
+   "Start with high-stakes Turkish cultural dilemmas like Milli Piyango vs Gaming PC.",
+   "Use instant visual contrasts showing Samsung S27 Ultra vs iPhone trends."
   ],
   "title_tips": [
-   "Başlıklarda yılbaşı, kış emojileri ve Türk oyuncuların bildiği efsane terimleri (Metin2 +9, S27 Ultra) kullanın."
+   "Keep titles under 50 characters with strong winter or New Year emojis.",
+   "Include high-search keywords like Samsung S27 Ultra, Metin2, and yılbaşı."
   ],
-  "date": "2026-12-25T17:14"
+  "date": "2026-12-26T03:28"
  },
  "videos": [
   {
@@ -641,29 +645,20 @@
    "kind": "news",
    "date": "2026-12-25 17:20",
    "views": 0
+  },
+  {
+   "id": "gFf1Cz6HAgc",
+   "title": "Brawl Stars Hakkında Bilmediğin Gerçekler 🎮 #brawlstars #shorts",
+   "format": "didyouknow",
+   "topic": "Brawl Stars",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-26 03:35",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-16 17:25",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: GTA 6 Seviyesi Yapay Zeka ile mi? 🎄 #gta6 #gaming #shorts"
-  },
-  {
-   "t": "2026-12-16 17:36",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Zor Oyuncu Seçimleri 🎄 #shorts"
-  },
-  {
-   "t": "2026-12-17 01:28",
-   "role": "Veri Analisti",
-   "text": "25 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-17 01:28",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, 'Metin2 +9 İtem Yanması Nostaljisi' ve 'Yılbaşı Milli Piyango Çekilişi Gamer Hayalleri' temalı 25 saniyelik cut-paper animasyonlara odaklanmalıdır.; Deal ve ürün fiyatı odaklı içerikler tamamen durdurulacak; trafik çeken didyouknow ve versus formatları"
-  },
   {
    "t": "2026-12-17 01:29",
    "role": "Yayın Kurulu Başkanı",
@@ -1043,19 +1038,29 @@
    "t": "2026-12-25 17:20",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: GTA 6 2026'da Zirveyi Aldı"
+  },
+  {
+   "t": "2026-12-26 03:28",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu üretimi düşük izlenmeler nedeniyle tamamen durdurulmalı ve kaynaklar didyouknow ile WYR formatlarına kaydırılmalıdır.; Doğrudan satış (deal) içeren içerikler izlenmeyi öldürdüğü için kesinlikle yapılmamalıdır.; Türkiye gündemindeki yılbaşı Milli Piyango"
+  },
+  {
+   "t": "2026-12-26 03:28",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Factual inaccuracy: Brawl Stars does not have over 100 characters (the actual number is around 80+).; Factual inaccuracy: Brawler classes are not officially divided into seven distinct gameplay classes in the way implied, and the phrasing causes confusion.)"
+  },
+  {
+   "t": "2026-12-26 03:28",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Brawl Stars Hakkında Bilmediğin Gerçekler 🎮 #brawlstars #shorts"
+  },
+  {
+   "t": "2026-12-26 03:35",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Brawl Stars Hakkında Bilmediğin Gerçekler 🎮 #brawlstars #shorts"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-09T09:05",
-   "summary": "PlayStation sırları ve GTA 6 içeriklerimiz 1000 izlenmeye yaklaşarak en yüksek etkileşimi sağlarken, gece ve sabaha karşı atılan test videoları (3 izlenme) yanlış zamanlama nedeniyle başarısız oldu. Türk oyuncuların prime-time saatlerinde interaktif didyouknow ve versus formatlarına yoğun ilgi gösterdiği, kuru haber veya gece paylaşımlarının ise izlenmediği net bir şekilde kanıtlandı.",
-   "decisions": [
-    "Gece paylaşımları tamamen durdurulacak, tüm içerikler sadece akşam prime-time kuşağında yayınlanacak.",
-    "Globalde milyonlar izlenen telefon kamera stabilizasyonu ve dayanıklılık trendleri, PUBG Mobile ve mobil oyuncular için uyarlanacak.",
-    "Yılbaşı yaklaşırken Milli Piyango büyük ikramiyesi ile alınabilecek efsanevi oyun sistemleri karşılaştırma (versus) formatıyla kurgulanacak.",
-    "GTA 6 fizik detayları ve gerçek hayat karşılaştırmaları didyouknow formatıyla işlenerek yüksek izlenme potansiyeli yakalanacak."
-   ]
-  },
   {
    "date": "2026-12-10T00:33",
    "summary": "PlayStation sırları, GTA 6 içerikleri ve emoji testleri 1000 izlenmeyi aşarak en yüksek etkileşimi getirirken, gece saatlerinde paylaşılan videolar sıfır çekti. Türk oyuncuların prime-time saatlerinde interaktif didyouknow ve emoji-quiz formatlarına yoğun ilgi gösterdiği, kuru haber veya gece paylaşımlarının ise başarısız olduğu netleşti.",
@@ -1315,6 +1320,15 @@
     "Animasyon stüdyosu ayda bir üretim hızını koruyarak 'Metin2 +9 Kılıç Basma Anı' veya 'Brawl Stars Yılbaşı Sürprizi' konulu cut-paper animasyonlara odaklanmalıdır.",
     "Fiyat ve deal içeren doğrudan satış odaklı içerikler izlenme getirmediği için tamamen bırakılmalı, didyouknow, breaking ve hottake formatlarına ağırlık verilmelidir.",
     "Türkiye'nin yılbaşı Milli Piyango ikramiye heyecanı ve Samsung Galaxy S27 Ultra trendi, oyun ve teknoloji dilemmasıyla birleştirilerek kurgulanmalıdır."
+   ]
+  },
+  {
+   "date": "2026-12-26T03:28",
+   "summary": "Animasyon stüdyomuzun 'Kar Tanesi' denemesi sadece 3 izlenme alarak diğer formatların çok gerisinde kaldı; bu nedenle animasyon ekibi durdurulmalı ve tüm kaynaklar yüksek etkileşim getiren WYR ve emoji test formatlarına yönlendirilmelidir. Türkiye'nin yılbaşı ikramiye çılgınlığı ile Samsung Galaxy S27 Ultra ve popüler oyun trendlerini birleştiren içerikler en yüksek izlenmeyi yakalamaktadır.",
+   "decisions": [
+    "Animasyon stüdyosu üretimi düşük izlenmeler nedeniyle tamamen durdurulmalı ve kaynaklar didyouknow ile WYR formatlarına kaydırılmalıdır.",
+    "Doğrudan satış (deal) içeren içerikler izlenmeyi öldürdüğü için kesinlikle yapılmamalıdır.",
+    "Türkiye gündemindeki yılbaşı Milli Piyango ikramiyesi ve Samsung Galaxy S27 Ultra trendi, oyun temalarıyla harmanlanarak kurgulanmalıdır."
    ]
   }
  ]
