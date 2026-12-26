@@ -2051,24 +2051,20 @@
    "kind": "evergreen",
    "date": "2026-12-26 19:56",
    "views": 0
+  },
+  {
+   "id": "Yl3dtrcPChQ",
+   "title": "Area 51's Secret Foreign Fleet 🛸",
+   "format": "didyouknow",
+   "topic": "Area 51",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-27 02:00",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-21 01:39",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Factual safety violation: The script claims 'doing pushups in dreams takes fifty percent longer than real life', which is not a verified scientific fact and misrepresents dream mechanics based on the provided reference constraint.; Factual safety violation: T"
-  },
-  {
-   "t": "2026-12-21 01:39",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: You Won't Believe How Dreams Work ❄️ #science #winter #shorts"
-  },
-  {
-   "t": "2026-12-21 01:44",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: You Won't Believe How Dreams Work ❄️ #science #winter #shorts"
-  },
   {
    "t": "2026-12-21 03:22",
    "role": "Veri Analisti",
@@ -2453,6 +2449,21 @@
    "t": "2026-12-26 19:56",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: The Moon Is Hiding Something 🌕 #shorts"
+  },
+  {
+   "t": "2026-12-27 01:54",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Foreign language/irrelevant tags in the title: '#winter #christmas' are completely unrelated to Area 51 and violate the strict negative constraint regarding unnecessary or foreign elements in titles.; Hook strength: The first 6 words ('Ever wondered how a sec"
+  },
+  {
+   "t": "2026-12-27 01:54",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Area 51's Secret Foreign Fleet 🛸"
+  },
+  {
+   "t": "2026-12-27 02:00",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Area 51's Secret Foreign Fleet 🛸"
   }
  ],
  "reviews": [
