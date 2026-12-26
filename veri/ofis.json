@@ -1,35 +1,35 @@
 {
  "strategy": {
-  "summary_tr": "Veri havuzumuzda 'anim' formatına ait geçmiş video kaydı bulunmamakla birlikte, yüksek izlenme getiren didyouknow formatı (örneğin elmasın kurşun kaleme dönüşmesi ve teknoloji gerçekleri) izleyicinin ilgisini net bir şekilde kanıtlamıştır; sıfır çeken videolar konuların öldüğünü değil zamanlama veya tekrar sorunlarını gösterir. Animasyon stüdyosu, kış ve teknoloji temalı haftalık kapasitesiyle 'How smartphone batteries freeze and die' ve 'How artificial intelligence data centers consume vast amounts of water' konularında 25 saniyelik cut-paper tarzı animasyon hikayeler üretmelidir. ABD gündemindeki devasa Samsung vs iPhone trendi ile sızıntılar, yüksek etkileşim potansiyeli nedeniyle didyouknow ve 3things formatlarıyla derhal işlenmelidir.",
+  "summary_tr": "Animasyon stüdyomuzun ürettiği format-anim videolarına dair veri havuzumuzda henüz doğrudan bir kayıt olmasa da, en çok izlenen içeriklerimizin teknoloji (Samsung/iPhone, su soğutma), yapay zeka veri merkezleri ve şaşırtıcı bilim gerçekleri (elmasın grafit dönüşümü) etrafında yoğunlaştığı net bir şekilde görülmektedir; 0 çeken videolar türün değil zamanlama veya tekrar hatalarının sonucudur. Stüdyo, bu yüksek performanslı ilgi alanlarına dayanarak kış aylarında akıllı telefon pillerinin neden öldüğünü veya yapay zeka veri merkezlerinin su tüketimini anlatan 25 saniyelik cut-paper animasyonlara öncelik vermelidir. ABD gündemindeki devasa Samsung vs iPhone ve Anthropic yapay zeka biyoloji eleştirileri trendleri, didyouknow ve 3things formatlarıyla derhal kârlı ve yüksek izlenmeli içeriklere dönüştürülmelidir.",
   "decisions_tr": [
-   "Animasyon stüdyosu, kış ve teknoloji temalı haftalık kapasitesiyle 'How smartphone batteries freeze and die' ve 'How AI data centers consume massive water' konularında 25 saniyelik cut-paper tarzı animasyon hikayeler üretmelidir.",
-   "ABD gündemindeki Samsung vs iPhone trendi ile Galaxy S27 sızıntıları, yüksek etkileşim potansiyeli nedeniyle didyouknow ve 3things formatlarıyla videolaştırılacaktır.",
-   "Düşük izlenen saf ticaret ve tekrara düşen emoji testleri tamamen terk edilerek bilgi ağırlıklı ve kış/teknoloji odaklı bilim gerçeklerine odaklanılacaktır."
+   "Animasyon stüdyosu, kış ve teknoloji temalı haftalık kapasitesiyle 'How smartphone batteries freeze in winter' ve 'How AI data centers consume massive water' konularında 25 saniyelik cut-paper tarzı animasyon hikayeler üretmelidir.",
+   "ABD gündemindeki Samsung Galaxy S27 Ultra ve iPhone ekran dayanıklılık testleri trendi, yüksek etkileşim potansiyeli nedeniyle didyouknow ve 3things formatlarıyla hızla videolaştırılacaktır.",
+   "Anthropic AI biyoloji hipotezleri ve eleştirileri, teknoloji odaklı kitlemizin dikkatini çekmek için didyouknow formatında işlenecektir."
   ],
   "today_themes": [
-   "Why Samsung vs iPhone Durability Tests Break Every Record 🤯 #shorts #tech",
-   "Galaxy S27 Ultra Specs Leak: What We Actually Know 📱 #shorts #tech",
-   "3 Mind-Blowing Facts About Why Batteries Die in Winter 🔋 #shorts #science",
-   "How AI Data Centers Are Using More Power Than Small Countries ⚡ #shorts #ai",
-   "The Real Science Behind Winter Storm Flooding and Weather Extremes ❄️ #shorts #science"
+   "Why Smartphone Batteries Die Instantly in Freezing Winter 🥶 #shorts #tech",
+   "Samsung Galaxy S27 Ultra Specs Leak: What We Actually Know 📱 #shorts #tech",
+   "Anthropic AI's Wild New Biology Hypotheses Explained 🤯 #shorts #science",
+   "Why AI Data Centers Drink More Water Than Cities 💧 #shorts #tech",
+   "The Truth Behind Viral iPhone Screen Cracking Tests 📱 #shorts"
   ],
   "evergreen_topics": [
    "Lithium-ion battery",
-   "Samsung Galaxy",
-   "Artificial intelligence data center",
+   "Data center",
+   "Artificial intelligence",
    "Diamond",
    "Snowflake"
   ],
   "focus": [
-   "tech facts",
-   "smartphone durability",
-   "winter science",
-   "AI and data center power limits"
+   "Tech hardware leaks",
+   "AI infrastructure facts",
+   "Winter physics phenomena",
+   "Smartphone durability facts"
   ],
   "avoid": [
-   "repetitive emoji quizzes",
-   "plain product price deals without facts",
-   "outdated gaming news"
+   "Repetitive low-effort emoji quizzes",
+   "Pure unconfirmed commercial deal promos without facts",
+   "Dead historical dates without viral hooks"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -37,14 +37,14 @@
    "hottake"
   ],
   "hook_tips": [
-   "Start with a counterintuitive fact or a massive local trend right in the first 2 seconds.",
-   "Use high-stakes questions about tech durability and winter science to stop the scroll."
+   "Start with a shocking counter-intuitive reality about everyday tech or winter science within the first 2 seconds.",
+   "Use high-contrast visual or data-driven comparisons that challenge what the viewer thinks they know."
   ],
   "title_tips": [
-   "Keep titles under 50 characters with powerful curiosity gaps.",
-   "Integrate trending local tech search terms and winter emojis naturally."
+   "Keep titles under 50 characters with strong curiosity gaps or explosive verbs.",
+   "Incorporate trending tech keywords like Samsung, iPhone, or AI naturally to capture search momentum."
   ],
-  "date": "2026-12-26T06:26"
+  "date": "2026-12-26T19:51"
  },
  "videos": [
   {
@@ -2040,29 +2040,20 @@
    "kind": "evergreen",
    "date": "2026-12-26 13:41",
    "views": 0
+  },
+  {
+   "id": "G3-DmOhY_6M",
+   "title": "The Moon Is Hiding Something 🌕 #shorts",
+   "format": "didyouknow",
+   "topic": "Moon",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-26 19:56",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-20 12:54",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Mind-Blowing Dream Facts #science #psychology #mindblown #shorts"
-  },
-  {
-   "t": "2026-12-20 19:07",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-20 19:07",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış fiziksel süreçleri ve derin uzay anomalileri üzerine 25 saniyelik cut-paper animasyon hikayeleri üretmeye devam edecektir.; ABD arama trendlerindeki güncel teknoloji donanımları (RTX 5090 gücü) ve yapay zeka sistemleri '3things' ve 'didyouknow' for"
-  },
-  {
-   "t": "2026-12-20 19:10",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Ranking Mind-Blowing Winter Science & Space ❄️🚀 #shorts #space"
-  },
   {
    "t": "2026-12-21 01:39",
    "role": "Yayın Kurulu Başkanı",
@@ -2442,18 +2433,29 @@
    "t": "2026-12-26 13:41",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Winter Olympics Surprises ❄️ #winter #shorts"
+  },
+  {
+   "t": "2026-12-26 19:51",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış ve teknoloji temalı haftalık kapasitesiyle 'How smartphone batteries freeze in winter' ve 'How AI data centers consume massive water' konularında 25 saniyelik cut-paper tarzı animasyon hikayeler üretmelidir.; ABD gündemindeki Samsung Galaxy S27 Ult"
+  },
+  {
+   "t": "2026-12-26 19:51",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Hashtag '#winter' in the title is completely irrelevant to the Moon and violates the language/relevance check for a global audience.; Title contains non-English/extraneous tags or symbols that detract from a clean global English standard.)"
+  },
+  {
+   "t": "2026-12-26 19:51",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: The Moon Is Hiding Something 🌕 #shorts"
+  },
+  {
+   "t": "2026-12-26 19:56",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: The Moon Is Hiding Something 🌕 #shorts"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-12T15:31",
-   "summary": "Animasyon stüdyomuzun 'Kar Tanesi' çalışması (199 izlenme) istikrarlı bir temel oluşturdu ve 25 saniyelik mikro süreç animasyonları hem izleyiciyi ekran başında tutuyor hem de yüksek değer katıyor; bu format 'Petrichor' ve 'Elmas Yağmuru' gibi konularla haftada 1-2 kez mutlaka sürdürülmelidir. Öte yandan, yapay zeka robotumuzun ürettiği uzay ve fizik sırları (örneğin elmas yağmuru temalı didyouknow videoları) 400+ izlenme ile en yüksek performansı gösterirken, tekrar eden ve düşük izlenme getiren emoji quizler izleyici yorgunluğuna yol açmaktadır.",
-   "decisions": [
-    "Animasyon Stüdyosu haftalık üretim hızını koruyacak; sonraki projeler için bugünkü temalardan 'Petrichor' veya 'Diamond rain' seçilerek 25 saniyelik mikro süreç animasyonu hazırlanacak.",
-    "ABD gündemindeki teknoloji merakı (Morse kodu, donanım trendleri) ve viral uzay/bilim gerçekleri 'didyouknow' ve '3things' formatlarıyla işlenecek.",
-    "Düşük performans gösteren arka arkaya emoji quiz paylaşımları azaltılarak, yüksek tutma oranına sahip bilim, uzay ve teknoloji temalarına öncelik verilecek."
-   ]
-  },
   {
    "date": "2026-12-13T05:50",
    "summary": "Animasyon Stüdyomuzun hazırladığı 'Kar Tanesi' videosu (199 izlenme) istikrarlı bir temel oluşturdu ve 25 saniyelik mikro süreç animasyonları izleyicide yüksek tutma oranı sağlıyor; bu format 'Petrichor' ve 'Elmas Yağmuru' gibi konularla haftada 1-2 kez mutlaka sürdürülmelidir. Öte yandan, 'Real Diamonds Rain Down Like Snow' (412 izlenme) ve bilim/uzay temalı didyouknow videoları en yüksek performansı gösterirken, son dönemde tekrar eden ve izleyiciyi sıkan bazı zayıf formatlar düşüş yaşamıştır. ABD gündemindeki teknoloji merakı (Morse kodu, donanım) ve viral uzay gerçekleri analiz edilerek sonraki 24 saat için önceliklerimiz belirlenmiştir.",
@@ -2713,6 +2715,15 @@
     "Animasyon stüdyosu, kış ve teknoloji temalı haftalık kapasitesiyle 'How smartphone batteries freeze and die' ve 'How AI data centers consume massive water' konularında 25 saniyelik cut-paper tarzı animasyon hikayeler üretmelidir.",
     "ABD gündemindeki Samsung vs iPhone trendi ile Galaxy S27 sızıntıları, yüksek etkileşim potansiyeli nedeniyle didyouknow ve 3things formatlarıyla videolaştırılacaktır.",
     "Düşük izlenen saf ticaret ve tekrara düşen emoji testleri tamamen terk edilerek bilgi ağırlıklı ve kış/teknoloji odaklı bilim gerçeklerine odaklanılacaktır."
+   ]
+  },
+  {
+   "date": "2026-12-26T19:51",
+   "summary": "Animasyon stüdyomuzun ürettiği format-anim videolarına dair veri havuzumuzda henüz doğrudan bir kayıt olmasa da, en çok izlenen içeriklerimizin teknoloji (Samsung/iPhone, su soğutma), yapay zeka veri merkezleri ve şaşırtıcı bilim gerçekleri (elmasın grafit dönüşümü) etrafında yoğunlaştığı net bir şekilde görülmektedir; 0 çeken videolar türün değil zamanlama veya tekrar hatalarının sonucudur. Stüdyo, bu yüksek performanslı ilgi alanlarına dayanarak kış aylarında akıllı telefon pillerinin neden öldüğünü veya yapay zeka veri merkezlerinin su tüketimini anlatan 25 saniyelik cut-paper animasyonlara öncelik vermelidir. ABD gündemindeki devasa Samsung vs iPhone ve Anthropic yapay zeka biyoloji eleştirileri trendleri, didyouknow ve 3things formatlarıyla derhal kârlı ve yüksek izlenmeli içeriklere dönüştürülmelidir.",
+   "decisions": [
+    "Animasyon stüdyosu, kış ve teknoloji temalı haftalık kapasitesiyle 'How smartphone batteries freeze in winter' ve 'How AI data centers consume massive water' konularında 25 saniyelik cut-paper tarzı animasyon hikayeler üretmelidir.",
+    "ABD gündemindeki Samsung Galaxy S27 Ultra ve iPhone ekran dayanıklılık testleri trendi, yüksek etkileşim potansiyeli nedeniyle didyouknow ve 3things formatlarıyla hızla videolaştırılacaktır.",
+    "Anthropic AI biyoloji hipotezleri ve eleştirileri, teknoloji odaklı kitlemizin dikkatini çekmek için didyouknow formatında işlenecektir."
    ]
   }
  ]
