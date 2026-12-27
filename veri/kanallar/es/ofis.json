@@ -1492,14 +1492,20 @@
    "kind": "quiz",
    "date": "2026-12-27 00:56",
    "views": 0
+  },
+  {
+   "id": "JaR25AzuJhM",
+   "title": "¿Adivinas estos 5 juegos navideños? 🎄 #shorts",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-27 04:35",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-22 04:35",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "6/10 — geri çevrildi, yeniden yazılıyor (The hook is a question ('¿Por qué prohibir entrenar IA...') which is weaker than a direct, punchy statement for the first 6 words.; The title uses a capitalized word incorrectly ('Bloquea' after 'Epic') and lacks an exclamation mark or high-urgency hook, thou"
-  },
   {
    "t": "2026-12-22 04:35",
    "role": "Baş Senarist",
@@ -1894,6 +1900,11 @@
    "t": "2026-12-27 00:56",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¿Adivinas el juego navideño? 🎄 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-27 04:35",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¿Adivinas estos 5 juegos navideños? 🎄 #shorts"
   }
  ],
  "reviews": [
