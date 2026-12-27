@@ -2089,14 +2089,20 @@
    "kind": "quiz",
    "date": "2026-12-27 10:21",
    "views": 0
+  },
+  {
+   "id": "21Di5NfbtvU",
+   "title": "Only 1% Can Choose 5/5 🤯 #shorts #christmas",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-27 13:44",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-21 14:11",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
   {
    "t": "2026-12-21 14:11",
    "role": "Kanal Müdürü",
@@ -2491,6 +2497,11 @@
    "t": "2026-12-27 10:21",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Beat This Winter Quiz! 🎄 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-27 13:44",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Only 1% Can Choose 5/5 🤯 #shorts #christmas"
   }
  ],
  "reviews": [
