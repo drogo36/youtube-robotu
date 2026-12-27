@@ -1,34 +1,35 @@
 {
  "strategy": {
-  "summary_tr": "Kanal analizinde Minecraft ve Samsung/iPhone versus formatları 250-470 arası izlenme ile en iyi sonucu verirken, deal odaklı içerikler sıfır çekmektedir. Yeni Animasyon Stüdyosu için henüz veri bulunmamaktadır, ancak Kuzey Hindistan kış şartlarına uygun teknoloji fiziği gibi konularda cut-paper animasyonlar test edilmelidir. Kanıtlanmış oyun ve amiral gemisi telefon franchise'ları kesinlikle sürdürülmeli, düşük performanslı fiyat/fırsat içerikleri bırakılmalıdır.",
+  "summary_tr": "Minecraft, GTA ve amiral gemisi telefon karşılaştırmaları 250-470 izlenme ile kanalın en güçlü içerikleri olmaya devam ederken, sıfır çeken konuların çoğu yeni yüklenen ve henüz zaman bulamamış videolardır; dolayısıyla hiçbir başarılı franchise silinmemelidir. Animasyon stüdyosu için henüz veri olmasa da, Kuzey Hindistan kış şartlarına uyarlanmış cut-paper animasyonlar test edilmelidir. Fiyat/indirim (deal) odaklı içerikler Shorts formatında zayıf kaldığından tamamen bırakılıp yüksek izlenme getiren oyun ve amiral gemisi telefonlara odaklanılacaktır.",
   "decisions_tr": [
-   "Minecraft, GTA ve amiral gemisi akıllı telefon karşılaştırmaları gibi yüksek performanslı franchise'lara tam gaz devam edilecek.",
-   "Deal (fiyat/indirim) odaklı ve sıfır çeken düşük performanslı içerikler tamamen bırakılacak.",
-   "Animasyon stüdyosu için Kuzey Hindistan kış şartlarında akıllı telefon batarya fiziği ve kar tanesi oluşumu konularında cut-paper animasyonlar test edilecek."
+   "Minecraft, GTA ve amiral gemisi telefon versus/didyouknow formatlarına kesinlikle devam edilecek.",
+   "Sıfır izlenmelerin yeni videolardan kaynaklandığı göz önüne alınarak hiçbir ana franchise silinmeyecek.",
+   "Fiyat/indirim (deal) odaklı içerikler Shorts algoritmasında zayıf kaldığı için tamamen bırakılacak.",
+   "Animasyon stüdyosu için Kuzey Hindistan kış şartlarında telefon bataryalarının fiziği konusunda cut-paper animasyon testi yapılacak."
   ],
   "today_themes": [
    "Why Smartphone Batteries Drain Faster in North Indian Winter Chill 📱🥶 #shorts",
    "Samsung Galaxy S27 Ultra vs iPhone 18 Pro Max: Ultimate Gaming Battle 📱🔥 #shorts",
    "Top 3 Hidden Minecraft Secrets Only 1% of Indian Gamers Know 🧱🔥 #shorts",
    "How Smartphone Screens Survive Extreme Cold: Cut-Paper Animation ❄️📱 #shorts",
-   "RRB NTPC Exam City Slip Out: What Tech Students Need to Know 📚⚡ #shorts"
+   "GTA 6 Physics Secrets You Missed in the Latest Trailer 🎮🔥 #shorts"
   ],
   "evergreen_topics": [
    "Minecraft",
-   "Lithium-ion battery",
    "Grand Theft Auto",
+   "Lithium-ion battery",
    "Smartphone",
    "Snowflake"
   ],
   "focus": [
    "Minecraft",
    "GTA",
-   "Samsung S27 Ultra / iPhone 18",
-   "Tech facts & physics"
+   "Samsung Galaxy S27 Ultra / iPhone 18",
+   "Tech physics & secrets"
   ],
   "avoid": [
-   "Deal and price-focused videos",
-   "Low-performing generic quizzes"
+   "Deal-focused price/discount videos",
+   "Low-performing generic tech tips without strong hooks"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -36,12 +37,14 @@
    "3things"
   ],
   "hook_tips": [
-   "Kancada doğrudan Hintli oyuncuların ve mobil kullanıcıların bildiği popüler terimleri kullanın."
+   "Use 'सिर्फ 1%...' or high-stakes challenge hooks in the first 2 seconds.",
+   "Visually contrast two giant tech brands or game worlds instantly."
   ],
   "title_tips": [
-   "Başlıklarda emoji (🤯, 🔥) ve '1%' vurgusunu koruyun, Hinglish kelimeleri artırın."
+   "Keep titles punchy under 50 characters with strong Hindi-Hinglish words and fire/shock emojis.",
+   "Highlight rare game secrets or ultra-flagship phone comparisons."
   ],
-  "date": "2026-12-27T12:23"
+  "date": "2026-12-27T23:49"
  },
  "videos": [
   {
@@ -945,11 +948,6 @@
  "log": [
   {
    "t": "2026-12-19 21:44",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-19 21:44",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış şartlarında akıllı telefon bataryalarının donma mekanizmasını anlatan 25 saniyelik cut-paper animasyonlara odaklanmalıdır.; Doğrudan yüksek izlenme getiren 'didyouknow' ve 'versus' formatlarına öncelik verilmeli, düz fiyat ve indirim (deal=True) iç"
   },
@@ -1342,18 +1340,14 @@
    "t": "2026-12-27 19:38",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ब्रह्मांड के 6 सबसे हैरान करने वाले राज 🤯 #shorts #space"
+  },
+  {
+   "t": "2026-12-27 23:49",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Minecraft, GTA ve amiral gemisi telefon versus/didyouknow formatlarına kesinlikle devam edilecek.; Sıfır izlenmelerin yeni videolardan kaynaklandığı göz önüne alınarak hiçbir ana franchise silinmeyecek.; Fiyat/indirim (deal) odaklı içerikler Shorts algoritmasında zayıf ka"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-11T06:54",
-   "summary": "Verilerimiz, 'GTA 6 vs Mobile Gaming' (140 izlenme) ve emoji/versus quizlerinin en yüksek performansı verdiğini gösteriyor; animasyon stüdyomuzun ilk denemesi ise (bif faresi/kar tanesi temalı) 0 izlenme aldı, bu nedenle animasyonlara şimdilik ara verip kanıtlanmış oyun kıyaslama ve di̇d-you-know formatlarına odaklanmalıyız. Hindistan'daki devasa mobil oyun (BGMI/Free Fire) ve amiral gemisi telefon trendini (Samsung S26 vs iPhone 18 Pro) kullanarak rekabetçi içerikler üreteceğiz.",
-   "decisions": [
-    "0 izlenme alan animasyon (anim) formatını şimdilik askıya alıp, yüksek etkileşim alan versus ve quiz formatlarına odaklanıyoruz.",
-    "Hindistan pazarındaki büyük telefon (Samsung S26 / iPhone 18 Pro) ve kriket/oyun merakını birleştiren kıyaslama içeriklerine öncelik veriyoruz.",
-    "Saf fiyat/deal videolarını tamamen bırakarak, izleyicinin merak duygusunu tetikleyen 'didyouknow' ve 'versus' kancalarını güçlendiriyoruz."
-   ]
-  },
   {
    "date": "2026-12-12T00:13",
    "summary": "Verilerimiz, emoji quizleri, versus formatları ve GTA 6 gibi devasa oyun kıyaslamalarının (örn. 144 izlenme alan 'GTA 6 vs Mobile Gaming') en yüksek performansı verdiğini gösteriyor. 0 izlenme alan animasyon videosu (anim) formatı yanlış zamanlama veya kötü kancadan kaynaklanmış olabilir; ancak animasyon stüdyomuz için kış temalı kısa hikayelerle 1-2 deneme daha yapabiliriz. Fiyat/deal odaklı videolar izlenme alamadığı için tamamen bırakılıp, kitleyi ekran başında tutan kıyaslama ve bilgi (didyouknow) formatlarına odaklanmalıyız.",
@@ -1616,6 +1610,16 @@
     "Minecraft, GTA ve amiral gemisi akıllı telefon karşılaştırmaları gibi yüksek performanslı franchise'lara tam gaz devam edilecek.",
     "Deal (fiyat/indirim) odaklı ve sıfır çeken düşük performanslı içerikler tamamen bırakılacak.",
     "Animasyon stüdyosu için Kuzey Hindistan kış şartlarında akıllı telefon batarya fiziği ve kar tanesi oluşumu konularında cut-paper animasyonlar test edilecek."
+   ]
+  },
+  {
+   "date": "2026-12-27T23:49",
+   "summary": "Minecraft, GTA ve amiral gemisi telefon karşılaştırmaları 250-470 izlenme ile kanalın en güçlü içerikleri olmaya devam ederken, sıfır çeken konuların çoğu yeni yüklenen ve henüz zaman bulamamış videolardır; dolayısıyla hiçbir başarılı franchise silinmemelidir. Animasyon stüdyosu için henüz veri olmasa da, Kuzey Hindistan kış şartlarına uyarlanmış cut-paper animasyonlar test edilmelidir. Fiyat/indirim (deal) odaklı içerikler Shorts formatında zayıf kaldığından tamamen bırakılıp yüksek izlenme getiren oyun ve amiral gemisi telefonlara odaklanılacaktır.",
+   "decisions": [
+    "Minecraft, GTA ve amiral gemisi telefon versus/didyouknow formatlarına kesinlikle devam edilecek.",
+    "Sıfır izlenmelerin yeni videolardan kaynaklandığı göz önüne alınarak hiçbir ana franchise silinmeyecek.",
+    "Fiyat/indirim (deal) odaklı içerikler Shorts algoritmasında zayıf kaldığı için tamamen bırakılacak.",
+    "Animasyon stüdyosu için Kuzey Hindistan kış şartlarında telefon bataryalarının fiziği konusunda cut-paper animasyon testi yapılacak."
    ]
   }
  ]
