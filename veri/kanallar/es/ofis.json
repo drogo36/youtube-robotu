@@ -1529,29 +1529,31 @@
    "kind": "evergreen",
    "date": "2026-12-27 11:59",
    "views": 0
+  },
+  {
+   "id": "udjX6NSjcoM",
+   "title": "¡Filtración del Galaxy S27 Ultra! 🥶 #samsung #tech #shorts",
+   "format": "breaking",
+   "topic": "Galaxy S27 Ultra filtración",
+   "deal": false,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-27 19:22",
+   "views": 0
+  },
+  {
+   "id": "9n3HlmT8pZ4",
+   "title": "¡Supervivencia Al Frío Extremo Y Física 🧊! #shorts #ciencia",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-27 19:23",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-22 12:03",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Datos Locos De Free Fire 🎮 #freefire #gaming"
-  },
-  {
-   "t": "2026-12-22 12:08",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Datos Locos De Free Fire 🎮 #freefire #gaming"
-  },
-  {
-   "t": "2026-12-22 12:09",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Adivina el Videojuego Navideño 🎄 #shorts #christmas"
-  },
-  {
-   "t": "2026-12-22 19:57",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "5/10 — geri çevrildi, yeniden yazılıyor (El título incluye etiquetas en inglés ('#gaming', '#shorts') lo cual viola la regla de que todo el contenido (incluyendo el título) debe estar enteramente en español latinoamericano.)"
-  },
   {
    "t": "2026-12-22 19:57",
    "role": "Baş Senarist",
@@ -1931,6 +1933,26 @@
    "t": "2026-12-27 11:59",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Datos ocultos de Pokémon ❄️ #gaming #christmas"
+  },
+  {
+   "t": "2026-12-27 19:16",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "5/10 — geri çevrildi, yeniden yazılıyor (Factual safety violation: The headline only mentions 5 colors and a February 2027 launch. The script introduces a completely fabricated 'modo océano para grabar bajo el agua' which is neither in the source headline nor verified fact/rumor from it.; Hook stren"
+  },
+  {
+   "t": "2026-12-27 19:16",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: ¡Filtración del Galaxy S27 Ultra! 🥶 #samsung #tech #shorts"
+  },
+  {
+   "t": "2026-12-27 19:22",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¡Filtración del Galaxy S27 Ultra! 🥶 #samsung #tech #shorts"
+  },
+  {
+   "t": "2026-12-27 19:23",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¡Supervivencia Al Frío Extremo Y Física 🧊! #shorts #ciencia"
   }
  ],
  "reviews": [
