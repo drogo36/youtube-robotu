@@ -1555,34 +1555,31 @@
    "date": "2026-12-27 19:23",
    "views": 0,
    "checked": "2026-12-27 23:46"
+  },
+  {
+   "id": "ksnd6vBk3p0",
+   "title": "¡Secretos ocultos del iPhone! 📱 #tech #shorts",
+   "format": "didyouknow",
+   "topic": "IPhone",
+   "deal": true,
+   "score": 9,
+   "kind": "evergreen",
+   "date": "2026-12-28 04:16",
+   "views": 0
+  },
+  {
+   "id": "fps5POhXBd8",
+   "title": "¡Locura musical con GTA 6! 🤯 #gta6 #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "gta 6 spotify soundtrack",
+   "deal": false,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-28 04:22",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-22 20:09",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "10/10 ile onaylandı: Xbox Live Colapsa Navidad ❄️ #xbox #gaming #shorts"
-  },
-  {
-   "t": "2026-12-22 20:14",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Xbox Live Colapsa Navidad ❄️ #xbox #gaming #shorts"
-  },
-  {
-   "t": "2026-12-23 01:01",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-23 01:01",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Ticari ve fiyat/indirim odaklı (deal=True) içerikleri tamamen durduruyoruz çünkü izlenme oranları sıfır.; Yüksek etkileşim getiren 'didyouknow' ve 'breaking' formatlarına ağırlık veriyoruz; özellikle akıllı telefon trendleri ve oyun sırları çok iyi performans gösteriyor.;"
-  },
-  {
-   "t": "2026-12-23 01:03",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: ¿Sobrevives este reto gamer? 🎄 #shorts #christmas"
-  },
   {
    "t": "2026-12-23 05:27",
    "role": "Yayın Yönetmeni",
@@ -1957,6 +1954,31 @@
    "t": "2026-12-27 23:46",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: İzleyiciler tarafından tamamen görmezden gelinen ticari ve fiyat odaklı (deal=True) içerikleri kesinlikle sonlandırıyoruz.; Meksika ve LATAM'da arama trendlerini sallayan Samsung Galaxy S27 Ultra ve akıllı telefon ekran teknolojilerini didyouknow formatıyla işliyoruz.; En"
+  },
+  {
+   "t": "2026-12-28 04:11",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: ¡Secretos ocultos del iPhone! 📱 #tech #shorts"
+  },
+  {
+   "t": "2026-12-28 04:16",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¡Secretos ocultos del iPhone! 📱 #tech #shorts"
+  },
+  {
+   "t": "2026-12-28 04:17",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (El título usa hashtags que no forman parte estricta del título en español latino, pero más grave aún: no hay errores de tipeo, sin embargo, el título incluye '#gta6 #gaming #shorts' que tecnológicamente están en inglés/términos globales, aunque aceptables. El"
+  },
+  {
+   "t": "2026-12-28 04:17",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: ¡Locura musical con GTA 6! 🤯 #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-28 04:22",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¡Locura musical con GTA 6! 🤯 #gta6 #gaming #shorts"
   }
  ],
  "reviews": [
