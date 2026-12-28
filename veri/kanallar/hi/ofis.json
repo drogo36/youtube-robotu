@@ -943,14 +943,20 @@
    "kind": "rank",
    "date": "2026-12-27 19:38",
    "views": 0
+  },
+  {
+   "id": "sTDIKZS7JwU",
+   "title": "सिर्फ 1% लोग 5/5 लाएंगे 🤯 #shorts",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-28 04:31",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-19 21:44",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış şartlarında akıllı telefon bataryalarının donma mekanizmasını anlatan 25 saniyelik cut-paper animasyonlara odaklanmalıdır.; Doğrudan yüksek izlenme getiren 'didyouknow' ve 'versus' formatlarına öncelik verilmeli, düz fiyat ve indirim (deal=True) iç"
-  },
   {
    "t": "2026-12-20 01:21",
    "role": "Yayın Kurulu Başkanı",
@@ -1345,6 +1351,11 @@
    "t": "2026-12-27 23:49",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Minecraft, GTA ve amiral gemisi telefon versus/didyouknow formatlarına kesinlikle devam edilecek.; Sıfır izlenmelerin yeni videolardan kaynaklandığı göz önüne alınarak hiçbir ana franchise silinmeyecek.; Fiyat/indirim (deal) odaklı içerikler Shorts algoritmasında zayıf ka"
+  },
+  {
+   "t": "2026-12-28 04:31",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: सिर्फ 1% लोग 5/5 लाएंगे 🤯 #shorts"
   }
  ],
  "reviews": [
