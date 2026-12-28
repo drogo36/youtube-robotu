@@ -1,8 +1,8 @@
 {
  "strategy": {
-  "summary_tr": "Kanal analizi, yüksek izlenme getiren didyouknow formatındaki teknik ve şaşırtıcı bilim gerçeklerinin ortalamanın çok üzerine çıktığını, saf reklam içeren veya tekrarlayan düşük kaliteli içeriklerin ise sıfır çektiğini göstermektedir. Yeni animasyon stüdyomuz henüz bu veri setinde yer almıyor ancak görsel anlatım potansiyeli yüksek kış bilimleri için haftada bir cut-paper animasyon üretmeye devam etmelidir. ABD gündemindeki telefon dayanıklılık trendleri ve teknoloji merakı, kanalımızın ana odak noktası olmalıdır.",
+  "summary_tr": "Kanal analizi, teknik ve şaşırtıcı bilim gerçeklerini içeren didyouknow formatındaki içeriklerin (örneğin elmasın kurşun kaleme dönüşmesi ve Coca-Cola sırları) en yüksek etkileşimi aldığını, saf reklam (deal) içeren veya tekrar eden basit quiz formatlarının ise sıfır çektiğini kanıtlamaktadır. Yeni animasyon stüdyomuz henüz bu veri setinde yer almıyor ancak görsel anlatım potansiyeli yüksek kış bilimleri için haftada bir cut-paper animasyon üretmeye devam etmelidir. ABD gündemindeki telefon dayanıklılık trendleri ve teknoloji merakı, kanalımızın ana odak noktası olmalıdır.",
   "decisions_tr": [
-   "Animasyon stüdyosu, kış dönemi için 'How phone batteries die in extreme cold' ve 'How giant data centers cool themselves' konularında 25 saniyelik cut-paper animasyon hikayeler üretmelidir.",
+   "Animasyon stüdyosu, kış dönemi için 'Lithium-ion battery' ve 'Data center' konularında 25 saniyelik cut-paper animasyon hikayeler üretmelidir.",
    "ABD gündemindeki popüler teknoloji, telefon dayanıklılık testleri ve yapay zeka trendleri didyouknow formatına dönüştürülecektir.",
    "Saf reklam (deal) içeren düşük performanslı videolar ve tekrar eden basit quizler askıya alınarak yüksek etkileşimli popüler bilim gerçeklerine odaklanılacaktır."
   ],
@@ -24,26 +24,27 @@
    "tech facts",
    "winter science",
    "phone durability",
-   "AI infrastructure"
+   "AI data centers"
   ],
   "avoid": [
-   "repetitive low-effort emoji quizzes",
-   "pure deal-focused sales videos without strong entertainment value"
+   "pure commercial deals",
+   "repetitive low-effort winter emoji quizzes",
+   "gaming-era style clickbait without facts"
   ],
   "prefer_formats": [
    "didyouknow",
    "3things",
-   "hottake"
+   "breaking"
   ],
   "hook_tips": [
-   "Start with a counter-intuitive tech or winter fact within the first 2 seconds.",
-   "Use visual shock value questions like 'Your phone is secretly doing this...'"
+   "Start with an unbelievable physical contrast or a shocking tech paradox in the first 2 seconds.",
+   "Use direct questions about everyday devices failing in winter."
   ],
   "title_tips": [
-   "Keep titles under 50 characters with high-curiosity words like 'Secret', 'Never', or 'Instantly'.",
-   "Leverage trending tech and winter keywords naturally."
+   "Keep titles under 50 characters with strong curiosity gaps.",
+   "Use words that sound fake but are 100% scientifically true."
   ],
-  "date": "2026-12-27T20:28"
+  "date": "2026-12-28T06:27"
  },
  "videos": [
   {
@@ -2125,19 +2126,20 @@
    "kind": "evergreen",
    "date": "2026-12-28 02:09",
    "views": 0
+  },
+  {
+   "id": "Buhfy1yQRRc",
+   "title": "Ranking Insane Winter Physics Facts 🥶 #shorts #physics",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-28 06:29",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-22 04:42",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "5/10 — geri çevrildi, yeniden yazılıyor (The title contains an irrelevant emoji and tag (❄️, #winter) that confuse the topic.; Repetitive, low-effort filler transitions back-to-back ('But wait for the twist', 'But here is where it gets weird') kill retention.)"
-  },
-  {
-   "t": "2026-12-22 04:42",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Data Centers Use More Power Than Countries ⚡ #gaming #ai #shorts"
-  },
   {
    "t": "2026-12-22 04:49",
    "role": "Yayın Yönetmeni",
@@ -2527,18 +2529,19 @@
    "t": "2026-12-28 02:09",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Coca-Cola's Insane Secret Rules 🥶 #winter #christmas #shorts"
+  },
+  {
+   "t": "2026-12-28 06:27",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış dönemi için 'Lithium-ion battery' ve 'Data center' konularında 25 saniyelik cut-paper animasyon hikayeler üretmelidir.; ABD gündemindeki popüler teknoloji, telefon dayanıklılık testleri ve yapay zeka trendleri didyouknow formatına dönüştürülecektir"
+  },
+  {
+   "t": "2026-12-28 06:29",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Ranking Insane Winter Physics Facts 🥶 #shorts #physics"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-14T05:28",
-   "summary": "Animasyon stüdyomuzun ürettiği 'Kar Tanesi' videosu 200 izlenmeyle kanal ortalamasını yakalarken, uzay, elmas yağmuru (412 izlenme) ve bilim temalı 'didyouknow' videoları açık ara en yüksek izlenmeyi getirmiştir. Stüdyo, izleyicinin görsel merakını tetiklemek için 'Spacex Launch' ve uzayda donma gibi temalarda animasyon üretmeye devam etmelidir. Düşük performans gösteren fırsat (deal) ve zayıf oranlı içerikler tamamen durdurulmalı, bilim, uzay ve teknoloji odaklı projelere ağırlık verilmelidir.",
-   "decisions": [
-    "Animasyon stüdyosu 'Spacex Launch' ve uzayda fiziksel donma süreçlerini anlatan 25 saniyelik yeni animasyon hikayeleri hazırlayacak.",
-    "ABD gündemindeki teknoloji, Space X ve Waymo gibi trendleri 'didyouknow' ve '3things' formatlarıyla orijinal bağlam ekleyerek işleyeceğiz.",
-    "Düşük performans gösteren fırsat (deal) içerikleri tamamen durdurulacak, en çok izlenen bilim ve uzay odaklı videolara öncelik verilecek."
-   ]
-  },
   {
    "date": "2026-12-14T14:03",
    "summary": "Elmas yağmuru (412 izlenme) ve ranking/space temalı videolarımız kanal ortalamasının üzerine çıkarak en yüksek izlenmeyi getirmiştir; animasyon stüdyomuzun ürettiği 'Kar Tanesi' videosu da standart formatlarla eşdeğer başarı yakalamıştır. Bu doğrultuda, uzay fiziği ve hava durumu (forecast) temalı konulara animasyon stüdyosunda yer vermeli, düşük performans gösteren deal (fırsat) içeriklerini tamamen durdurarak bilim, uzay ve teknoloji odaklı didyouknow ve 3things formatlarına ağırlık vermeliyiz.",
@@ -2796,6 +2799,15 @@
    "summary": "Kanal analizi, yüksek izlenme getiren didyouknow formatındaki teknik ve şaşırtıcı bilim gerçeklerinin ortalamanın çok üzerine çıktığını, saf reklam içeren veya tekrarlayan düşük kaliteli içeriklerin ise sıfır çektiğini göstermektedir. Yeni animasyon stüdyomuz henüz bu veri setinde yer almıyor ancak görsel anlatım potansiyeli yüksek kış bilimleri için haftada bir cut-paper animasyon üretmeye devam etmelidir. ABD gündemindeki telefon dayanıklılık trendleri ve teknoloji merakı, kanalımızın ana odak noktası olmalıdır.",
    "decisions": [
     "Animasyon stüdyosu, kış dönemi için 'How phone batteries die in extreme cold' ve 'How giant data centers cool themselves' konularında 25 saniyelik cut-paper animasyon hikayeler üretmelidir.",
+    "ABD gündemindeki popüler teknoloji, telefon dayanıklılık testleri ve yapay zeka trendleri didyouknow formatına dönüştürülecektir.",
+    "Saf reklam (deal) içeren düşük performanslı videolar ve tekrar eden basit quizler askıya alınarak yüksek etkileşimli popüler bilim gerçeklerine odaklanılacaktır."
+   ]
+  },
+  {
+   "date": "2026-12-28T06:27",
+   "summary": "Kanal analizi, teknik ve şaşırtıcı bilim gerçeklerini içeren didyouknow formatındaki içeriklerin (örneğin elmasın kurşun kaleme dönüşmesi ve Coca-Cola sırları) en yüksek etkileşimi aldığını, saf reklam (deal) içeren veya tekrar eden basit quiz formatlarının ise sıfır çektiğini kanıtlamaktadır. Yeni animasyon stüdyomuz henüz bu veri setinde yer almıyor ancak görsel anlatım potansiyeli yüksek kış bilimleri için haftada bir cut-paper animasyon üretmeye devam etmelidir. ABD gündemindeki telefon dayanıklılık trendleri ve teknoloji merakı, kanalımızın ana odak noktası olmalıdır.",
+   "decisions": [
+    "Animasyon stüdyosu, kış dönemi için 'Lithium-ion battery' ve 'Data center' konularında 25 saniyelik cut-paper animasyon hikayeler üretmelidir.",
     "ABD gündemindeki popüler teknoloji, telefon dayanıklılık testleri ve yapay zeka trendleri didyouknow formatına dönüştürülecektir.",
     "Saf reklam (deal) içeren düşük performanslı videolar ve tekrar eden basit quizler askıya alınarak yüksek etkileşimli popüler bilim gerçeklerine odaklanılacaktır."
    ]
