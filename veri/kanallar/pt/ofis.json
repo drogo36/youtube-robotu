@@ -720,14 +720,20 @@
    "date": "2026-12-27 19:30",
    "views": 24,
    "checked": "2026-12-27 23:47"
+  },
+  {
+   "id": "Kgp8RnVJCzY",
+   "title": "Lugares Extremos da Terra Mais Insanos 🌋 #shorts #curiosidades",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-28 04:24",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-19 11:22",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Fiyat ve indirim odaklı (deal=True) içerikler tamamen kaldırılıyor; tüm odak mobil oyunlar (Brawl Stars, Roblox, Free Fire) ve donanım içeriklerine veriliyor.; Animasyon stüdyosu (format=anim), Brezilya'nın yaz sıcaklığında plajda oyun oynarken eriyen telefon bataryası ve"
-  },
   {
    "t": "2026-12-19 11:23",
    "role": "Yayın Kurulu Başkanı",
@@ -1122,6 +1128,11 @@
    "t": "2026-12-27 23:47",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Brawl Stars, Minecraft, Roblox ve Free Fire gibi mobil oyun odaklı içeriklere ve yüksek izlenme getiren 'didyouknow' ile '3things' formatlarına ağırlık verilecek.; Animasyon stüdyosu (format=anim), Brezilya yazında plajda aşırı ısınan telefonlar temalı 25 saniyelik cut-pa"
+  },
+  {
+   "t": "2026-12-28 04:24",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Lugares Extremos da Terra Mais Insanos 🌋 #shorts #curiosidades"
   }
  ],
  "reviews": [
