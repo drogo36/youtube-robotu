@@ -2137,14 +2137,20 @@
    "kind": "rank",
    "date": "2026-12-28 06:29",
    "views": 0
+  },
+  {
+   "id": "udeHsBtdLjM",
+   "title": "Only 1% Pass This Winter Test 🥶 #shorts #winter",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-28 11:17",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-22 04:49",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Data Centers Use More Power Than Countries ⚡ #gaming #ai #shorts"
-  },
   {
    "t": "2026-12-22 04:49",
    "role": "Yayın Kurulu Başkanı",
@@ -2539,6 +2545,11 @@
    "t": "2026-12-28 06:29",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Ranking Insane Winter Physics Facts 🥶 #shorts #physics"
+  },
+  {
+   "t": "2026-12-28 11:17",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Only 1% Pass This Winter Test 🥶 #shorts #winter"
   }
  ],
  "reviews": [
