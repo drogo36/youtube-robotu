@@ -1,6 +1,6 @@
 {
  "strategy": {
-  "summary_tr": "Performans verilerimiz, didyouknow ve 3things formatlarının (özellikle Roblox, Minecraft ve akıllı telefon teknolojileri) 900+ izlenme ile zirvede olduğunu, ticari/fiyat odaklı (deal=True) içeriklerin ise tamamen çöktüğünü kanıtlıyor. Animasyon stüdyomuz henüz veri üretmemiş olsa da, kış ve teknoloji temalı 25 saniyelik cut-paper hikayeler için büyük bir potansiyel taşıyor ve bu alanda testlere devam etmeliyiz. Sıfır çeken videolar konu ölümünü değil zayıf kancaları gösterdiği için Roblox ve Minecraft gibi en güçlü nişlerimizi asla durdurmuyoruz.",
+  "summary_tr": "Performans verilerimiz, didyouknow ve 3things formatlarının (Roblox, Minecraft ve akıllı telefon teknolojileri) 1000'e yakın izlenme ile en iyi sonucu verdiğini, ticari/fiyat odaklı (deal=True) içeriklerin ise izleyiciler tarafından tamamen görmezden gelindiğini açıkça kanıtlıyor. Animasyon stüdyomuz henüz bu veri setinde doğrudan listelenmemiş olsa da, kış ve teknoloji temalı 25 saniyelik cut-paper hikayeler için büyük bir potansiyel taşıyor ve bu alanda testlere devam etmeliyiz. Sıfır çeken videolar konu ölümünü değil zayıf kancaları gösterdiği için Roblox ve Minecraft gibi en güçlü nişlerimizi asla durdurmuyoruz.",
   "decisions_tr": [
    "İzleyiciler tarafından tamamen görmezden gelinen ticari ve fiyat odaklı (deal=True) içerikleri kesinlikle sonlandırıyoruz.",
    "Meksika ve LATAM'da arama trendlerini sallayan Samsung Galaxy S27 Ultra ve akıllı telefon ekran teknolojilerini didyouknow formatıyla işliyoruz.",
@@ -18,20 +18,20 @@
    "Samsung Galaxy",
    "Roblox",
    "Minecraft",
-   "IPhone",
+   "Smartphone",
    "PlayStation 5"
   ],
   "focus": [
    "Roblox",
    "Minecraft",
    "Samsung Galaxy S27 Ultra",
-   "Tech secrets",
-   "Winter gaming mechanics"
+   "iPhone",
+   "Gaming Tech"
   ],
   "avoid": [
-   "Deal=True price comparison videos",
-   "Generic quiz-emoji spam with zero views",
-   "Dry tech specs without visual hooks"
+   "deal=True price tags",
+   "low-performing generic rank lists",
+   "stale Christmas hooks after the holidays"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -39,14 +39,12 @@
    "breaking"
   ],
   "hook_tips": [
-   "Start immediately with the most shocking phone or gaming secret within the first 2 seconds.",
-   "Use high-interest local search terms like 'Samsung S27 Ultra' right in the opening text overlay."
+   "Start with an urgent visual or local search trend question immediately in the first 2 seconds."
   ],
   "title_tips": [
-   "Keep titles under 50 characters with high-impact emojis.",
-   "Use urgent and mysterious wording like 'Nadie sabía esto' or 'El error secreto'."
+   "Keep titles punchy under 50 characters, using local tech hype keywords and emojis."
   ],
-  "date": "2026-12-27T23:46"
+  "date": "2026-12-28T11:13"
  },
  "videos": [
   {
@@ -1577,29 +1575,31 @@
    "kind": "news",
    "date": "2026-12-28 04:22",
    "views": 0
+  },
+  {
+   "id": "R5LNOBcrWHo",
+   "title": "¿Adivinas el juego con emojis? 🎄 #shorts",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-28 11:14",
+   "views": 0
+  },
+  {
+   "id": "wjaqlEvu0Aw",
+   "title": "Galaxy S27 Ultra: ¿Sin negro clásico? 📱 #samsung #tech #shorts",
+   "format": "3things",
+   "topic": "Samsung Galaxy S27 Ultra colores",
+   "deal": true,
+   "score": 9,
+   "kind": "news",
+   "date": "2026-12-28 11:21",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-23 05:27",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: ¡Los Extremos De Hielo Más Locos! 🧊 #shorts #frio"
-  },
-  {
-   "t": "2026-12-23 13:11",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-23 13:15",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Ticari ve fiyat/indirim odaklı (deal=True) içerikleri tamamen durduruyoruz çünkü izlenme getirmiyorlar.; Yüksek etkileşim alan 'didyouknow' ve 'breaking' formatlarına, özellikle akıllı telefon trendleri ve oyun sırlarına odaklanıyoruz.; Animasyon stüdyomuz için Samsung Ga"
-  },
-  {
-   "t": "2026-12-23 13:16",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "5/10 — geri çevrildi, yeniden yazılıyor (El título incluye un emoji navideño ('⛄') e hashtags ('#roblox #christmas') que no aportan valor y el uso de '#christmas' en un contexto de demanda legal y seguridad infantil es irrelevante.; El gancho inicial ('No creerás por qué...') peca de sensacionalismo"
-  },
   {
    "t": "2026-12-23 13:16",
    "role": "Baş Senarist",
@@ -1979,19 +1979,29 @@
    "t": "2026-12-28 04:22",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¡Locura musical con GTA 6! 🤯 #gta6 #gaming #shorts"
+  },
+  {
+   "t": "2026-12-28 11:13",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: İzleyiciler tarafından tamamen görmezden gelinen ticari ve fiyat odaklı (deal=True) içerikleri kesinlikle sonlandırıyoruz.; Meksika ve LATAM'da arama trendlerini sallayan Samsung Galaxy S27 Ultra ve akıllı telefon ekran teknolojilerini didyouknow formatıyla işliyoruz.; En"
+  },
+  {
+   "t": "2026-12-28 11:14",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¿Adivinas el juego con emojis? 🎄 #shorts"
+  },
+  {
+   "t": "2026-12-28 11:15",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: Galaxy S27 Ultra: ¿Sin negro clásico? 📱 #samsung #tech #shorts"
+  },
+  {
+   "t": "2026-12-28 11:21",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Galaxy S27 Ultra: ¿Sin negro clásico? 📱 #samsung #tech #shorts"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-12T14:12",
-   "summary": "En yüksek izlenmelerimiz 'breaking' oyun haberleri, 'versus' telefon kıyaslamaları ve etkileşimli emoji/yılbaşı quiz'lerinden gelirken, stüdyonun tek üretim denemesi olan saf animasyon videosu (kar tanesi) 1 izlenmede kalarak kitlemizin ilgisini çekmediğini kanıtladı; ancak bu stüdyo kapatılmak yerine doğa yerine oyun mitlerine kaydırılmalıdır. Doğrudan satış (deal=True) ve kuru fiyat videoları dipte kalırken, Meksika ve LATAM'da devasa arama hacmine sahip akiral gemisi telefon ekran karşılaştırmaları ile GTA 6 ve Minecraft eksenli içerikler açık ara kazanıyor. Bu doğrultuda saf fiyat/indirim odaklı formatları bırakıp, telefon ekran testleri ve yüksek etkileşimli oyun formatlarına odaklanacağız.",
-   "decisions": [
-    "Meksika ve LATAM'da arama rekorları kıran amiral gemisi telefon ekranı kıyaslamalarını (iPhone vs Samsung) 'versus' formatıyla acilen üretime alacağız.",
-    "Animasyon stüdyosunun (format=anim) başarısız doğa denemesi yerine, Minecraft Creeper'ın doğuşu veya ilk PlayStation konsolunun piksel evrimi gibi 25 saniyelik ikonik oyun hikayelerine odaklanmasını sağlayacağız.",
-    "Aralık ayı posadas ve kış dönemi ruhuna uygun olarak, konsolsuz bulut oyunculuğu ve kışlık oyun ipuçlarını 'didyouknow' formatıyla işleyeceğiz.",
-    "Doğrudan satış ve indirim (deal=True) odaklı videoları tamamen durduracağız; çünkü izlenmeyen videonun satış getirmeyeceği kanıtlanmıştır."
-   ]
-  },
   {
    "date": "2026-12-13T05:59",
    "summary": "En yüksek izlenmelerimiz 'versus' formatındaki amiral gemisi telefon ekran karşılaştırmalarından, 'breaking' oyun haberlerinden ve kış/yılbaşı temalı quiz'lerden gelirken, animasyon stüdyosunun tek denemesi olan kar tanesi videosu 1 izlenmede kalarak başarısız olmuştur; ancak bu stüdyo kapatılmayıp oyun mitleri ve donanım ikonlarına (örneğin Minecraft Creeper veya ilk PlayStation) yönlendirilmelidir. Doğrudan satış (deal=True) ve kuru fiyat videoları dipte kalırken, Meksika ve LATAM'da devasa arama hacmine sahip akıllı telefon ekran kıyaslamaları (iPhone vs Samsung) ile GTA 6 ve Minecraft eksenli içerikler açık ara kazanmaktadır. Bu doğrultuda saf fiyat odaklı formatları bırakıp, telefon ekran testleri ve yüksek etkileşimli oyun formatlarına odaklanacağız.",
@@ -2264,6 +2274,16 @@
   {
    "date": "2026-12-27T23:46",
    "summary": "Performans verilerimiz, didyouknow ve 3things formatlarının (özellikle Roblox, Minecraft ve akıllı telefon teknolojileri) 900+ izlenme ile zirvede olduğunu, ticari/fiyat odaklı (deal=True) içeriklerin ise tamamen çöktüğünü kanıtlıyor. Animasyon stüdyomuz henüz veri üretmemiş olsa da, kış ve teknoloji temalı 25 saniyelik cut-paper hikayeler için büyük bir potansiyel taşıyor ve bu alanda testlere devam etmeliyiz. Sıfır çeken videolar konu ölümünü değil zayıf kancaları gösterdiği için Roblox ve Minecraft gibi en güçlü nişlerimizi asla durdurmuyoruz.",
+   "decisions": [
+    "İzleyiciler tarafından tamamen görmezden gelinen ticari ve fiyat odaklı (deal=True) içerikleri kesinlikle sonlandırıyoruz.",
+    "Meksika ve LATAM'da arama trendlerini sallayan Samsung Galaxy S27 Ultra ve akıllı telefon ekran teknolojilerini didyouknow formatıyla işliyoruz.",
+    "En çok izlenen garantili nişlerimiz olan Roblox ve Minecraft içeriklerini güçlü kancalarla kesinlikle devam ettiriyoruz.",
+    "Animasyon stüdyomuz için kar tanesi ve kış teknolojisi temalı 25 saniyelik cut-paper hikayelerle yeni testler planlıyoruz."
+   ]
+  },
+  {
+   "date": "2026-12-28T11:13",
+   "summary": "Performans verilerimiz, didyouknow ve 3things formatlarının (Roblox, Minecraft ve akıllı telefon teknolojileri) 1000'e yakın izlenme ile en iyi sonucu verdiğini, ticari/fiyat odaklı (deal=True) içeriklerin ise izleyiciler tarafından tamamen görmezden gelindiğini açıkça kanıtlıyor. Animasyon stüdyomuz henüz bu veri setinde doğrudan listelenmemiş olsa da, kış ve teknoloji temalı 25 saniyelik cut-paper hikayeler için büyük bir potansiyel taşıyor ve bu alanda testlere devam etmeliyiz. Sıfır çeken videolar konu ölümünü değil zayıf kancaları gösterdiği için Roblox ve Minecraft gibi en güçlü nişlerimizi asla durdurmuyoruz.",
    "decisions": [
     "İzleyiciler tarafından tamamen görmezden gelinen ticari ve fiyat odaklı (deal=True) içerikleri kesinlikle sonlandırıyoruz.",
     "Meksika ve LATAM'da arama trendlerini sallayan Samsung Galaxy S27 Ultra ve akıllı telefon ekran teknolojilerini didyouknow formatıyla işliyoruz.",
