@@ -1,6 +1,6 @@
 {
  "strategy": {
-  "summary_tr": "En yüksek izlenmeler Brawl Stars, Minecraft ve Samsung Galaxy S27 Ultra gibi merak uyandıran didyouknow ve emoji quiz formatlarından gelmektedir; doğrudan satış (deal) içeren veya fiyat odaklı videolar ise izlenmeyi baskıladığı için tamamen bırakılmalıdır. El yapımı animasyon stüdyomuzun 'Kar Tanesi' tarzı içerikleri henüz yeterli kitleyi yakalayamasa da kış temalı nostalji için ayda bir kez denenmelidir. Türkiye'nin yılbaşı ikramiye çılgınlığı ve teknoloji trendleri, oyun dünyasıyla harmanlanarak didyouknow ve breaking formatlarında hızla işlenmelidir.",
+  "summary_tr": "En yüksek izlenmeler Brawl Stars, Minecraft ve Samsung Galaxy S27 Ultra gibi merak uyandıran didyouknow ve emoji quiz formatlarından gelmektedir; doğrudan satış (deal) içeren veya fiyat odaklı videolar ise izlenmeyi baskıladığı için tamamen bırakılmalıdır. El yapımı animasyon stüdyomuzun verileri henüz standart video formatlarının gerisinde kalsa da, kış ve yılbaşı nostaljisi için Metin2 veya Minecraft temalı 25 saniyelik duygusal hikayelerle ayda bir kez denenmeye devam etmelidir. Türkiye'nin yılbaşı ikramiye çılgınlığı, donanım testleri ve güncel teknoloji trendleri, oyun dünyasıyla harmanlanarak didyouknow ve breaking formatlarında hızla işlenmelidir.",
   "decisions_tr": [
    "Animasyon stüdyosu kapatılmamalı; Metin2 nostaljisi veya kış temalı Minecraft hikayesiyle 25 saniyelik yeni bir animasyon denemesi yapılmalıdır.",
    "Doğrudan satış (deal) ve fiyat odaklı tüm içerikler tamamen kaldırılmalı, odak tamamen bilgi, merak ve eğlenceye verilmelidir.",
@@ -24,12 +24,13 @@
    "Brawl Stars",
    "Minecraft",
    "Samsung Galaxy S27 Ultra",
-   "Metin2 nostalgia"
+   "Metin2 Nostalgia",
+   "GTA 6"
   ],
   "avoid": [
-   "Direct sales and deal-focused videos",
-   "Price comparison tags",
-   "Generic political or religious topics"
+   "Direct sales and deal/price-focused content",
+   "Complex political or non-gaming local search trends",
+   "Low-effort duplicate titles"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -37,12 +38,14 @@
    "3things"
   ],
   "hook_tips": [
-   "Start with a shocking gaming secret or high-value number in the first 2 seconds."
+   "Start immediately with a shocking gaming fact or visual question within the first 2 seconds.",
+   "Use familiar Turkish gaming terminology like '+9 yakmak' or 'Brawl Pass' to instantly capture local attention."
   ],
   "title_tips": [
-   "Use local gaming slang and emotional triggers like 'Sırları' or 'Şoke Edici'."
+   "Keep titles punchy with high-curiosity emojis like 🤯, ❄️, and 🎄.",
+   "Highlight extreme contrasts or hidden secrets to boost click-through rates."
   ],
-  "date": "2026-12-27T23:48"
+  "date": "2026-12-28T11:24"
  },
  "videos": [
   {
@@ -732,11 +735,6 @@
  "log": [
   {
    "t": "2026-12-18 22:16",
-   "role": "Veri Analisti",
-   "text": "30 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-18 22:16",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Animasyon stüdyosu, sıfır çeken doğa temaları yerine Türkiye'de milyon izlenen Brawl Stars animasyon trendine veya Metin2 +9 kılıç basma nostaljisine odaklanarak 25 saniyelik cut-paper hikayeler üretmelidir.; Fiyat, taksit, Milli Piyango bütçesi ve deal (indirim) içeren t"
   },
@@ -1129,18 +1127,14 @@
    "t": "2026-12-28 04:30",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Brawl Stars'ta 100'den Fazla Karakter Var! 🤯 #brawlstars #oyun #shorts"
+  },
+  {
+   "t": "2026-12-28 11:24",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu kapatılmamalı; Metin2 nostaljisi veya kış temalı Minecraft hikayesiyle 25 saniyelik yeni bir animasyon denemesi yapılmalıdır.; Doğrudan satış (deal) ve fiyat odaklı tüm içerikler tamamen kaldırılmalı, odak tamamen bilgi, merak ve eğlenceye verilmelidir."
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-12T14:27",
-   "summary": "Animasyon stüdyomuzun 'Kar Tanesi' videosu 0 izlenmede kaldı; ancak bu format tamamen kapatılmamalı, sadece görsel ve nostaljik hikayelere odaklanarak seyreltilmelidir. Kitlemiz genel olarak emoji testleri, PlayStation sırları ve mobil cihaz kıyaslamalarına yüksek etkileşim verirken, kuru fiyat/deal videoları ciddi şekilde düşük izlenme almaktadır.",
-   "decisions": [
-    "Animasyon stüdyosu tamamen kapatılmayacak, ayda bire düşürülerek sadece nostaljik temalara (örn. Metin2 ilk günleri) odaklanacak.",
-    "Fiyat ve deal odaklı içerikler yerine izlenme getiren yüksek etkileşimli kancalara ve versus/didyouknow formatlarına öncelik verilecek.",
-    "Türkiye'deki güncel Samsung/mobil trendleri ve PlayStation sırları günün prime-time saatlerinde yayına alınacak."
-   ]
-  },
   {
    "date": "2026-12-13T06:12",
    "summary": "Kitlemiz didyouknow, versus ve quiz formatlarına ortalama 800-1000 arası yüksek izlenmeyle yanıt verirken, kuru animasyon (Kar Tanesi) ve deal/fiyat odaklı videolar tamamen çökmüştür. Animasyon stüdyosu kapatılmamalı, ayda bire düşürülerek Türkiye'nin popüler nostaljik çizgi filmleri veya Metin2 gibi efsanevi hikayelere yönlendirilmelidir. Güncel Samsung/iPhone kıyaslama trendi ve PlayStation sırları ise prime-time için en güvenilir izlenme motorlarımızdır.",
@@ -1396,6 +1390,15 @@
   {
    "date": "2026-12-27T23:48",
    "summary": "En yüksek izlenmeler Brawl Stars, Minecraft ve Samsung Galaxy S27 Ultra gibi merak uyandıran didyouknow ve emoji quiz formatlarından gelmektedir; doğrudan satış (deal) içeren veya fiyat odaklı videolar ise izlenmeyi baskıladığı için tamamen bırakılmalıdır. El yapımı animasyon stüdyomuzun 'Kar Tanesi' tarzı içerikleri henüz yeterli kitleyi yakalayamasa da kış temalı nostalji için ayda bir kez denenmelidir. Türkiye'nin yılbaşı ikramiye çılgınlığı ve teknoloji trendleri, oyun dünyasıyla harmanlanarak didyouknow ve breaking formatlarında hızla işlenmelidir.",
+   "decisions": [
+    "Animasyon stüdyosu kapatılmamalı; Metin2 nostaljisi veya kış temalı Minecraft hikayesiyle 25 saniyelik yeni bir animasyon denemesi yapılmalıdır.",
+    "Doğrudan satış (deal) ve fiyat odaklı tüm içerikler tamamen kaldırılmalı, odak tamamen bilgi, merak ve eğlenceye verilmelidir.",
+    "Türkiye'nin güncel arama trendleri olan Samsung Galaxy S27 Ultra ve yılbaşı ikramiye atmosferi, oyun dünyasıyla harmanlanarak didyouknow ve breaking formatlarında üretilmelidir."
+   ]
+  },
+  {
+   "date": "2026-12-28T11:24",
+   "summary": "En yüksek izlenmeler Brawl Stars, Minecraft ve Samsung Galaxy S27 Ultra gibi merak uyandıran didyouknow ve emoji quiz formatlarından gelmektedir; doğrudan satış (deal) içeren veya fiyat odaklı videolar ise izlenmeyi baskıladığı için tamamen bırakılmalıdır. El yapımı animasyon stüdyomuzun verileri henüz standart video formatlarının gerisinde kalsa da, kış ve yılbaşı nostaljisi için Metin2 veya Minecraft temalı 25 saniyelik duygusal hikayelerle ayda bir kez denenmeye devam etmelidir. Türkiye'nin yılbaşı ikramiye çılgınlığı, donanım testleri ve güncel teknoloji trendleri, oyun dünyasıyla harmanlanarak didyouknow ve breaking formatlarında hızla işlenmelidir.",
    "decisions": [
     "Animasyon stüdyosu kapatılmamalı; Metin2 nostaljisi veya kış temalı Minecraft hikayesiyle 25 saniyelik yeni bir animasyon denemesi yapılmalıdır.",
     "Doğrudan satış (deal) ve fiyat odaklı tüm içerikler tamamen kaldırılmalı, odak tamamen bilgi, merak ve eğlenceye verilmelidir.",
