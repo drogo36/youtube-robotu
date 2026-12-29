@@ -2175,14 +2175,20 @@
    "kind": "evergreen",
    "date": "2026-12-29 00:40",
    "views": 0
+  },
+  {
+   "id": "D3uq2VDs9rg",
+   "title": "Hardest Winter Tech Choices ❄️ #shorts",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-29 03:53",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-23 00:44",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "5/10 — geri çevrildi, yeniden yazılıyor (Fails the original value/analysis requirement: lacks the 'Respawn verdict' (context, analysis, what it means for players/people).; Pacing feels slightly disjointed with the 'But wait for the twist' and 'But here is where it gets weird' transition crutches.)"
-  },
   {
    "t": "2026-12-23 00:44",
    "role": "Baş Senarist",
@@ -2577,6 +2583,11 @@
    "t": "2026-12-29 00:40",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Glaciers Are Actually Rocks 🧊 #winter #shorts"
+  },
+  {
+   "t": "2026-12-29 03:53",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Hardest Winter Tech Choices ❄️ #shorts"
   }
  ],
  "reviews": [
