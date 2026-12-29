@@ -1623,29 +1623,31 @@
    "kind": "rank",
    "date": "2026-12-28 22:19",
    "views": 0
+  },
+  {
+   "id": "emus6ONEiu0",
+   "title": "¿Sobrevives a este reto navideño? 🎄 #shorts #winter",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-29 05:28",
+   "views": 0
+  },
+  {
+   "id": "CvPkHg57ALc",
+   "title": "Datos que no sabías sobre Roblox",
+   "format": "didyouknow",
+   "topic": "Roblox",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-29 05:34",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-23 20:25",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: ¡Actualiza tu iPhone ya! 📱 #iphone #apple #shorts"
-  },
-  {
-   "t": "2026-12-23 20:31",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: ¡Actualiza tu iPhone ya! 📱 #iphone #apple #shorts"
-  },
-  {
-   "t": "2026-12-24 02:01",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: İzlenme getirmeyen ticari ve fiyat/indirim odaklı (deal=True) içerikleri tamamen durduruyoruz.; Meksika ve Latin Amerika'da arama trendlerinde zirvede yer alan Samsung Galaxy S27 Ultra ve iPhone karşılaştırmaları ile PS5 gizli donanım özelliklerine odaklanıyoruz.; Animasy"
-  },
-  {
-   "t": "2026-12-24 02:02",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Adivina el Videojuego Navideño 🎄 #shorts #gaming"
-  },
   {
    "t": "2026-12-24 06:21",
    "role": "Yayın Yönetmeni",
@@ -2025,6 +2027,26 @@
    "t": "2026-12-28 22:19",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¡Fenómenos Extremos y Supervivencia ❄️! #shorts #clima"
+  },
+  {
+   "t": "2026-12-29 05:28",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¿Sobrevives a este reto navideño? 🎄 #shorts #winter"
+  },
+  {
+   "t": "2026-12-29 05:28",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (The hook in the first 6 words ('¿Sabías que la mitad de') is a weak, generic clickbait question that fails to leverage the strongest surprise factor.; English characters ('EE. UU.') are used instead of proper Spanish phrasing/spacing standards or accepted Lat"
+  },
+  {
+   "t": "2026-12-29 05:28",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Datos que no sabías sobre Roblox"
+  },
+  {
+   "t": "2026-12-29 05:34",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Datos que no sabías sobre Roblox"
   }
  ],
  "reviews": [
