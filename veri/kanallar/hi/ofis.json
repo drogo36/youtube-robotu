@@ -992,24 +992,31 @@
    "kind": "evergreen",
    "date": "2026-12-28 23:15",
    "views": 0
+  },
+  {
+   "id": "SGrtcNL7qzc",
+   "title": "सिर्फ 1% प्रो गेमर्स 5/5 सही बता पाएंगे! 🤯🎮 #shorts #gaming",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-29 05:37",
+   "views": 0
+  },
+  {
+   "id": "HtxeG2lH6Ms",
+   "title": "Samsung Galaxy Ke 3 Ankahe Raaz 🤯 #samsung #shorts",
+   "format": "didyouknow",
+   "topic": "Samsung Galaxy",
+   "deal": true,
+   "score": 9,
+   "kind": "evergreen",
+   "date": "2026-12-29 05:43",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-21 05:22",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: सख्त गेमर्स की पसंद: Samsung S26 vs iPhone 18! #shorts #gaming"
-  },
-  {
-   "t": "2026-12-21 05:23",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: दुनिया के 6 सबसे चौंकाने वाले प्राकृतिक रहस्य 🤯 #shorts #science"
-  },
-  {
-   "t": "2026-12-21 12:10",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
   {
    "t": "2026-12-21 12:10",
    "role": "Kanal Müdürü",
@@ -1394,6 +1401,21 @@
    "t": "2026-12-28 23:15",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: iPhone के 3 सबसे अजीब सच 🤯 #iphone #tech #shorts"
+  },
+  {
+   "t": "2026-12-29 05:37",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: सिर्फ 1% प्रो गेमर्स 5/5 सही बता पाएंगे! 🤯🎮 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-29 05:37",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: Samsung Galaxy Ke 3 Ankahe Raaz 🤯 #samsung #shorts"
+  },
+  {
+   "t": "2026-12-29 05:43",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Samsung Galaxy Ke 3 Ankahe Raaz 🤯 #samsung #shorts"
   }
  ],
  "reviews": [
