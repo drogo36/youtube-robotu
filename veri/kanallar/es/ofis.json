@@ -1673,39 +1673,31 @@
    "kind": "rank",
    "date": "2026-12-29 14:08",
    "views": 0
+  },
+  {
+   "id": "4oTV53VbrCM",
+   "title": "Lanzan juego en Roblox por miedo a copias de IA",
+   "format": "3things",
+   "topic": "Roblox Draw a Lie",
+   "deal": false,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-29 21:59",
+   "views": 0
+  },
+  {
+   "id": "Dl7aPPgBTQs",
+   "title": "Médicos Piden Borrar Esto De GTA 6 🤯 #videojuegos #gta6 #gaming",
+   "format": "breaking",
+   "topic": "gta 6 hospital controversy",
+   "deal": true,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-29 22:15",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-24 14:34",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Zelda Destruye a Call of Duty 🎮 #videojuegos #gaming #shorts"
-  },
-  {
-   "t": "2026-12-24 14:39",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Zelda Destruye a Call of Duty 🎮 #videojuegos #gaming #shorts"
-  },
-  {
-   "t": "2026-12-24 14:41",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Adivina el Videojuego Navideño ❄️🎮 #shorts #christmas"
-  },
-  {
-   "t": "2026-12-24 21:48",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (The title contains English hashtags ('#gaming', '#christmas', '#shorts'), which violates the strict rule that the title, script, and description must be written ENTIRELY in Latin American Spanish.; The script is cut off abruptly at the end ('Nadie sabe que es"
-  },
-  {
-   "t": "2026-12-24 21:48",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Secretos Ocultos De Hollow Knight #hollowknight #gaming #shorts"
-  },
-  {
-   "t": "2026-12-24 21:53",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Secretos Ocultos De Hollow Knight #hollowknight #gaming #shorts"
-  },
   {
    "t": "2026-12-24 21:54",
    "role": "Yayın Yönetmeni",
@@ -2075,6 +2067,36 @@
    "t": "2026-12-29 14:08",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¡Datos Locos De Videojuegos Y Supervivencia! 🤯 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-29 21:54",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Factual inaccuracy introduced in the script: Point 3 claims this 'changes the rules of Steam for forever,' which goes beyond the provided headline and invents industry-wide impacts not supported by the source.; English words ('#roblox #christmas #shorts') use"
+  },
+  {
+   "t": "2026-12-29 21:54",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Lanzan juego en Roblox por miedo a copias de IA"
+  },
+  {
+   "t": "2026-12-29 21:59",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Lanzan juego en Roblox por miedo a copias de IA"
+  },
+  {
+   "t": "2026-12-29 22:11",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Fact-check failure / Invented facts: The script claims this controversy 'could delay the full map we all expect this winter,' which is completely made up and not mentioned in the source headline.; Factual safety: The headline only mentions US doctors asking R"
+  },
+  {
+   "t": "2026-12-29 22:11",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Médicos Piden Borrar Esto De GTA 6 🤯 #videojuegos #gta6 #gaming"
+  },
+  {
+   "t": "2026-12-29 22:15",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Médicos Piden Borrar Esto De GTA 6 🤯 #videojuegos #gta6 #gaming"
   }
  ],
  "reviews": [
