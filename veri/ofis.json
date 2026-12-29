@@ -2209,14 +2209,20 @@
    "kind": "rank",
    "date": "2026-12-29 11:27",
    "views": 0
+  },
+  {
+   "id": "vEVoxZUNOqg",
+   "title": "Can You Pass This Winter Tech Quiz? 🧊 #shorts #winter",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-29 14:39",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-23 06:41",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
   {
    "t": "2026-12-23 06:41",
    "role": "Kanal Müdürü",
@@ -2611,6 +2617,11 @@
    "t": "2026-12-29 11:27",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Ranking Extreme Winter Tech And Physics ❄️ #shorts #physics"
+  },
+  {
+   "t": "2026-12-29 14:39",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Can You Pass This Winter Tech Quiz? 🧊 #shorts #winter"
   }
  ],
  "reviews": [
