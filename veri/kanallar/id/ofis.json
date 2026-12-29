@@ -739,29 +739,42 @@
    "date": "2026-12-28 23:23",
    "views": 900,
    "checked": "2026-12-29 14:37"
+  },
+  {
+   "id": "L0UNxJhPDyc",
+   "title": "Fakta Gila Minecraft Yang Jarang Orang Tahu 🤯 #minecraft #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "Minecraft",
+   "deal": true,
+   "score": 8,
+   "kind": "evergreen",
+   "date": "2026-12-29 22:40",
+   "views": 0
+  },
+  {
+   "id": "sOFFKAJgESs",
+   "title": "Ranking Hardware HP Paling Gokil Yang Bikin Kaget 🤯 #shorts #gaming",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-29 22:43",
+   "views": 0
+  },
+  {
+   "id": "dZ7SGvj7GOQ",
+   "title": "Cuma Gamer Pro Tebak 5 Game Ini 🤯 #shorts #gaming",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-29 22:49",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-20 21:54",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Fakta Mengejutkan Dibalik Peluncuran Bersejarah PUBG"
-  },
-  {
-   "t": "2026-12-20 21:58",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Fakta Mengejutkan Dibalik Peluncuran Bersejarah PUBG"
-  },
-  {
-   "t": "2026-12-21 05:24",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Tebak Game Berdasarkan Emoji: Jagoan Mabar Sini Kumpul! #shorts #gaming"
-  },
-  {
-   "t": "2026-12-21 12:11",
-   "role": "Veri Analisti",
-   "text": "36 videonun güncel izlenmesi toplandı"
-  },
   {
    "t": "2026-12-21 12:11",
    "role": "Kanal Müdürü",
@@ -1141,6 +1154,26 @@
    "t": "2026-12-29 15:04",
    "role": "Baş Senarist",
    "text": "Kurulun notlarına göre yeniden yazıldı: Roblox Replay resmi rilis sekarang! 🔥 #roblox #gaming #shorts"
+  },
+  {
+   "t": "2026-12-29 22:33",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "8/10 ile onaylandı: Fakta Gila Minecraft Yang Jarang Orang Tahu 🤯 #minecraft #gaming #shorts"
+  },
+  {
+   "t": "2026-12-29 22:40",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Fakta Gila Minecraft Yang Jarang Orang Tahu 🤯 #minecraft #gaming #shorts"
+  },
+  {
+   "t": "2026-12-29 22:43",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Ranking Hardware HP Paling Gokil Yang Bikin Kaget 🤯 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-29 22:49",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Cuma Gamer Pro Tebak 5 Game Ini 🤯 #shorts #gaming"
   }
  ],
  "reviews": [
