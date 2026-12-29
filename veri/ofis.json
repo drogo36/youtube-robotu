@@ -2186,14 +2186,20 @@
    "kind": "quiz",
    "date": "2026-12-29 03:53",
    "views": 0
+  },
+  {
+   "id": "qx6WGlxZQ80",
+   "title": "Only 1% Pass This Winter Tech Test! 🥶 #shorts #christmas",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-29 08:10",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-23 00:44",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: The Craziest Snowman Facts ☃️ #winter #christmas #shorts"
-  },
   {
    "t": "2026-12-23 00:50",
    "role": "Yayın Yönetmeni",
@@ -2588,6 +2594,11 @@
    "t": "2026-12-29 03:53",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Hardest Winter Tech Choices ❄️ #shorts"
+  },
+  {
+   "t": "2026-12-29 08:10",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Only 1% Pass This Winter Tech Test! 🥶 #shorts #christmas"
   }
  ],
  "reviews": [
