@@ -778,24 +778,31 @@
    "date": "2026-12-29 22:49",
    "views": 192,
    "checked": "2026-12-30 04:00"
+  },
+  {
+   "id": "tWMd96jT4JA",
+   "title": "Pilih Mana? Gamer Edition Paling Bikin Debat 🤯 #shorts",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-30 11:50",
+   "views": 0
+  },
+  {
+   "id": "wtwr-mzxRCo",
+   "title": "Minecraft Punya Gua Es Bikin Merinding 🥶 #minecraft #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "Minecraft Deep Freeze Update",
+   "deal": false,
+   "score": 9,
+   "kind": "news",
+   "date": "2026-12-30 11:56",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-21 22:50",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Doğrudan ürün ve fiyat odaklı (deal) videoları tamamen kesiyor, kitleyi çeken didyouknow ve versus formatlarına odaklanıyoruz.; Animasyon stüdyosunu kapatmıyoruz; sıradaki 25 saniyelik cut-paper animasyonunu Endonezya'nın şiddetli yağmurlarında akıllı telefonların su alma"
-  },
-  {
-   "t": "2026-12-21 22:55",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "9/10 ile onaylandı: BTR dan NAVI Ketiban Hoki di M8 🤯 #mlbb #gaming #shorts"
-  },
-  {
-   "t": "2026-12-21 23:00",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: BTR dan NAVI Ketiban Hoki di M8 🤯 #mlbb #gaming #shorts"
-  },
   {
    "t": "2026-12-21 23:05",
    "role": "Yayın Yönetmeni",
@@ -1180,6 +1187,21 @@
    "t": "2026-12-30 04:00",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Fiyat ve deal odaklı videoları tamamen kesiyor, tüm gücü didyouknow, versus ve 3things formatlarına yönlendiriyoruz.; Endonezya kitlesinin mobil alışkanlıklarını, Mobile Legends, Roblox ve yeni Samsung S27 Ultra trendlerini yüksek performanslı didyouknow ve versus formatl"
+  },
+  {
+   "t": "2026-12-30 11:50",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Pilih Mana? Gamer Edition Paling Bikin Debat 🤯 #shorts"
+  },
+  {
+   "t": "2026-12-30 11:51",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: Minecraft Punya Gua Es Bikin Merinding 🥶 #minecraft #gaming #shorts"
+  },
+  {
+   "t": "2026-12-30 11:56",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Minecraft Punya Gua Es Bikin Merinding 🥶 #minecraft #gaming #shorts"
   }
  ],
  "reviews": [
