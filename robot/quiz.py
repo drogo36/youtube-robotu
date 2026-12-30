@@ -378,7 +378,7 @@ screen_outro (e.g. "COMMENT YOUR ANSWERS"), title, description, tags"""
 def make(upload=True, kind=None):
     from .pipeline import youtube_upload, _slug, _cleanup_outputs
     from . import office
-    kind = kind or ("emoji" if random.random() < 0.65 else "wyr")
+    kind = kind or ("emoji" if random.random() < 0.35 else "wyr")   # emoji tahmin kısa vadede en zayıf kalan biçim: payı düşürüldü
     log.info(f"Etkileşimli format: {'Emojiden oyunu bil' if kind == 'emoji' else 'Hangisini seçerdin?'}")
     data = write(kind)
     log.info(f"Başlık: {data['title']}")
