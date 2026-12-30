@@ -1087,14 +1087,20 @@
    "kind": "quiz",
    "date": "2026-12-30 19:40",
    "views": 0
+  },
+  {
+   "id": "2n0mw1R8dkc",
+   "title": "सिर्फ 1% प्रो गेमर्स 5/5 सही दे पाएंगे! 🤯🔥 #shorts #gaming",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-31 01:13",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-23 05:43",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: ये फोन सीक्रेट्स कोई नहीं जानता 🤯 #tech #shorts"
-  },
   {
    "t": "2026-12-23 13:52",
    "role": "Veri Analisti",
@@ -1489,6 +1495,11 @@
    "t": "2026-12-30 19:40",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: सिर्फ 1% प्रो गेमर्स ही सारे जवाब दे पाएंगे 🤯 #shorts"
+  },
+  {
+   "t": "2026-12-31 01:13",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: सिर्फ 1% प्रो गेमर्स 5/5 सही दे पाएंगे! 🤯🔥 #shorts #gaming"
   }
  ],
  "reviews": [
