@@ -1042,14 +1042,20 @@
    "kind": "quiz",
    "date": "2026-12-29 22:32",
    "views": 0
+  },
+  {
+   "id": "qckg170PhAo",
+   "title": "फोन की बैटरी क्यों उड़ती है? 🥶 #shorts #tech",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-30 03:59",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-22 04:43",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: सिर्फ 1% लोग दे पाए 5/5 सही जवाब! 🤯 #shorts #gaming"
-  },
   {
    "t": "2026-12-22 12:23",
    "role": "Veri Analisti",
@@ -1444,6 +1450,11 @@
    "t": "2026-12-29 22:32",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Guess The Game Emojis Challenge! सिर्फ 1% Pro 🤯 #shorts"
+  },
+  {
+   "t": "2026-12-30 03:59",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: फोन की बैटरी क्यों उड़ती है? 🥶 #shorts #tech"
   }
  ],
  "reviews": [
