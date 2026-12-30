@@ -1718,14 +1718,20 @@
    "kind": "news",
    "date": "2026-12-30 03:56",
    "views": 0
+  },
+  {
+   "id": "Ou8QR-RL42Q",
+   "title": "¿Adivinas 5/5 en Navidad? 🎄🤯 #shorts #christmas",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-30 11:03",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-25 09:20",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Roblox Pagará Millones 🚨 #roblox #gaming #shorts"
-  },
   {
    "t": "2026-12-25 16:53",
    "role": "Veri Analisti",
@@ -2120,6 +2126,11 @@
    "t": "2026-12-30 03:56",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Sony Usará Tus Datos 🎄 #playstation #noticias #shorts"
+  },
+  {
+   "t": "2026-12-30 11:03",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¿Adivinas 5/5 en Navidad? 🎄🤯 #shorts #christmas"
   }
  ],
  "reviews": [
