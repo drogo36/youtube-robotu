@@ -2234,14 +2234,20 @@
    "kind": "rank",
    "date": "2026-12-30 00:53",
    "views": 0
+  },
+  {
+   "id": "kCl0DfJDunQ",
+   "title": "Ranking Winter Tech And Extreme Physics 🥶 #shorts #physics",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-30 04:13",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-23 20:53",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
   {
    "t": "2026-12-23 20:54",
    "role": "Kanal Müdürü",
@@ -2636,6 +2642,11 @@
    "t": "2026-12-30 00:53",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Ranking The Most Insane Winter Physics 🥶 #shorts #winter"
+  },
+  {
+   "t": "2026-12-30 04:13",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Ranking Winter Tech And Extreme Physics 🥶 #shorts #physics"
   }
  ],
  "reviews": [
