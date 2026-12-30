@@ -1755,14 +1755,20 @@
    "kind": "quiz",
    "date": "2026-12-30 19:18",
    "views": 0
+  },
+  {
+   "id": "R887iRgYHyg",
+   "title": "¿Sobrevives al reto gamer navideño? 🧊 #shorts #christmas",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-31 01:10",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-25 22:53",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "3/10 — geri çevrildi, yeniden yazılıyor (El gancho en las primeras 6 palabras ('Sabías que tu celular guarda') es demasiado genérico y no aprovecha el tema de sorpresas del iPhone.; Falta por completo el valor original, contexto y análisis exigido (Respawn verdict).)"
-  },
   {
    "t": "2026-12-25 22:53",
    "role": "Baş Senarist",
@@ -2157,6 +2163,11 @@
    "t": "2026-12-30 19:18",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¿Adivinas estos 5 juegos? 🎮🎄 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-31 01:10",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¿Sobrevives al reto gamer navideño? 🧊 #shorts #christmas"
   }
  ],
  "reviews": [
