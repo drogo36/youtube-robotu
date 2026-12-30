@@ -2257,14 +2257,20 @@
    "kind": "evergreen",
    "date": "2026-12-30 11:06",
    "views": 0
+  },
+  {
+   "id": "TenVnC-NMTQ",
+   "title": "Can You Guess These Winter Emojis? ❄️ Only 1% Get 5/5 #shorts #winter",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-30 14:15",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-24 06:45",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kışın veri merkezlerinin binaları ısıtması ve yapay zeka altyapı gerçekleri temalarında 25 saniyelik cut-paper tarzı 1 adet animasyon hikaye üretmelidir.; ABD arama trendlerindeki veri merkezi ısıtma projeleri, yapay zeka altyapı gerçekleri ve teknoloj"
-  },
   {
    "t": "2026-12-24 10:29",
    "role": "Yayın Kurulu Başkanı",
@@ -2659,6 +2665,11 @@
    "t": "2026-12-30 11:06",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: The Chess Fact That Sounds Fake ♟️ #shorts"
+  },
+  {
+   "t": "2026-12-30 14:15",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Can You Guess These Winter Emojis? ❄️ Only 1% Get 5/5 #shorts #winter"
   }
  ],
  "reviews": [
