@@ -2285,14 +2285,20 @@
    "date": "2026-12-30 21:39",
    "views": 4,
    "checked": "2026-12-31 00:17"
+  },
+  {
+   "id": "xF-ZTja25K0",
+   "title": "Impossible Winter Choices 🥶 #shorts #christmas",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-31 01:30",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-24 20:42",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, 'How a snowflake is born' veya 'The coldest town ever recorded' konularında 25 saniyelik cut-paper tarzı 1 adet animasyon hikaye üretmelidir.; ABD trendlerindeki teknoloji sızıntıları, yapay zeka altyapı gerçekleri ve kış temaları 'didyouknow' ve '3thi"
-  },
   {
    "t": "2026-12-24 20:45",
    "role": "Yayın Yönetmeni",
@@ -2687,6 +2693,11 @@
    "t": "2026-12-31 00:17",
    "role": "Kanal Müdürü",
    "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış dönemi için 'Lithium-ion battery' ve 'Computer cooling' konularında 25 saniyelik cut-paper animasyon hikayeler üretmeye devam etmelidir.; ABD gündemindeki teknoloji trendleri, yapay zeka donanımları ve soğuk havanın cihazlar üzerindeki fiziksel etk"
+  },
+  {
+   "t": "2026-12-31 01:30",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Impossible Winter Choices 🥶 #shorts #christmas"
   }
  ],
  "reviews": [
