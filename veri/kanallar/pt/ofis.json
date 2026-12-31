@@ -1,52 +1,52 @@
 {
  "strategy": {
-  "summary_tr": "Analizimiz, 'didyouknow' ve '3things' formatlarının (Minecraft, Roblox, Brawl Stars gibi mobil oyunlarda) en yüksek izlenmeleri getirdiğini kanıtlıyor; animasyon formatı verileri henüz net olmasa da Brezilya'nın yaz sıcaklığı temasına çok uyuyor ve haftada 1 kez devam etmelidir. Ticari ve fiyat odaklı içerikler tamamen terk edilmiştir çünkü sıfır etkileşim almaktadır.",
+  "summary_tr": "Analizimiz, 'didyouknow' ve '3things' formatlarının Minecraft, Roblox, Brawl Stars ve Free Fire gibi mobil devlerde istikrarlı şekilde en yüksek etkileşimi getirdiğini kanıtlıyor; sıfır izlenen videolar kötü zamanlama veya tekrar yüzündendir, bu yüzden popüler nişler asla bırakılmamalıdır. Animasyon stüdyomuz henüz veri üretmese de Brezilya'nın kavurucu yaz sıcaklığına mükemmel uyum sağlıyor ve bu formatla devam edilmelidir.",
   "decisions_tr": [
-   "Minecraft, Brawl Stars, Roblox ve Free Fire odaklı 'didyouknow' ve '3things' formatlarına tam gaz devam edilecek.",
-   "Animasyon stüdyosu, Brezilya'nın 40 derecelik yazında aşırı ısınan akıllı telefonlar temalı 25 saniyelik cut-paper animasyonlar üretmeye devam etmeli.",
-   "Ticari, fiyat ve donanım odaklı videolar izleyici çekmediği için tamamen durdurulacak.",
-   "Brezilya'nın yaz koşulları, mobil oyun performans düşüşleri ve yaklaşan yılbaşı (Reveillon) tatili dinamikleri birleştirilerek işlenecek."
+   "Minecraft, Roblox, Brawl Stars ve Free Fire odaklı 'didyouknow' ve '3things' formatlarına hız kesmeden devam edilecek.",
+   "Brezilya'nın yılbaşı (Reveillon) ve 40 derecelik yaz sıcaklığı dinamikleri mobil oyun ısınma problemleriyle birleştirilerek işlenecek.",
+   "Animasyon stüdyosu, akıllı telefonların plajda ve yaz güneşinde aşırı ısınması temalı 25 saniyelik cut-paper animasyonlar üretmeye devam etmeli.",
+   "Ticari ve fiyat odaklı içerikler izleyici çekmediği için tamamen programdan çıkarılacak."
   ],
   "today_themes": [
-   "Why Free Fire players experience massive FPS drops during the 40-degree Brazilian summer heat",
-   "Did you know how Samsung's Galaxy S27 handles thermal throttling on a scorching Copacabana beach day?",
-   "Brawl Stars survival guide: How to play outside during the New Year's Eve heat without cooking your phone",
-   "Animated story: What happens inside your smartphone when you play Minecraft under the blazing Brazilian sun",
-   "Top 3 hidden ways to cool down your mobile while gaming during Rio de Janeiro's summer heat wave"
+   "Why Free Fire players face massive FPS drops during Brazil's scorching New Year's Eve heat wave",
+   "Did you know how Brawl Stars matchmaking handles the massive Brazilian holiday player surge?",
+   "Top 3 ways to stop your phone from melting while playing Roblox on the beach this New Year",
+   "Animated story: What happens inside your smartphone when you play Minecraft under the blazing Brazilian summer sun",
+   "Minecraft mobile survival guide: Surviving the 40-degree heat without cooking your device"
   ],
   "evergreen_topics": [
-   "Smartphones",
+   "Smartphone",
    "Thermal throttling",
-   "Lithium-ion battery",
+   "Free Fire",
+   "Minecraft",
    "Mobile game",
-   "Summer"
+   "New Year's Eve"
   ],
   "focus": [
-   "Minecraft",
-   "Brawl Stars",
-   "Roblox",
    "Free Fire",
-   "Mobile Gaming in Summer"
+   "Minecraft",
+   "Roblox",
+   "Brawl Stars",
+   "Mobile gaming heat survival"
   ],
   "avoid": [
-   "Deal or price-focused videos",
-   "Snow or cold weather tropes",
-   "Generic console news without mobile angle"
+   "Commercial deal and price comparison videos",
+   "Complex hardware deep-dives without mobile gaming context"
   ],
   "prefer_formats": [
    "didyouknow",
    "3things",
-   "hottake"
+   "breaking"
   ],
   "hook_tips": [
-   "Start with an extreme local contrast like 40°C heat melting phone batteries",
-   "Use urgent mobile gaming hooks that grab Free Fire and Roblox players instantly"
+   "Start with the local pain point immediately: the extreme Brazilian summer heat affecting mobile gaming.",
+   "Use shocking numbers or extreme scenarios in the first 2 seconds."
   ],
   "title_tips": [
-   "Keep titles punchy with strong local emojis (🔥, ☀️, 🤯)",
-   "Highlight extreme scenarios like summer heat and phone overheating"
+   "Keep titles punchy with high-impact emojis (🔥, 🤯) tailored to Brazilian mobile gamers.",
+   "Mention popular game titles explicitly alongside current seasonal struggles like heat or holidays."
   ],
-  "date": "2026-12-30T19:24"
+  "date": "2026-12-31T05:49"
  },
  "videos": [
   {
@@ -827,29 +827,20 @@
    "kind": "quiz",
    "date": "2026-12-30 19:30",
    "views": 0
+  },
+  {
+   "id": "mFpdi17Yi4Y",
+   "title": "O Segredo Bizarro Que Ninguém Viu No Jogo 🔥 #fortnite #gaming #shorts",
+   "format": "didyouknow",
+   "topic": "Fortnite",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-31 05:55",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-22 20:26",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "2/10 — geri çevrildi, yeniden yazılıyor (Factual safety violation: The headline states a Zelda trailer was released, but there is NO official live-action Zelda trailer. The script hallucinates plot points, a Ganondorf casting, and game elements not supported by the source headline.; Bizarre non-sequ"
-  },
-  {
-   "t": "2026-12-22 20:26",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Filme de Zelda Avança! 🎬 #zelda #gaming #shorts"
-  },
-  {
-   "t": "2026-12-22 20:31",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Filme de Zelda Avança! 🎬 #zelda #gaming #shorts"
-  },
-  {
-   "t": "2026-12-23 05:28",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
   {
    "t": "2026-12-23 05:28",
    "role": "Kanal Müdürü",
@@ -1229,18 +1220,29 @@
    "t": "2026-12-30 19:30",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Só 1% Acerta Este Quiz Gamer Extremo 🤯 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-31 05:49",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Minecraft, Roblox, Brawl Stars ve Free Fire odaklı 'didyouknow' ve '3things' formatlarına hız kesmeden devam edilecek.; Brezilya'nın yılbaşı (Reveillon) ve 40 derecelik yaz sıcaklığı dinamikleri mobil oyun ısınma problemleriyle birleştirilerek işlenecek.; Animasyon stüdyo"
+  },
+  {
+   "t": "2026-12-31 05:49",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "5/10 — geri çevrildi, yeniden yazılıyor (Fact-checking error: The script claims Fortnite had 'quarenta e três temporadas contínuas' (43 continuous seasons), which is factually incorrect and not supported by standard Fortnite history as of 2019 or current day (Chapter 1 only had 10 seasons).; Hook st"
+  },
+  {
+   "t": "2026-12-31 05:49",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: O Segredo Bizarro Que Ninguém Viu No Jogo 🔥 #fortnite #gaming #shorts"
+  },
+  {
+   "t": "2026-12-31 05:55",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: O Segredo Bizarro Que Ninguém Viu No Jogo 🔥 #fortnite #gaming #shorts"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-17T01:21",
-   "summary": "Veri analizi, Brawl Stars (721 izlenme), Roblox/TGA (693 izlenme) ve mobil oyun/donanım kapışmalarının kitleyi coşturduğunu, buna karşılık tek bir izlemede kalan tıkla-kazan veya yinelenen temaların sıfır çektiğini gösteriyor. 'Floco de neve' gibi kış animasyonları Brezilya yazında batarken, 25 saniyelik cut-paper animasyon stüdyomuz açık havada kızgın güneş altında eriyen telefon bataryası gibi yerel yaz temalarıyla devam etmelidir. Fiyat/deal odaklı videolar tamamen çöpe atılmış olup, tüm odak mobil oyun trendleri ve telefon performans testlerindedir.",
-   "decisions": [
-    "Animasyon stüdyosu kapatılmıyor; kitleyi yakalamak için sadece Brezilya'nın kavurucu yaz sıcaklığında telefonun bataryasının şişmesi veya ekranının kararması temalı cut-paper animasyonlar üretecek.",
-    "Deal=True (fiyat/indirim/fırsat) etiketli tüm içerikler tamamen kaldırılıyor; izlenmeler tamamen mobil oyunlar, e-spor ve telefon performans testlerine odaklanıyor.",
-    "Brezilya'nın mobil öncelikli oyun kültürü (Free Fire, Brawl Stars, Roblox) ve amiral gemisi telefon kapışmaları (iPhone vs Samsung) stratejinin sarsılmaz merkezine oturtuluyor."
-   ]
-  },
   {
    "date": "2026-12-17T13:24",
    "summary": "Son veriler, Brawl Stars (721 izlenme), Roblox (693 izlenme) ve mobil donanım karşılaştırmalarının (iPhone vs Samsung trendleri) kitleyi coşturduğunu, buna karşılık 'deal=True' etiketli fiyat/fırsat içeriklerinin ve Brezilya'nın kavurucu yazına ters düşen kış temalarının (0 izlenme) tamamen patladığını gösteriyor. Animasyon stüdyomuz, yaz sıcaklığında eriyen batarya veya mobil oyun performans düşüşü gibi konularla haftada bir cut-paper animasyon üretmeye devam etmelidir; çünkü mobil öncelikli oyun kültürü ve telefon dayanıklılığı Brezilya'nın tam nabzıdır.",
@@ -1527,6 +1529,16 @@
     "Animasyon stüdyosu, Brezilya'nın 40 derecelik yazında aşırı ısınan akıllı telefonlar temalı 25 saniyelik cut-paper animasyonlar üretmeye devam etmeli.",
     "Ticari, fiyat ve donanım odaklı videolar izleyici çekmediği için tamamen durdurulacak.",
     "Brezilya'nın yaz koşulları, mobil oyun performans düşüşleri ve yaklaşan yılbaşı (Reveillon) tatili dinamikleri birleştirilerek işlenecek."
+   ]
+  },
+  {
+   "date": "2026-12-31T05:49",
+   "summary": "Analizimiz, 'didyouknow' ve '3things' formatlarının Minecraft, Roblox, Brawl Stars ve Free Fire gibi mobil devlerde istikrarlı şekilde en yüksek etkileşimi getirdiğini kanıtlıyor; sıfır izlenen videolar kötü zamanlama veya tekrar yüzündendir, bu yüzden popüler nişler asla bırakılmamalıdır. Animasyon stüdyomuz henüz veri üretmese de Brezilya'nın kavurucu yaz sıcaklığına mükemmel uyum sağlıyor ve bu formatla devam edilmelidir.",
+   "decisions": [
+    "Minecraft, Roblox, Brawl Stars ve Free Fire odaklı 'didyouknow' ve '3things' formatlarına hız kesmeden devam edilecek.",
+    "Brezilya'nın yılbaşı (Reveillon) ve 40 derecelik yaz sıcaklığı dinamikleri mobil oyun ısınma problemleriyle birleştirilerek işlenecek.",
+    "Animasyon stüdyosu, akıllı telefonların plajda ve yaz güneşinde aşırı ısınması temalı 25 saniyelik cut-paper animasyonlar üretmeye devam etmeli.",
+    "Ticari ve fiyat odaklı içerikler izleyici çekmediği için tamamen programdan çıkarılacak."
    ]
   }
  ]
