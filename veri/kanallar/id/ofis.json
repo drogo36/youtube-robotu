@@ -837,14 +837,20 @@
    "kind": "news",
    "date": "2026-12-31 14:36",
    "views": 0
+  },
+  {
+   "id": "9tt8_1_A_Zo",
+   "title": "Benda Sehari-Hari Paling Bikin Takjub 🤯 #shorts #faktaunik",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-31 22:04",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-23 05:46",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Ranking Teknologi Paling Gila Di Sini 🤯 #shorts #fakta"
-  },
   {
    "t": "2026-12-23 13:58",
    "role": "Veri Analisti",
@@ -1239,6 +1245,11 @@
    "t": "2026-12-31 14:36",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: HP Kamu Disusup Malware Ini? 🤯 #apple #malware #shorts"
+  },
+  {
+   "t": "2026-12-31 22:04",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Benda Sehari-Hari Paling Bikin Takjub 🤯 #shorts #faktaunik"
   }
  ],
  "reviews": [
