@@ -1804,29 +1804,31 @@
    "kind": "evergreen",
    "date": "2026-12-31 14:10",
    "views": 0
+  },
+  {
+   "id": "Het39CCAVJg",
+   "title": "Galaxy S27 Ultra Da Malas Noticias 🧊 #samsung #shorts",
+   "format": "3things",
+   "topic": "Galaxy S27 Ultra",
+   "deal": false,
+   "score": 7,
+   "kind": "news",
+   "date": "2026-12-31 21:56",
+   "views": 0
+  },
+  {
+   "id": "oxZ2DQH6ZFE",
+   "title": "¿Cuál eliges? 🧊 #shorts #christmas",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-31 21:57",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-26 03:15",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Secretos Ocultos que Apple Nunca Reveló"
-  },
-  {
-   "t": "2026-12-26 09:03",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Uso de hashtags en inglés ('#christmas', '#gaming', '#shorts') en un título que debe estar 100% en español latinoamericano.; El gancho en los primeros 6 palabras ('Nadie sabe que Fortnite empezó') es débil y cliché.)"
-  },
-  {
-   "t": "2026-12-26 09:04",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: #fortnite #latam #gamer #juegos #mexico #shorts"
-  },
-  {
-   "t": "2026-12-26 09:08",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: #fortnite #latam #gamer #juegos #mexico #shorts"
-  },
   {
    "t": "2026-12-26 16:13",
    "role": "Veri Analisti",
@@ -2206,6 +2208,26 @@
    "t": "2026-12-31 14:10",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Datos ocultos de PlayStation 🧊 #playstation #gaming #shorts"
+  },
+  {
+   "t": "2026-12-31 21:50",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Título con error tipográfico automático (dice 'Samsung 27 Ultra' en lugar de 'Samsung S27 Ultra' o falta claridad, aunque el fallo crítico es el error en el título: la regla dice 'un solo error tipográfico en el título es un puntaje automático de 5 o menor')."
+  },
+  {
+   "t": "2026-12-31 21:50",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Galaxy S27 Ultra Da Malas Noticias 🧊 #samsung #shorts"
+  },
+  {
+   "t": "2026-12-31 21:56",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Galaxy S27 Ultra Da Malas Noticias 🧊 #samsung #shorts"
+  },
+  {
+   "t": "2026-12-31 21:57",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¿Cuál eliges? 🧊 #shorts #christmas"
   }
  ],
  "reviews": [
