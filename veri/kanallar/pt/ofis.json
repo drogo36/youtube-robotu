@@ -847,14 +847,20 @@
    "kind": "quiz",
    "date": "2026-12-31 14:12",
    "views": 0
+  },
+  {
+   "id": "UOY-EvTd5nM",
+   "title": "Só 1% fecha esse quiz de games 🤯 #shorts #gamer",
+   "format": "quiz-emoji",
+   "topic": "emoji",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-31 21:58",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-23 13:37",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "6/10 — geri çevrildi, yeniden yazılıyor (The hook in the first 6 words ('O Roblox foi processado nos') is weak and cuts off awkwardly before the core conflict.; The transition between sentences feels slightly disjointed and repetitive ('enganar pais' mentioned twice).)"
-  },
   {
    "t": "2026-12-23 13:37",
    "role": "Baş Senarist",
@@ -1249,6 +1255,11 @@
    "t": "2026-12-31 14:12",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Adivinhe o Jogo Pelo Emoji! 🎮🔥 #shorts #gaming"
+  },
+  {
+   "t": "2026-12-31 21:58",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Só 1% fecha esse quiz de games 🤯 #shorts #gamer"
   }
  ],
  "reviews": [
