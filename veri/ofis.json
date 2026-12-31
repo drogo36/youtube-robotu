@@ -1,51 +1,49 @@
 {
  "strategy": {
-  "summary_tr": "Kanal analizi, 'didyouknow' formatının somut ve ilgi çekici konularda (elmas, pil vb.) en yüksek etkileşimi aldığını, düz emoji quizlerinin ise tamamen etkisiz kaldığını gösteriyor. Animasyon stüdyosu henüz veri üretmemiş olsa da, görsel potansiyeli yüksek kış ve teknoloji temaları için cut-paper animasyon üretimi sürdürülmelidir. İzleyicinin ilgisini çeken teknik ve fiziksel gerçekler, orijinal analizler eklenerek 'didyouknow' ve '3things' formatlarıyla öne çıkarılmalıdır.",
+  "summary_tr": "Kanal analizi, spesifik bilimsel gerçekler ve şaşırtıcı veriler içeren 'didyouknow' formatının (örneğin elmas ve teknoloji gerçekleri) en yüksek etkileşimi aldığını, düz quizlerin ise tamamen geride kaldığını göstermektedir. Animasyon stüdyosu henüz bu dönemde veri üretmemiş olsa da, görsel potansiyeli yüksek kış ve teknoloji temaları için cut-paper animasyon üretimi sürdürülmelidir. İzleyicinin ilgisini çeken orijinal analizler eklenerek 'didyouknow', '3things' ve 'breaking' formatlarına odaklanılmalıdır.",
   "decisions_tr": [
-   "Animasyon stüdyosu, kış dönemi için 'Lithium-ion battery' ve 'Computer cooling' konularında 25 saniyelik cut-paper animasyon hikayeler üretmeye devam etmelidir.",
-   "ABD gündemindeki teknoloji trendleri, yapay zeka donanımları ve soğuk havanın cihazlar üzerindeki fiziksel etkileri yüksek performanslı 'didyouknow' formatına dönüştürülecektir.",
-   "Düşük performans gösteren düz emoji quizleri ve saf reklam içeren videolar tamamen durdurulacak, izleyiciye orijinal değer katan teknik gerçeklere odaklanılacaktır."
+   "Animasyon stüdyosu, kış dönemi için 'Lake Tahoe' kar fırtınası ve aşırı soğukların teknoloji üzerindeki etkileri konularında 25 saniyelik cut-paper animasyon hikayeler üretmeye devam etmelidir.",
+   "ABD gündemindeki güncel trendler (cerrah, otel, pazar, New Year's Eve 2027) yüksek performanslı 'didyouknow' ve 'breaking' formatlarına dönüştürülecektir.",
+   "Düşük performans gösteren düz emoji quizleri ve saf reklam içeren videolar tamamen durdurulacak, izleyiciye orijinal değer katan analitik gerçeklere odaklanılacaktır."
   ],
   "today_themes": [
-   "Why smartphone batteries instantly die in freezing winter weather",
-   "The mind-blowing physics behind extreme winter cooling in tech hardware",
-   "Why freezing winter temperatures actually change microchip performance",
-   "The hidden science of how lithium-ion batteries survive extreme cold",
-   "The physics of extreme temperature engineering in modern electronics"
+   "The mind-blowing physics behind extreme winter snow storms in Lake Tahoe",
+   "How surgeons handle extreme cold emergency power failures in hospitals",
+   "The hidden economic market data behind New Year's Eve global celebrations",
+   "Why extreme freezing weather instantly drains modern hotel smart locks",
+   "The engineering marvel behind keeping outdoor winter markets operational"
   ],
   "evergreen_topics": [
-   "Lithium-ion battery",
-   "Computer cooling",
-   "Microprocessor",
-   "Snowflake",
-   "Thermodynamics"
+   "Lake Tahoe",
+   "Surgeon",
+   "Hotel",
+   "Market",
+   "New Year's Eve"
   ],
   "focus": [
-   "didyouknow",
-   "3things",
-   "tech physics",
-   "winter survival facts"
+   "Did you know facts with concrete scientific context",
+   "Winter storm physics and extreme environment tech",
+   "New Year global celebrations and data"
   ],
   "avoid": [
-   "quiz-emoji",
-   "quiz-wyr",
-   "plain deal or price promos",
-   "low-effort duplicates"
+   "Düz emoji quizleri",
+   "Saf ürün tanıtımları ve reklamlar",
+   "Tekrarlayan düşük etkileşimli başlıklar"
   ],
   "prefer_formats": [
    "didyouknow",
    "3things",
-   "versus"
+   "breaking"
   ],
   "hook_tips": [
-   "Start with a counter-intuitive statement about everyday technology or winter science in the first 2 seconds.",
-   "Ask a direct question challenging common assumptions about how devices behave in extreme conditions."
+   "Kancalarda doğrudan şaşırtıcı veriyi veya rakamı ilk 2 saniyede verin.",
+   "İzleyicinin bildiği günlük durumları (otel, hava durumu) bilimsel bir sırla ters köşe yapın."
   ],
   "title_tips": [
-   "Keep titles under 50 characters with high-curiosity words like 'Secret', 'Insane', or 'Actually'.",
-   "Use relevant emojis matching the winter and tech themes without spamming."
+   "Başlıklarda sansasyonel ama doğru ifadeler kullanın.",
+   "Kış ve güncel trend anahtar kelimelerini (Winter, New Year) başlığa entegre edin."
   ],
-  "date": "2026-12-31T00:17"
+  "date": "2026-12-31T10:59"
  },
  "videos": [
   {
@@ -1840,7 +1838,7 @@
    "kind": "evergreen",
    "date": "2026-12-23 04:21",
    "views": 23,
-   "checked": "2026-12-31 00:16"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "5PNeGd7vh5I",
@@ -1852,7 +1850,7 @@
    "kind": "quiz",
    "date": "2026-12-23 10:21",
    "views": 0,
-   "checked": "2026-12-31 00:16"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "VpmuhYBcD-U",
@@ -1864,7 +1862,7 @@
    "kind": "quiz",
    "date": "2026-12-23 14:09",
    "views": 24,
-   "checked": "2026-12-31 00:16"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "rrrRPKav_Nc",
@@ -1876,7 +1874,7 @@
    "kind": "quiz",
    "date": "2026-12-23 21:00",
    "views": 23,
-   "checked": "2026-12-31 00:16"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "CEhXp_eH2Oc",
@@ -1888,7 +1886,7 @@
    "kind": "rank",
    "date": "2026-12-24 00:36",
    "views": 3,
-   "checked": "2026-12-31 00:16"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "iEGzejqkvTU",
@@ -1900,7 +1898,7 @@
    "kind": "quiz",
    "date": "2026-12-24 04:24",
    "views": 13,
-   "checked": "2026-12-31 00:16"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "D9TPCaY3rPk",
@@ -1912,7 +1910,7 @@
    "kind": "evergreen",
    "date": "2026-12-24 10:34",
    "views": 0,
-   "checked": "2026-12-31 00:16"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "fFu8zCqq4Uw",
@@ -1924,7 +1922,7 @@
    "kind": "quiz",
    "date": "2026-12-24 13:55",
    "views": 35,
-   "checked": "2026-12-31 00:16"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "oCkCXp1IVNo",
@@ -1936,7 +1934,7 @@
    "kind": "rank",
    "date": "2026-12-24 20:45",
    "views": 19,
-   "checked": "2026-12-31 00:16"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "-kOBq-8PvzM",
@@ -1948,7 +1946,7 @@
    "kind": "rank",
    "date": "2026-12-25 00:34",
    "views": 4,
-   "checked": "2026-12-31 00:16"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "uVTnBpbyuto",
@@ -1960,7 +1958,7 @@
    "kind": "news",
    "date": "2026-12-25 01:11",
    "views": 6,
-   "checked": "2026-12-31 00:16"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "F9dH9okbXzI",
@@ -1972,7 +1970,7 @@
    "kind": "evergreen",
    "date": "2026-12-25 04:20",
    "views": 77,
-   "checked": "2026-12-31 00:16"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "Hje0pj1HCss",
@@ -1984,7 +1982,7 @@
    "kind": "rank",
    "date": "2026-12-25 10:45",
    "views": 9,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "GNoRPVa5BaM",
@@ -1996,7 +1994,7 @@
    "kind": "quiz",
    "date": "2026-12-25 14:06",
    "views": 0,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "yOoSZ7HQJgw",
@@ -2008,7 +2006,7 @@
    "kind": "rank",
    "date": "2026-12-26 00:38",
    "views": 3,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "minJBNWmEe4",
@@ -2020,7 +2018,7 @@
    "kind": "evergreen",
    "date": "2026-12-26 04:10",
    "views": 0,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "yzSW40r189k",
@@ -2031,8 +2029,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-26 10:28",
-   "views": 9,
-   "checked": "2026-12-31 00:17"
+   "views": 10,
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "n4nXIqvNFUw",
@@ -2044,7 +2042,7 @@
    "kind": "evergreen",
    "date": "2026-12-26 13:41",
    "views": 0,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "G3-DmOhY_6M",
@@ -2056,7 +2054,7 @@
    "kind": "evergreen",
    "date": "2026-12-26 19:56",
    "views": 12,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "Yl3dtrcPChQ",
@@ -2068,7 +2066,7 @@
    "kind": "evergreen",
    "date": "2026-12-27 02:00",
    "views": 2,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "oz6DQkYtzcE",
@@ -2080,7 +2078,7 @@
    "kind": "evergreen",
    "date": "2026-12-27 06:02",
    "views": 12,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "aIrkbxpV5Ik",
@@ -2092,7 +2090,7 @@
    "kind": "quiz",
    "date": "2026-12-27 10:21",
    "views": 0,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "21Di5NfbtvU",
@@ -2104,7 +2102,7 @@
    "kind": "quiz",
    "date": "2026-12-27 13:44",
    "views": 0,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "0an2kykQBX8",
@@ -2116,7 +2114,7 @@
    "kind": "rank",
    "date": "2026-12-27 20:29",
    "views": 3,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "5ozTB_MH0LY",
@@ -2128,7 +2126,7 @@
    "kind": "evergreen",
    "date": "2026-12-28 02:09",
    "views": 0,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "Buhfy1yQRRc",
@@ -2140,7 +2138,7 @@
    "kind": "rank",
    "date": "2026-12-28 06:29",
    "views": 0,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "udeHsBtdLjM",
@@ -2152,7 +2150,7 @@
    "kind": "quiz",
    "date": "2026-12-28 11:17",
    "views": 0,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "Lw3oJTzB7aU",
@@ -2164,7 +2162,7 @@
    "kind": "evergreen",
    "date": "2026-12-28 15:31",
    "views": 42,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "BOX_qbGd8B4",
@@ -2176,7 +2174,7 @@
    "kind": "evergreen",
    "date": "2026-12-29 00:40",
    "views": 1,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "D3uq2VDs9rg",
@@ -2188,7 +2186,7 @@
    "kind": "quiz",
    "date": "2026-12-29 03:53",
    "views": 4,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "qx6WGlxZQ80",
@@ -2200,7 +2198,7 @@
    "kind": "quiz",
    "date": "2026-12-29 08:10",
    "views": 0,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "AbWfAQFfdq8",
@@ -2211,8 +2209,8 @@
    "score": null,
    "kind": "rank",
    "date": "2026-12-29 11:27",
-   "views": 4,
-   "checked": "2026-12-31 00:17"
+   "views": 5,
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "vEVoxZUNOqg",
@@ -2224,7 +2222,7 @@
    "kind": "quiz",
    "date": "2026-12-29 14:39",
    "views": 0,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "LGaTEZn8OB8",
@@ -2236,7 +2234,7 @@
    "kind": "rank",
    "date": "2026-12-30 00:53",
    "views": 5,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "kCl0DfJDunQ",
@@ -2248,7 +2246,7 @@
    "kind": "rank",
    "date": "2026-12-30 04:13",
    "views": 0,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "lvMXZqJvOX0",
@@ -2259,8 +2257,8 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-30 11:06",
-   "views": 1,
-   "checked": "2026-12-31 00:17"
+   "views": 2,
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "TenVnC-NMTQ",
@@ -2272,7 +2270,7 @@
    "kind": "quiz",
    "date": "2026-12-30 14:15",
    "views": 1,
-   "checked": "2026-12-31 00:17"
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "ZcExGiO_M6U",
@@ -2283,8 +2281,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-30 21:39",
-   "views": 4,
-   "checked": "2026-12-31 00:17"
+   "views": 32,
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "xF-ZTja25K0",
@@ -2295,7 +2293,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-31 01:30",
-   "views": 0
+   "views": 0,
+   "checked": "2026-12-31 10:59"
   },
   {
    "id": "MWCxxdEk1y4",
@@ -2306,25 +2305,22 @@
    "score": 7,
    "kind": "evergreen",
    "date": "2026-12-31 04:46",
+   "views": 0,
+   "checked": "2026-12-31 10:59"
+  },
+  {
+   "id": "3jd9L2TbmWI",
+   "title": "Impossible Winter Gaming Choices! ❄️ #shorts #christmas",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2026-12-31 11:01",
    "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-25 01:06",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Random hashtag '#winter' and references to snow/holiday photos violate the strict constraint that nothing outside the provided headline may be invented (hallucinated context).; Title contains irrelevant and misleading tags ('#winter') not grounded in the sour"
-  },
-  {
-   "t": "2026-12-25 01:06",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Apple Just Dropped Urgent iPhone Update! 📱 #shorts"
-  },
-  {
-   "t": "2026-12-25 01:11",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Apple Just Dropped Urgent iPhone Update! 📱 #shorts"
-  },
   {
    "t": "2026-12-25 01:11",
    "role": "Yayın Yönetmeni",
@@ -2709,18 +2705,24 @@
    "t": "2026-12-31 04:46",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Diamonds Are Actually Melting On Uranus 💎 #winter #shorts"
+  },
+  {
+   "t": "2026-12-31 10:59",
+   "role": "Veri Analisti",
+   "text": "40 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2026-12-31 10:59",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış dönemi için 'Lake Tahoe' kar fırtınası ve aşırı soğukların teknoloji üzerindeki etkileri konularında 25 saniyelik cut-paper animasyon hikayeler üretmeye devam etmelidir.; ABD gündemindeki güncel trendler (cerrah, otel, pazar, New Year's Eve 2027) y"
+  },
+  {
+   "t": "2026-12-31 11:01",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Impossible Winter Gaming Choices! ❄️ #shorts #christmas"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-17T10:22",
-   "summary": "Kanal analizi, 'didyouknow' ve sıralama formatlarının istikrarlı etkileşim getirdiğini, 10 Aralık'taki 'anim' (cut-paper animasyon) videosunun iyi performans gösterdiğini doğrulamaktadır; bu nedenle animasyon stüdyosu bu formata devam etmelidir. 0 görüntülemeli yeni videolar kötü zamanlamadan kaynaklanmaktadır, konular silinmemelidir. Ticari (deal) içerikler ve düşük performanslı tekrarlar tamamen durdurulmalı, ABD'nin güncel arama trendlerindeki uzay (SpaceX) ve teknoloji (telefon pilleri, yapay zeka) başlıklarına odaklanılmalıdır.",
-   "decisions": [
-    "Animasyon stüdyosu, kış şartlarında telefon pillerinin neden hızla bittiğini anlatan 25 saniyelik yeni bir cut-paper animasyon üretecektir.",
-    "ABD arama trendlerindeki SpaceX ve teknoloji gündemi, '3things' ve 'didyouknow' formatlarıyla işlenecektir.",
-    "Ticari (deal) içerikler durdurulacak; en çok izlenen uzay, bilim ve teknoloji odaklı kurgulara öncelik verilecektir."
-   ]
-  },
   {
    "date": "2026-12-17T20:13",
    "summary": "Kanal analizi, 'didyouknow' ve '3things' formatlarının güçlü etkileşim getirdiğini, 10 Aralık'taki 'anim' (cut-paper animasyon) videosunun ise organik olarak öne çıktığını doğrulamaktadır; animasyon stüdyosu bu formata devam etmelidir. 0 görüntülemeli yeni videolar tamamen kötü zamanlama ve saat dilimi uyumsuzluğundan kaynaklanmaktadır, konular kesinlikle silinmemelidir. Ticari (deal) içerikler ve fiyat odaklı paylaşımlar Shorts dinamiklerinde başarısızdır; bu yüzden yapay zeka, telefon pilleri ve SpaceX gibi yüksek talep gören teknoloji ve uzay trendlerine odaklanılmalıdır.",
@@ -2980,6 +2982,15 @@
     "Animasyon stüdyosu, kış dönemi için 'Lithium-ion battery' ve 'Computer cooling' konularında 25 saniyelik cut-paper animasyon hikayeler üretmeye devam etmelidir.",
     "ABD gündemindeki teknoloji trendleri, yapay zeka donanımları ve soğuk havanın cihazlar üzerindeki fiziksel etkileri yüksek performanslı 'didyouknow' formatına dönüştürülecektir.",
     "Düşük performans gösteren düz emoji quizleri ve saf reklam içeren videolar tamamen durdurulacak, izleyiciye orijinal değer katan teknik gerçeklere odaklanılacaktır."
+   ]
+  },
+  {
+   "date": "2026-12-31T10:59",
+   "summary": "Kanal analizi, spesifik bilimsel gerçekler ve şaşırtıcı veriler içeren 'didyouknow' formatının (örneğin elmas ve teknoloji gerçekleri) en yüksek etkileşimi aldığını, düz quizlerin ise tamamen geride kaldığını göstermektedir. Animasyon stüdyosu henüz bu dönemde veri üretmemiş olsa da, görsel potansiyeli yüksek kış ve teknoloji temaları için cut-paper animasyon üretimi sürdürülmelidir. İzleyicinin ilgisini çeken orijinal analizler eklenerek 'didyouknow', '3things' ve 'breaking' formatlarına odaklanılmalıdır.",
+   "decisions": [
+    "Animasyon stüdyosu, kış dönemi için 'Lake Tahoe' kar fırtınası ve aşırı soğukların teknoloji üzerindeki etkileri konularında 25 saniyelik cut-paper animasyon hikayeler üretmeye devam etmelidir.",
+    "ABD gündemindeki güncel trendler (cerrah, otel, pazar, New Year's Eve 2027) yüksek performanslı 'didyouknow' ve 'breaking' formatlarına dönüştürülecektir.",
+    "Düşük performans gösteren düz emoji quizleri ve saf reklam içeren videolar tamamen durdurulacak, izleyiciye orijinal değer katan analitik gerçeklere odaklanılacaktır."
    ]
   }
  ]
