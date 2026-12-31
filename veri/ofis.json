@@ -2318,24 +2318,20 @@
    "kind": "quiz",
    "date": "2026-12-31 11:01",
    "views": 0
+  },
+  {
+   "id": "VMKKt16SjbU",
+   "title": "Gold Dissolves In This Acid Mix 🪙 #shorts",
+   "format": "didyouknow",
+   "topic": "Gold",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-31 14:37",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-25 01:11",
-   "role": "Yayın Yönetmeni",
-   "text": "Patronun görevi tamamlandı: Apple Just Dropped Urgent iPhone Update! 📱 #shorts"
-  },
-  {
-   "t": "2026-12-25 04:15",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "5/10 — geri çevrildi, yeniden yazılıyor (Title contains irrelevant and misleading tags ('#winter') that violate the clickbait/curiosity guidelines.; Hook in the first 6 words ('Most natural diamonds are billions') is generic and fails to immediately shock the viewer.)"
-  },
-  {
-   "t": "2026-12-25 04:15",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Your diamond is secretly turning into pencil lead."
-  },
   {
    "t": "2026-12-25 04:20",
    "role": "Yayın Yönetmeni",
@@ -2720,6 +2716,21 @@
    "t": "2026-12-31 11:01",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Impossible Winter Gaming Choices! ❄️ #shorts #christmas"
+  },
+  {
+   "t": "2026-12-31 14:32",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Title contains non-English hashtag '#winter' which triggers the automated language penalty.; First 6 words ('Platinum is less reactive than') fail to hook the viewer on the core topic of gold melting in a liquid.)"
+  },
+  {
+   "t": "2026-12-31 14:32",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Gold Dissolves In This Acid Mix 🪙 #shorts"
+  },
+  {
+   "t": "2026-12-31 14:37",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Gold Dissolves In This Acid Mix 🪙 #shorts"
   }
  ],
  "reviews": [
