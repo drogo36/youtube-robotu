@@ -2296,24 +2296,20 @@
    "kind": "quiz",
    "date": "2026-12-31 01:30",
    "views": 0
+  },
+  {
+   "id": "MWCxxdEk1y4",
+   "title": "Diamonds Are Actually Melting On Uranus 💎 #winter #shorts",
+   "format": "didyouknow",
+   "topic": "Diamond",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2026-12-31 04:46",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-24 20:45",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Ranking Mind-Blowing Winter Tech & Physics ❄️ #shorts #tech"
-  },
-  {
-   "t": "2026-12-25 00:34",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Ranking Insane Winter Tech And Data Science ❄️ #shorts #science"
-  },
-  {
-   "t": "2026-12-25 01:06",
-   "role": "Kanal Müdürü",
-   "text": "Patrondan yeni görev geldi: Para kazanmaya başlayın işler düştü acil nakite ihtiyacımız var araştırın — ekip çalışmaya başladı"
-  },
   {
    "t": "2026-12-25 01:06",
    "role": "Yayın Kurulu Başkanı",
@@ -2698,6 +2694,21 @@
    "t": "2026-12-31 01:30",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Impossible Winter Choices 🥶 #shorts #christmas"
+  },
+  {
+   "t": "2026-12-31 04:40",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "6/10 — geri çevrildi, yeniden yazılıyor (Hook strength in the first 6 words ('Diamonds are secretly melting into') is a bit weak and relies on the word 'secretly' rather than hitting the mind-blowing planetary fact immediately.; The script introduces a cliffhanger ('Wait for the craziest twist on Ne"
+  },
+  {
+   "t": "2026-12-31 04:40",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Diamonds Are Actually Melting On Uranus 💎 #winter #shorts"
+  },
+  {
+   "t": "2026-12-31 04:46",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Diamonds Are Actually Melting On Uranus 💎 #winter #shorts"
   }
  ],
  "reviews": [
