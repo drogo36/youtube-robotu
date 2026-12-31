@@ -849,14 +849,20 @@
    "kind": "news",
    "date": "2026-12-31 14:19",
    "views": 0
+  },
+  {
+   "id": "cug2Jiy4Lh4",
+   "title": "Kışın En Şaşırtıcı 6 Sırrı ❄️ #shorts #kış",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2026-12-31 22:00",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-23 13:43",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
   {
    "t": "2026-12-23 13:43",
    "role": "Kanal Müdürü",
@@ -1251,6 +1257,11 @@
    "t": "2026-12-31 14:19",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: S27 Tanıtım Tarihi Sızdı #samsung #shorts"
+  },
+  {
+   "t": "2026-12-31 22:00",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Kışın En Şaşırtıcı 6 Sırrı ❄️ #shorts #kış"
   }
  ],
  "reviews": [
