@@ -1,36 +1,36 @@
 {
  "strategy": {
-  "summary_tr": "Mevcut veri setimizde animasyon (anim) formatına ait herhangi bir video bulunmamaktadır, ancak kısa ve yüksek etkileşimli formatlar arasında didyouknow ve 3things (özellikle Roblox, GTA 6 ve Samsung S27 Ultra teknolojileri) binlerce izlenmeye ulaşarak öne çıkmıştır. Ticari ve fiyat odaklı (deal=True) içerikler tamamen sıfır çekerek izleyiciden ilgi görmediğini kanıtlamıştır; bu nedenle bu tarzı tamamen bırakıyor, Meksika arama trendlerinde patlama yapan Samsung Galaxy S27 Ultra kamera teknolojileri ve kış/yılbaşı temalı GTA 6 fizik detaylarına odaklanıyoruz. Animasyon stüdyomuz için henüz veri olmasa da, 'Melankolik bir kar tanesinin doğuşu veya kış ortasında Minecraft hayatta kalma mekanikleri' gibi 25 saniyelik cut-paper hikayeler test edilebilir.",
+  "summary_tr": "En yüksek izlenmeler emoji quizleri, gizli bilgi (didyouknow) ve 3’lü liste (3things) formatlarından gelirken; ticari fiyat odaklı (deal=True) içerikler tamamen başarısız olmuştur. Animasyon stüdyomuz için henüz veri bulunmuyor ancak kış ve teknoloji temalı görsel hikayeler için potansiyel barındırıyor. İzleyicinin ilgi gösterdiği Roblox, Minecraft ve Samsung Galaxy S27 Ultra gibi kanıtlanmış nişlere hız kesmeden devam ediyoruz.",
   "decisions_tr": [
-   "İzleyiciler tarafından tamamen görmezden gelinen ticari ve fiyat odaklı (deal=True) içerik üretimini tamamen sonlandırıyoruz.",
-   "Meksika ve LATAM trendlerinde zirvede yer alan Samsung Galaxy S27 Ultra kamera/ekran teknolojileri ile GTA 6 detaylarını didyouknow ve 3things formatlarıyla işliyoruz.",
-   "En çok izlenen garantili nişlerimiz olan Roblox ve GTA 6 içeriklerini yüksek merak uyandıran kancalarla kesinlikle devam ettiriyoruz.",
-   "Animasyon stüdyomuz için henüz veri olmasa da, kış temalı Minecraft hayatta kalma mekanikleri veya Samsung S27 Ultra tasarımı üzerine 1 adet 25 saniyelik cut-paper hikaye denemesi planlıyoruz."
+   "Ticari ve fiyat odaklı (deal=True) içerik üretimine kesinlikle son veriyoruz çünkü hiç izlenme almıyorlar.",
+   "Meksika ve LATAM arama trendlerinde patlama yapan Samsung Galaxy S27 Ultra kamera teknolojileri ile Roblox ve GTA 6 konularına ağırlık veriyoruz.",
+   "Yüksek izlenme getiren didyouknow ve 3things formatlarını ana strateji olarak belirliyoruz.",
+   "Animasyon stüdyomuz için kış temalı hayatta kalma ve teknoloji odaklı 25 saniyelik cut-paper hikayeler deniyoruz."
   ],
   "today_themes": [
-   "Why the viral Samsung Galaxy S27 Ultra camera features are dominating searches in Mexico right now",
-   "Hidden physics, winter details, and map secrets in GTA 6 that players are missing",
-   "Roblox anti-AI update: why developers are rushing to launch new games before 2027",
-   "New Year's Eve gaming survival: top titles to play while ringing in 2027 in Latin America",
-   "Minecraft winter survival mechanics and hidden snow physics you didn't know"
+   "Why the viral Samsung Galaxy S27 Ultra camera features are dominating tech trends",
+   "Hidden winter secrets and physics details in GTA 6 you missed",
+   "Roblox anti-AI security updates and what they mean for creators",
+   "Minecraft survival mechanics and rare winter building tricks",
+   "Behind the tech: How modern smartphone camera sensors capture extreme low light"
   ],
   "evergreen_topics": [
+   "Samsung Galaxy",
    "Grand Theft Auto VI",
    "Roblox",
-   "Samsung Galaxy",
    "Minecraft",
-   "PlayStation"
+   "Digital camera"
   ],
   "focus": [
+   "Samsung Galaxy S27 Ultra",
    "GTA 6",
    "Roblox",
-   "Samsung Galaxy S27 Ultra",
    "Minecraft"
   ],
   "avoid": [
-   "Deal=True (commercial or price-focused content)",
-   "Generic low-effort holiday emoji quizzes without strong gaming hooks",
-   "Outdated tech leaks without local search backing"
+   "Deal and price-tag focused videos (deal=True)",
+   "Repetitive or low-effort duplicate titles",
+   "Over-complicated technical jargon without gamer context"
   ],
   "prefer_formats": [
    "didyouknow",
@@ -38,14 +38,14 @@
    "breaking"
   ],
   "hook_tips": [
-   "Start with an immediate visual or factual contradiction about GTA 6 or Samsung S27 to stop the scroll.",
-   "Mention local Mexican or LATAM gaming habits right in the first 2 seconds."
+   "Start immediately with the most shocking visual detail or camera feature within the first 2 seconds.",
+   "Use high-contrast local tech search terms right in the opening text overlay to capture Mexican and LATAM scrollers."
   ],
   "title_tips": [
-   "Keep titles under 50 characters, use explosive emojis (🔥, 💀, 🧊), and front-load trending keywords like GTA 6 or Samsung.",
-   "Frame titles as urgent warnings or shocking secrets to drive higher CTR."
+   "Keep titles punchy under 50 characters with strong emojis that match the gaming and tech vibe.",
+   "Leverage mystery and urgency in titles to boost click-through rates on Shorts feeds."
   ],
-  "date": "2026-12-31T14:02"
+  "date": "2027-01-01T03:43"
  },
  "videos": [
   {
@@ -1361,7 +1361,7 @@
    "kind": "news",
    "date": "2026-12-25 09:14",
    "views": 56,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "1zdFBPE14-A",
@@ -1373,7 +1373,7 @@
    "kind": "news",
    "date": "2026-12-25 09:20",
    "views": 12,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "g63qVv6OCPU",
@@ -1385,7 +1385,7 @@
    "kind": "news",
    "date": "2026-12-25 17:04",
    "views": 1002,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "udt1rqFmqBc",
@@ -1397,7 +1397,7 @@
    "kind": "rank",
    "date": "2026-12-25 17:06",
    "views": 0,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "Dt5DvIXzXzE",
@@ -1409,7 +1409,7 @@
    "kind": "evergreen",
    "date": "2026-12-25 22:58",
    "views": 0,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "HySxjUwTluY",
@@ -1421,7 +1421,7 @@
    "kind": "news",
    "date": "2026-12-26 03:10",
    "views": 28,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "dBkmEZSHKIc",
@@ -1433,7 +1433,7 @@
    "kind": "evergreen",
    "date": "2026-12-26 03:15",
    "views": 7,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "OKZfrsZ-srA",
@@ -1445,7 +1445,7 @@
    "kind": "evergreen",
    "date": "2026-12-26 09:08",
    "views": 53,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "9g69nfmpA3k",
@@ -1457,7 +1457,7 @@
    "kind": "news",
    "date": "2026-12-26 16:19",
    "views": 4,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "GcTiIiLylEs",
@@ -1469,7 +1469,7 @@
    "kind": "news",
    "date": "2026-12-26 16:32",
    "views": 0,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "dB7ahstcBR8",
@@ -1481,7 +1481,7 @@
    "kind": "quiz",
    "date": "2026-12-26 21:10",
    "views": 0,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "_mu6HbyqcAk",
@@ -1493,7 +1493,7 @@
    "kind": "quiz",
    "date": "2026-12-27 00:56",
    "views": 0,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "JaR25AzuJhM",
@@ -1505,7 +1505,7 @@
    "kind": "quiz",
    "date": "2026-12-27 04:35",
    "views": 0,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "o_B8We-tvUQ",
@@ -1517,7 +1517,7 @@
    "kind": "rank",
    "date": "2026-12-27 11:55",
    "views": 4,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "lDP4wq__9Qs",
@@ -1529,7 +1529,7 @@
    "kind": "evergreen",
    "date": "2026-12-27 11:59",
    "views": 13,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "udjX6NSjcoM",
@@ -1541,7 +1541,7 @@
    "kind": "news",
    "date": "2026-12-27 19:22",
    "views": 43,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "9n3HlmT8pZ4",
@@ -1553,7 +1553,7 @@
    "kind": "rank",
    "date": "2026-12-27 19:23",
    "views": 0,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "ksnd6vBk3p0",
@@ -1565,7 +1565,7 @@
    "kind": "evergreen",
    "date": "2026-12-28 04:16",
    "views": 7,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "fps5POhXBd8",
@@ -1577,7 +1577,7 @@
    "kind": "news",
    "date": "2026-12-28 04:22",
    "views": 13,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "R5LNOBcrWHo",
@@ -1588,8 +1588,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-28 11:14",
-   "views": 643,
-   "checked": "2026-12-31 14:02"
+   "views": 644,
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "wjaqlEvu0Aw",
@@ -1601,7 +1601,7 @@
    "kind": "news",
    "date": "2026-12-28 11:21",
    "views": 3,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "v_f6ZvStaEc",
@@ -1613,7 +1613,7 @@
    "kind": "evergreen",
    "date": "2026-12-28 22:18",
    "views": 6,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "ZYY5x2ELrFM",
@@ -1625,7 +1625,7 @@
    "kind": "rank",
    "date": "2026-12-28 22:19",
    "views": 0,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "emus6ONEiu0",
@@ -1637,7 +1637,7 @@
    "kind": "quiz",
    "date": "2026-12-29 05:28",
    "views": 0,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "CvPkHg57ALc",
@@ -1649,7 +1649,7 @@
    "kind": "evergreen",
    "date": "2026-12-29 05:34",
    "views": 10,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "tU31AQ9bPCc",
@@ -1661,7 +1661,7 @@
    "kind": "rank",
    "date": "2026-12-29 14:07",
    "views": 4,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "spGQk1pUVpw",
@@ -1673,7 +1673,7 @@
    "kind": "rank",
    "date": "2026-12-29 14:08",
    "views": 2,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "4oTV53VbrCM",
@@ -1685,7 +1685,7 @@
    "kind": "news",
    "date": "2026-12-29 21:59",
    "views": 29,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "Dl7aPPgBTQs",
@@ -1697,7 +1697,7 @@
    "kind": "news",
    "date": "2026-12-29 22:15",
    "views": 0,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "8QK3PbQ46DU",
@@ -1709,7 +1709,7 @@
    "kind": "news",
    "date": "2026-12-30 03:50",
    "views": 43,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "vTWALBHye0Q",
@@ -1721,7 +1721,7 @@
    "kind": "news",
    "date": "2026-12-30 03:56",
    "views": 3,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "Ou8QR-RL42Q",
@@ -1732,8 +1732,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-30 11:03",
-   "views": 72,
-   "checked": "2026-12-31 14:02"
+   "views": 77,
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "_0fYHZmuTF8",
@@ -1745,7 +1745,7 @@
    "kind": "evergreen",
    "date": "2026-12-30 19:17",
    "views": 0,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "7El7Kl5MN6I",
@@ -1757,7 +1757,7 @@
    "kind": "quiz",
    "date": "2026-12-30 19:18",
    "views": 0,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "R887iRgYHyg",
@@ -1769,7 +1769,7 @@
    "kind": "quiz",
    "date": "2026-12-31 01:10",
    "views": 0,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "xm8n7YLnPTM",
@@ -1781,7 +1781,7 @@
    "kind": "quiz",
    "date": "2026-12-31 05:48",
    "views": 0,
-   "checked": "2026-12-31 14:02"
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "XhcKG7qRNA4",
@@ -1792,7 +1792,8 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-31 14:04",
-   "views": 0
+   "views": 12,
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "aGiY8GqVwfA",
@@ -1803,7 +1804,8 @@
    "score": 10,
    "kind": "evergreen",
    "date": "2026-12-31 14:10",
-   "views": 0
+   "views": 33,
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "Het39CCAVJg",
@@ -1814,7 +1816,8 @@
    "score": 7,
    "kind": "news",
    "date": "2026-12-31 21:56",
-   "views": 0
+   "views": 2,
+   "checked": "2027-01-01 03:42"
   },
   {
    "id": "oxZ2DQH6ZFE",
@@ -1825,40 +1828,33 @@
    "score": null,
    "kind": "quiz",
    "date": "2026-12-31 21:57",
+   "views": 0,
+   "checked": "2027-01-01 03:42"
+  },
+  {
+   "id": "junCMdTQb5c",
+   "title": "Datos ocultos de Pokémon ❄️ #curiosidades #shorts",
+   "format": "didyouknow",
+   "topic": "Pokémon",
+   "deal": true,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2027-01-01 03:48",
+   "views": 0
+  },
+  {
+   "id": "NX9-WopJ-z0",
+   "title": "¿Solo el 1% supera este reto gamer navideño! 🎄 #shorts",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2027-01-01 03:49",
    "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-26 16:13",
-   "role": "Veri Analisti",
-   "text": "40 videonun güncel izlenmesi toplandı"
-  },
-  {
-   "t": "2026-12-26 16:13",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Ticari, fiyat ve fırsat (deal=True) odaklı içerikleri kesinlikle sonlandırıyoruz çünkü izleyici bu tarzı Shorts'ta tamamen görmezden geliyor.; Meksika ve LATAM'da şu an arama motorlarını sallayan Samsung vs iPhone ve S27 Ultra trendlerini 'breaking' ve 'didyouknow' format"
-  },
-  {
-   "t": "2026-12-26 16:14",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Fact-checking failure: The title mentions Sauron, but the headline/source only mentions Gandalf, Aragorn, and Legolas. Inventing Sauron violates the strict 'never invent facts' and factual safety rules.; Title language violation: The title includes English ha"
-  },
-  {
-   "t": "2026-12-26 16:14",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: ¡Gandalf en Fortnite! 🧙‍♂️ #gamer #mexico"
-  },
-  {
-   "t": "2026-12-26 16:19",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: ¡Gandalf en Fortnite! 🧙‍♂️ #gamer #mexico"
-  },
-  {
-   "t": "2026-12-26 16:26",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "3/10 — geri çevrildi, yeniden yazılıyor (El gancho en los primeros 6 palabras no tiene sentido (\"¿GTA 6 oculta un ajuste...\") y el punto tres menciona \"la tercera función es clave\", lo cual es confuso.; El guion repite palabras extrañamente y la estructura de conteo (Número uno, número dos...) suena"
-  },
   {
    "t": "2026-12-26 16:26",
    "role": "Baş Senarist",
@@ -2228,18 +2224,39 @@
    "t": "2026-12-31 21:57",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: ¿Cuál eliges? 🧊 #shorts #christmas"
+  },
+  {
+   "t": "2027-01-01 03:42",
+   "role": "Veri Analisti",
+   "text": "40 videonun güncel izlenmesi toplandı"
+  },
+  {
+   "t": "2027-01-01 03:43",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Ticari ve fiyat odaklı (deal=True) içerik üretimine kesinlikle son veriyoruz çünkü hiç izlenme almıyorlar.; Meksika ve LATAM arama trendlerinde patlama yapan Samsung Galaxy S27 Ultra kamera teknolojileri ile Roblox ve GTA 6 konularına ağırlık veriyoruz.; Yüksek izlenme ge"
+  },
+  {
+   "t": "2027-01-01 03:43",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Uso de hashtags en inglés ('#christmas', '#shorts') en un título y canal que exige español latinoamericano en todos sus metadatos.; El gancho en los primeros 6 palabras ('¿Sabías que la versión Green') es débil y clínico, no genera urgencia ni asombro inmedia"
+  },
+  {
+   "t": "2027-01-01 03:43",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Datos ocultos de Pokémon ❄️ #curiosidades #shorts"
+  },
+  {
+   "t": "2027-01-01 03:48",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Datos ocultos de Pokémon ❄️ #curiosidades #shorts"
+  },
+  {
+   "t": "2027-01-01 03:49",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: ¿Solo el 1% supera este reto gamer navideño! 🎄 #shorts"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-17T01:14",
-   "summary": "Animasyon stüdyomuzun 'kar tanesi' denemesi düşük kaldı (2 izlenme), fakat bu formatı tamamen kapatmıyoruz; kitlemizin büyük ilgi gösterdiği oyun lore (Minecraft 821 izlenme) ve güncel trendlerle birleştirerek sürdürmeliyiz. Doğrudan satış (deal=True) içeren videolarımız algoritma tarafından eziliyor ve sıfırlanıyor, bu yüzden ticari linkleri bırakıp tamamen izlenme odaklı teknoloji mitleri ve oyun trendlerine odaklanıyoruz.",
-   "decisions": [
-    "Animasyon stüdyosunu kapatmıyoruz; haftalık animasyon slotunu genel doğa olayları yerine 'Minecraft Creeper'ın doğuşu' veya 'ilk iPhone su testi' gibi oyun ve teknoloji hikayelerine kaydırıyoruz.",
-    "Tüm 'deal=True' (satış/fırsat) etiketli içerikleri derhal durduruyoruz çünkü Shorts algoritmasında izlenmeleri sıfırlıyor.",
-    "Meksika'daki güncel 'iPhone vs Samsung' ve 'suya düşen telefonu kurtarma' arama trendlerini, izin verilen 'breaking', 'didyouknow' ve 'versus' formatlarıyla bugünün video planına entegre ediyoruz."
-   ]
-  },
   {
    "date": "2026-12-17T12:56",
    "summary": "Animasyon stüdyomuzun 'kar tanesi' denemesi düşük izlense de, kitlenin Minecraft (821 izlenme) ve oyun lore verilerine gösterdiği devasa ilgi nedeniyle kapatılmamalıdır; stüdyo bu formatı oyun hikayelerine yönlendirmelidir. Doğrudan satış odaklı (deal=True) videolarımız algoritma tarafından tamamen cezalandırılıp sıfır çekmektedir, bu yüzden ticari içerikleri kesip tamamen yüksek etkileşimli oyun trendlerine ve teknoloji mitlerine odaklanıyoruz.",
@@ -2522,6 +2539,16 @@
     "Meksika ve LATAM trendlerinde zirvede yer alan Samsung Galaxy S27 Ultra kamera/ekran teknolojileri ile GTA 6 detaylarını didyouknow ve 3things formatlarıyla işliyoruz.",
     "En çok izlenen garantili nişlerimiz olan Roblox ve GTA 6 içeriklerini yüksek merak uyandıran kancalarla kesinlikle devam ettiriyoruz.",
     "Animasyon stüdyomuz için henüz veri olmasa da, kış temalı Minecraft hayatta kalma mekanikleri veya Samsung S27 Ultra tasarımı üzerine 1 adet 25 saniyelik cut-paper hikaye denemesi planlıyoruz."
+   ]
+  },
+  {
+   "date": "2027-01-01T03:43",
+   "summary": "En yüksek izlenmeler emoji quizleri, gizli bilgi (didyouknow) ve 3’lü liste (3things) formatlarından gelirken; ticari fiyat odaklı (deal=True) içerikler tamamen başarısız olmuştur. Animasyon stüdyomuz için henüz veri bulunmuyor ancak kış ve teknoloji temalı görsel hikayeler için potansiyel barındırıyor. İzleyicinin ilgi gösterdiği Roblox, Minecraft ve Samsung Galaxy S27 Ultra gibi kanıtlanmış nişlere hız kesmeden devam ediyoruz.",
+   "decisions": [
+    "Ticari ve fiyat odaklı (deal=True) içerik üretimine kesinlikle son veriyoruz çünkü hiç izlenme almıyorlar.",
+    "Meksika ve LATAM arama trendlerinde patlama yapan Samsung Galaxy S27 Ultra kamera teknolojileri ile Roblox ve GTA 6 konularına ağırlık veriyoruz.",
+    "Yüksek izlenme getiren didyouknow ve 3things formatlarını ana strateji olarak belirliyoruz.",
+    "Animasyon stüdyomuz için kış temalı hayatta kalma ve teknoloji odaklı 25 saniyelik cut-paper hikayeler deniyoruz."
    ]
   }
  ]
