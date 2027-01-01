@@ -2376,14 +2376,20 @@
    "kind": "quiz",
    "date": "2027-01-01 11:30",
    "views": 0
+  },
+  {
+   "id": "UOXsiDL8akE",
+   "title": "Only 1% Pass This Winter WYR 🤯 #christmas #shorts",
+   "format": "quiz-wyr",
+   "topic": "wyr",
+   "deal": false,
+   "score": null,
+   "kind": "quiz",
+   "date": "2027-01-01 14:51",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-26 06:26",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış ve teknoloji temalı haftalık kapasitesiyle 'How smartphone batteries freeze and die' ve 'How AI data centers consume massive water' konularında 25 saniyelik cut-paper tarzı animasyon hikayeler üretmelidir.; ABD gündemindeki Samsung vs iPhone trendi"
-  },
   {
    "t": "2026-12-26 10:21",
    "role": "Yayın Kurulu Başkanı",
@@ -2778,6 +2784,11 @@
    "t": "2027-01-01 11:30",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Can You Beat This Winter Emoji Quiz? ❄️ #shorts #christmas"
+  },
+  {
+   "t": "2027-01-01 14:51",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Only 1% Pass This Winter WYR 🤯 #christmas #shorts"
   }
  ],
  "reviews": [
