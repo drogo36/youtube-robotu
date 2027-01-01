@@ -1897,24 +1897,20 @@
    "kind": "news",
    "date": "2027-01-01 20:41",
    "views": 0
+  },
+  {
+   "id": "6dcH7x_EEIo",
+   "title": "Datos ocultos que nadie conocía de Among Us",
+   "format": "didyouknow",
+   "topic": "Among Us",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2027-01-02 02:53",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-27 11:59",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Datos ocultos de Pokémon ❄️ #gaming #christmas"
-  },
-  {
-   "t": "2026-12-27 19:16",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "5/10 — geri çevrildi, yeniden yazılıyor (Factual safety violation: The headline only mentions 5 colors and a February 2027 launch. The script introduces a completely fabricated 'modo océano para grabar bajo el agua' which is neither in the source headline nor verified fact/rumor from it.; Hook stren"
-  },
-  {
-   "t": "2026-12-27 19:16",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: ¡Filtración del Galaxy S27 Ultra! 🥶 #samsung #tech #shorts"
-  },
   {
    "t": "2026-12-27 19:22",
    "role": "Yayın Yönetmeni",
@@ -2299,6 +2295,21 @@
    "t": "2027-01-01 20:41",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Shakira Vuelve A Fortnite Este 2 De Enero 🎄 #fortnite #gaming #shorts"
+  },
+  {
+   "t": "2027-01-02 02:48",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "4/10 — geri çevrildi, yeniden yazılıyor (The title contains English words ('Among Us', 'christmas', 'shorts'), violating the rule that requires the title, script, and description to be written entirely in Latin American Spanish.)"
+  },
+  {
+   "t": "2027-01-02 02:48",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Datos ocultos que nadie conocía de Among Us"
+  },
+  {
+   "t": "2027-01-02 02:53",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Datos ocultos que nadie conocía de Among Us"
   }
  ],
  "reviews": [
