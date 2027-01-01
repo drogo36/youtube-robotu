@@ -1,49 +1,50 @@
 {
  "strategy": {
-  "summary_tr": "Kanalımızın performans analizine göre, emoji quizleri ve Samsung/GTA sızıntıları (örn. 38 ve 35 izlenme alanlar) kitlemizden en yüksek ilgiyi görmektedir; sıfır çeken videolar ise algoritmanın zamanlama dalgalanmalarından kaynaklanmaktadır. Animasyon stüdyosu henüz veri üretmemiş olsa da, kış ve teknoloji temalı görsel hikayeler için büyük potansiyel taşımaktadır ve Kuzey Hindistan'ın kış soğukları ile telefon bataryası konularında 1 adet animasyon yapılmalıdır. 'deal=True' etiketli fiyat ve indirim içerikleri Shorts dinamiklerine uymadığı için tamamen bırakılmıştır.",
+  "summary_tr": "Kanalımızın performans verilerine göre, 'quiz-emoji' formatları ve Samsung S27 Ultra ile GTA 6 gibi güncel sızıntılar en yüksek izlenmeleri (35-38 arası) alırken, fiyat odaklı (deal=True) içerikler tamamen başarısız olmaktadır. Animasyon stüdyosu henüz veri üretmemiş olsa da, kış soğuklarının telefon bataryalarına etkisini anlatan görsel hikayeler için büyük potansiyel taşımaktadır ve bu format kesinlikle sürdürülmelidir. 0 izlenen videolar konu hatasından değil, zamanlama dalgalanmalarından kaynaklanmaktadır; bu yüzden popüler franchise'lar asla bırakılmayacaktır.",
   "decisions_tr": [
    "Fiyat ve indirim odaklı (deal=True) içerikler tamamen durdurulacak.",
-   "GTA 6, Minecraft ve Samsung S27 Ultra sızıntıları breaking ve didyouknow formatlarıyla yoğun şekilde üretilecek.",
+   "Samsung S27 Ultra ve GTA 6 sızıntıları didyouknow ve breaking formatlarıyla yoğun şekilde üretilecek.",
    "Kuzey Hindistan kış soğuklarının akıllı telefon bataryalarına etkisini anlatan cut-paper animasyon stüdyosu videosu devreye alınacak.",
-   "Yüksek etkileşim alan emoji quiz ve sızıntı formatlarının yayın saatleri kitle aktifliğine göre optimize edilecek."
+   "Yüksek etkileşim getiren quiz ve sızıntı formatlarına öncelik verilecek."
   ],
   "today_themes": [
    "Why Smartphone Batteries Drain Fast in North Indian Winter Cold 📱🥶 #shorts",
    "GTA 6 Map Secrets and Physics Leak Indian Gamers Need to Know 🎮🔥 #shorts",
    "Samsung Galaxy S27 Ultra New Camera Leak & Specs 📱🔥 #shorts",
    "Minecraft's Creepiest Unsolved Mystery Explained in Hindi 🧱🔥 #shorts",
-   "How Smartphone Lithium Batteries React to Winter Freezing Temperatures ❄️🔋 #anim"
+   "Quadrantids Meteor Shower Peak: Space Tech & Phone Cameras Compared 🌌📱 #shorts"
   ],
   "evergreen_topics": [
    "Grand Theft Auto VI",
    "Minecraft",
-   "Samsung Galaxy S",
-   "iPhone",
-   "Electric battery"
+   "Samsung Galaxy",
+   "Lithium-ion battery",
+   "Quadrantids"
   ],
   "focus": [
    "GTA 6",
+   "Samsung Galaxy S27",
    "Minecraft",
-   "Samsung Galaxy S27 Ultra",
-   "iPhone sızıntıları",
-   "Kuzey Hindistan kış teknoloji etkileşimleri"
+   "Smartphone Tech Secrets"
   ],
   "avoid": [
-   "deal=True fiyat ve indirim içerikleri",
-   "düşük performans gösteren genel bilim sıralamaları"
+   "deal=True price videos",
+   "Generic low-performing quiz formats without emojis"
   ],
   "prefer_formats": [
-   "breaking",
    "didyouknow",
+   "breaking",
    "3things"
   ],
   "hook_tips": [
-   "İlk 2 saniyede 'सिर्फ 1% लोग जानते हैं' veya 'बड़ा खुलासा' gibi merak uyandırıcı Hinglish ifadeler kullanın."
+   "Use shocking regional numbers like 'सिर्फ 1% लोग जानते हैं' in the first 2 seconds.",
+   "Start with a direct visual or spec leak teaser to stop the scroll."
   ],
   "title_tips": [
-   "Başlıklarda emoji (🤯, 🔥, 📱) ve '5/5' veya 'सच्चाई' gibi kitleyi cezbeden 3-5 kelimelik net ifadeler tercih edin."
+   "Keep titles under 50 characters with high-impact Hindi and Hinglish mix.",
+   "Always include relevant trending emojis like 🤯, 🔥, and 📱."
   ],
-  "date": "2026-12-31T14:20"
+  "date": "2027-01-01T03:52"
  },
  "videos": [
   {
@@ -1134,19 +1135,20 @@
    "kind": "quiz",
    "date": "2026-12-31 22:02",
    "views": 0
+  },
+  {
+   "id": "cLGJ0cxE7o8",
+   "title": "अंतरिक्ष और टेक के 6 सबसे हैरान करने वाले राज 🤯 #shorts #space",
+   "format": "rank",
+   "topic": "rank",
+   "deal": false,
+   "score": null,
+   "kind": "rank",
+   "date": "2027-01-01 03:53",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-24 02:13",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, Kuzey Hindistan'ın kış soğuklarında akıllı telefon bataryalarının tükenmesi ve 2027 teknoloji beklentileri üzerine 25 saniyelik cut-paper animasyonlar üretmelidir.; Minecraft, iPhone 18 ve Samsung S27 serisi gibi en yüksek izlenme getiren kanıtlanmış p"
-  },
-  {
-   "t": "2026-12-24 02:14",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: सिर्फ 1% लोग 5/5 सही बता पाए 🤯 #shorts"
-  },
   {
    "t": "2026-12-24 14:56",
    "role": "Veri Analisti",
@@ -1536,18 +1538,19 @@
    "t": "2026-12-31 22:02",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: सिर्फ 1% गेमर कर पाएंगे 5/5 सही 🤯 #shorts"
+  },
+  {
+   "t": "2027-01-01 03:52",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Fiyat ve indirim odaklı (deal=True) içerikler tamamen durdurulacak.; Samsung S27 Ultra ve GTA 6 sızıntıları didyouknow ve breaking formatlarıyla yoğun şekilde üretilecek.; Kuzey Hindistan kış soğuklarının akıllı telefon bataryalarına etkisini anlatan cut-paper animasyon s"
+  },
+  {
+   "t": "2027-01-01 03:53",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: अंतरिक्ष और टेक के 6 सबसे हैरान करने वाले राज 🤯 #shorts #space"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-17T19:48",
-   "summary": "Animasyon stüdyosunun hazırladığı 'bर्फ का फाहा' videosu henüz 0 izlenmede kalsa da, bu el yapımı animasyon formatı yepyeni olduğu için tamamen durdurulmamalı, ancak daha popüler ve merak uyandıran kış/doğa konularına kaydırılmalıdır. Quiz-Emoji, Versus ve 'Would You Rather' (wyr) formatları 150+ izlenmeyle en yüksek performansı göstermeye devam ederken, saf indirim (deal) ve düz haber videoları düşük kalmaktadır. Bu nedenle yüksek etkileşimli quiz formatlarına ve güncel teknoloji/oyun kıyaslamalarına ağırlık verilmelidir.",
-   "decisions": [
-    "Animasyon stüdyosu, kış temalı ve yüksek merak unsuru içeren 'How An Avalanche Is Formed In The Himalayas' veya 'Why Delhi Winters Make Your Smartphone Battery Drain' gibi 25 saniyelik görsel hikayelere odaklanmalıdır.",
-    "Saf fiyat, indirim (deal) ve düz haber içerikleri tamamen bırakılarak, izleyicinin hemen yorum yapmasını sağlayan Quiz ve Versus formatlarına öncelik verilmelidir.",
-    "Güncel yerel trendler ve yüksek arama hacmine sahip konular (Samsung Galaxy S26, iPhone 18, Marvel movies, BGMI) içerik planının merkezinde tutulmalıdır."
-   ]
-  },
   {
    "date": "2026-12-18T03:57",
    "summary": "Animasyon stüdyosunun hazırladığı 'bर्फ का फाहा' videosu 0 izlenmede kalsa da bu yeni bir format olduğundan tamamen kesilmemeli, ancak kış ve yapay zeka gibi sıcak trendlerle birleştirilmelidir. 150+ izlenme alan Quiz-Emoji ve Versus formatları en iyi performansı gösterirken, saf indirim (deal) ve düz haber videoları düşük izlenmede kalmaktadır. Bu nedenle yüksek etkileşimli quiz formatlarına, akıllı telefon kıyaslamalarına ve yapay zeka trendlerine odaklanmalıyız.",
@@ -1816,6 +1819,16 @@
     "GTA 6, Minecraft ve Samsung S27 Ultra sızıntıları breaking ve didyouknow formatlarıyla yoğun şekilde üretilecek.",
     "Kuzey Hindistan kış soğuklarının akıllı telefon bataryalarına etkisini anlatan cut-paper animasyon stüdyosu videosu devreye alınacak.",
     "Yüksek etkileşim alan emoji quiz ve sızıntı formatlarının yayın saatleri kitle aktifliğine göre optimize edilecek."
+   ]
+  },
+  {
+   "date": "2027-01-01T03:52",
+   "summary": "Kanalımızın performans verilerine göre, 'quiz-emoji' formatları ve Samsung S27 Ultra ile GTA 6 gibi güncel sızıntılar en yüksek izlenmeleri (35-38 arası) alırken, fiyat odaklı (deal=True) içerikler tamamen başarısız olmaktadır. Animasyon stüdyosu henüz veri üretmemiş olsa da, kış soğuklarının telefon bataryalarına etkisini anlatan görsel hikayeler için büyük potansiyel taşımaktadır ve bu format kesinlikle sürdürülmelidir. 0 izlenen videolar konu hatasından değil, zamanlama dalgalanmalarından kaynaklanmaktadır; bu yüzden popüler franchise'lar asla bırakılmayacaktır.",
+   "decisions": [
+    "Fiyat ve indirim odaklı (deal=True) içerikler tamamen durdurulacak.",
+    "Samsung S27 Ultra ve GTA 6 sızıntıları didyouknow ve breaking formatlarıyla yoğun şekilde üretilecek.",
+    "Kuzey Hindistan kış soğuklarının akıllı telefon bataryalarına etkisini anlatan cut-paper animasyon stüdyosu videosu devreye alınacak.",
+    "Yüksek etkileşim getiren quiz ve sızıntı formatlarına öncelik verilecek."
    ]
   }
  ]
