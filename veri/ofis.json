@@ -2353,19 +2353,20 @@
    "kind": "quiz",
    "date": "2027-01-01 01:13",
    "views": 0
+  },
+  {
+   "id": "YMsbTail1xc",
+   "title": "This Planet Feature Sounds Fake 🎄 #winter #christmas #shorts",
+   "format": "didyouknow",
+   "topic": "Aurora",
+   "deal": false,
+   "score": 9,
+   "kind": "evergreen",
+   "date": "2027-01-01 04:57",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-25 20:42",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış ve teknoloji temalı haftalık kapasitesiyle 'How a snowflake is born' veya 'How smartphone batteries freeze and die' konularında 25 saniyelik cut-paper tarzı animasyon hikayeler üretmelidir.; ABD gündemindeki Samsung vs iPhone trendi ile Galaxy S27 "
-  },
-  {
-   "t": "2026-12-26 00:38",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Ranking Mind Blowing Tech Wonders 🧊 #shorts #wintertech"
-  },
   {
    "t": "2026-12-26 04:05",
    "role": "Yayın Kurulu Başkanı",
@@ -2755,6 +2756,16 @@
    "t": "2027-01-01 01:13",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Only 1% Can Beat This Winter Quiz! ❄️ #shorts #christmas"
+  },
+  {
+   "t": "2027-01-01 04:53",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "9/10 ile onaylandı: This Planet Feature Sounds Fake 🎄 #winter #christmas #shorts"
+  },
+  {
+   "t": "2027-01-01 04:57",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: This Planet Feature Sounds Fake 🎄 #winter #christmas #shorts"
   }
  ],
  "reviews": [
