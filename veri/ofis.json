@@ -1,49 +1,50 @@
 {
  "strategy": {
-  "summary_tr": "Kanal analizi, 'didyouknow' ve '3things' gibi bilgi odaklı formatların düz quizlere kıyasla daha iyi etkileşim aldığını göstermektedir. Animasyon stüdyosu henüz bu dönemde veri üretmediği için performans kıyaslaması yapılamamaktadır, ancak görsel potansiyeli yüksek kış ve uzay temalarında cut-paper animasyon üretimi sürdürülebilir. İzleyiciye orijinal değer katan analitik ve şaşırtıcı gerçeklere odaklanılmalıdır.",
+  "summary_tr": "Kanal performans analizi, 'didyouknow' ve '3things' gibi bilgi odaklı formatların, özellikle uzay, nadir elementler ve teknoloji fiziği gibi şaşırtıcı gerçekleri işlediğinde (örn. elmasların Uranüs'te erimesi veya altın çözünmesi) ortalamanın üzerinde etkileşim aldığını göstermektedir. Animasyon stüdyosu henüz veri üretmemiştir, ancak görsel potansiyeli yüksek kış ve uzay temalarında cut-paper animasyon üretimi sürdürülebilir. Düz emoji quizleri ve düşük performanslı promosyonel/anlaşmalı (deal=True) videolar izleyici ilgisini çekmediğinden tamamen durdurulmalıdır.",
   "decisions_tr": [
-   "Animasyon stüdyosu, kış dönemi fenomeni ve aşırı soğukların teknoloji üzerindeki etkileri konularında 25 saniyelik cut-paper animasyon hikayeler üretmeye devam etmelidir (Önerilen konular: Lake Tahoe kar fırtınası fiziği veya uzayda donma olayları).",
-   "ABD gündemindeki güncel popüler aramalar (örneğin sandra bullock, tim walz, kia recalls veya teknoloji trendleri) yüksek performanslı 'didyouknow' ve '3things' formatlarına dönüştürülecektir.",
-   "Düşük performans gösteren düz emoji quizleri durdurulacak, bunun yerine izleyiciye orijinal değer katan analitik gerçeklere ve bilimsel 'didyouknow' videolarına odaklanılacaktır."
+   "Animasyon stüdyosu, görsel potansiyeli yüksek olan 'Wednesday Season 3' arkasındaki yaratıcı süreçler veya uzayda donma olayları gibi temalarda 25 saniyelik cut-paper animasyon hikayeler üretmeye devam etmelidir.",
+   "ABD gündemindeki güncel popüler aramalar (örneğin Xbox Lunar New Year kontrolcüsü, Bengals playoff senaryoları ve Wednesday S3) yüksek performanslı 'didyouknow' ve '3things' formatlarına dönüştürülecektir.",
+   "Düşük performans gösteren düz emoji/WYR quizleri ve deal=True etiketli içerikler durdurulacak, bunun yerine izleyiciye orijinal değer katan analitik gerçeklere ve teknoloji/bilim tabanlı 'didyouknow' videolarına odaklanılacaktır."
   ],
   "today_themes": [
-   "The mind-blowing physics and engineering behind massive vehicle recalls like Kia's latest safety fixes",
-   "Why extreme winter freezing weather instantly drains modern smart tech batteries",
-   "The hidden science behind Lake Tahoe's record-breaking winter snow storms",
-   "The engineering marvel behind keeping outdoor winter stadiums and infrastructure operational",
-   "The surprising history and cultural impact of New Year's Eve global celebrations"
+   "The wild engineering and hidden features behind the new Xbox Lunar New Year controller",
+   "What the math actually says about the Cincinnati Bengals' playoff chances if they lose today",
+   "The mind-blowing science and production secrets behind the upcoming Wednesday Season 3",
+   "Why extreme winter freezing weather instantly drains modern smartphone and tech batteries",
+   "The hidden physics behind how massive winter storms form and impact modern infrastructure"
   ],
   "evergreen_topics": [
-   "Snowstorm",
-   "Battery (electricity)",
-   "Automobile safety",
-   "New Year's Eve",
-   "Cryogenics"
+   "Lunar New Year",
+   "National Football League playoffs",
+   "Wednesday (TV series)",
+   "Lithium-ion battery",
+   "Snowstorm"
   ],
   "focus": [
-   "didyouknow",
-   "3things",
-   "breaking",
-   "extreme winter science and tech facts",
-   "pop culture trending data"
+   "Space and planetary anomalies",
+   "Surprising physics and tech engineering facts",
+   "Trending pop culture mysteries (Wednesday S3, hardware tech like Xbox controllers)",
+   "High-retention 'didyouknow' and '3things' breakdowns"
   ],
   "avoid": [
-   "düz emoji quizleri",
-   "saf reklam içeren ürün videoları",
-   "düşük performanslı tekrarlayan şablonlar"
+   "Plain emoji or WYR quizzes (0-view generators)",
+   "Deal=True promotional posts and sales pitches",
+   "Generic gaming news (channel shifted away in Dec 2026)"
   ],
   "prefer_formats": [
    "didyouknow",
    "3things",
-   "breaking"
+   "versus"
   ],
   "hook_tips": [
-   "İlk 2 saniyede izleyicinin inanamayacağı çarpıcı bir soru veya istatistik kullanın."
+   "Start immediately with a counter-intuitive fact or paradox in the first 2 seconds (e.g., 'This feature sounds completely fake, but...').",
+   "Visually contrast the expectation versus reality to spike viewer curiosity."
   ],
   "title_tips": [
-   "Başlıklarda merak uyandıran 'That Sounds Fake' veya 'Insane' gibi anahtar kelimelere yer verin."
+   "Keep titles under 50 characters with high-impact emotional or scientific curiosity gaps.",
+   "Use relevant, high-search-volume keywords naturally without looking spammy."
   ],
-  "date": "2026-12-31T21:41"
+  "date": "2027-01-01T07:12"
  },
  "videos": [
   {
@@ -2368,11 +2369,6 @@
  ],
  "log": [
   {
-   "t": "2026-12-26 04:05",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "10/10 ile onaylandı: Gaming Started Before Video 🕹️ #tech #science #shorts"
-  },
-  {
    "t": "2026-12-26 04:10",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Gaming Started Before Video 🕹️ #tech #science #shorts"
@@ -2766,18 +2762,14 @@
    "t": "2027-01-01 04:57",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: This Planet Feature Sounds Fake 🎄 #winter #christmas #shorts"
+  },
+  {
+   "t": "2027-01-01 07:12",
+   "role": "Kanal Müdürü",
+   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, görsel potansiyeli yüksek olan 'Wednesday Season 3' arkasındaki yaratıcı süreçler veya uzayda donma olayları gibi temalarda 25 saniyelik cut-paper animasyon hikayeler üretmeye devam etmelidir.; ABD gündemindeki güncel popüler aramalar (örneğin Xbox Lun"
   }
  ],
  "reviews": [
-  {
-   "date": "2026-12-18T05:48",
-   "summary": "Kanal analizi, 'didyouknow' ve sıralama formatlarının istikrarlı etkileşim getirdiğini, 10 Aralık'taki 'anim' (cut-paper animasyon) formatının ise nispeten iyi performans göstererek özgün bir değer kattığını doğrulamaktadır; animasyon stüdyosu bu formata devam etmelidir. Sıfır görüntüleme çeken yeni videolar tamamen zamanlama ve dağıtım dalgalanmalarından kaynaklanmaktadır, bu nedenle konular kesinlikle terk edilmemelidir. Ticari (deal) ve ürün fiyatı odaklı içerikler izleyicide karşılık bulmamaktadır; odak noktası tamamen popüler teknoloji, yapay zeka ve uzay gerçekleri olmalıdır.",
-   "decisions": [
-    "Animasyon stüdyosu, kış şartlarında lityum-iyon pillerin neden hızla bittiğini anlatan 25 saniyelik yeni bir cut-paper animasyon üretecektir.",
-    "ABD arama trendlerindeki SpaceX ve yapay zeka/işlemci teknolojileri, '3things' ve 'didyouknow' formatlarıyla hızlıca kurgulanacaktır.",
-    "Ticari (deal) ve fiyat/ürün barındıran tüm içerikler tamamen durdurulacak; en çok izlenen uzay, bilim ve teknoloji odaklı kurgulara öncelik verilecektir."
-   ]
-  },
   {
    "date": "2026-12-18T19:46",
    "summary": "Kanal analizi, 'didyouknow' ve sıralama formatlarının istikrarlı etkileşim getirdiğini, 10 Aralık'taki 'anim' (cut-paper animasyon) formatının ise nispeten iyi performans göstererek özgün bir değer kattığını doğrulamaktadır; animasyon stüdyosu bu formata kesinlikle devam etmelidir. Sıfır veya düşük görüntüleme çeken yeni videolar tamamen zamanlama dalgalanmalarından kaynaklanmaktadır, konular asla terk edilmemelidir. Ticari (deal) ve fiyat/ürün odaklı içerikler izleyicide karşılık bulmamaktadır; odak noktası tamamen yapay zeka, teknoloji ve uzay gerçekleri olmalıdır.",
@@ -3037,6 +3029,15 @@
     "Animasyon stüdyosu, kış dönemi fenomeni ve aşırı soğukların teknoloji üzerindeki etkileri konularında 25 saniyelik cut-paper animasyon hikayeler üretmeye devam etmelidir (Önerilen konular: Lake Tahoe kar fırtınası fiziği veya uzayda donma olayları).",
     "ABD gündemindeki güncel popüler aramalar (örneğin sandra bullock, tim walz, kia recalls veya teknoloji trendleri) yüksek performanslı 'didyouknow' ve '3things' formatlarına dönüştürülecektir.",
     "Düşük performans gösteren düz emoji quizleri durdurulacak, bunun yerine izleyiciye orijinal değer katan analitik gerçeklere ve bilimsel 'didyouknow' videolarına odaklanılacaktır."
+   ]
+  },
+  {
+   "date": "2027-01-01T07:12",
+   "summary": "Kanal performans analizi, 'didyouknow' ve '3things' gibi bilgi odaklı formatların, özellikle uzay, nadir elementler ve teknoloji fiziği gibi şaşırtıcı gerçekleri işlediğinde (örn. elmasların Uranüs'te erimesi veya altın çözünmesi) ortalamanın üzerinde etkileşim aldığını göstermektedir. Animasyon stüdyosu henüz veri üretmemiştir, ancak görsel potansiyeli yüksek kış ve uzay temalarında cut-paper animasyon üretimi sürdürülebilir. Düz emoji quizleri ve düşük performanslı promosyonel/anlaşmalı (deal=True) videolar izleyici ilgisini çekmediğinden tamamen durdurulmalıdır.",
+   "decisions": [
+    "Animasyon stüdyosu, görsel potansiyeli yüksek olan 'Wednesday Season 3' arkasındaki yaratıcı süreçler veya uzayda donma olayları gibi temalarda 25 saniyelik cut-paper animasyon hikayeler üretmeye devam etmelidir.",
+    "ABD gündemindeki güncel popüler aramalar (örneğin Xbox Lunar New Year kontrolcüsü, Bengals playoff senaryoları ve Wednesday S3) yüksek performanslı 'didyouknow' ve '3things' formatlarına dönüştürülecektir.",
+    "Düşük performans gösteren düz emoji/WYR quizleri ve deal=True etiketli içerikler durdurulacak, bunun yerine izleyiciye orijinal değer katan analitik gerçeklere ve teknoloji/bilim tabanlı 'didyouknow' videolarına odaklanılacaktır."
    ]
   }
  ]
