@@ -48,17 +48,6 @@
  },
  "videos": [
   {
-   "id": "36hNzWBAO4A",
-   "title": "GTA 6 Launch Breaks Every Record! 🎮 #shorts",
-   "format": null,
-   "topic": "GTA 6 release",
-   "deal": false,
-   "score": null,
-   "date": "2026-11-20 07:16",
-   "views": 0,
-   "checked": "2026-11-29 22:13"
-  },
-  {
    "id": "Z0SK0bfZrXg",
    "title": "GTA 6 Xbox Build Leaked Online? 🚨 #shorts",
    "format": null,
@@ -2403,24 +2392,20 @@
    "kind": "quiz",
    "date": "2027-01-01 21:57",
    "views": 0
+  },
+  {
+   "id": "wHn6H1GSXik",
+   "title": "Area 51’s Hidden Legal Loophole #Area51 #History #Shorts",
+   "format": "didyouknow",
+   "topic": "Area 51",
+   "deal": false,
+   "score": 7,
+   "kind": "evergreen",
+   "date": "2027-01-02 01:32",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-26 13:35",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Hook strength is weak (first 6 words: 'Hosting these snowy games cost')—fails to immediately grab attention or state a mind-blowing fact.; Factual framing: 'Twelve billion dollars' lacks context or reference point, making it sound generic rather than mind-blo"
-  },
-  {
-   "t": "2026-12-26 13:35",
-   "role": "Baş Senarist",
-   "text": "Kurulun notlarına göre yeniden yazıldı: Winter Olympics Surprises ❄️ #winter #shorts"
-  },
-  {
-   "t": "2026-12-26 13:41",
-   "role": "Yayın Yönetmeni",
-   "text": "Yayına onay verildi: Winter Olympics Surprises ❄️ #winter #shorts"
-  },
   {
    "t": "2026-12-26 19:51",
    "role": "Kanal Müdürü",
@@ -2805,6 +2790,21 @@
    "t": "2027-01-01 21:57",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Impossible Winter Choice! 🎄 #shorts #winter"
+  },
+  {
+   "t": "2027-01-02 01:26",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "5/10 — geri çevrildi, yeniden yazılıyor (Grammar/Punctuation: The script has punctuation and capitalization issues (e.g., spelling out 'nineteen ninety eight' instead of numbers, missing question mark at the end).; Hook strength: 'You will never believe the government' is a tired cliché, not a stron"
+  },
+  {
+   "t": "2027-01-02 01:26",
+   "role": "Baş Senarist",
+   "text": "Kurulun notlarına göre yeniden yazıldı: Area 51’s Hidden Legal Loophole #Area51 #History #Shorts"
+  },
+  {
+   "t": "2027-01-02 01:32",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Area 51’s Hidden Legal Loophole #Area51 #History #Shorts"
   }
  ],
  "reviews": [
