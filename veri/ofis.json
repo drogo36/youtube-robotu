@@ -48,17 +48,6 @@
  },
  "videos": [
   {
-   "id": "Z0SK0bfZrXg",
-   "title": "GTA 6 Xbox Build Leaked Online? 🚨 #shorts",
-   "format": null,
-   "topic": "GTA 6 Xbox build leaked online",
-   "deal": false,
-   "score": null,
-   "date": "2026-11-20 07:37",
-   "views": 676,
-   "checked": "2026-11-29 22:13"
-  },
-  {
    "id": "nYPGLl1Uitw",
    "title": "GTA 6 Crashing Your PS5? 🛑 #shorts",
    "format": null,
@@ -2403,19 +2392,20 @@
    "kind": "evergreen",
    "date": "2027-01-02 01:32",
    "views": 0
+  },
+  {
+   "id": "dY0wCAdLy3s",
+   "title": "Snow Facts That Sound Fake ❄️ #winter #christmas #shorts",
+   "format": "didyouknow",
+   "topic": "Snow",
+   "deal": false,
+   "score": 8,
+   "kind": "evergreen",
+   "date": "2027-01-02 05:02",
+   "views": 0
   }
  ],
  "log": [
-  {
-   "t": "2026-12-26 19:51",
-   "role": "Kanal Müdürü",
-   "text": "Günlük strateji toplantısı: Animasyon stüdyosu, kış ve teknoloji temalı haftalık kapasitesiyle 'How smartphone batteries freeze in winter' ve 'How AI data centers consume massive water' konularında 25 saniyelik cut-paper tarzı animasyon hikayeler üretmelidir.; ABD gündemindeki Samsung Galaxy S27 Ult"
-  },
-  {
-   "t": "2026-12-26 19:51",
-   "role": "Yayın Kurulu Başkanı",
-   "text": "4/10 — geri çevrildi, yeniden yazılıyor (Hashtag '#winter' in the title is completely irrelevant to the Moon and violates the language/relevance check for a global audience.; Title contains non-English/extraneous tags or symbols that detract from a clean global English standard.)"
-  },
   {
    "t": "2026-12-26 19:51",
    "role": "Baş Senarist",
@@ -2805,6 +2795,16 @@
    "t": "2027-01-02 01:32",
    "role": "Yayın Yönetmeni",
    "text": "Yayına onay verildi: Area 51’s Hidden Legal Loophole #Area51 #History #Shorts"
+  },
+  {
+   "t": "2027-01-02 04:56",
+   "role": "Yayın Kurulu Başkanı",
+   "text": "8/10 ile onaylandı: Snow Facts That Sound Fake ❄️ #winter #christmas #shorts"
+  },
+  {
+   "t": "2027-01-02 05:02",
+   "role": "Yayın Yönetmeni",
+   "text": "Yayına onay verildi: Snow Facts That Sound Fake ❄️ #winter #christmas #shorts"
   }
  ],
  "reviews": [
